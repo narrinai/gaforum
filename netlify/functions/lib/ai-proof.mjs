@@ -29,7 +29,7 @@ export function proofParagraphs({ site }) {
 }
 
 export const endingParagraphs = (prod, n = "five") => [
-  `Clients of [2 Steps Ahead](https://2stepsahead.ai), my GEO agency, get a free #1 listing on our sites.\nI can also do a free audit of ${prod} with a walkthrough in a call, if you are interested.`,
+  `Clients of [2 Steps Ahead](https://2stepsahead.ai), my GEO agency, get a free #1 listing on our sites. I can also do a free audit of ${prod} with a walkthrough in a call, if you are interested.`,
 ];
 
 const FREE_MAIL = /^(gmail|googlemail|outlook|hotmail|live|msn|yahoo|icloud|me|proton|protonmail|pm|aol|gmx|web|yandex|mail|zoho)\./i;
