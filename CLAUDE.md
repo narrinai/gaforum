@@ -52,3 +52,10 @@ GA Forum will expand beyond gaming. Site-level meta (homepage title/description,
 
 ## Overview pages stay short (Seb, 18 Nov 2026)
 /software shows at most 8 rankings per hub with an "All <hub> rankings (N)" link; the hub page lists all. When a hub passes ~40 rankings, split it into sub-hubs (each with its own unique intro) rather than growing one long list. Same for /alternatives, /compare and /glossary once they pass ~100 entries.
+
+## NL/DE layer (Seb, 3 Dec 2026)
+- English is the source. `data/i18n-plan.json` lists the 50 pages that get an NL and DE twin.
+- Build order: `python3 scripts/build.py`, then `python3 scripts/build_i18n.py` (translations in `data/nl/strings.json` and `data/de/strings.json`, pages in `nl/` and `de/`).
+- The localized pages carry `lang`, canonical, hreflang en/nl/de/x-default and a language switch; the EN pages in the plan get the same switch.
+- `sitemap-nl.xml` and `sitemap-de.xml` are generated from the revealed URLs in `data/i18n-drip.json`; robots.txt lists them.
+- Drip: `python3 scripts/i18n_drip.py [--per-day 3]` moves existing translated pages from `pending` to `revealed` and rewrites the sitemaps. The 07:00 daily cron runs it and pushes the sitemap state.
