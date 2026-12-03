@@ -242,3 +242,9 @@ thead th{background:var(--tint);font-weight:700;white-space:nowrap}
 .hub-sec__more{margin:12px 0 0;font-weight:600}
 
 .partner-badges{display:flex;flex-wrap:wrap;gap:14px;align-items:center}.partner-badges a{display:inline-flex}.partner-badges img{max-width:100%;height:auto}
+
+/* Language switch for the NL/DE layers */
+.lang-switch{display:inline-flex;align-items:center;gap:6px;margin-left:12px;font:700 .78rem/1 var(--font-display,sans-serif)}
+.lang-switch a{display:inline-block;padding:6px 7px;border-radius:6px;color:inherit;text-decoration:none;opacity:.65}
+.lang-switch a:hover{opacity:1;background:rgba(0,0,0,.06)}
+.lang-switch a[aria-current="true"]{opacity:1;background:rgba(0,0,0,.08)}

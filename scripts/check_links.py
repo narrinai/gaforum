@@ -2,10 +2,13 @@
 """Crawl every generated HTML file: 0 broken internal links, 0 orphan pages, or exit 1."""
 import glob, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SKIP = {'404.html', 'thanks.html', 'search.html'}
+SKIP = {'404.html', '410.html', 'thanks.html', 'search.html'}
 files = [os.path.relpath(f, ROOT) for f in glob.glob(os.path.join(ROOT, '**', '*.html'), recursive=True)
          if '/node_modules/' not in f and '/.netlify/' not in f]
-def url_of(f): return '/' if f == 'index.html' else '/' + f[:-5]
+def url_of(f):
+    if f == 'index.html': return '/'
+    if f.endswith('/index.html'): return '/' + f[:-11]
+    return '/' + f[:-5]
 pages = {url_of(f): f for f in files}
 import json
 seed = json.load(open(os.path.join(ROOT, 'netlify/functions/lib/forum-seed.json')))

@@ -73,6 +73,8 @@ DOMAIN = SITE['domain']
 e = lambda s: html.escape(str(s if s is not None else ''), quote=True)
 PAGES = []
 WRITTEN = set()
+I18N_PLAN = set(load('i18n-plan.json', {'pages': []})['pages'])
+CURRENT_URL = '/'
 WARN = []
 DISCLOSURE_LINE = ('Vendors can pay for more visibility; how that works is explained in our <a href="/disclosure">disclosure</a>, '
                    'linked above every ranking. No commission is earned on clicks or purchases, and we do not work as an affiliate.')
@@ -277,6 +279,13 @@ def head_html(url, title, desc, noindex=False, ld='', og=None):
 def header_html(active=None):
     nav = ''.join(f'<a href="{n["href"]}"{" aria-current=\"page\"" if active == n["href"] else ""}>{e(n["label"])}</a>' for n in SITE['nav'])
     mnav = ''.join(f'<a href="{n["href"]}">{e(n["label"])}</a>' for n in SITE['nav'])
+    src = CURRENT_URL
+    if src in I18N_PLAN:
+        nl = '/nl/' if src == '/' else '/nl' + src
+        de = '/de/' if src == '/' else '/de' + src
+        sw = f'<span class="lang-switch"><a href="{src}" aria-current="true">EN</a><a href="{nl}">NL</a><a href="{de}">DE</a></span>'
+        nav += sw
+        mnav += sw
     return f'''<body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-head">
@@ -361,6 +370,8 @@ def write(url, content, title, desc, ptype, index=True):
 
 
 def page(url, title, desc, body, active=None, ld=None, ptype='Page', index=True, og=None):
+    global CURRENT_URL
+    CURRENT_URL = url
     lds = ''.join(jsonld(x) for x in (ld or []) if x)
     write(url, head_html(url, title, desc, not index, lds, og) + header_html(active) + body + footer_html(url), title, desc, ptype, index)
 
@@ -921,6 +932,8 @@ def build_core():
     body = f'''<section class="hero hero--plain"><div class="wrap narrow"><p class="eyebrow">404</p><h1>That page is not here</h1>
 <p class="lede">The link may be old. If it pointed to a thread or member page of the forum that used to live on this domain, that content no longer exists; see the <a href="/history">history of ga-forum.com</a>.</p>
 <div class="btn-row"><a class="btn" href="/software">Browse rankings</a><a class="btn btn--ghost" href="/search">Search</a></div></div></section>'''
+    global CURRENT_URL
+    CURRENT_URL = '/404'
     write('/404', head_html('/404', 'Page not found', 'This page does not exist.', True) + header_html() + body + footer_html(), '404', '', '404', False)
 
 
@@ -965,6 +978,8 @@ def seed_threads():
 
 
 def build_forum_export():
+    global CURRENT_URL
+    CURRENT_URL = '/forum'
     lib = os.path.join(ROOT, 'netlify', 'functions', 'lib')
     os.makedirs(lib, exist_ok=True)
     seed = {'generated': TODAY, 'boards': BOARDS, 'threads': seed_threads()}
@@ -1003,7 +1018,7 @@ def build_site_files():
     json.dump(live, open(FP_PATH, 'w'), indent=1, sort_keys=True)
     bots = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-User', 'Claude-SearchBot', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot-Extended', 'CCBot', 'Bingbot']
     robots = ('User-agent: *\nAllow: /\nDisallow: /search\nDisallow: /api/\nDisallow: /forum/admin\nDisallow: /forum/account\n\n'
-              + ''.join(f'User-agent: {b}\nAllow: /\nDisallow: /api/\n\n' for b in bots) + f'Sitemap: {DOMAIN}/sitemap.xml\n')
+              + ''.join(f'User-agent: {b}\nAllow: /\nDisallow: /api/\n\n' for b in bots) + f'Sitemap: {DOMAIN}/sitemap.xml\n' + (f'Sitemap: {DOMAIN}/sitemap-nl.xml\nSitemap: {DOMAIN}/sitemap-de.xml\n' if I18N_PLAN else ''))
     open(os.path.join(ROOT, 'robots.txt'), 'w').write(robots)
 
     L = ['# GA Forum', '', f'> {SITE["description"]}', '',
