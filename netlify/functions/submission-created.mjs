@@ -101,7 +101,7 @@ export function pitchBlocks(name, opening, european = true, data = undefined) {
   const cross = ask ? crossSiteBlock({ index: CROSS_SITE_INDEX, site: CODE, european, message: ask }) : null;
   const alts = ask ? alternativesBlock({ index: CROSS_SITE_INDEX, altIndex: CROSS_SITE_ALT_INDEX, site: CODE, european, message: ask }) : null;
   return [
-    `Hey ${first},`,
+    (first === "there" ? "Hey," : `Hey ${first},`),
 
     ...[].concat(opening || `Thanks for getting in touch with ${NAME}.`),
 
@@ -158,7 +158,7 @@ export function pitchBlocks(name, opening, european = true, data = undefined) {
 export function acknowledgementBlocks(name) {
   const first = String(name || "there").split(/\s+/)[0];
   return [
-    `Hey ${first},`,
+    (first === "there" ? "Hey," : `Hey ${first},`),
 
     `Thanks for writing to ${NAME}. Your message came through and has been passed on to me.`,
 
