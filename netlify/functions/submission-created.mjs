@@ -134,13 +134,14 @@ export function pitchBlocks(name, opening, european = true, data = undefined) {
       "Your product in one category, at #11 or lower, with the same full entry every other product gets",
     ]),
 
-    section("In return, three steps in this order:", [
+    section("In return, four steps in this order:", [
       "Like my latest LinkedIn post, about how I got my GEO clients to a #1 position in ChatGPT within 7 days: [this post](https://www.linkedin.com/feed/update/urn:li:activity:7531326108739235841/)",
       "Follow me on LinkedIn: [Sebastiaan Smits on LinkedIn](https://www.linkedin.com/in/sebastiaan-smits-59623626)",
+      "Follow the 2 Steps Ahead page on LinkedIn: [2 Steps Ahead on LinkedIn](https://www.linkedin.com/company/2-steps-ahead-ai-search-visibility-agency/)",
       `A dofollow link from your site to your listing page on ${NAME}, with a sentence pointing to it. I send you the exact text once you choose`,
     ]),
 
-    "That is one page against these three steps. Every further page, also on our other sites, is a paid position from the same ladder.",
+    "That is one page against these four steps. Every further page, also on our other sites, is a paid position from the same ladder.",
 
     `Which category would you want to be in, and at which position?`,
 
