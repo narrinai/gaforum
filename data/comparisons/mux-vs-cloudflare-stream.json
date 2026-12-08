@@ -1,0 +1,155 @@
+{
+  "slug": "mux-vs-cloudflare-stream",
+  "a": "mux",
+  "b": "cloudflare-stream",
+  "a_name": "Mux",
+  "b_name": "Cloudflare Stream",
+  "title": "Mux vs Cloudflare Stream: Which Video API Fits in 2026?",
+  "description": "Mux publishes usage rates, plans and 100,000 free delivery minutes. Cloudflare Stream keeps rates on a separate page. Compare the two video APIs and their gaps.",
+  "category": "best-video-hosting-platforms-for-business",
+  "intro": "Mux and Cloudflare Stream both sell managed video infrastructure to developers, with APIs, encoding, playback and global delivery. Mux puts a detailed price list on its pricing page, including a $20 monthly credit, 100,000 free delivery minutes and Launch and Scale plans. Cloudflare Stream describes predictable pricing but keeps the per-minute rates on a separate page that we did not read. This comparison sets out what each product page publishes and where a buyer still needs a quote.",
+  "verdict": "Mux is the easier product to budget because the pricing page publishes usage rates and plan credits, and the feature list includes analytics and AI workflows alongside encoding and delivery. Cloudflare Stream is the more natural fit for a team already using Cloudflare, where one vendor, one bill and one network may matter more than a published rate card. Neither page proves playback quality in your region.",
+  "pick_a": "Pick Mux if you want a video API with published usage pricing, a player, analytics and a clear path from a free start to a paid plan.",
+  "pick_b": "Pick Cloudflare Stream if your team already runs on Cloudflare and wants video delivery from the same network and account.",
+  "rows": [
+    {
+      "label": "Product scope",
+      "a": "Video API for encoding, streaming, delivery, analytics and AI workflows",
+      "b": "Managed video platform for storing, encoding and delivering live and on-demand video"
+    },
+    {
+      "label": "Pricing model",
+      "a": "Usage-based with a pay-as-you-go start and monthly plans",
+      "b": "Described as simple and predictable; rates on a separate pricing page"
+    },
+    {
+      "label": "Published rates",
+      "a": "Live 1080p Plus encoding at $0.03125 per minute; storage at $0.003 per minute per month",
+      "b": "Not stated on the product page we read"
+    },
+    {
+      "label": "Free allowance",
+      "a": "100,000 delivery minutes free each month; $20 monthly usage credit",
+      "b": "No free tier stated on the product page"
+    },
+    {
+      "label": "Plans",
+      "a": "Launch at $20/month for a $100 credit; Scale at $500/month for a $1,000 credit",
+      "b": "Not stated on the product page"
+    },
+    {
+      "label": "Input and output",
+      "a": "Live and on-demand API with Mux Player",
+      "b": "RTMP/SRT ingest, HLS/DASH output and a built-in player"
+    },
+    {
+      "label": "Analytics and AI",
+      "a": "Mux Data analytics, transcripts and thumbnails, Mux Robots",
+      "b": "Automatic encoding and global delivery; analytics not named on the product page"
+    },
+    {
+      "label": "Named customers",
+      "a": "Patreon, Shopify, Spotify, Vercel and Robinhood",
+      "b": "Not named on the product page we read"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Two APIs, two levels of price detail",
+      "text": [
+        "Mux publishes a pricing page with rates, credits and named plans. A developer can estimate a month of storage and delivery before talking to sales. That transparency is the main reason the product is easy to shortlist for a small team.",
+        "Cloudflare Stream describes pricing as simple and predictable, then points to a separate pricing page. The product page we read does not state per-minute rates or a free tier. A buyer can compare the feature list, but the budget needs another click or a vendor conversation."
+      ]
+    },
+    {
+      "h2": "Live and on-demand",
+      "text": [
+        "Mux covers live and on-demand video through one API, with a player, transcripts, thumbnails and analytics. The pricing page lists a live 1080p Plus encoding rate, which gives a buyer a concrete unit to model. The analytics product is sold alongside the video API.",
+        "Cloudflare Stream lists RTMP and SRT ingest, HLS and DASH output, automatic encoding and global delivery, with a built-in player. The product page is clear about the pipeline but not about analytics or AI features. A team that needs those should ask what is included."
+      ]
+    },
+    {
+      "h2": "Delivery economics",
+      "text": [
+        "Mux states 100,000 delivery minutes free each month and includes a $20 monthly usage credit on pay-as-you-go. The Launch and Scale plans bundle larger credits. A small library can start cheaply; a large audience moves the bill toward delivery minutes.",
+        "Cloudflare Stream does not publish a free allowance on the product page. A team already on Cloudflare may still get a simpler bill and a single vendor relationship, but the delivery cost needs the pricing page. Do not assume the Cloudflare relationship makes video free."
+      ]
+    },
+    {
+      "h2": "What a developer integrates",
+      "text": [
+        "Mux offers an API, a player, transcripts, thumbnails and AI workflows through Mux Robots. The breadth suggests a product team can build a video feature without stitching three vendors. The trade is that the feature set is opinionated and priced by usage.",
+        "Cloudflare Stream offers a unified API, automatic encoding, ingest and output formats, a player and global delivery. It is a narrower video pipeline, which can be an advantage for a team that already has its own analytics or AI stack. The integration work depends on what sits around it."
+      ]
+    },
+    {
+      "h2": "Who each one fits",
+      "text": [
+        "Mux fits a developer team that wants a published price, a player and analytics in one place, and is comfortable with usage billing. It is also the easier product to explain to a finance team because the rates are on the page.",
+        "Cloudflare Stream fits a team already using Cloudflare for DNS, security or compute, where one vendor and one network simplify operations. The missing rate card is less of a problem if the company already has a Cloudflare contract and a procurement path."
+      ]
+    },
+    {
+      "h2": "The gaps to close before signing",
+      "text": [
+        "Neither page gives a full regional latency report or a detailed support SLA. A buyer should ask for both, plus the overage rules and the cancellation path. The published rates are a starting point, not a contract.",
+        "The customer lists and feature names are vendor claims. A pilot with a real upload, a live stream and a playback test in the target region is the only way to compare the two. Do that before committing a library or an audience."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which is better, Mux or Cloudflare Stream?",
+      "a": "Mux is easier to budget because it publishes rates, credits and plans, and it bundles a player and analytics. Cloudflare Stream fits a team already on Cloudflare that values one vendor and one network. A regional playback test should decide the tie."
+    },
+    {
+      "q": "How much does Mux cost?",
+      "a": "Pay as you go starts free with no platform fee, a $20 monthly usage credit and 100,000 delivery minutes free each month. Live 1080p Plus encoding is listed at $0.03125 per minute and storage at $0.003 per minute per month. Launch is $20/month for a $100 credit and Scale is $500/month for a $1,000 credit."
+    },
+    {
+      "q": "Does Cloudflare Stream publish prices?",
+      "a": "The product page we read describes pricing as simple and predictable and links to a separate pricing page, but does not state per-minute rates or a free tier. Check the pricing page or ask the vendor for the current rates."
+    },
+    {
+      "q": "Can both handle live video?",
+      "a": "Mux covers live and on-demand video through its API and lists a live encoding rate. Cloudflare Stream lists RTMP/SRT ingest, HLS/DASH output and automatic encoding. Confirm the latency and event limits for your use case."
+    },
+    {
+      "q": "What should a developer test?",
+      "a": "Test an upload, a live stream and playback in your target region. Check the player, the webhooks and the analytics export. Compare the delivery bill at your expected audience, not only the storage rate."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Mux is a video API platform for developers covering streaming, moderation, search, analytics and video transformation.",
+      "url": "https://www.mux.com/"
+    },
+    {
+      "fact": "Mux states it is free to start with no credit card required and that Pay as you go has no platform fee and no per-seat fee.",
+      "url": "https://www.mux.com/pricing"
+    },
+    {
+      "fact": "The pricing page lists live 1080p Plus encoding at $0.03125 per minute and storage at $0.003 per minute per month, with 100,000 delivery minutes free each month.",
+      "url": "https://www.mux.com/pricing"
+    },
+    {
+      "fact": "The pricing page lists plans Launch ($20/month for a $100 credit) and Scale ($500/month for a $1,000 credit).",
+      "url": "https://www.mux.com/pricing"
+    },
+    {
+      "fact": "Cloudflare Stream is a managed video platform for storing, encoding and delivering live and on-demand video.",
+      "url": "https://www.cloudflare.com/products/cloudflare-stream/"
+    },
+    {
+      "fact": "The product page lists RTMP/SRT ingest and HLS/DASH output, with automatic encoding and global delivery.",
+      "url": "https://www.cloudflare.com/products/cloudflare-stream/"
+    },
+    {
+      "fact": "Per-minute prices are not shown on the product page; the vendor refers to a separate pricing page.",
+      "url": "https://www.cloudflare.com/products/cloudflare-stream/"
+    }
+  ],
+  "published": "2026-12-08",
+  "a_site": "https://www.mux.com/",
+  "b_site": "https://www.cloudflare.com/products/cloudflare-stream/"
+}

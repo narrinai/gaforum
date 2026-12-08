@@ -1,0 +1,235 @@
+{
+  "slug": "metaplay",
+  "subject": "Metaplay",
+  "subject_site": "https://metaplay.io/",
+  "title": "Metaplay Alternatives in 2026",
+  "published": "2026-12-08",
+  "description": "Compare 10 alternatives to Metaplay, from PlayFab, Nakama, AccelByte to other tools. Choose by workflow, licence and platform support, not by reputation.",
+  "category": "best-game-backend-platforms",
+  "intro": "Metaplay markets itself as a complete backend for live service games, with server-authoritative C# code, full source code, built-in LiveOps and a dashboard. The homepage lists a free local tier, a Pro tier for cloud deployment with no price, and an Enterprise tier for self-hosting, and names Supercell, Metacore, Trailmix and Lessmore as users. This page covers ten game backend products for studios that want an open-source licence, a different cloud provider, a narrower service or a published price.",
+  "why_switch": [
+    "The studio wants an open-source licence.",
+    "An existing cloud contract should cover the backend.",
+    "A specific multiplayer stack is needed.",
+    "A published plan price is required."
+  ],
+  "picks": [
+    {
+      "slug": "playfab",
+      "name": "PlayFab",
+      "site": "https://playfab.com/",
+      "best_for": "Teams that need a free tier",
+      "pricing": "A free-to-start tier at no additional cost; pay-as-you-go as games scale, with no dollar figures on the page. Development Mode is free to evaluate, limited to 1,000 lifetime player account creations and 10 titles per account.",
+      "free_plan": "Free plan",
+      "note": "PlayFab departs from Metaplay in the entry cost. PlayFab is described on the Microsoft product page as complete backend services for live games, connecting players wherever they want to play. The entry price drops to nothing, while paid help and a vendor roadmap are left on the table. On platforms, the page says: Unreal and Unity SDKs plus language support for custom engines; PC, console, mobile and streaming; integrations with Xbox, Steam, PlayStation 4 and 5, Nintendo Switch, App Store and Google Play.",
+      "sources": [
+        {
+          "fact": "PlayFab is described on the Microsoft product page as complete backend services for live games, connecting players wherever they want to play.",
+          "url": "https://developer.microsoft.com/en-us/games/products/playfab/"
+        },
+        {
+          "fact": "The page limits Development Mode to 1,000 lifetime player account creations per title and 10 titles per account.",
+          "url": "https://developer.microsoft.com/en-us/games/products/playfab/"
+        }
+      ]
+    },
+    {
+      "slug": "nakama",
+      "name": "Nakama",
+      "site": "https://heroiclabs.com/",
+      "best_for": "Open-source-first teams",
+      "pricing": "No explicit pricing or free-tier wording; the page has a Pricing link and a 'Download and Install Nakama OSS' option. No license name is given.",
+      "free_plan": "Open source",
+      "note": "Set against Metaplay, Nakama reads differently on the licence model. Nakama is described on its homepage as a popular scalable open source game backend for building social multiplayer games. The open licence pulls teams in; a managed roadmap and vendor-backed support are what stay behind. On platforms, the page says: Apple, Android, Steam, PlayStation, Xbox, Nintendo, HTML5, Microsoft Windows, Apple Vision Pro, Microsoft HoloLens and Oculus listed as devices; server customization in JavaScript, Go and Lua.",
+      "sources": [
+        {
+          "fact": "Nakama is described on its homepage as a popular scalable open source game backend for building social multiplayer games.",
+          "url": "https://heroiclabs.com/"
+        },
+        {
+          "fact": "The homepage claims 15m+ SDK downloads, $5b+ annual games revenue and 2m+ peak CCU.",
+          "url": "https://heroiclabs.com/"
+        }
+      ]
+    },
+    {
+      "slug": "accelbyte",
+      "name": "AccelByte",
+      "site": "https://accelbyte.io/",
+      "best_for": "Teams that want a trial",
+      "pricing": "'Start building for free'; the first 30 CCU are free during development; no monthly platform fee on Public Cloud after the trial; usage-based pricing that scales with peak concurrent players. The page gives an estimate of about $350 per month for 50,000 monthly players with peak concurrency of about 500, labeled as an estimate.",
+      "free_plan": "Free trial",
+      "note": "Against Metaplay, AccelByte makes another call on the pricing model. AccelByte describes itself on the homepage as a multiplatform game backend that provides modular online services for game developers. You can read the bill before you commit, which the subject may not allow. The platform note reads: Windows, PlayStation, Xbox, Android, Apple, Nintendo Switch and Linux; 15+ platform integrations; Unity, Unreal and other engines.",
+      "sources": [
+        {
+          "fact": "AccelByte describes itself on the homepage as a multiplatform game backend that provides modular online services for game developers.",
+          "url": "https://accelbyte.io/"
+        },
+        {
+          "fact": "The homepage lists Windows, PlayStation, Xbox, Android, Apple, Nintendo Switch and Linux, with 15+ platform integrations.",
+          "url": "https://accelbyte.io/"
+        }
+      ]
+    },
+    {
+      "slug": "beamable",
+      "name": "Beamable",
+      "site": "https://beamable.com/",
+      "best_for": "Teams that want a trial",
+      "pricing": "'Start for Free' links to the pricing page, with no plan prices listed. Trial usage is described as up to 1,000,000 free API calls (the page prints '1000,000'). LaunchPad is a $2,500 credit program.",
+      "free_plan": "Free trial",
+      "note": "Set against Metaplay, Beamable reads differently on the pricing model. Beamable describes itself on the homepage as a game server and LiveOps platform for Web2 and Web3 games that replaces custom backend work with hosted services. Cost transparency comes first at this entry, with the familiar workflow left behind. The platform list covers Native Unity and Unreal SDKs; Web3 integration mentioned.",
+      "sources": [
+        {
+          "fact": "Beamable describes itself on the homepage as a game server and LiveOps platform for Web2 and Web3 games that replaces custom backend work with hosted services.",
+          "url": "https://beamable.com/"
+        },
+        {
+          "fact": "The homepage offers Start for Free with a link to the pricing page, and no plan prices are listed.",
+          "url": "https://beamable.com/"
+        }
+      ]
+    },
+    {
+      "slug": "supabase",
+      "name": "Supabase",
+      "site": "https://supabase.com/",
+      "best_for": "Teams that need a free tier",
+      "pricing": "No exact prices on the homepage. A Free plan exists; free-plan projects pause after 7 days of low activity, and paid-plan projects do not pause. Full pricing is at supabase.com/pricing.",
+      "free_plan": "Free plan",
+      "note": "Put Supabase next to Metaplay and the entry cost is the first thing to compare. Supabase describes itself on the homepage as an open source backend platform built on Postgres. A free start is the pull, and the paid support and managed roadmap are the loss. On platforms, the page says: Any Postgres client, driver or ORM; REST, GraphQL and Realtime APIs generated from the schema; TypeScript and Deno Edge Functions; Supabase CLI and an MCP server. No client SDK list on the page.",
+      "sources": [
+        {
+          "fact": "Supabase describes itself on the homepage as an open source backend platform built on Postgres.",
+          "url": "https://supabase.com/"
+        },
+        {
+          "fact": "The homepage says Auth offers 20+ social sign-in providers and Storage is S3-compatible with a CDN in 285+ cities.",
+          "url": "https://supabase.com/"
+        }
+      ]
+    },
+    {
+      "slug": "spacetimedb",
+      "name": "SpacetimeDB",
+      "site": "https://spacetimedb.com/",
+      "best_for": "Teams building a first prototype",
+      "pricing": "No pricing terms on the homepage; a pricing page is linked.",
+      "free_plan": "Unknown",
+      "note": "Unlike Metaplay, SpacetimeDB changes the product scope. The homepage describes Spacetime as a reactive backend platform combining database, server logic, auth, deployment and real-time sync. A different centre of gravity is the gain, and the subject familiarity is the cost. The platform note reads: Server logic in Rust, C# or TypeScript; quickstarts for Node.js, Bun, Deno, HTML5, React, Vue, Next.js and others; cloud deployment.",
+      "sources": [
+        {
+          "fact": "The homepage describes Spacetime as a reactive backend platform combining database, server logic, auth, deployment and real-time sync.",
+          "url": "https://spacetimedb.com/"
+        },
+        {
+          "fact": "The footer says Spacetime is designed and engineered by Clockwork Labs.",
+          "url": "https://spacetimedb.com/"
+        }
+      ]
+    },
+    {
+      "slug": "colyseus",
+      "name": "Colyseus",
+      "site": "https://colyseus.io/",
+      "best_for": "Open-source-first teams",
+      "pricing": "The framework is free and MIT licensed. Colyseus Cloud starts at $15/mo.",
+      "free_plan": "Open source",
+      "note": "The decisive difference from Metaplay comes down to the licence model. Colyseus's homepage describes it as an open-source real-time multiplayer framework for Node.js with matchmaking, state sync and client SDKs. You swap a commercial contract for community backing and a codebase your team maintains. The platform note reads: Server runs on Node.js. Client SDKs for TypeScript/JavaScript, Unity, Godot (Alpha), GameMaker (Alpha), Defold, Haxe, C (Alpha) and Construct 3; Cocos Creator also mentioned.",
+      "sources": [
+        {
+          "fact": "Colyseus's homepage describes it as an open-source real-time multiplayer framework for Node.js with matchmaking, state sync and client SDKs.",
+          "url": "https://colyseus.io/"
+        },
+        {
+          "fact": "The homepage says the server can be deployed to AWS, Google Cloud, DigitalOcean, Fly.io, Railway or bare metal.",
+          "url": "https://colyseus.io/"
+        }
+      ]
+    },
+    {
+      "slug": "lootlocker",
+      "name": "LootLocker",
+      "site": "https://lootlocker.com/",
+      "best_for": "Teams that need a free tier",
+      "pricing": "'Free to start'; the page links to a pricing page with no figures or free-tier details.",
+      "free_plan": "Free plan",
+      "note": "Beside Metaplay, LootLocker is a different answer on the entry cost. LootLocker describes itself on the homepage as a player platform that helps publishers own their player relationships, content and live systems. No invoice at the outset is the upside; a smaller support footprint than a paid platform is the downside. On platforms, the page says: The page links to an SDK page, an API reference and developer docs but names no specific platforms, engines or SDK languages.",
+      "sources": [
+        {
+          "fact": "LootLocker describes itself on the homepage as a player platform that helps publishers own their player relationships, content and live systems.",
+          "url": "https://lootlocker.com/"
+        },
+        {
+          "fact": "The homepage says 'Free to start' and links to a pricing page with no figures.",
+          "url": "https://lootlocker.com/"
+        }
+      ]
+    },
+    {
+      "slug": "epic-online-services",
+      "name": "Epic Online Services",
+      "site": "https://dev.epicgames.com/en-US/services",
+      "best_for": "Small studios in production",
+      "pricing": "Free: the services page says the suite is available to everyone and is free ('all for free'). The page at /en-US/services/pricing returns 'Page not found'.",
+      "free_plan": "Free",
+      "note": "Against Metaplay, Epic Online Services makes another call on the entry cost. The Epic Online Services page describes a suite of open, modular online services that let developers focus on making games. No invoice at the outset is the upside; a smaller support footprint than a paid platform is the downside. The platform note reads: Any game engine; any combination of stores and platforms, according to the page.",
+      "sources": [
+        {
+          "fact": "The Epic Online Services page describes a suite of open, modular online services that let developers focus on making games.",
+          "url": "https://dev.epicgames.com/en-US/services"
+        },
+        {
+          "fact": "The page offers 'Get started' and 'Go to documentation' buttons.",
+          "url": "https://dev.epicgames.com/en-US/services"
+        }
+      ]
+    },
+    {
+      "slug": "firebase",
+      "name": "Firebase",
+      "site": "https://firebase.google.com/",
+      "best_for": "Teams that want a trial",
+      "pricing": "The homepage offers $300 in credit when you create a Billing Account, for services such as hosting and storage. No Spark or Blaze plan or free-tier figures are shown.",
+      "free_plan": "Free trial",
+      "note": "Against Metaplay, Firebase makes another call on the pricing model. Firebase is described on the homepage as a platform of services for building and running intelligent apps. You can read the bill before you commit, which the subject may not allow. The platform list covers Apple platforms, Android, Web, Flutter, Unity and C++. The homepage says Firebase is backed by Google and its managed infrastructure is powered by Google Cloud.",
+      "sources": [
+        {
+          "fact": "Firebase is described on the homepage as a platform of services for building and running intelligent apps.",
+          "url": "https://firebase.google.com/"
+        },
+        {
+          "fact": "The homepage says Firebase is backed by Google and its managed infrastructure is powered by Google Cloud.",
+          "url": "https://firebase.google.com/"
+        }
+      ]
+    }
+  ],
+  "how_to_pick": "Ask who owns the server code and where it runs. Metaplay ships full source and supports local, cloud and self-hosted deployment, which changes the operational burden. Then list the live-service features you need: remote config, segments, offers, A/B tests and player data. Compare the free tier limits and the Pro and Enterprise paths. Test a login, a save and one live event before committing. Ask what happens to your data if you leave the Metaplay option. For Metaplay, write the answer down before you compare the options.",
+  "faqs": [
+    {
+      "q": "What does the Metaplay free tier include?",
+      "a": "The homepage lists a Free tier for building with Metaplay and running the game locally. It does not include cloud deployment or publishing to players, which sit in the Pro tier. Check the current limits before starting a project."
+    },
+    {
+      "q": "Is Metaplay open source?",
+      "a": "The homepage says the platform ships as full source code. That is not the same as an open-source licence. Check the actual licence terms before assuming you can redistribute, fork or self-host without a commercial agreement."
+    },
+    {
+      "q": "Who uses Metaplay?",
+      "a": "The homepage says the platform is production-proven by Supercell, Metacore, Trailmix and Lessmore. Those are vendor claims. Ask for a reference in your genre and region before treating the list as proof of fit."
+    },
+    {
+      "q": "What is in the Metaplay Pro tier?",
+      "a": "Pro covers deploying to the cloud and publishing to players, according to the homepage. No price is listed. Enterprise covers self-hosting at scale through Contact Us. Ask for a quote at your player volume."
+    },
+    {
+      "q": "Can Metaplay be self-hosted?",
+      "a": "The homepage lists an Enterprise tier for self-hosting at scale. Self-hosting shifts operations to the studio. Confirm the support, update and licensing terms before choosing that path."
+    },
+    {
+      "q": "Which alternative has a published price?",
+      "a": "PlayFab lists a free-to-start tier with pay-as-you-go pricing, AccelByte publishes an estimate for 50,000 monthly players, and Nakama offers an open-source server download. Metaplay keeps Pro pricing behind a sales conversation."
+    }
+  ]
+}

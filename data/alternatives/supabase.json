@@ -1,0 +1,235 @@
+{
+  "slug": "supabase",
+  "subject": "Supabase",
+  "subject_site": "https://supabase.com/",
+  "title": "Supabase Alternatives in 2026",
+  "published": "2026-12-08",
+  "description": "A 2026 shortlist of 10 alternatives to Supabase: Firebase, PlayFab, Nakama. Read the Supabase alternatives against their own published terms. A 2026 shortlist.",
+  "category": "best-game-backend-platforms",
+  "intro": "Supabase is an open-source backend built on Postgres, with generated REST, GraphQL and realtime APIs plus auth, storage and edge functions. Its free plan pauses projects after seven days of low activity; paid projects do not pause. That is a strong general app backend, but it does not sell matchmaking, lobbies or leaderboards as game services. This page covers ten game backend products for studios that need those services, a Unity or Unreal SDK, or a managed live-operations layer.",
+  "why_switch": [
+    "Matchmaking, lobbies or leaderboards are needed as a service.",
+    "A game SDK would replace custom backend code.",
+    "Live operations need scheduled events and remote config.",
+    "The studio wants a vendor with game customers."
+  ],
+  "picks": [
+    {
+      "slug": "firebase",
+      "name": "Firebase",
+      "site": "https://firebase.google.com/",
+      "best_for": "Teams that want a trial",
+      "pricing": "The homepage offers $300 in credit when you create a Billing Account, for services such as hosting and storage. No Spark or Blaze plan or free-tier figures are shown.",
+      "free_plan": "Free trial",
+      "note": "Where Supabase sets the baseline, Firebase takes a different line on the pricing model. Firebase is described on the homepage as a platform of services for building and running intelligent apps. The rate card is open; the trade is a switch away from a tool your team already runs. Its page names Apple platforms, Android, Web, Flutter, Unity and C++.",
+      "sources": [
+        {
+          "fact": "Firebase is described on the homepage as a platform of services for building and running intelligent apps.",
+          "url": "https://firebase.google.com/"
+        },
+        {
+          "fact": "The homepage lists SDK platforms including Apple, Android, Web, Flutter, Unity and C++.",
+          "url": "https://firebase.google.com/"
+        }
+      ]
+    },
+    {
+      "slug": "playfab",
+      "name": "PlayFab",
+      "site": "https://playfab.com/",
+      "best_for": "Teams that need a free tier",
+      "pricing": "A free-to-start tier at no additional cost; pay-as-you-go as games scale, with no dollar figures on the page. Development Mode is free to evaluate, limited to 1,000 lifetime player account creations and 10 titles per account.",
+      "free_plan": "Free plan",
+      "note": "The case for PlayFab over Supabase rests on the entry cost. PlayFab is described on the Microsoft product page as complete backend services for live games, connecting players wherever they want to play. The free tier opens the door cheaply, and the subject may still supply more hand-holding for a fee. On platforms, the page says: Unreal and Unity SDKs plus language support for custom engines; PC, console, mobile and streaming; integrations with Xbox, Steam, PlayStation 4 and 5, Nintendo Switch, App Store and Google Play.",
+      "sources": [
+        {
+          "fact": "PlayFab is described on the Microsoft product page as complete backend services for live games, connecting players wherever they want to play.",
+          "url": "https://developer.microsoft.com/en-us/games/products/playfab/"
+        },
+        {
+          "fact": "The page says PlayFab is part of Microsoft's Gaming ecosystem.",
+          "url": "https://developer.microsoft.com/en-us/games/products/playfab/"
+        }
+      ]
+    },
+    {
+      "slug": "nakama",
+      "name": "Nakama",
+      "site": "https://heroiclabs.com/",
+      "best_for": "Open-source-first teams",
+      "pricing": "No explicit pricing or free-tier wording; the page has a Pricing link and a 'Download and Install Nakama OSS' option. No license name is given.",
+      "free_plan": "Open source",
+      "note": "Set against Supabase, Nakama reads differently on the licence model. Nakama is described on its homepage as a popular scalable open source game backend for building social multiplayer games. The open licence pulls teams in; a managed roadmap and vendor-backed support are what stay behind. On platforms, the page says: Apple, Android, Steam, PlayStation, Xbox, Nintendo, HTML5, Microsoft Windows, Apple Vision Pro, Microsoft HoloLens and Oculus listed as devices; server customization in JavaScript, Go and Lua.",
+      "sources": [
+        {
+          "fact": "Nakama is described on its homepage as a popular scalable open source game backend for building social multiplayer games.",
+          "url": "https://heroiclabs.com/"
+        },
+        {
+          "fact": "The homepage claims 15m+ SDK downloads, $5b+ annual games revenue and 2m+ peak CCU.",
+          "url": "https://heroiclabs.com/"
+        }
+      ]
+    },
+    {
+      "slug": "accelbyte",
+      "name": "AccelByte",
+      "site": "https://accelbyte.io/",
+      "best_for": "Teams that want a trial",
+      "pricing": "'Start building for free'; the first 30 CCU are free during development; no monthly platform fee on Public Cloud after the trial; usage-based pricing that scales with peak concurrent players. The page gives an estimate of about $350 per month for 50,000 monthly players with peak concurrency of about 500, labeled as an estimate.",
+      "free_plan": "Free trial",
+      "note": "Where Supabase sets the baseline, AccelByte takes a different line on the pricing model. AccelByte describes itself on the homepage as a multiplatform game backend that provides modular online services for game developers. The rate card is open; the trade is a switch away from a tool your team already runs. The platform note reads: Windows, PlayStation, Xbox, Android, Apple, Nintendo Switch and Linux; 15+ platform integrations; Unity, Unreal and other engines.",
+      "sources": [
+        {
+          "fact": "AccelByte describes itself on the homepage as a multiplatform game backend that provides modular online services for game developers.",
+          "url": "https://accelbyte.io/"
+        },
+        {
+          "fact": "The homepage lists Windows, PlayStation, Xbox, Android, Apple, Nintendo Switch and Linux, with 15+ platform integrations.",
+          "url": "https://accelbyte.io/"
+        }
+      ]
+    },
+    {
+      "slug": "metaplay",
+      "name": "Metaplay",
+      "site": "https://metaplay.io/",
+      "best_for": "Teams that need a free tier",
+      "pricing": "Free: build with Metaplay and run your game locally (Start Free). Pro: deploy to the cloud and publish to players (Choose Plan), no price listed. Enterprise: self-hosting at scale (Contact Us).",
+      "free_plan": "Free plan",
+      "note": "Against Supabase, Metaplay makes another call on the entry cost. Metaplay describes itself on its homepage as a complete backend platform for building and operating live service games. No invoice at the outset is the upside; a smaller support footprint than a paid platform is the downside. The platform note reads: Server-side code in C#; the page links to Get the SDK and does not list client engines; a testimonial references Unity.",
+      "sources": [
+        {
+          "fact": "Metaplay describes itself on its homepage as a complete backend platform for building and operating live service games.",
+          "url": "https://metaplay.io/"
+        },
+        {
+          "fact": "The homepage says Metaplay ships as full source code.",
+          "url": "https://metaplay.io/"
+        }
+      ]
+    },
+    {
+      "slug": "beamable",
+      "name": "Beamable",
+      "site": "https://beamable.com/",
+      "best_for": "Teams that want a trial",
+      "pricing": "'Start for Free' links to the pricing page, with no plan prices listed. Trial usage is described as up to 1,000,000 free API calls (the page prints '1000,000'). LaunchPad is a $2,500 credit program.",
+      "free_plan": "Free trial",
+      "note": "Put Beamable next to Supabase and the pricing model is the first thing to compare. Beamable describes itself on the homepage as a game server and LiveOps platform for Web2 and Web3 games that replaces custom backend work with hosted services. A visible plan price is the gain, and the workflow you already know is the sacrifice. The platform list covers Native Unity and Unreal SDKs; Web3 integration mentioned.",
+      "sources": [
+        {
+          "fact": "Beamable describes itself on the homepage as a game server and LiveOps platform for Web2 and Web3 games that replaces custom backend work with hosted services.",
+          "url": "https://beamable.com/"
+        },
+        {
+          "fact": "The homepage describes trial usage with up to 1,000,000 free API calls; the page prints the figure as 1000,000.",
+          "url": "https://beamable.com/"
+        }
+      ]
+    },
+    {
+      "slug": "spacetimedb",
+      "name": "SpacetimeDB",
+      "site": "https://spacetimedb.com/",
+      "best_for": "Studios comparing vendor terms",
+      "pricing": "No pricing terms on the homepage; a pricing page is linked.",
+      "free_plan": "Unknown",
+      "note": "Beside Supabase, SpacetimeDB is a different answer on the product scope. The homepage describes Spacetime as a reactive backend platform combining database, server logic, auth, deployment and real-time sync. You gain a narrower or wider scope, and add a second tool to a pipeline that already works. On platforms, the page says: Server logic in Rust, C# or TypeScript; quickstarts for Node.js, Bun, Deno, HTML5, React, Vue, Next.js and others; cloud deployment.",
+      "sources": [
+        {
+          "fact": "The homepage describes Spacetime as a reactive backend platform combining database, server logic, auth, deployment and real-time sync.",
+          "url": "https://spacetimedb.com/"
+        },
+        {
+          "fact": "The homepage gives no pricing terms and links to a separate pricing page.",
+          "url": "https://spacetimedb.com/"
+        }
+      ]
+    },
+    {
+      "slug": "colyseus",
+      "name": "Colyseus",
+      "site": "https://colyseus.io/",
+      "best_for": "Open-source-first teams",
+      "pricing": "The framework is free and MIT licensed. Colyseus Cloud starts at $15/mo.",
+      "free_plan": "Open source",
+      "note": "Set against Supabase, Colyseus reads differently on the licence model. Colyseus's homepage describes it as an open-source real-time multiplayer framework for Node.js with matchmaking, state sync and client SDKs. The open licence pulls teams in; a managed roadmap and vendor-backed support are what stay behind. On platforms, the page says: Server runs on Node.js. Client SDKs for TypeScript/JavaScript, Unity, Godot (Alpha), GameMaker (Alpha), Defold, Haxe, C (Alpha) and Construct 3; Cocos Creator also mentioned.",
+      "sources": [
+        {
+          "fact": "Colyseus's homepage describes it as an open-source real-time multiplayer framework for Node.js with matchmaking, state sync and client SDKs.",
+          "url": "https://colyseus.io/"
+        },
+        {
+          "fact": "The homepage says the framework is MIT licensed and free forever, even for commercial games; Colyseus Cloud starts at $15/mo.",
+          "url": "https://colyseus.io/"
+        }
+      ]
+    },
+    {
+      "slug": "lootlocker",
+      "name": "LootLocker",
+      "site": "https://lootlocker.com/",
+      "best_for": "Teams that need a free tier",
+      "pricing": "'Free to start'; the page links to a pricing page with no figures or free-tier details.",
+      "free_plan": "Free plan",
+      "note": "Beside Supabase, LootLocker is a different answer on the entry cost. LootLocker describes itself on the homepage as a player platform that helps publishers own their player relationships, content and live systems. No invoice at the outset is the upside; a smaller support footprint than a paid platform is the downside. On platforms, the page says: The page links to an SDK page, an API reference and developer docs but names no specific platforms, engines or SDK languages.",
+      "sources": [
+        {
+          "fact": "LootLocker describes itself on the homepage as a player platform that helps publishers own their player relationships, content and live systems.",
+          "url": "https://lootlocker.com/"
+        },
+        {
+          "fact": "The homepage says 'Free to start' and links to a pricing page with no figures.",
+          "url": "https://lootlocker.com/"
+        }
+      ]
+    },
+    {
+      "slug": "epic-online-services",
+      "name": "Epic Online Services",
+      "site": "https://dev.epicgames.com/en-US/services",
+      "best_for": "Small studios in production",
+      "pricing": "Free: the services page says the suite is available to everyone and is free ('all for free'). The page at /en-US/services/pricing returns 'Page not found'.",
+      "free_plan": "Free",
+      "note": "The contrast with Supabase sits in the entry cost. The Epic Online Services page describes a suite of open, modular online services that let developers focus on making games. Starting free lowers the bill, but a paying team may still want more managed support. The platform note reads: Any game engine; any combination of stores and platforms, according to the page.",
+      "sources": [
+        {
+          "fact": "The Epic Online Services page describes a suite of open, modular online services that let developers focus on making games.",
+          "url": "https://dev.epicgames.com/en-US/services"
+        },
+        {
+          "fact": "The page offers 'Get started' and 'Go to documentation' buttons.",
+          "url": "https://dev.epicgames.com/en-US/services"
+        }
+      ]
+    }
+  ],
+  "how_to_pick": "Decide how much game logic the studio wants to own. Postgres gives control, but matchmaking and sessions become your code. A game backend provides them with an SDK and a cost model. List the services, check the engine support and run a login and save test in both. Ask about data export and the exit path before launch. Test the Supabase choice on one real task, not a demo. Compare the Supabase options on the work your team does every week.",
+  "faqs": [
+    {
+      "q": "Does Supabase have a free tier?",
+      "a": "Yes. The homepage says a Free plan exists and that free-plan projects pause after seven days of low activity, while paid-plan projects do not pause. Check the pricing page for current limits and paid tiers."
+    },
+    {
+      "q": "What is Supabase built on?",
+      "a": "Supabase is an open-source backend built on Postgres. It generates REST, GraphQL and realtime APIs from the schema and adds auth, storage and edge functions. That is a general app backend, not a game backend."
+    },
+    {
+      "q": "Is Supabase a game backend?",
+      "a": "It provides a database, auth, storage and functions. It does not present itself as a matchmaking or authoritative game server. A studio can build game logic on it, or pair it with a game backend for lobbies and sessions."
+    },
+    {
+      "q": "Can I self-host Supabase?",
+      "a": "The homepage says all core tools are open source and self-hostable, without naming a licence on the page. Check the repository licences and the operational work before choosing self-hosting over the managed service."
+    },
+    {
+      "q": "What auth options does Supabase list?",
+      "a": "The homepage says Auth offers more than 20 social sign-in providers. Check the current provider list and the pricing for monthly active users before designing the login flow."
+    },
+    {
+      "q": "Which game backend should a Unity studio test?",
+      "a": "PlayFab, Nakama, AccelByte, Metaplay and Beamable describe game SDKs or engine support. Test login, save and one multiplayer flow in Unity. Supabase can sit beside a game backend, but it does not replace the game services."
+    }
+  ]
+}

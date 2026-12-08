@@ -1,0 +1,273 @@
+{
+  "slug": "phaser",
+  "subject": "Phaser",
+  "subject_site": "https://phaser.io/",
+  "title": "Phaser Alternatives in 2026",
+  "published": "2026-12-08",
+  "description": "12 options for teams moving away from Phaser in 2026, starting with Babylon.js, Three.js, KAPLAY. See what each Phaser alternative publishes about licence.",
+  "category": "best-2d-game-engines",
+  "intro": "Phaser is a free 2D framework for HTML5 games that run in desktop and mobile browsers. It suits developers who write JavaScript or TypeScript and want a code-first library rather than an editor. Teams look past it when the game needs 3D, a visual level editor, a no-code workflow or a native console path. This page lists twelve engines and frameworks that overlap with Phaser and sets out what each publishes about platforms, language, licence and price. The aim is to show the real trade, not to claim one tool replaces another.",
+  "why_switch": [
+    "The game needs 3D rendering, which a 2D framework does not provide.",
+    "Designers want a scene editor instead of building levels in code.",
+    "The team prefers a full engine with an asset pipeline over a browser library.",
+    "The project targets consoles or native stores."
+  ],
+  "picks": [
+    {
+      "slug": "babylon-js",
+      "name": "Babylon.js",
+      "site": "https://www.babylonjs.com/",
+      "best_for": "Buyers who request a quote",
+      "pricing": "Not stated on the homepage; the homepage states no license either.",
+      "free_plan": "Unknown",
+      "note": "Set against Phaser, Babylon.js reads differently on the product scope. Babylon.js is described on its homepage as a web rendering engine with the mission of being one of the most capable open web rendering engines. The scope differs by design, while the subject may cover more of the familiar job. On platforms, the page says: The web and WebGPU; the homepage also lists Babylon Native Runtime, Babylon React Native and a desktop Babylon.js Editor.",
+      "sources": [
+        {
+          "fact": "Babylon.js is described on its homepage as a web rendering engine with the mission of being one of the most capable open web rendering engines.",
+          "url": "https://www.babylonjs.com/"
+        },
+        {
+          "fact": "The homepage lists Babylon Native Runtime, Babylon React Native and a desktop Babylon.js Editor.",
+          "url": "https://www.babylonjs.com/"
+        }
+      ]
+    },
+    {
+      "slug": "three-js",
+      "name": "Three.js",
+      "site": "https://threejs.org/",
+      "best_for": "Buyers who request a quote",
+      "pricing": "Not stated on the homepage; no license is stated either.",
+      "free_plan": "Unknown",
+      "note": "Three.js departs from Phaser in the product scope. Three.js is titled on its homepage as a JavaScript 3D Library. This product reframes the job instead of copying the subject, which is the whole trade. The homepage header links to version r187 on GitHub releases. Ask the vendor for the current terms before a commitment. Ask the vendor for the current terms before a commitment.",
+      "sources": [
+        {
+          "fact": "Three.js is titled on its homepage as a JavaScript 3D Library.",
+          "url": "https://threejs.org/"
+        },
+        {
+          "fact": "The homepage states no license or pricing.",
+          "url": "https://threejs.org/"
+        }
+      ]
+    },
+    {
+      "slug": "kaplay",
+      "name": "KAPLAY",
+      "site": "https://kaplayjs.com/",
+      "best_for": "Open-source-first teams",
+      "pricing": "Free and open source; the homepage says 'It's Open Source, free and always will be' and offers optional donations via Open Collective and Cafecito. No license name is given in the page text.",
+      "free_plan": "Open source",
+      "note": "Put KAPLAY next to Phaser and the licence model is the first thing to compare. KAPLAY is described on its homepage as a JavaScript and TypeScript game library for creating games for the web. The gain is an open-source licence and code you can inspect; the cost is the support and training the vendor supplied before. Its page names HTML5 games and the web.",
+      "sources": [
+        {
+          "fact": "KAPLAY is described on its homepage as a JavaScript and TypeScript game library for creating games for the web.",
+          "url": "https://kaplayjs.com/"
+        },
+        {
+          "fact": "The homepage says KAPLAY is open source, free and always will be, with optional donations through Open Collective and Cafecito.",
+          "url": "https://kaplayjs.com/"
+        }
+      ]
+    },
+    {
+      "slug": "excalibur-js",
+      "name": "Excalibur.js",
+      "site": "https://excaliburjs.com/",
+      "best_for": "Open-source-first teams",
+      "pricing": "Free and open source under the BSD 2 Clause license; the homepage says it 'is and always will be free and open source'. A Premium Support page is linked with no price shown.",
+      "free_plan": "Open source",
+      "note": "Excalibur.js departs from Phaser in the licence model. Excalibur.js is described on its homepage as a TypeScript 2D game engine for the web. You swap a commercial contract for community backing and a codebase your team maintains. On platforms, the page says: Web browsers including mobile; games compile to modern JavaScript. The homepage also mentions packaging with Apache Cordova, Universal Windows Apps or Electron.",
+      "sources": [
+        {
+          "fact": "Excalibur.js is described on its homepage as a TypeScript 2D game engine for the web.",
+          "url": "https://excaliburjs.com/"
+        },
+        {
+          "fact": "The homepage links to a Premium Support page but states no price for it.",
+          "url": "https://excaliburjs.com/"
+        }
+      ]
+    },
+    {
+      "slug": "construct",
+      "name": "Construct",
+      "site": "https://www.construct.net/",
+      "best_for": "Teams that need a free tier",
+      "pricing": "Personal, Startup, Business and Educational plans; free edition limited to 50 events, 2 layers and 2 effects. Personal price not captured in page text.",
+      "free_plan": "Free plan",
+      "note": "Unlike Phaser, Construct changes the entry cost. The Construct buy page describes Construct 3 as a video game maker for building games for mobiles, desktops, consoles and web. A free start is the pull, and the paid support and managed roadmap are the loss. The platform note reads: Browser-based editor; the vendor page says games can be made for mobiles, desktops, consoles and web.",
+      "sources": [
+        {
+          "fact": "The Construct buy page describes Construct 3 as a video game maker for building games for mobiles, desktops, consoles and web.",
+          "url": "https://www.construct.net/en/make-games/buy-construct"
+        },
+        {
+          "fact": "The free edition is limited to 50 events, 2 layers and 2 effects; paid versions are unlimited.",
+          "url": "https://www.construct.net/en/make-games/buy-construct"
+        }
+      ]
+    },
+    {
+      "slug": "gdevelop",
+      "name": "GDevelop",
+      "site": "https://gdevelop.io/",
+      "best_for": "Open-source-first teams",
+      "pricing": "Two paid plans, Silver and Gold, are listed on the homepage but the prices do not appear in the page text. The engine is described as open source; no license name is given.",
+      "free_plan": "Open source",
+      "note": "Beside Phaser, GDevelop is a different answer on the licence model. GDevelop is described on the vendor homepage as a free, open-source, no-code game engine for 2D and 3D games. Source access is the payoff here, while support moves from a contract to a community forum. On platforms, the page says: Desktop, web and mobile export with one-click exporting. The homepage mentions publishing to web, Android, Steam and iOS; iOS is listed on the higher-tier plan.",
+      "sources": [
+        {
+          "fact": "GDevelop is described on the vendor homepage as a free, open-source, no-code game engine for 2D and 3D games.",
+          "url": "https://gdevelop.io/"
+        },
+        {
+          "fact": "The homepage lists Silver and Gold paid plans, but the prices are not shown in the page text.",
+          "url": "https://gdevelop.io/"
+        }
+      ]
+    },
+    {
+      "slug": "godot",
+      "name": "Godot",
+      "site": "https://godotengine.org/",
+      "best_for": "Open-source-first teams",
+      "pricing": "Free and open source. The homepage says 'Your free, open-source game engine' and makes no other pricing statement; the license name is not given in the page text.",
+      "free_plan": "Open source",
+      "note": "The case for Godot over Phaser rests on the licence model. Godot is described on the vendor homepage as a free, open-source 2D and 3D game engine. The code becomes yours to read and patch; the formal support route does not travel with it. On platforms, the page says: The only editor download link on the homepage is for Windows. Exports to desktop, mobile and the web; consoles are supported through third-party publishers.",
+      "sources": [
+        {
+          "fact": "Godot is described on the vendor homepage as a free, open-source 2D and 3D game engine.",
+          "url": "https://godotengine.org/"
+        },
+        {
+          "fact": "The latest download listed on the homepage is Godot 4.7.2.",
+          "url": "https://godotengine.org/"
+        }
+      ]
+    },
+    {
+      "slug": "cocos-creator",
+      "name": "Cocos Creator",
+      "site": "https://cocos.com/",
+      "best_for": "Pipeline leads on a budget",
+      "pricing": "No pricing or product license statement on the homepage. It shows a download button and a link to a store.",
+      "free_plan": "Unknown",
+      "note": "Put Cocos Creator next to Phaser and the product scope is the first thing to compare. Cocos Creator is described on the vendor homepage as a cross-platform graphics engine and real-time 3D content creation platform. A different centre of gravity is the gain, and the subject familiarity is the cost. On platforms, the page says: The homepage mentions cross-platform capability and multi-platform publishing without listing specific platforms. Homepage text is in Chinese; facts are summarized in English.",
+      "sources": [
+        {
+          "fact": "Cocos Creator is described on the vendor homepage as a cross-platform graphics engine and real-time 3D content creation platform.",
+          "url": "https://cocos.com/"
+        },
+        {
+          "fact": "The homepage gives no price and no product license statement; it shows a download button and a link to a store.",
+          "url": "https://cocos.com/"
+        }
+      ]
+    },
+    {
+      "slug": "rive",
+      "name": "Rive",
+      "site": "https://rive.app",
+      "best_for": "Pipeline leads on a budget",
+      "pricing": "Free to build with; free exports show a Rive splash screen. Paid seats: Cadet $9 per seat per month, Voyager $32 per seat per month, Enterprise $120 per seat per month.",
+      "free_plan": "Free",
+      "note": "The case for Rive over Phaser rests on the entry cost. Rive describes itself as an agent-native 2D and 3D engine for games, apps and UI. The free tier opens the door cheaply, and the subject may still supply more hand-holding for a fee. On platforms, the page says: Web, mobile, desktop, consoles, TVs and vehicles (per pricing page); open-source runtimes for every platform",
+      "sources": [
+        {
+          "fact": "Rive describes itself as an agent-native 2D and 3D engine for games, apps and UI.",
+          "url": "https://rive.app"
+        },
+        {
+          "fact": "Rive's pricing page lists Free, Cadet at $9 per seat per month, Voyager at $32 per seat per month and Enterprise at $120 per seat per month.",
+          "url": "https://rive.app/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "wonderland-engine",
+      "name": "Wonderland Engine",
+      "site": "https://wonderlandengine.com/",
+      "best_for": "Teams that need a free tier",
+      "pricing": "Teams can 'start with a free license' and there is a Get started free option; the Pricing page is linked but no plan names or prices appear in the page text.",
+      "free_plan": "Free plan",
+      "note": "The contrast with Phaser sits in the entry cost. Wonderland Engine is described on its homepage as a next-generation 3D engine for the web, used to build interactive 3D and XR experiences. Starting free lowers the bill, but a paying team may still want more managed support. The platform note reads: Desktop, tablet, phone and VR headsets from a single build; iOS Safari; designed for WebXR.",
+      "sources": [
+        {
+          "fact": "Wonderland Engine is described on its homepage as a next-generation 3D engine for the web, used to build interactive 3D and XR experiences.",
+          "url": "https://wonderlandengine.com/"
+        },
+        {
+          "fact": "The homepage lists the latest release as Wonderland Engine 1.6.1, dated April 23, 2026.",
+          "url": "https://wonderlandengine.com/"
+        }
+      ]
+    },
+    {
+      "slug": "needle-engine",
+      "name": "Needle Engine",
+      "site": "https://needle.tools/",
+      "best_for": "Teams that need a free tier",
+      "pricing": "Free for personal projects. Go Pro for commercial use. The homepage links to a pricing page with no figures.",
+      "free_plan": "Free plan",
+      "note": "Unlike Phaser, Needle Engine changes the entry cost. Needle Engine is described on its homepage as a tool for shipping interactive 3D to the web from Unity, Blender or code. A free start is the pull, and the paid support and managed roadmap are the loss. The platform note reads: Unity, Blender and three.js (as a Web Component); integrations for SvelteKit, Vue/Nuxt, React and plain HTML/JavaScript; content hosted on Needle Cloud.",
+      "sources": [
+        {
+          "fact": "Needle Engine is described on its homepage as a tool for shipping interactive 3D to the web from Unity, Blender or code.",
+          "url": "https://needle.tools/"
+        },
+        {
+          "fact": "The homepage claims FastHDR loads 10 times faster than EXR.",
+          "url": "https://needle.tools/"
+        }
+      ]
+    },
+    {
+      "slug": "unity",
+      "name": "Unity",
+      "site": "https://unity.com/",
+      "best_for": "Teams building a first prototype",
+      "pricing": "No figures or named paid tiers on the homepage. It links to 'Plans and pricing' and says 'Get started for free, or find a plan that suits you'.",
+      "free_plan": "Unknown",
+      "note": "Put Unity next to Phaser and the product scope is the first thing to compare. Unity is described on its homepage as the world's leading game engine for developing, deploying and growing games. A different centre of gravity is the gain, and the subject familiarity is the cost. On platforms, the page says: Desktop, iOS, Android, Nintendo Switch, PlayStation, Xbox, Meta Quest, web and Apple Vision Pro; the page says 25+ platforms.",
+      "sources": [
+        {
+          "fact": "Unity is described on its homepage as the world's leading game engine for developing, deploying and growing games.",
+          "url": "https://unity.com/"
+        },
+        {
+          "fact": "The homepage says you can get started for free or find a plan, and links to Plans and pricing without showing figures.",
+          "url": "https://unity.com/"
+        }
+      ]
+    }
+  ],
+  "how_to_pick": "Decide first whether the game is web-first or native-first. A web-first team can stay with a JavaScript library and add a renderer or editor; a native-first team should start with an engine that owns the build pipeline. Then check the language, the renderer and the export path. Build one scene with input, sound and a menu in the top two candidates. The framework that feels quickest for that slice is usually the one the team will still enjoy in month six.",
+  "faqs": [
+    {
+      "q": "What is the best Phaser alternative in 2026?",
+      "a": "Babylon.js is the first alternative for a web team that needs 3D as well as 2D, because it is a complete JavaScript engine with a browser-first workflow. Three.js fits a team that wants a rendering library rather than a game framework, and KAPLAY suits small TypeScript prototypes."
+    },
+    {
+      "q": "Which Phaser alternatives are free?",
+      "a": "Phaser itself is free and open source. Babylon.js, Three.js, KAPLAY, Excalibur.js, Godot and GDevelop describe free or open-source options. Construct, Cocos Creator and Unity have free starting points but charge for some release paths or features."
+    },
+    {
+      "q": "What is the best alternative for 3D browser games?",
+      "a": "Babylon.js and Three.js are the main web 3D options, with Babylon.js presenting itself as a complete engine and Three.js as a rendering library. Wonderland Engine and Needle Engine target web 3D with different editor workflows. Unity can export to web, but the build size and load time need testing."
+    },
+    {
+      "q": "Can I use TypeScript with these engines?",
+      "a": "KAPLAY and Excalibur.js are built for JavaScript and TypeScript, and Babylon.js and Three.js publish TypeScript-friendly APIs. Cocos Creator uses TypeScript for scripting. Check the current typings and examples before starting, because a library that works in JavaScript may have thinner TypeScript documentation."
+    },
+    {
+      "q": "Which alternative is best for a no-code team?",
+      "a": "Construct is a browser-based 2D engine built around events, and GDevelop uses an event system with ready-made behaviors. Both remove the need to write code for many game types. The trade is depth: custom mechanics may need extensions or scripting, and console release may sit behind a paid tier."
+    },
+    {
+      "q": "Do any of these alternatives support mobile and desktop?",
+      "a": "Phaser, Babylon.js, Three.js, KAPLAY and Excalibur.js run in mobile and desktop browsers. Construct, GDevelop, Godot, Cocos Creator and Unity can package for mobile and desktop stores. Check the exact export targets and any licence condition on the vendor page."
+    }
+  ]
+}

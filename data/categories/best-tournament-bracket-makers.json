@@ -1,0 +1,535 @@
+{
+  "slug": "best-tournament-bracket-makers",
+  "name": "tournament bracket makers",
+  "title": "Best Tournament Bracket Makers in 2026",
+  "group": "Esports",
+  "hub": "esports",
+  "published": "2026-12-08",
+  "reviewed": "2026-12-08",
+  "summary_line": "A ranking of the platforms that build brackets, run sign-ups and keep an esports tournament moving from first round to final.",
+  "definition": "Tournament bracket makers are web platforms for creating single or double elimination brackets, round robin groups and multi-stage events, then running registration, check-in, scores and schedules. Some are simple free bracket generators; others are full competition platforms with APIs, broadcast tools and league support.",
+  "intro": "A bracket is easy to draw and hard to run. Organizers need sign-ups, seeding, check-in, score reporting, disputes and a schedule that updates when a match runs long. The tools below range from a free bracket generator to full tournament platforms used by schools, venues and online leagues. We read the vendor pages for twelve products and compared bracket formats, registration features, pricing and integrations. No tournament was run. The order favors an organizer who needs a reliable event without a custom build.",
+  "criteria": [
+    {
+      "heading": "Bracket formats and stages",
+      "text": "Single elimination is the minimum. Double elimination, round robin, Swiss and multi-stage events need more from the platform. We recorded the formats each vendor names and whether it supports groups feeding into a playoff bracket. A free tool may cap participant count or bracket type. At Challonge, the page reports: Challonge names Single elimination, Double elimination and Round robin among its features. start.gg puts it this way: start.gg names Create tournament, Rankings and Shops among its features. At Battlefy, the page reports: Battlefy names Tournament creation, Tournament management and Tournament discovery among its features."
+    },
+    {
+      "heading": "Registration, check-in and scoring",
+      "text": "The bracket is only one part of an event. We looked for sign-up pages, participant caps, check-in, score reporting, dispute handling and organizer permissions. A platform that automates these steps saves hours on event day, especially with remote players. For Toornament, the vendor writes: Toornament names Competition management for organizers, Esports competition platform and Organizers running tournaments among its features. On Challengermode, the page says: Challengermode names Tournaments, Matchmaking and Gamification among its features. At Tournify, the page reports: Tournify names Drag and drop match scheduling, Flexible group and knockout formats and Online registration with payments among its features."
+    },
+    {
+      "heading": "Pricing and participant limits",
+      "text": "Some bracket makers are free with ads or participant caps; others charge per event, per month or per organizer. We recorded published prices and limits, and noted where a page hides pricing behind a demo. The cost should be compared for the size of event you actually run. On Matcherino, the page says: Free tools for organizers, per the site; prize pools are crowd-funded. Pricing page text was not readable. The FACEIT page states: Subscription packages are linked from the help center; the prices were not in the text read (the faceit.com main site returned HTTP 403). For PlayVS, the vendor writes: PlayVS Essential is listed on the site; prices were not in the text read."
+    },
+    {
+      "heading": "Broadcast and ecosystem fit",
+      "text": "Tournaments often need overlays, live scores, streams or integrations with game platforms. We checked whether each vendor names broadcast tools, APIs, embeds or league features. A bracket maker that exports cleanly may fit a production better than one that tries to own the whole broadcast. At Challonge, the page reports: The homepage advertises single and double elimination, round robin, Swiss and group stage tournament formats. start.gg puts it this way: The start.gg site links to a Developer Portal and to its Terms of Service. For Battlefy, the vendor writes: The Battlefy home page is titled Battlefy | Find and Organize Esports Tournaments."
+    }
+  ],
+  "market_notes": [
+    "Of the 12 tools, 3 state a price, rate or monthly amount on the page we read, 5 offer a free tier, free trial or open-source licence, and 0 are open source. 10 publish a platform or device list; for the rest, the page leaves the supported systems to a support question.",
+    "Free bracket generators are enough for a casual event but often cap participants or formats. Full tournament platforms add registration, scheduling and broadcast features, with pricing that can be per event or per month. An organizer should pay for the parts that save time on event day, not for a feature list nobody will open."
+  ],
+  "how_to_choose": [
+    {
+      "title": "Match the format before the price",
+      "text": "Write down the formats you run: single elimination, double elimination, round robin, groups or a league season. Then check that each finalist supports them without manual work. A cheap tool that cannot run your format costs more in spreadsheets. As a check, the Challonge page lists: Challonge names Single elimination, Double elimination and Round robin among its features. If the page is silent, ask the vendor and keep the reply with the project notes."
+    },
+    {
+      "title": "Test the organizer flow with a small event",
+      "text": "Run a five-person test event through sign-up, check-in, scoring and a dispute. The bracket view is the easy part; the edge cases decide whether the platform saves time. Note how long it takes to fix a wrong score. The Challengermode page adds: Challengermode names Tournaments, Matchmaking and Gamification among its features. Keep the date of the page you read, because product terms change."
+    },
+    {
+      "title": "Check what players see on mobile",
+      "text": "Many players open the bracket on a phone. Confirm the public page loads without an account, updates live and shows the next match clearly. A platform that only works on a desktop is a problem for remote events. The PlayVS page adds: PlayVS Essential is listed on the site; prices were not in the text read. Write the answer down and compare it with the other finalists before you commit."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the best tournament bracket maker in 2026?",
+      "a": "Challonge is first for most organizers because it offers a free plan, paid tiers with published prices and a web-based bracket workflow. start.gg is the stronger choice for a full esports destination with discovery and streams, and Battlefy fits organizers who want a free bracket generator with a simple upgrade."
+    },
+    {
+      "q": "Which bracket makers are free?",
+      "a": "Challonge has a Standard plan at $0 supported by advertising, Bracket HQ has a free tier with ads and up to 32 participants, Tournify is free for up to 8 teams per event, and Matcherino describes free tools for organizers. Free tiers usually carry limits or ads."
+    },
+    {
+      "q": "Can I run a double elimination tournament?",
+      "a": "Challonge, Bracket HQ, Battlefy, start.gg, Toornament, Challengermode and Tournify all describe bracket or tournament formats that include elimination play. Confirm the exact double-elimination and grand-final rules in the platform documentation, because implementations differ."
+    },
+    {
+      "q": "How much does a paid tournament platform cost?",
+      "a": "Challonge lists Premier at $12 per month or $6.99 billed differently, Bracket HQ lists Pro at $8 per month, Tournify lists World Class at EUR 40 per event, and Skybox Edge lists team tiers from EUR 350 per month. Other platforms quote on request."
+    },
+    {
+      "q": "Do these platforms support school or amateur leagues?",
+      "a": "PlayVS describes infrastructure for amateur competitive gaming, mainly for schools. Challengermode, Toornament and Battlefy also support organizer-run competitions. Check the eligibility rules and age requirements before planning a school event."
+    },
+    {
+      "q": "Can I stream the bracket or show live scores?",
+      "a": "start.gg describes a tournament destination with watching, and several platforms offer embeds or public pages. For a produced broadcast, check whether the platform exposes an API or overlay. A clean public bracket page is not the same as a broadcast graphics feed."
+    },
+    {
+      "q": "What should an organizer test before event day?",
+      "a": "Run a small rehearsal with the exact format, then test sign-up, check-in, score entry, a correction and a no-show. Confirm who can edit results and how players contact support. Most event-day failures come from permissions and score disputes, not the bracket drawing."
+    }
+  ],
+  "related": [
+    "best-aim-trainers-and-fps-practice-tools"
+  ],
+  "tools": [
+    {
+      "slug": "challonge",
+      "name": "Challonge",
+      "site": "https://challonge.com/",
+      "company": "",
+      "country": "",
+      "tagline": "Competition management platform for building brackets and running tournaments",
+      "best_for": "Teams that need a free tier",
+      "pricing": "Standard $0, supported by advertising; Premier $12 per month or $6.99 per month billed yearly. The pricing page offers monthly and annual subscriptions.",
+      "pricing_model": "Freemium",
+      "free_plan": "Free plan",
+      "platforms": "Web-based SaaS and API (per the about page).",
+      "features": [
+        "Single elimination",
+        "Double elimination",
+        "Round robin",
+        "Swiss",
+        "Group stage"
+      ],
+      "summary": "Challonge ranks 1 for teams that need a free tier. The homepage advertises single and double elimination, round robin, Swiss and group stage tournament formats.",
+      "verdict": "Challonge holds rank 1 on this page. The homepage advertises single and double elimination, round robin, Swiss and group stage tournament formats. The pricing page lists a Standard plan at $0, supported by advertising. Challonge describes itself on its about page as a global competition platform that helps organizers streamline registration, progression and record. Standard $0, supported by advertising; Premier $12 per month or $6.99 per month billed yearly. The pricing page offers monthly and annual subscriptions.",
+      "weaknesses": "The about page says Challonge was founded in 2009 and offers more than 25 competition types as a web-based SaaS platform and as an API. For Challonge, confirm single elimination and support terms with the vendor.",
+      "wrong_for": "Challonge is built for single elimination. start.gg is the better read when the brief turns on create tournament. Compare that entry before deciding.",
+      "sources": [
+        {
+          "fact": "Challonge describes itself on its about page as a global competition platform that helps organizers streamline registration, progression and record keeping.",
+          "url": "https://challonge.com/about"
+        },
+        {
+          "fact": "The homepage advertises single and double elimination, round robin, Swiss and group stage tournament formats.",
+          "url": "https://challonge.com/"
+        },
+        {
+          "fact": "The pricing page lists a Premier plan at $12 per month, or $6.99 per month billed yearly.",
+          "url": "https://challonge.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "start-gg",
+      "name": "start.gg",
+      "site": "https://www.start.gg",
+      "company": "",
+      "country": "",
+      "tagline": "Start",
+      "best_for": "Studios that buy on quote",
+      "pricing": "No prices were in the text read; the site renders with JavaScript.",
+      "pricing_model": "",
+      "free_plan": "Unknown",
+      "platforms": "Web",
+      "features": [
+        "Create tournament",
+        "Rankings",
+        "Shops",
+        "Fantasy",
+        "Developer portal"
+      ],
+      "summary": "start.gg ranks 2 for studios that buy on quote. The start.gg site links to a Developer Portal and to its Terms of Service.",
+      "verdict": "start.gg holds rank 2 on this page. The start.gg site links to a Developer Portal and to its Terms of Service. The start.gg site has sections for Create Tournament, Rankings, Shops and Fantasy. start.gg describes itself as the leading destination to create, run, play and watch esports tournaments. No prices were in the text read; the site renders with JavaScript.",
+      "weaknesses": "start.gg describes itself as the leading destination to create, run, play and watch esports tournaments. For start.gg, confirm create tournament and support terms with the vendor.",
+      "wrong_for": "start.gg is built for create tournament. Battlefy is the better read when the brief turns on tournament creation. Compare that entry before deciding.",
+      "sources": [
+        {
+          "fact": "start.gg describes itself as the leading destination to create, run, play and watch esports tournaments.",
+          "url": "https://www.start.gg"
+        },
+        {
+          "fact": "The start.gg site has sections for Create Tournament, Rankings, Shops and Fantasy.",
+          "url": "https://www.start.gg"
+        },
+        {
+          "fact": "The start.gg site links to a Developer Portal and to its Terms of Service.",
+          "url": "https://www.start.gg"
+        }
+      ]
+    },
+    {
+      "slug": "battlefy",
+      "name": "Battlefy",
+      "site": "https://battlefy.com/",
+      "company": "",
+      "country": "",
+      "tagline": "Esports tournament platform used to start, manage and find tournaments",
+      "best_for": "Studios that buy on quote",
+      "pricing": "The pricing page is listed on the site, but its text is not readable without JavaScript; no prices were read.",
+      "pricing_model": "",
+      "free_plan": "Unknown",
+      "platforms": "Web",
+      "features": [
+        "Tournament creation",
+        "Tournament management",
+        "Tournament discovery",
+        "Find tournaments"
+      ],
+      "summary": "Battlefy ranks 3 for studios that buy on quote. Battlefy describes itself as the simplest way to start, manage and find esports tournaments.",
+      "verdict": "Battlefy holds rank 3 on this page. Battlefy describes itself as the simplest way to start, manage and find esports tournaments. The Battlefy home page is titled Battlefy | Find and Organize Esports Tournaments. The Battlefy pricing page loads without readable text, so no prices could be read. The pricing page is listed on the site, but its text is not readable without JavaScript; no prices were read.",
+      "weaknesses": "The Battlefy pricing page loads without readable text, so no prices could be read. For Battlefy, confirm tournament creation and support terms with the vendor.",
+      "wrong_for": "Battlefy is built for tournament creation. Toornament is the better read when the brief turns on competition management for organizers.",
+      "sources": [
+        {
+          "fact": "Battlefy describes itself as the simplest way to start, manage and find esports tournaments.",
+          "url": "https://battlefy.com/"
+        },
+        {
+          "fact": "The Battlefy home page is titled Battlefy | Find and Organize Esports Tournaments.",
+          "url": "https://battlefy.com/"
+        },
+        {
+          "fact": "The Battlefy pricing page loads without readable text, so no prices could be read.",
+          "url": "https://battlefy.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "toornament",
+      "name": "Toornament",
+      "site": "https://www.toornament.com/en_US/",
+      "company": "",
+      "country": "",
+      "tagline": "Esports competition platform with tools for organizers running tournaments",
+      "best_for": "Studios that buy on quote",
+      "pricing": "An organizer pricing page exists, but no prices were readable (the site renders with JavaScript).",
+      "pricing_model": "",
+      "free_plan": "Unknown",
+      "platforms": "Web",
+      "features": [
+        "Competition management for organizers",
+        "Esports competition platform",
+        "Organizers running tournaments",
+        "Web"
+      ],
+      "summary": "Toornament ranks 4 for studios that buy on quote. The Toornament organizer pricing page is titled Organizers - A solution for all competition projects.",
+      "verdict": "Toornament holds rank 4 on this page. The Toornament organizer pricing page is titled Organizers - A solution for all competition projects. The Toornament home page loads its content with JavaScript, so only the meta description was readable. Toornament's site describes itself as having everything needed for esports competitions. An organizer pricing page exists, but no prices were readable (the site renders with JavaScript).",
+      "weaknesses": "The Toornament home page loads its content with JavaScript, so only the meta description was readable. For Toornament, confirm competition management for organizers and support terms with the vendor.",
+      "wrong_for": "Toornament is built for competition management for organizers. Challengermode is the better read when the brief turns on tournaments. Compare that entry before deciding.",
+      "sources": [
+        {
+          "fact": "Toornament's site describes itself as having everything needed for esports competitions.",
+          "url": "https://www.toornament.com/en_US/"
+        },
+        {
+          "fact": "The Toornament organizer pricing page is titled Organizers - A solution for all competition projects.",
+          "url": "https://www.toornament.com/en_US/pricing"
+        },
+        {
+          "fact": "The Toornament home page loads its content with JavaScript, so only the meta description was readable.",
+          "url": "https://www.toornament.com/en_US/"
+        }
+      ]
+    },
+    {
+      "slug": "challengermode",
+      "name": "Challengermode",
+      "site": "https://www.challengermode.com",
+      "company": "",
+      "country": "",
+      "tagline": "Competition management platform for gaming that runs tournaments, matchmaking",
+      "best_for": "Organizers running weekly events",
+      "pricing": "Free to start, per the site; a developer pricing page exists, but its prices were not readable.",
+      "pricing_model": "Freemium",
+      "free_plan": "Free",
+      "platforms": "200+ games in 80+ countries (as stated on the site)",
+      "features": [
+        "Tournaments",
+        "Matchmaking",
+        "Gamification",
+        "Competition management platform",
+        "Gaming that runs tournaments"
+      ],
+      "summary": "Challengermode ranks 5 for organizers running weekly events. The Challengermode site says it covers 200+ games and 80+ countries and is trusted by KRAFTON, Ubisoft, EA and BLAST.",
+      "verdict": "Challengermode holds rank 5 on this page. The Challengermode site says it covers 200+ games and 80+ countries and is trusted by KRAFTON, Ubisoft, EA and BLAST. The Challengermode site says it is free to start. Challengermode describes itself as a competition management platform for gaming, running tournaments, matchmaking and gamification. Free to start, per the site; a developer pricing page exists, but its prices were not readable.",
+      "weaknesses": "The Challengermode developer pricing page is titled Scalable, flexible pricing for any game; no prices were readable. For Challengermode, confirm tournaments and support terms with the vendor.",
+      "wrong_for": "Challengermode is built for tournaments. Tournify is the better read when the brief turns on drag and drop match scheduling.",
+      "sources": [
+        {
+          "fact": "Challengermode describes itself as a competition management platform for gaming, running tournaments, matchmaking and gamification.",
+          "url": "https://www.challengermode.com"
+        },
+        {
+          "fact": "The Challengermode site says it is free to start.",
+          "url": "https://www.challengermode.com"
+        },
+        {
+          "fact": "The Challengermode site says it covers 200+ games and 80+ countries and is trusted by KRAFTON, Ubisoft, EA and BLAST.",
+          "url": "https://www.challengermode.com"
+        }
+      ]
+    },
+    {
+      "slug": "tournify",
+      "name": "Tournify",
+      "site": "https://tournifyapp.com/en",
+      "company": "Tournify",
+      "country": "Unknown",
+      "tagline": "Tournament and league app for organizers with scheduling, registration",
+      "best_for": "Teams that need a free tier",
+      "pricing": "Free for up to 8 teams per event; World Class is EUR 40 per event for up to 60 teams; Legendary is EUR 120 per event for unlimited teams; an online esports Pro plan is EUR 20 per event.",
+      "pricing_model": "Per-event packages and annual plans",
+      "free_plan": "Free plan",
+      "platforms": "Web; Android and iOS apps for published events",
+      "features": [
+        "Drag and drop match scheduling",
+        "Flexible group and knockout formats",
+        "Online registration with payments",
+        "Referee management",
+        "Live scores and slideshow"
+      ],
+      "summary": "Tournify ranks 6 for teams that need a free tier. Tournify says it manages teams, builds match schedules and shares live results, with online registration that has built-in payment.",
+      "verdict": "Tournify holds rank 6 on this page. Tournify says it manages teams, builds match schedules and shares live results, with online registration that has built-in payment support. Tournify lists Amateur (free, up to 8 teams), World Class (EUR 40 per event, up to 60 teams) and Legendary (EUR 120. The company says two students started the app in summer 2015 and that it serves more than 50 sports.",
+      "weaknesses": "The company says two students started the app in summer 2015 and that it serves more than 50 sports with customers in over 60 countries. For Tournify, confirm drag and drop match scheduling and support terms with the vendor.",
+      "wrong_for": "Tournify is built for drag and drop match scheduling. Matcherino is the better read when the brief turns on brackets.",
+      "sources": [
+        {
+          "fact": "Tournify says it manages teams, builds match schedules and shares live results, with online registration that has built-in payment support.",
+          "url": "https://tournifyapp.com/en"
+        },
+        {
+          "fact": "Tournify lists Amateur (free, up to 8 teams), World Class (EUR 40 per event, up to 60 teams) and Legendary (EUR 120 per event, unlimited teams) and a Pro plan at EUR 20 per event for online esports tournaments that need no field planning.",
+          "url": "https://tournifyapp.com/en/pricing"
+        },
+        {
+          "fact": "The company says two students started the app in summer 2015 and that it serves more than 50 sports with customers in over 60 countries.",
+          "url": "https://tournifyapp.com/en/about"
+        }
+      ]
+    },
+    {
+      "slug": "matcherino",
+      "name": "Matcherino",
+      "site": "https://matcherino.com",
+      "company": "",
+      "country": "",
+      "tagline": "Matcherino runs esports tournaments with community-funded prize pools",
+      "best_for": "Organizers testing a new platform",
+      "pricing": "Free tools for organizers, per the site; prize pools are crowd-funded. Pricing page text was not readable.",
+      "pricing_model": "Freemium",
+      "free_plan": "Free",
+      "platforms": "Web",
+      "features": [
+        "Brackets",
+        "Registration",
+        "Payouts",
+        "Sponsorships",
+        "Crowdfunding"
+      ],
+      "summary": "Matcherino ranks 7 for organizers testing a new platform. The Matcherino site describes free tools for organizers, including brackets, registration, payouts and sponsorships.",
+      "verdict": "Matcherino holds rank 7 on this page. The Matcherino site describes free tools for organizers, including brackets, registration, payouts and sponsorships. The Matcherino site describes a tournament tools and crowdfunding stack, with global payouts. Matcherino describes itself as a place to run and join esports tournaments with community-funded prize pools. Free tools for organizers, per the site; prize pools are crowd-funded. Pricing page text was not readable.",
+      "weaknesses": "Matcherino describes itself as a place to run and join esports tournaments with community-funded prize pools. For Matcherino, confirm brackets and support terms with the vendor.",
+      "wrong_for": "Matcherino is built for brackets. FACEIT is the better read when the brief turns on tournament setup for organizers. Compare that entry before deciding.",
+      "sources": [
+        {
+          "fact": "Matcherino describes itself as a place to run and join esports tournaments with community-funded prize pools.",
+          "url": "https://matcherino.com"
+        },
+        {
+          "fact": "The Matcherino site describes free tools for organizers, including brackets, registration, payouts and sponsorships.",
+          "url": "https://matcherino.com"
+        },
+        {
+          "fact": "The Matcherino site describes a tournament tools and crowdfunding stack, with global payouts.",
+          "url": "https://matcherino.com"
+        }
+      ]
+    },
+    {
+      "slug": "faceit",
+      "name": "FACEIT",
+      "site": "https://support.faceit.com/hc/en-us",
+      "company": "",
+      "country": "",
+      "tagline": "Esports platform whose help center covers tournament organizers, tournament",
+      "best_for": "Organizers running weekly events",
+      "pricing": "Subscription packages are linked from the help center; the prices were not in the text read (the faceit.com main site returned HTTP 403).",
+      "pricing_model": "Subscription",
+      "free_plan": "Unknown",
+      "platforms": "",
+      "features": [
+        "Tournament setup for organizers",
+        "Clubs",
+        "Tournament setup",
+        "Developer documentation at docs.faceit.com"
+      ],
+      "summary": "FACEIT ranks 8 for organizers running weekly events. FACEIT has a developer documentation site titled FACEIT for Developers.",
+      "verdict": "FACEIT holds rank 8 on this page. FACEIT has a developer documentation site titled FACEIT for Developers. The FACEIT help center has a section on subscriptions with information about its subscription packages. The FACEIT help center is for organizers, covering how to set up tournaments and clubs. Subscription packages are linked from the help center; the prices were not in the text read (the faceit.com main site returned HTTP 403).",
+      "weaknesses": "The FACEIT help center is for organizers, covering how to set up tournaments and clubs. For FACEIT, confirm tournament setup for organizers and support terms with the vendor.",
+      "wrong_for": "FACEIT is built for tournament setup for organizers. PlayVS is the better read when the brief turns on real-time stats.",
+      "sources": [
+        {
+          "fact": "The FACEIT help center is for organizers, covering how to set up tournaments and clubs.",
+          "url": "https://support.faceit.com/hc/en-us"
+        },
+        {
+          "fact": "The FACEIT help center has a section on subscriptions with information about its subscription packages.",
+          "url": "https://support.faceit.com/hc/en-us"
+        },
+        {
+          "fact": "FACEIT has a developer documentation site titled FACEIT for Developers.",
+          "url": "https://docs.faceit.com"
+        }
+      ]
+    },
+    {
+      "slug": "playvs",
+      "name": "PlayVS",
+      "site": "https://playvs.com/about-us/",
+      "company": "",
+      "country": "",
+      "tagline": "PlayVS provides infrastructure for amateur competitive gaming, mainly for schools",
+      "best_for": "Teams preparing for competition",
+      "pricing": "PlayVS Essential is listed on the site; prices were not in the text read.",
+      "pricing_model": "",
+      "free_plan": "Unknown",
+      "platforms": "",
+      "features": [
+        "Real-time stats",
+        "Coaching tools",
+        "School programs",
+        "PlayVS Essential"
+      ],
+      "summary": "PlayVS ranks 9 for teams preparing for competition. PlayVS was founded in 2018 and says it provides the infrastructure that powers amateur competitive gaming.",
+      "verdict": "PlayVS holds rank 9 on this page. PlayVS was founded in 2018 and says it provides the infrastructure that powers amateur competitive gaming. The PlayVS site lists high school, middle school and elementary school gaming programs. The PlayVS About page says it offers the most popular titles, real-time stats, coaching tools and on-demand support. PlayVS Essential is listed on the site; prices were not in the text read.",
+      "weaknesses": "PlayVS was founded in 2018 and says it provides the infrastructure that powers amateur competitive gaming. For PlayVS, confirm real-time stats and support terms with the vendor.",
+      "wrong_for": "PlayVS is built for real-time stats. GGLeap is the better read when the brief turns on pc booking system.",
+      "sources": [
+        {
+          "fact": "PlayVS was founded in 2018 and says it provides the infrastructure that powers amateur competitive gaming.",
+          "url": "https://playvs.com/about-us/"
+        },
+        {
+          "fact": "The PlayVS About page says it offers the most popular titles, real-time stats, coaching tools and on-demand support.",
+          "url": "https://playvs.com/about-us/"
+        },
+        {
+          "fact": "The PlayVS site lists high school, middle school and elementary school gaming programs.",
+          "url": "https://playvs.com/about-us/"
+        }
+      ]
+    },
+    {
+      "slug": "ggleap",
+      "name": "GGLeap",
+      "site": "https://www.ggcircuit.com/ggleap",
+      "company": "ggCircuit",
+      "country": "United States",
+      "tagline": "Esports venue management software for gaming centers and LAN",
+      "best_for": "Studios that buy on quote",
+      "pricing": "Not published on the opened pages; the vendor asks prospects to request a demo.",
+      "pricing_model": "Quote only",
+      "free_plan": "Unknown",
+      "platforms": "Web admin panel, venue client software on the PCs, and a player web portal",
+      "features": [
+        "PC booking system",
+        "Point of sale with Stripe",
+        "Player web portal",
+        "Event Builder challenges and quests",
+        "Coins and rewards"
+      ],
+      "summary": "GGLeap ranks 10 for studios that buy on quote. ggLeap includes a PC booking system, a player web portal, a point of sale with Stripe payments and a coupon.",
+      "verdict": "GGLeap holds rank 10 on this page. ggLeap includes a PC booking system, a player web portal, a point of sale with Stripe payments and a coupon. ggLeap is esports venue management software for gaming centers and LAN cafes, offered by ggCircuit. ggCircuit is headquartered in Brownsburg, Indiana, USA, and operates as a brand under Esports Entertainment Group. Not published on the opened pages; the vendor asks prospects to request a demo.",
+      "weaknesses": "Pricing is not published; the vendor asks prospects to request a demo. For GGLeap, confirm pc booking system and support terms with the vendor.",
+      "wrong_for": "GGLeap is built for pc booking system. Metafy is the better read when the brief turns on guides. Compare that entry before deciding.",
+      "sources": [
+        {
+          "fact": "ggLeap is esports venue management software for gaming centers and LAN cafes, offered by ggCircuit.",
+          "url": "https://www.ggcircuit.com/ggleap"
+        },
+        {
+          "fact": "ggCircuit is headquartered in Brownsburg, Indiana, USA, and operates as a brand under Esports Entertainment Group.",
+          "url": "https://www.ggcircuit.com/company-overview"
+        },
+        {
+          "fact": "Pricing is not published; the vendor asks prospects to request a demo.",
+          "url": "https://www.ggcircuit.com/ggleap"
+        }
+      ]
+    },
+    {
+      "slug": "metafy",
+      "name": "Metafy",
+      "site": "https://metafy.gg",
+      "company": "",
+      "country": "",
+      "tagline": "Marketplace where game creators and coaches share guides, coaching",
+      "best_for": "Organizers running weekly events",
+      "pricing": "Creators set their own prices for guides, coaching and events; no platform price list is on the opened pages.",
+      "pricing_model": "",
+      "free_plan": "Unknown",
+      "platforms": "Web",
+      "features": [
+        "Guides",
+        "Coaching",
+        "Events",
+        "Discords",
+        "Creator program"
+      ],
+      "summary": "Metafy ranks 11 for organizers running weekly events. Metafy has a creator program in which creators bring their content, coaching and community to the platform.",
+      "verdict": "Metafy holds rank 11 on this page. Metafy has a creator program in which creators bring their content, coaching and community to the platform. Metafy is a community where creators and coaches share guides, coaching and events for games. Metafy organizes its content in a hub for each game, with guides, coaching, events and Discords. Creators set their own prices for guides, coaching and events; no platform price list is on the opened pages.",
+      "weaknesses": "Metafy has a creator program in which creators bring their content, coaching and community to the platform. For Metafy, confirm guides and support terms with the vendor.",
+      "wrong_for": "Metafy is built for guides. Bracket HQ is the better read when the brief turns on single elimination brackets. Compare that entry before deciding.",
+      "sources": [
+        {
+          "fact": "Metafy is a community where creators and coaches share guides, coaching and events for games.",
+          "url": "https://metafy.gg/discover"
+        },
+        {
+          "fact": "Metafy organizes its content in a hub for each game, with guides, coaching, events and Discords.",
+          "url": "https://metafy.gg/discover"
+        },
+        {
+          "fact": "Metafy has a creator program in which creators bring their content, coaching and community to the platform.",
+          "url": "https://metafy.gg/discover"
+        }
+      ]
+    },
+    {
+      "slug": "bracket-hq",
+      "name": "Bracket HQ",
+      "site": "https://brackethq.com/",
+      "company": "Bracket HQ",
+      "country": "Unknown",
+      "tagline": "Web bracket maker for single and double elimination",
+      "best_for": "Teams that need a free tier",
+      "pricing": "Free tier with ads and up to 32 participants; Pro costs $8 per month or $48 billed annually and allows up to 64 participants.",
+      "pricing_model": "Freemium subscription",
+      "free_plan": "Free plan",
+      "platforms": "Web",
+      "features": [
+        "Single elimination brackets",
+        "Double elimination brackets",
+        "Round robin with leaderboard",
+        "Live bracket updates",
+        "Themes"
+      ],
+      "summary": "Bracket HQ ranks 12 for teams that need a free tier. Bracket HQ says it builds brackets of any size with single or double elimination and round robin tournaments.",
+      "verdict": "Bracket HQ holds rank 12 on this page. Bracket HQ says it builds brackets of any size with single or double elimination and round robin tournaments with. Bracket HQ lets organizers submit match scores and publish live bracket updates during a tournament. The free tier is ad supported with unlimited brackets of up to 32 participants and basic themes; Pro is $8.",
+      "weaknesses": "The free tier is ad supported with unlimited brackets of up to 32 participants and basic themes; Pro is $8 per month or $4 per month. For Bracket HQ, confirm single elimination brackets and support terms with the vendor.",
+      "wrong_for": "Bracket HQ is built for single elimination brackets. Challonge is the better read when the brief turns on single elimination.",
+      "sources": [
+        {
+          "fact": "Bracket HQ says it builds brackets of any size with single or double elimination and round robin tournaments with a leaderboard.",
+          "url": "https://brackethq.com/"
+        },
+        {
+          "fact": "Bracket HQ lets organizers submit match scores and publish live bracket updates during a tournament.",
+          "url": "https://brackethq.com/"
+        },
+        {
+          "fact": "The free tier is ad supported with unlimited brackets of up to 32 participants and basic themes; Pro is $8 per month or $4 per month billed annually at $48, with up to 64 participants, no ads, private brackets and scoring permissions.",
+          "url": "https://brackethq.com/pricing/"
+        }
+      ]
+    }
+  ]
+}

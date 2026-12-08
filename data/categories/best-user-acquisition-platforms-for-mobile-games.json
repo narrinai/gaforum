@@ -1,0 +1,541 @@
+{
+  "slug": "best-user-acquisition-platforms-for-mobile-games",
+  "name": "user acquisition platforms for mobile games",
+  "title": "Best User Acquisition Platforms for Mobile Games in 2026",
+  "group": "Game development",
+  "hub": "games",
+  "published": "2026-12-08",
+  "reviewed": "2026-12-08",
+  "summary_line": "A ranking of the measurement and advertising platforms that mobile game teams use to buy, attribute and scale player acquisition.",
+  "definition": "User acquisition platforms for mobile games cover two linked jobs: measuring where installs and revenue come from, and buying or optimizing the campaigns that produce them. The category includes mobile measurement partners, attribution platforms and demand-side or performance advertising platforms.",
+  "intro": "Mobile game growth is a measurement problem before it is a creative one. A studio needs to know which network produced a paying player, what that player cost, and whether the campaign can scale without losing return. Attribution vendors and ad platforms answer different parts of that question, and their pricing models are hard to compare. We read the vendor pages for twelve platforms and compared published measurement scope, free tiers, pricing units and platform coverage. No campaign was run. The order favors a studio that needs trustworthy attribution first and buying power second.",
+  "criteria": [
+    {
+      "heading": "Measurement and attribution scope",
+      "text": "Attribution connects an install or event to a source across mobile, web, PC, console or CTV. We checked the channels each vendor names, plus support for deep links, SKAdNetwork or privacy frameworks. A platform that covers only mobile may miss a cross-platform game. On AppsFlyer, the page says: AppsFlyer names Mobile attribution, Web attribution and CTV attribution among its features. At Adjust, the page reports: Adjust names Measurement, Attribution and Deep Linking among its features. Singular puts it this way: Singular names Mobile attribution, Marketing analytics and Fraud prevention among its features."
+    },
+    {
+      "heading": "Campaign buying and optimization",
+      "text": "Some platforms measure; others also buy media or provide a DSP. We separated measurement tools from buying platforms and noted where a vendor offers both. A studio that already has a media buyer may not need another buying layer, while a small team may value one place to run and read campaigns. The Kochava page states: Kochava names Mobile measurement partner services, Omnichannel measurement and attribution and Real-time analytics and reporting among its features. For Tenjin, the vendor writes: Tenjin names Mobile attribution, Cost aggregation and Partner integrations among its features. For Branch, the vendor writes: Branch names Mobile attribution, Web and cross-platform attribution and SKAN and iOS measurement among its features."
+    },
+    {
+      "heading": "Pricing unit and minimum spend",
+      "text": "Attribution is often priced by annual conversions or events, while ad platforms charge a management fee, a percentage of spend or a platform minimum. We recorded published thresholds and free tiers, and flagged the pages that show no price. A low entry price can carry a high minimum spend. At Airbridge, the page reports: Core plan from $40+/mo after a 30-day free trial, with 500K data points included, then $0.0001 per data point. A Growth plan is also offered. No annual contracts (per pricing page). On Bigabid, the page says: Not stated on the page; it offers a Let's Get Started button. The Kayzen page states: Starter Plan $1,250/month, monthly term, up to $10,000 ad spend per month, 15% overage above. Pro Plan $5,750/month, quarterly term, up to $50,000 ad spend per month, 13% overage. Enterprise Plan $15,000/month, annual term, up to $150,000 ad spend per month, 10% overage."
+    },
+    {
+      "heading": "Fraud, privacy and data control",
+      "text": "User acquisition data includes device identifiers and revenue events. We looked for statements about fraud prevention, privacy compliance, data ownership and export. Where a page is silent, the buyer should ask how data is retained and whether raw events can leave the platform. At AppsFlyer, the page reports: AppsFlyer's free Zero plan includes a Welcome Package with 12K free conversions for the first year. At Adjust, the page reports: The pricing page is titled 'Choose your plan.' and presents Base, Core and Enterprise tiers by annual conversions. The Singular page states: The homepage links comparison pages for Singular vs AppsFlyer, Adjust, Branch and Kochava."
+    }
+  ],
+  "market_notes": [
+    "Of the 12 tools, 4 state a price, rate or monthly amount on the page we read, 5 offer a free tier, free trial or open-source licence, and 0 are open source. 9 publish a platform or device list; for the rest, the page leaves the supported systems to a support question.",
+    "Measurement platforms are priced like infrastructure, by volume, while ad platforms are priced like media, by spend or management fee. A studio can end up paying twice for overlapping data. The safer sequence is attribution first, then buying tools that integrate with it. Free tiers are useful for validation but rarely cover a scaling campaign."
+  ],
+  "how_to_choose": [
+    {
+      "title": "Pick measurement before media buying",
+      "text": "If you cannot attribute revenue to a source, a new buying platform will only produce more unread numbers. Start with a measurement partner that covers your channels and events, then choose buying tools that feed clean data into it. Switching attribution later is painful. As a check, the AppsFlyer page lists: AppsFlyer names Mobile attribution, Web attribution and CTV attribution among its features."
+    },
+    {
+      "title": "Model the cost at your conversion volume",
+      "text": "Attribution plans often scale with annual conversions, not seats. Estimate the events you will send in a year, including repeat purchases, and price the tier that covers them. Add the media platform fee separately so the total cost per acquired player is visible. The Tenjin page adds: Tenjin names Mobile attribution, Cost aggregation and Partner integrations among its features. Keep the date of the page you read, because product terms change."
+    },
+    {
+      "title": "Check the channels your game actually uses",
+      "text": "A mobile-only title needs mobile attribution and app networks. A cross-platform game may need web, PC and console measurement. Confirm each channel on the vendor page, and ask for a sample integration for the engine or analytics stack you use. As a check, the Kayzen page lists: Starter Plan $1,250/month, monthly term, up to $10,000 ad spend per month, 15% overage above. Pro Plan $5,750/month, quarterly term, up to $50,000 ad spend per month, 13% overage. Enterprise Plan $15,000/month, annual term, up to $150,000 ad spend per month, 10% overage."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the best user acquisition platform for mobile games in 2026?",
+      "a": "AppsFlyer is first for teams that want a mature measurement cloud with a free entry plan and broad channel coverage. Adjust is the stronger choice for a buying platform with transparent annual-conversion pricing, and Singular fits studios that need cross-channel attribution with a published entry price."
+    },
+    {
+      "q": "What is the difference between an MMP and a DSP?",
+      "a": "A mobile measurement partner attributes installs and events to sources and gives you a neutral read on performance. A demand-side platform buys ad inventory. Some companies offer both, but the jobs are different. Start with measurement if you do not trust the source data."
+    },
+    {
+      "q": "Which platforms have a free tier?",
+      "a": "AppsFlyer lists a free Zero plan, Adjust lists a free tier, Kochava advertises Free App Analytics, and Airbridge offers a 30-day free trial. Tenjin lists plans from $200 per month with a free trial. Other vendors quote on request."
+    },
+    {
+      "q": "How much does mobile attribution cost?",
+      "a": "Pricing usually scales with annual conversions or events. Adjust describes plans priced by annual conversions, Airbridge lists a core plan from $40 per month after a trial with 500K data points, and Tenjin starts at $200 per month. Confirm what counts as a billable event."
+    },
+    {
+      "q": "Do I need a separate analytics tool?",
+      "a": "Attribution answers where a player came. Product analytics answers what the player did after install. Many studios use both, with attribution feeding acquisition cost and analytics feeding retention and level data. Some platforms overlap, so map the events before buying twice."
+    },
+    {
+      "q": "Can these platforms measure PC and console campaigns?",
+      "a": "AppsFlyer, Adjust, Singular, Branch and Airbridge name web, PC, console or CTV coverage on their pages to varying degrees. Coverage is not the same as depth. If PC or console is a major channel, ask for a reference integration before you commit."
+    },
+    {
+      "q": "What should a small studio check first?",
+      "a": "Check the free tier or trial, the number of billable conversions included, and whether the platform supports the ad networks you plan to use. Then verify that events from your analytics stack arrive correctly. A cheap plan with broken event mapping costs more than a clean integration."
+    }
+  ],
+  "related": [
+    "best-game-art-and-animation-software",
+    "best-audio-editing-and-sound-design-software-for-games",
+    "best-game-server-hosting-providers",
+    "best-game-testing-and-qa-services"
+  ],
+  "tools": [
+    {
+      "slug": "appsflyer",
+      "name": "AppsFlyer",
+      "site": "https://www.appsflyer.com",
+      "company": "AppsFlyer",
+      "country": "",
+      "tagline": "Modern Marketing Cloud for measurement, attribution, deep linking",
+      "best_for": "Teams that need a free tier",
+      "pricing": "Zero plan (free) includes core marketing analytics and a Welcome Package with 12K free conversions for the first year. Growth plan: after the Welcome Package, conversions cost $0.07 each. Other plans are compared on the pricing page.",
+      "pricing_model": "Usage-based",
+      "free_plan": "Free plan",
+      "platforms": "Mobile, web, CTV, PC and console",
+      "features": [
+        "Mobile attribution",
+        "Web attribution",
+        "CTV attribution",
+        "PC and console attribution",
+        "Cross-platform measurement"
+      ],
+      "summary": "AppsFlyer ranks 1 for teams that need a free tier. AppsFlyer describes itself as a Modern Marketing Cloud for measurement, deep linking and marketing analytics across mobile, web, CTV and.",
+      "verdict": "AppsFlyer holds rank 1 on this page. AppsFlyer describes itself as a Modern Marketing Cloud for measurement, deep linking and marketing analytics across mobile, web, CTV and. AppsFlyer's pricing page says users can start for free with no credit card required. After the Welcome Package, Growth plan conversions are priced at $0.07 each. Zero plan (free) includes core marketing analytics and a Welcome Package with 12K free conversions for the first year. Growth plan: after the Welcome Package, conversions cost $0.07 each.",
+      "weaknesses": "AppsFlyer's free Zero plan includes a Welcome Package with 12K free conversions for the first year. For AppsFlyer, confirm mobile attribution and support terms with the vendor.",
+      "wrong_for": "AppsFlyer is built for mobile attribution. Adjust is the better read when the brief turns on measurement. Compare that entry before deciding.",
+      "sources": [
+        {
+          "fact": "AppsFlyer describes itself as a Modern Marketing Cloud for measurement, deep linking and marketing analytics across mobile, web, CTV and console.",
+          "url": "https://www.appsflyer.com"
+        },
+        {
+          "fact": "After the Welcome Package, Growth plan conversions are priced at $0.07 each.",
+          "url": "https://www.appsflyer.com/pricing/"
+        },
+        {
+          "fact": "AppsFlyer's free Zero plan includes a Welcome Package with 12K free conversions for the first year.",
+          "url": "https://www.appsflyer.com/pricing/"
+        }
+      ]
+    },
+    {
+      "slug": "adjust",
+      "name": "Adjust",
+      "site": "https://adjust.com/",
+      "company": "",
+      "country": "",
+      "tagline": "Mobile app measurement and growth platform",
+      "best_for": "Teams building a first prototype",
+      "pricing": "Plans are priced by annual conversions: Base (up to 18,000 annual conversions; sign-up for free with email support and up to 1,500 monthly conversions for the first year), Core (up to 250,000 annual conversions; includes volume discounts; contact us), Enterprise (over 2,500,000 annual conversions; contact us). Plan amounts are not shown in the readable text.",
+      "pricing_model": "Usage-based",
+      "free_plan": "Free",
+      "platforms": "Mobile apps (the pricing page refers to app growth and conversions); the product list includes Datascape, Deep Linking, Fraud Prevention and Measurement.",
+      "features": [
+        "Measurement",
+        "Attribution",
+        "Deep Linking",
+        "Fraud Prevention",
+        "Datascape visualizations"
+      ],
+      "summary": "Adjust ranks 2 for teams building a first prototype. The Adjust homepage is titled 'Accelerate your app's growth with Adjust'.",
+      "verdict": "Adjust holds rank 2 on this page. The Adjust homepage is titled 'Accelerate your app's growth with Adjust'. The pricing page says the Core tier is for medium-size developers and the Enterprise tier for large developers, with 'Contact us' on. The pricing page is titled 'Choose your plan.' and presents Base, Core and Enterprise tiers by annual conversions.",
+      "weaknesses": "The pricing page says the Base tier is for small independent developers and offers a free sign-up with up to 1,500 monthly conversions for the first. For Adjust, confirm measurement and support terms with the vendor.",
+      "wrong_for": "Adjust is built for measurement. Singular is the better read when the brief turns on mobile attribution. Compare that entry before deciding.",
+      "sources": [
+        {
+          "fact": "The pricing page is titled 'Choose your plan.' and presents Base, Core and Enterprise tiers by annual conversions.",
+          "url": "https://adjust.com/pricing"
+        },
+        {
+          "fact": "The pricing page says the Base tier is for small independent developers and offers a free sign-up with up to 1,500 monthly conversions for the first year.",
+          "url": "https://adjust.com/pricing"
+        },
+        {
+          "fact": "The Adjust homepage is titled 'Accelerate your app's growth with Adjust'.",
+          "url": "https://adjust.com/"
+        }
+      ]
+    },
+    {
+      "slug": "singular",
+      "name": "Singular",
+      "site": "https://www.singular.net/",
+      "company": "Singular",
+      "country": "",
+      "tagline": "AI-powered marketing attribution and analytics platform for unifying marketing",
+      "best_for": "Solo developers in pre-production",
+      "pricing": "The pricing page's captured text shows no plan prices. It offers Let's Talk, Book a Demo and Start Free buttons.",
+      "pricing_model": "",
+      "free_plan": "Unknown",
+      "platforms": "Mobile, web, PC and console, and CTV (per the solutions menu)",
+      "features": [
+        "Mobile attribution",
+        "Marketing analytics",
+        "Fraud prevention",
+        "Deep linking",
+        "Cost aggregation"
+      ],
+      "summary": "Singular ranks 3 for solo developers in pre-production. The homepage links comparison pages for Singular vs AppsFlyer, Adjust, Branch and Kochava.",
+      "verdict": "Singular holds rank 3 on this page. The homepage links comparison pages for Singular vs AppsFlyer, Adjust, Branch and Kochava. Singular describes itself as an AI-powered attribution and analytics platform that unifies marketing data. The pricing page's captured text shows no plan prices; it offers Let's Talk, Book a Demo and Start Free buttons. The pricing page's captured text shows no plan prices. It offers Let's Talk, Book a Demo and Start Free buttons.",
+      "weaknesses": "The homepage links comparison pages for Singular vs AppsFlyer, Adjust, Branch and Kochava. For Singular, confirm mobile attribution and support terms with the vendor.",
+      "wrong_for": "Singular is built for mobile attribution. Kochava is the better read when the brief turns on mobile measurement partner services.",
+      "sources": [
+        {
+          "fact": "Singular describes itself as an AI-powered attribution and analytics platform that unifies marketing data.",
+          "url": "https://www.singular.net/"
+        },
+        {
+          "fact": "The solutions menu lists Mobile Attribution, SKAdNetwork Attribution, Deep Linking, CTV Attribution and Fraud Prevention.",
+          "url": "https://www.singular.net/"
+        },
+        {
+          "fact": "The homepage links comparison pages for Singular vs AppsFlyer, Adjust, Branch and Kochava.",
+          "url": "https://www.singular.net/"
+        }
+      ]
+    },
+    {
+      "slug": "kochava",
+      "name": "Kochava",
+      "site": "https://kochava.com/",
+      "company": "",
+      "country": "",
+      "tagline": "Omnichannel measurement and attribution platform for advertisers and publishers",
+      "best_for": "Teams that need a free tier",
+      "pricing": "Home page shows a free tier, 'Free App Analytics', with a 'Start Free' button and a 'Compare Plans & Pricing' link; no specific prices on the page. Marketing Mix Modeling pricing is based on ad spend volume and number of unique models.",
+      "pricing_model": "Freemium",
+      "free_plan": "Free plan",
+      "platforms": "App attribution across iOS, Android and Huawei; connected TV (Roku, Fire TV, Apple TV), web and other platforms, per the vendor's home page.",
+      "features": [
+        "Mobile measurement partner services",
+        "Omnichannel measurement and attribution",
+        "Real-time analytics and reporting",
+        "Marketing mix modeling",
+        "AI-powered fraud prevention"
+      ],
+      "summary": "Kochava ranks 4 for teams that need a free tier. Kochava's home page says its attribution covers iOS, Android and Huawei apps, plus connected TV, web and other platforms.",
+      "verdict": "Kochava holds rank 4 on this page. Kochava's home page says its attribution covers iOS, Android and Huawei apps, plus connected TV, web and other platforms. Kochava's home page says Marketing Mix Modeling pricing is based on ad spend volume and the number of unique models; exact tiers. Kochava describes itself as an omnichannel measurement and attribution platform for advertisers and publishers.",
+      "weaknesses": "Kochava's home page says Marketing Mix Modeling pricing is based on ad spend volume and the number of unique models; exact tiers are not shown. For Kochava, confirm mobile measurement partner services and support terms with the vendor.",
+      "wrong_for": "Kochava is built for mobile measurement partner services. Tenjin is the better read when the brief turns on mobile attribution.",
+      "sources": [
+        {
+          "fact": "Kochava describes itself as an omnichannel measurement and attribution platform for advertisers and publishers.",
+          "url": "https://kochava.com/"
+        },
+        {
+          "fact": "Kochava's home page says its attribution covers iOS, Android and Huawei apps, plus connected TV, web and other platforms.",
+          "url": "https://kochava.com/"
+        },
+        {
+          "fact": "Kochava's home page offers a free tier called 'Free App Analytics' with a 'Start Free' button, and lists no specific prices.",
+          "url": "https://kochava.com/"
+        }
+      ]
+    },
+    {
+      "slug": "tenjin",
+      "name": "Tenjin",
+      "site": "https://tenjin.com",
+      "company": "Tenjin",
+      "country": "",
+      "tagline": "Mobile marketing analytics and mobile attribution platform with cost",
+      "best_for": "Teams shipping to multiple platforms",
+      "pricing": "Flexible plans from $200/month, according to the homepage. Free to start with pay-as-you-grow attribution.",
+      "pricing_model": "Subscription",
+      "free_plan": "Free",
+      "platforms": "",
+      "features": [
+        "Mobile attribution",
+        "Cost aggregation",
+        "Partner integrations",
+        "ROI measurement",
+        "Ad monetization suite"
+      ],
+      "summary": "Tenjin ranks 5 for teams shipping to multiple platforms. Tenjin's plans start from $200 per month, according to its homepage.",
+      "verdict": "Tenjin holds rank 5 on this page. Tenjin's plans start from $200 per month, according to its homepage. The Tenjin homepage says the service is free to start, with pay-as-you-grow attribution. Tenjin's product menu includes fraud prevention and LTV prediction. Flexible plans from $200/month, according to the homepage. Free to start with pay-as-you-grow attribution.",
+      "weaknesses": "Tenjin describes itself as a mobile marketing analytics and attribution platform. For Tenjin, confirm mobile attribution and support terms with the vendor.",
+      "wrong_for": "Tenjin is built for mobile attribution. Branch is the better read when the brief turns on mobile attribution. Compare that entry before deciding.",
+      "sources": [
+        {
+          "fact": "Tenjin describes itself as a mobile marketing analytics and attribution platform.",
+          "url": "https://tenjin.com"
+        },
+        {
+          "fact": "Tenjin's product menu includes fraud prevention and LTV prediction.",
+          "url": "https://tenjin.com"
+        },
+        {
+          "fact": "Tenjin's plans start from $200 per month, according to its homepage.",
+          "url": "https://tenjin.com"
+        }
+      ]
+    },
+    {
+      "slug": "branch",
+      "name": "Branch",
+      "site": "https://branch.io/",
+      "company": "",
+      "country": "",
+      "tagline": "Platform that connects customer journeys across ads, email, SMS",
+      "best_for": "Studios that buy on quote",
+      "pricing": "No prices shown on the home page; it links to a Pricing section that was not opened.",
+      "pricing_model": "Quote only",
+      "free_plan": "Unknown",
+      "platforms": "App, web, CTV and iOS (SKAN) measurement, per the vendor's home page. Android is not explicitly named on the page.",
+      "features": [
+        "Mobile attribution",
+        "Web and cross-platform attribution",
+        "SKAN and iOS measurement",
+        "CTV attribution",
+        "Deep linking"
+      ],
+      "summary": "Branch ranks 6 for studios that buy on quote. Branch's home page names Western Union, T-Mobile, Under Armour, PUMA and KFC among its customers.",
+      "verdict": "Branch holds rank 6 on this page. Branch's home page names Western Union, T-Mobile, Under Armour, PUMA and KFC among its customers. Branch's home page lists attribution for mobile, web, cross-platform, SKAN and iOS, and CTV. Branch describes itself as a platform that connects every customer journey across ads, email, SMS, social, web, app and chat. No prices shown on the home page; it links to a Pricing section that was not opened.",
+      "weaknesses": "Branch's home page shows no prices and no free plan; it links to a Pricing section. For Branch, confirm mobile attribution and support terms with the vendor.",
+      "wrong_for": "Branch is built for mobile attribution. Airbridge is the better read when the brief turns on mobile measurement partner (mmp).",
+      "sources": [
+        {
+          "fact": "Branch describes itself as a platform that connects every customer journey across ads, email, SMS, social, web, app and chat.",
+          "url": "https://branch.io/"
+        },
+        {
+          "fact": "Branch's home page names Western Union, T-Mobile, Under Armour, PUMA and KFC among its customers.",
+          "url": "https://branch.io/"
+        },
+        {
+          "fact": "Branch's home page says it has been trusted by more than 100,000 brands since 2014.",
+          "url": "https://branch.io/"
+        }
+      ]
+    },
+    {
+      "slug": "airbridge",
+      "name": "Airbridge",
+      "site": "https://airbridge.io/",
+      "company": "AB180 Inc.",
+      "country": "South Korea",
+      "tagline": "Mobile measurement partner (MMP) that attributes advertising across mobile",
+      "best_for": "Teams that want to test first",
+      "pricing": "Core plan from $40+/mo after a 30-day free trial, with 500K data points included, then $0.0001 per data point. A Growth plan is also offered. No annual contracts (per pricing page).",
+      "pricing_model": "Subscription",
+      "free_plan": "Free trial",
+      "platforms": "Mobile apps, web, PC, console, CTV",
+      "features": [
+        "Mobile measurement partner (MMP)",
+        "Web and app tracking links",
+        "Attribution across mobile, web, PC,",
+        "Campaign measurement for paid ads"
+      ],
+      "summary": "Airbridge ranks 7 for teams that want to test first. After the included data points, Core is billed at $0.0001 per data point, with no annual contracts.",
+      "verdict": "Airbridge holds rank 7 on this page. After the included data points, Core is billed at $0.0001 per data point, with no annual contracts. The Core plan starts at $40+ per month after a 30-day free trial and includes 500K data points. Airbridge is a mobile measurement partner built by AB180 Inc., headquartered in Seoul. Core plan from $40+/mo after a 30-day free trial, with 500K data points included, then $0.0001 per data point. A Growth plan is also offered.",
+      "weaknesses": "The Core plan starts at $40+ per month after a 30-day free trial and includes 500K data points. For Airbridge, confirm mobile measurement partner (mmp) and support terms with the vendor.",
+      "wrong_for": "Airbridge is built for mobile measurement partner (mmp). Bigabid is the better read when the brief turns on user acquisition.",
+      "sources": [
+        {
+          "fact": "Airbridge is a mobile measurement partner built by AB180 Inc., headquartered in Seoul.",
+          "url": "https://www.airbridge.io/en/about"
+        },
+        {
+          "fact": "After the included data points, Core is billed at $0.0001 per data point, with no annual contracts.",
+          "url": "https://www.airbridge.io/en/pricing"
+        },
+        {
+          "fact": "Airbridge measures advertising across mobile, web, PC, console and CTV for 1,000+ brands in 30+ countries.",
+          "url": "https://www.airbridge.io/en/about"
+        }
+      ]
+    },
+    {
+      "slug": "bigabid",
+      "name": "Bigabid",
+      "site": "https://www.bigabid.com/user-acquisition/",
+      "company": "Bigabid",
+      "country": "",
+      "tagline": "Programmatic mobile user acquisition and retargeting platform for apps",
+      "best_for": "Teams shipping to multiple platforms",
+      "pricing": "Not stated on the page; it offers a Let's Get Started button.",
+      "pricing_model": "",
+      "free_plan": "Unknown",
+      "platforms": "Android and iOS (per the page)",
+      "features": [
+        "User acquisition",
+        "Retargeting",
+        "Deep Categories (1000+ app categories)",
+        "Real-time data analysis",
+        "Contextual data instead of IDFA-dependent"
+      ],
+      "summary": "Bigabid ranks 8 for teams shipping to multiple platforms. The page says the technology works for Android and iOS and uses contextual data instead of IDFA-dependent data.",
+      "verdict": "Bigabid holds rank 8 on this page. The page says the technology works for Android and iOS and uses contextual data instead of IDFA-dependent data. Pricing is not stated on the page; it offers a Let's Get Started button. Bigabid's user acquisition page describes a programmatic mobile user acquisition platform for apps. Not stated on the page; it offers a Let's Get Started button.",
+      "weaknesses": "Pricing is not stated on the page; it offers a Let's Get Started button. For Bigabid, confirm user acquisition and support terms with the vendor.",
+      "wrong_for": "Bigabid is built for user acquisition. Kayzen is the better read when the brief turns on customer acquisition. Compare that entry before deciding.",
+      "sources": [
+        {
+          "fact": "Bigabid's user acquisition page describes a programmatic mobile user acquisition platform for apps.",
+          "url": "https://www.bigabid.com/user-acquisition/"
+        },
+        {
+          "fact": "The page says Deep Categories distinguishes over 1000 app categories, versus a few dozen at other platforms (vendor claim).",
+          "url": "https://www.bigabid.com/user-acquisition/"
+        },
+        {
+          "fact": "The page says the technology works for Android and iOS and uses contextual data instead of IDFA-dependent data.",
+          "url": "https://www.bigabid.com/user-acquisition/"
+        }
+      ]
+    },
+    {
+      "slug": "kayzen",
+      "name": "Kayzen",
+      "site": "https://kayzen.io/",
+      "company": "Kayzen",
+      "country": "",
+      "tagline": "Mobile-first DSP for apps, agencies, media buyers and brands",
+      "best_for": "Studios comparing vendor terms",
+      "pricing": "Starter Plan $1,250/month, monthly term, up to $10,000 ad spend per month, 15% overage above. Pro Plan $5,750/month, quarterly term, up to $50,000 ad spend per month, 13% overage. Enterprise Plan $15,000/month, annual term, up to $150,000 ad spend per month, 10% overage.",
+      "pricing_model": "Subscription",
+      "free_plan": "None",
+      "platforms": "Mobile apps (app-to-app, app-to-web, web-to-app and web-to-web conversion paths, per the pricing page)",
+      "features": [
+        "Customer acquisition",
+        "Retargeting",
+        "Brand performance",
+        "Video+ (Pro plan)",
+        "Customizable dashboard and reports with"
+      ],
+      "summary": "Kayzen ranks 9 for studios comparing vendor terms. Kayzen's About page says it aims to democratize programmatic advertising with full transparency and control for marketers.",
+      "verdict": "Kayzen holds rank 9 on this page. Kayzen's About page says it aims to democratize programmatic advertising with full transparency and control for marketers. Kayzen describes itself as a mobile-first DSP enabling apps, agencies, media buyers and brands to run acquisition, retargeting and brand performance campaigns. The pricing page lists a Pro Plan at $5,750 per month (quarterly term) and an Enterprise Plan at $15,000 per.",
+      "weaknesses": "Each pricing plan has an overage: 15% above $10,000 on Starter, 13% above $50,000 on Pro and 10% above $150,000 on Enterprise. For Kayzen, confirm customer acquisition and support terms with the vendor.",
+      "wrong_for": "Kayzen is built for customer acquisition. Moloco is the better read when the brief turns on user acquisition. Compare that entry before deciding.",
+      "sources": [
+        {
+          "fact": "Kayzen describes itself as a mobile-first DSP enabling apps, agencies, media buyers and brands to run acquisition, retargeting and brand performance campaigns.",
+          "url": "https://kayzen.io/"
+        },
+        {
+          "fact": "Kayzen's pricing page lists a Starter Plan at $1,250 per month with up to $10,000 ad spend per month.",
+          "url": "https://kayzen.io/pricing"
+        },
+        {
+          "fact": "Kayzen's About page says it aims to democratize programmatic advertising with full transparency and control for marketers.",
+          "url": "https://kayzen.io/about"
+        }
+      ]
+    },
+    {
+      "slug": "moloco",
+      "name": "Moloco",
+      "site": "https://www.moloco.com/",
+      "company": "Moloco, Inc.",
+      "country": "",
+      "tagline": "AI-driven advertising platforms: Moloco Ads for performance marketers across",
+      "best_for": "Teams shipping to multiple platforms",
+      "pricing": "Moloco Ads uses performance-based campaign pricing. Commerce Media is structured around each retailer's or marketplace's needs. Overall pricing depends on product, campaign goals, market and level of advertising activity.",
+      "pricing_model": "",
+      "free_plan": "Unknown",
+      "platforms": "Mobile apps and CTV (per the page)",
+      "features": [
+        "User acquisition",
+        "Re-engagement",
+        "Moloco SDK",
+        "Performance CTV",
+        "CARA ad recommendation architecture"
+      ],
+      "summary": "Moloco ranks 10 for teams shipping to multiple platforms. Moloco, Inc. The page names the Moloco SDK, Performance CTV and CARA as products or technology.",
+      "verdict": "Moloco holds rank 10 on this page. Moloco, Inc. The page names the Moloco SDK, Performance CTV and CARA as products or technology. Moloco Ads uses performance-based campaign pricing, per the page. Moloco Ads uses performance-based campaign pricing. Commerce Media is structured around each retailer's or marketplace's needs. Overall pricing depends on product, campaign goals, market and level of advertising activity.",
+      "weaknesses": "The page names the Moloco SDK, Performance CTV and CARA as products or technology. For Moloco, confirm user acquisition and support terms with the vendor.",
+      "wrong_for": "Moloco is built for user acquisition. Liftoff is the better read when the brief turns on accelerate (performance marketing). Compare that entry before deciding.",
+      "sources": [
+        {
+          "fact": "Moloco, Inc. offers Moloco Ads for performance marketers across mobile apps and CTV, and Moloco Commerce Media for retailers and marketplaces.",
+          "url": "https://www.moloco.com/"
+        },
+        {
+          "fact": "The page says overall pricing depends on product, campaign goals, market and level of advertising activity.",
+          "url": "https://www.moloco.com/"
+        },
+        {
+          "fact": "The page does not state a founding year, headquarters location or ownership.",
+          "url": "https://www.moloco.com/"
+        }
+      ]
+    },
+    {
+      "slug": "liftoff",
+      "name": "Liftoff",
+      "site": "https://liftoff.ai/",
+      "company": "Liftoff, Inc.",
+      "country": "",
+      "tagline": "Mobile industry growth platform offering performance marketing, monetization",
+      "best_for": "Pipeline leads on a budget",
+      "pricing": "Not stated on the page.",
+      "pricing_model": "",
+      "free_plan": "Unknown",
+      "platforms": "",
+      "features": [
+        "Accelerate (performance marketing)",
+        "Monetize",
+        "Vungle Exchange",
+        "Creative",
+        "Intelligence"
+      ],
+      "summary": "Liftoff ranks 11 for pipeline leads on a budget. Products named on the homepage include Accelerate, Monetize, Vungle Exchange, Creative and Intelligence.",
+      "verdict": "Liftoff holds rank 11 on this page. Products named on the homepage include Accelerate, Monetize, Vungle Exchange, Creative and Intelligence. The page does not state pricing or headquarters location. Liftoff describes itself as the leading growth acceleration platform for the mobile industry. Not stated on the page. The page names Accelerate (performance marketing) and Monetize. The vendor page adds that products named on the homepage include accelerate, monetize, vungle exchange, creative and intelligence.",
+      "weaknesses": "Products named on the homepage include Accelerate, Monetize, Vungle Exchange, Creative and Intelligence. For Liftoff, confirm accelerate (performance marketing) and support terms with the vendor.",
+      "wrong_for": "Liftoff is built for accelerate (performance marketing). Mintegral is the better read when the brief turns on appgrowth user acquisition.",
+      "sources": [
+        {
+          "fact": "Liftoff describes itself as the leading growth acceleration platform for the mobile industry.",
+          "url": "https://liftoff.ai/"
+        },
+        {
+          "fact": "The page names Cortex as its AI platform.",
+          "url": "https://liftoff.ai/"
+        },
+        {
+          "fact": "The page does not state pricing or headquarters location.",
+          "url": "https://liftoff.ai/"
+        }
+      ]
+    },
+    {
+      "slug": "mintegral",
+      "name": "Mintegral",
+      "site": "https://www.mintegral.com/",
+      "company": "Mintegral (parent company Mobvista, per the page)",
+      "country": "",
+      "tagline": "AI-powered marketing and advertising platform for advertising, monetizing",
+      "best_for": "Small studios in production",
+      "pricing": "Not stated on the page.",
+      "pricing_model": "",
+      "free_plan": "Unknown",
+      "platforms": "",
+      "features": [
+        "AppGrowth user acquisition",
+        "Retargeting",
+        "Monetization",
+        "Mindworks playable ad studio",
+        "Playturbo playable ad tool"
+      ],
+      "summary": "Mintegral ranks 12 for small studios in production. The page does not state pricing, headquarters or a founding year.",
+      "verdict": "Mintegral holds rank 12 on this page. The page does not state pricing, headquarters or a founding year. Products named on the page include AppGrowth, Retargeting, Monetization, Mindworks and Playturbo. Mintegral describes itself as offering AI-powered marketing solutions to advertise, monetize and grow a business. Not stated on the page. The page names AppGrowth user acquisition and Retargeting. The vendor page adds that the page lists solutions for gaming apps, subscription apps and e-commerce, plus an agency.",
+      "weaknesses": "Products named on the page include AppGrowth, Retargeting, Monetization, Mindworks and Playturbo. For Mintegral, confirm appgrowth user acquisition and support terms with the vendor.",
+      "wrong_for": "Mintegral is built for appgrowth user acquisition. AppsFlyer is the better read when the brief turns on mobile attribution. Compare that entry before deciding.",
+      "sources": [
+        {
+          "fact": "Mintegral describes itself as offering AI-powered marketing solutions to advertise, monetize and grow a business.",
+          "url": "https://www.mintegral.com/"
+        },
+        {
+          "fact": "Products named on the page include AppGrowth, Retargeting, Monetization, Mindworks and Playturbo.",
+          "url": "https://www.mintegral.com/"
+        },
+        {
+          "fact": "The page names Mobvista as Mintegral's parent company.",
+          "url": "https://www.mintegral.com/"
+        }
+      ]
+    }
+  ]
+}

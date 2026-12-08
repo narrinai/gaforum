@@ -1,0 +1,540 @@
+{
+  "slug": "best-game-server-hosting-providers",
+  "name": "game server hosting providers",
+  "title": "Best Game Server Hosting Providers in 2026",
+  "group": "Game development",
+  "hub": "games",
+  "published": "2026-12-08",
+  "reviewed": "2026-12-08",
+  "summary_line": "A ranking of the infrastructure and orchestration services that run dedicated game servers, from managed AWS options to bare-metal fleets.",
+  "definition": "Game server hosting providers supply the machines, network and orchestration that keep multiplayer sessions running. The category spans managed game services, container orchestration platforms and raw cloud or bare-metal infrastructure that a studio configures itself. The right choice depends on how much operational work the team wants to own.",
+  "intro": "A multiplayer launch can fail on capacity before it fails on gameplay. Servers need to start in the right region, scale with players and shut down when a match ends. Some providers sell that as a managed service, others sell the infrastructure and leave orchestration to the studio. We read the vendor pages for twelve hosting and orchestration products and compared published pricing units, regions, platform support and open-source terms. We did not run load tests. The order favors a small studio that needs predictable scaling without a platform team.",
+  "criteria": [
+    {
+      "heading": "Managed service or raw infrastructure",
+      "text": "A managed game service handles server lifecycle, scaling and regions for you. A cloud or bare-metal provider gives you machines and expects you to build the rest. We separated the two and checked which products publish orchestration features such as fleet scaling, matchmaking hooks or container support. On Amazon GameLift, the page says: Amazon GameLift names Predictive game server scaling, Autoscaling and FlexMatch matchmaking among its features. Edgegap puts it this way: Edgegap names Edge cloud, Private fleets and Matchmaking among its features. The Gameye page states: Gameye names REST API orchestration, Zero egress fees and Multi-provider failover among its features."
+    },
+    {
+      "heading": "Pricing unit and billing risk",
+      "text": "Game hosting is priced per vCPU minute, per vCPU hour, per server month or by committed contract. The unit matters because player concurrency is spiky. We recorded published rates and billing units, and noted where a provider sells only through a quote. A low hourly rate can still produce a large bill during a launch spike. The GameFabric page states: Individual pricing tailored to the studio; no price amounts published, demo request required. The Agones page states: Open source; no pricing. The license is not stated on the page. For i3D.net, the vendor writes: Not published on the opened pages. The site offers expert advice and call scheduling instead."
+    },
+    {
+      "heading": "Regions and network reach",
+      "text": "Players judge a server by ping. We recorded the number of locations each vendor publishes and any named regions or edge networks. A provider with many regions may still lack the one your audience needs, so compare the list with your player map rather than the headline count. On Vultr, the page says: Vultr's documentation site describes the platform as The Everywhere Cloud, with cloud compute, Kubernetes and GPU tutorials. For Gcore, the vendor writes: Gcore's homepage describes its cloud, edge network, security and AI products as available through one platform."
+    },
+    {
+      "heading": "Portability and open standards",
+      "text": "A hosting choice becomes a migration problem if the API is proprietary and the servers are locked. We checked for open-source orchestration, Kubernetes support, container packaging and documented APIs. Where a page names an open standard, we note it; where it does not, assume the migration cost is yours. Amazon GameLift puts it this way: The AWS page describes Amazon GameLift as a fully managed service with game streaming and multiplayer game server capabilities, provided by Amazon Web Services, Inc. At Edgegap, the page reports: The homepage describes Edgegap as an automated game server hosting and orchestration service for any engine and service. On Gameye, the page says: The homepage lists on-demand pricing of $0.07 per vCPU per hour and reserved pricing from $0.035 per vCPU per hour, billed per second."
+    }
+  ],
+  "market_notes": [
+    "Of the 12 tools, 5 state a price, rate or monthly amount on the page we read, 5 offer a free tier, free trial or open-source licence, and 1 are open source. 7 publish a platform or device list; for the rest, the page leaves the supported systems to a support question.",
+    "Managed game services reduce operational work but charge for convenience and can tie the fleet to one cloud. Raw infrastructure is cheaper per core but shifts orchestration, monitoring and incident response to the studio. Open-source orchestration sits between the two, trading licence cost for engineering time. The decision is really about how much platform work the team can staff."
+  ],
+  "how_to_choose": [
+    {
+      "title": "Estimate peak concurrency, not average players",
+      "text": "Write down the highest number of matches you expect at launch and the server capacity each match needs. Then price that peak for an hour, a day and a month. Providers bill differently, and a launch weekend can dominate the annual cost if the scaling unit is wrong. For example, Amazon GameLift publishes this detail: Amazon GameLift names Predictive game server scaling, Autoscaling and FlexMatch matchmaking among its features."
+    },
+    {
+      "title": "Pick the regions your players actually use",
+      "text": "Map your audience and compare it with the published locations of the provider. A global network is useful only if it includes the cities near your players. Ask for a latency test from the regions you need before you commit to a contract. As a check, the Agones page lists: Agones names Orchestrate game servers, Engine-agnostic SDK and Metrics and monitoring (OpenCensus) among its features."
+    },
+    {
+      "title": "Decide who owns orchestration",
+      "text": "If the studio has no platform engineer, a managed service or a platform with a control panel is worth the premium. If the team already runs Kubernetes, an open orchestration layer may fit better and keep the servers portable. Do not buy a managed layer you will immediately bypass. The Gcore page adds: Homepage: 'Start for FREE' and 'Keep your citizen-facing sites and APIs protected at no cost until 31 December 2026.' A Pricing link is shown but no prices appear on the opened page."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the best game server hosting provider in 2026?",
+      "a": "Amazon GameLift is first for teams already on AWS because it combines managed game server capacity with the wider cloud catalogue. Edgegap is the better fit for studios that want usage-based edge hosting with a published per-minute rate, and Gameye suits teams that want open-source orchestration on their own Kubernetes clusters."
+    },
+    {
+      "q": "Which game server platforms are open source?",
+      "a": "Agones is an open-source platform for hosting and scaling dedicated game servers on Kubernetes. GameFabric, Edgegap, Gameye and Amazon GameLift are commercial services. Open source lowers the licence cost but leaves the cluster operations, monitoring and upgrades with your team."
+    },
+    {
+      "q": "How is game server hosting priced?",
+      "a": "Edgegap lists $0.00115 per vCPU per minute, Gameye lists $0.07 per vCPU per hour on demand, and OVHcloud lists dedicated Eco servers from EUR 13.99 per month excluding VAT. Amazon GameLift, i3D.net and GameFabric direct buyers to a quote or general cloud pricing."
+    },
+    {
+      "q": "Can I host game servers on a normal cloud provider?",
+      "a": "Yes. Vultr, OVHcloud, Gcore, CoreWeave, Akamai and Cloudflare all sell cloud infrastructure that can run game servers. The trade-off is orchestration: you build the scaling, matchmaking and shutdown logic yourself, or add a platform such as Agones on top."
+    },
+    {
+      "q": "What is the difference between GameLift and GameLift Streams?",
+      "a": "The AWS pages describe GameLift as a managed service for multiplayer game servers and GameLift Streams as a game streaming service that runs games on AWS and sends them to players. They solve different problems: one runs authoritative game logic, the other streams a rendered game to a client."
+    },
+    {
+      "q": "Do these providers support Kubernetes?",
+      "a": "Agones is built to run on Kubernetes and describes itself as an open-source platform for dedicated game servers on Kubernetes. Other providers may support containers without naming Kubernetes on the page we read. Confirm the orchestration model before you design around it."
+    },
+    {
+      "q": "What should a studio test before a launch?",
+      "a": "Run a load test in the regions you will use, measure server start time and shutdown time, and verify the bill for a realistic peak. Also test what happens when a region fails. A provider page can list features; only a launch rehearsal shows whether the fleet behaves under pressure."
+    }
+  ],
+  "related": [
+    "best-game-art-and-animation-software",
+    "best-audio-editing-and-sound-design-software-for-games",
+    "best-game-testing-and-qa-services",
+    "best-app-store-optimization-tools-for-games"
+  ],
+  "tools": [
+    {
+      "slug": "amazon-gamelift",
+      "name": "Amazon GameLift",
+      "site": "https://aws.amazon.com/gamelift/",
+      "company": "Amazon Web Services, Inc.",
+      "country": "",
+      "tagline": "Fully managed AWS service with game streaming and multiplayer",
+      "best_for": "Teams shipping to multiple platforms",
+      "pricing": "No GameLift-specific pricing on the page; it links to general AWS pricing and the AWS Pricing Calculator. Free network bandwidth on eligible instances is stated for GameLift Servers.",
+      "pricing_model": "",
+      "free_plan": "Unknown",
+      "platforms": "GameLift Streams works on any device with a browser; GameLift Servers platforms are not stated. Streaming up to 1080p at 60 frames per second.",
+      "features": [
+        "Predictive game server scaling",
+        "Autoscaling",
+        "FlexMatch matchmaking",
+        "Game streaming up to 1080p",
+        "GPU instances for streaming"
+      ],
+      "summary": "Amazon GameLift ranks 1 for teams shipping to multiple platforms. The page states autoscaling can launch up to 9,000 game servers per minute and FlexMatch connects up to 200.",
+      "verdict": "Amazon GameLift holds rank 1 on this page. The page states autoscaling can launch up to 9,000 game servers per minute and FlexMatch connects up to 200 players. The page links only general AWS pricing pages and the AWS Pricing Calculator; no GameLift-specific prices are shown. The AWS page describes Amazon GameLift as a fully managed service with game streaming and multiplayer game server capabilities, provided.",
+      "weaknesses": "The page links only general AWS pricing pages and the AWS Pricing Calculator; no GameLift-specific prices are shown. For Amazon GameLift, confirm predictive game server scaling and support terms with the vendor.",
+      "wrong_for": "Amazon GameLift is built for predictive game server scaling. Edgegap is the better read when the brief turns on edge cloud.",
+      "sources": [
+        {
+          "fact": "The AWS page describes Amazon GameLift as a fully managed service with game streaming and multiplayer game server capabilities, provided by Amazon Web Services, Inc.",
+          "url": "https://aws.amazon.com/gamelift/"
+        },
+        {
+          "fact": "The page links only general AWS pricing pages and the AWS Pricing Calculator; no GameLift-specific prices are shown.",
+          "url": "https://aws.amazon.com/gamelift/"
+        },
+        {
+          "fact": "The page states autoscaling can launch up to 9,000 game servers per minute and FlexMatch connects up to 200 players per game session.",
+          "url": "https://aws.amazon.com/gamelift/"
+        }
+      ]
+    },
+    {
+      "slug": "edgegap",
+      "name": "Edgegap",
+      "site": "https://edgegap.com/",
+      "company": "",
+      "country": "",
+      "tagline": "Automated game server hosting and orchestration service for any",
+      "best_for": "Teams that want to test first",
+      "pricing": "Edge cloud $0.00115 per vCPU per minute, billed on usage; Private Fleet bare metal $0.0261 per vCPU per hour ($280 per host per month on a 12 month rate, $350 monthly).",
+      "pricing_model": "Usage-based",
+      "free_plan": "Free trial",
+      "platforms": "615+ edge cloud locations; 58 bare metal locations",
+      "features": [
+        "Edge cloud",
+        "Private fleets",
+        "Matchmaking",
+        "Server browser"
+      ],
+      "summary": "Edgegap ranks 2 for teams that want to test first. The homepage describes Edgegap as an automated game server hosting and orchestration service for any engine and service.",
+      "verdict": "Edgegap holds rank 2 on this page. The homepage describes Edgegap as an automated game server hosting and orchestration service for any engine and service. The pricing page lists Private Fleet (bare metal) reserved capacity at $0.0261 per vCPU per hour, or $280 per host per month. The pricing page lists reserved Private Fleet commitments of 1, 6 or 12 months and automatic overflow to edge cloud.",
+      "weaknesses": "The pricing page lists edge cloud at $0.00115 per vCPU per minute, billed by the minute on usage, across 615+ locations, with $0.10 per GB of. For Edgegap, confirm edge cloud and support terms with the vendor.",
+      "wrong_for": "Edgegap is built for edge cloud. Gameye is the better read when the brief turns on rest api orchestration. Compare that entry before deciding.",
+      "sources": [
+        {
+          "fact": "The homepage describes Edgegap as an automated game server hosting and orchestration service for any engine and service.",
+          "url": "https://edgegap.com/"
+        },
+        {
+          "fact": "The pricing page lists reserved Private Fleet commitments of 1, 6 or 12 months and automatic overflow to edge cloud.",
+          "url": "https://edgegap.com/pricing"
+        },
+        {
+          "fact": "The pricing page lists edge cloud at $0.00115 per vCPU per minute, billed by the minute on usage, across 615+ locations, with $0.10 per GB of monthly egress and deployments from 0.25 to 4 vCPU.",
+          "url": "https://edgegap.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "gameye",
+      "name": "Gameye",
+      "site": "https://gameye.com/",
+      "company": "",
+      "country": "",
+      "tagline": "Game server orchestration platform that lets multiplayer studios deploy",
+      "best_for": "Teams that want to test first",
+      "pricing": "On-demand $0.07 per vCPU per hour; reserved from $0.035 per vCPU per hour; billed per second with no minimum session length; bandwidth included with no separate egress charge.",
+      "pricing_model": "Usage-based",
+      "free_plan": "Free trial",
+      "platforms": "Engine-agnostic: any server packaged as a Docker container; Unreal Engine, Unity and Godot named. 21 providers and 200+ datacenters across EU, NA, APAC, LATAM and MEA; bare metal and cloud.",
+      "features": [
+        "REST API orchestration",
+        "Zero egress fees",
+        "Multi-provider failover",
+        "Matchmaker-agnostic",
+        "No SDK required in the"
+      ],
+      "summary": "Gameye ranks 3 for teams that want to test first. The Gameye homepage describes it as a game server orchestration platform that deploys dedicated servers globally through one REST API.",
+      "verdict": "Gameye holds rank 3 on this page. The Gameye homepage describes it as a game server orchestration platform that deploys dedicated servers globally through one REST API. The homepage states Gameye has 21 providers and 200+ datacenters across six continents, and a self-serve Developer Trial is offered. The homepage lists on-demand pricing of $0.07 per vCPU per hour and reserved pricing from $0.035 per vCPU per hour.",
+      "weaknesses": "The homepage lists on-demand pricing of $0.07 per vCPU per hour and reserved pricing from $0.035 per vCPU per hour, billed per second. For Gameye, confirm rest api orchestration and support terms with the vendor.",
+      "wrong_for": "Gameye is built for rest api orchestration. GameFabric is the better read when the brief turns on bare metal fleets.",
+      "sources": [
+        {
+          "fact": "The Gameye homepage describes it as a game server orchestration platform that deploys dedicated servers globally through one REST API.",
+          "url": "https://gameye.com/"
+        },
+        {
+          "fact": "The homepage lists on-demand pricing of $0.07 per vCPU per hour and reserved pricing from $0.035 per vCPU per hour, billed per second.",
+          "url": "https://gameye.com/"
+        },
+        {
+          "fact": "The homepage states Gameye has 21 providers and 200+ datacenters across six continents, and a self-serve Developer Trial is offered.",
+          "url": "https://gameye.com/"
+        }
+      ]
+    },
+    {
+      "slug": "gamefabric",
+      "name": "GameFabric",
+      "site": "https://gamefabric.com/",
+      "company": "GameFabric (formerly Hathora)",
+      "country": "",
+      "tagline": "Developer-first multiplayer server orchestration platform that runs game server",
+      "best_for": "Studios that buy on quote",
+      "pricing": "Individual pricing tailored to the studio; no price amounts published, demo request required.",
+      "pricing_model": "Custom quote",
+      "free_plan": "Unknown",
+      "platforms": "22 bare metal regions across five continents; cloud via GameFabric Cloud (managed, on Google Cloud) or bring your own AWS, Azure or GCP accounts.",
+      "features": [
+        "Bare metal fleets",
+        "GameFabric Cloud",
+        "Bring your own cloud",
+        "Hybrid burst",
+        "SteelShield DDoS protection"
+      ],
+      "summary": "GameFabric ranks 4 for studios that buy on quote. The pricing page claims savings of as much as 60% on server fees by scaling from bare metal to cloud.",
+      "verdict": "GameFabric holds rank 4 on this page. The pricing page claims savings of as much as 60% on server fees by scaling from bare metal to cloud. The GameFabric homepage describes an orchestration layer for studios shipping multiplayer titles, deployable on bare metal, cloud or both under one API. The homepage lists 22 bare metal regions across five continents and cloud options through GameFabric Cloud on Google Cloud.",
+      "weaknesses": "The pricing page offers individual pricing tailored to each studio with a demo request and no price amounts. For GameFabric, confirm bare metal fleets and support terms with the vendor.",
+      "wrong_for": "GameFabric is built for bare metal fleets. Agones is the better read when the brief turns on orchestrate game servers.",
+      "sources": [
+        {
+          "fact": "The GameFabric homepage describes an orchestration layer for studios shipping multiplayer titles, deployable on bare metal, cloud or both under one API, one dashboard and one fleet.",
+          "url": "https://gamefabric.com/"
+        },
+        {
+          "fact": "The pricing page offers individual pricing tailored to each studio with a demo request and no price amounts.",
+          "url": "https://gamefabric.com/pricing"
+        },
+        {
+          "fact": "The homepage lists 22 bare metal regions across five continents and cloud options through GameFabric Cloud on Google Cloud or bring-your-own AWS, Azure or GCP accounts.",
+          "url": "https://gamefabric.com/"
+        }
+      ]
+    },
+    {
+      "slug": "agones",
+      "name": "Agones",
+      "site": "https://agones.dev/",
+      "company": "LF Projects, LLC",
+      "country": "",
+      "tagline": "Open source platform to host, run and scale dedicated",
+      "best_for": "Open-source-first teams",
+      "pricing": "Open source; no pricing. The license is not stated on the page.",
+      "pricing_model": "Open source",
+      "free_plan": "Open source",
+      "platforms": "Runs on Kubernetes, anywhere Kubernetes can run; includes an SDK for engine integration.",
+      "features": [
+        "Orchestrate game servers",
+        "Engine-agnostic SDK",
+        "Metrics and monitoring (OpenCensus)",
+        "YAML and API configuration",
+        "Open source"
+      ],
+      "summary": "Agones ranks 5 for open-source-first teams. The homepage lists version 1.62.0 as the newest release in its release menu.",
+      "verdict": "Agones holds rank 5 on this page. The homepage lists version 1.62.0 as the newest release in its release menu. The homepage describes Agones as a Cloud Native Computing Foundation sandbox project and carries an LF Projects, LLC copyright line. The Agones homepage describes it as an open source platform to host, run and scale dedicated game servers on Kubernetes.",
+      "weaknesses": "The Agones homepage describes it as an open source platform to host, run and scale dedicated game servers on Kubernetes. For Agones, confirm orchestrate game servers and support terms with the vendor.",
+      "wrong_for": "Agones is built for orchestrate game servers. i3D.net is the better read when the brief turns on bare metal servers.",
+      "sources": [
+        {
+          "fact": "The Agones homepage describes it as an open source platform to host, run and scale dedicated game servers on Kubernetes.",
+          "url": "https://agones.dev/"
+        },
+        {
+          "fact": "The homepage describes Agones as a Cloud Native Computing Foundation sandbox project and carries an LF Projects, LLC copyright line.",
+          "url": "https://agones.dev/"
+        },
+        {
+          "fact": "The homepage lists version 1.62.0 as the newest release in its release menu.",
+          "url": "https://agones.dev/"
+        }
+      ]
+    },
+    {
+      "slug": "i3d-net",
+      "name": "i3D.net",
+      "site": "https://www.i3d.net/",
+      "company": "i3D.net",
+      "country": "",
+      "tagline": "Managed private cloud and global network provider with bare",
+      "best_for": "Studios that buy on quote",
+      "pricing": "Not published on the opened pages. The site offers expert advice and call scheduling instead.",
+      "pricing_model": "",
+      "free_plan": "Unknown",
+      "platforms": "",
+      "features": [
+        "Bare Metal Servers",
+        "GPU Server",
+        "Bare Metal Cloud",
+        "Game Server Orchestrator",
+        "Anti Cheat"
+      ],
+      "summary": "i3D.net ranks 6 for studios that buy on quote. To do business with i3D.net a customer must enter into a contract, and the contract documentation is published.",
+      "verdict": "i3D.net holds rank 6 on this page. To do business with i3D.net a customer must enter into a contract, and the contract documentation is published on the. i3D.net does not publish prices on the opened pages; the site offers expert advice and a call scheduling option. i3D.net's Game Online Services include Anti Cheat, described as effective server-side and tech-agnostic cheat detection.",
+      "weaknesses": "i3D.net's Game Online Services include Anti Cheat, described as effective server-side and tech-agnostic cheat detection. For i3D.net, confirm bare metal servers and support terms with the vendor.",
+      "wrong_for": "i3D.net is built for bare metal servers. OVHcloud is the better read when the brief turns on anti-ddos infrastructure.",
+      "sources": [
+        {
+          "fact": "i3D.net describes itself as a managed private cloud and global network provider.",
+          "url": "https://www.i3d.net/"
+        },
+        {
+          "fact": "i3D.net's Game Online Services include a Game Server Orchestrator for scaling game instances with automated global orchestration.",
+          "url": "https://www.i3d.net/"
+        },
+        {
+          "fact": "To do business with i3D.net a customer must enter into a contract, and the contract documentation is published on the legal page.",
+          "url": "https://www.i3d.net/legal/"
+        }
+      ]
+    },
+    {
+      "slug": "ovhcloud",
+      "name": "OVHcloud",
+      "site": "https://ovhcloud.com/",
+      "company": "",
+      "country": "",
+      "tagline": "Cloud computing and web hosting provider offering public",
+      "best_for": "Solo developers in pre-production",
+      "pricing": "Dedicated servers (Eco) from € 13,99 excl. VAT per month; promotional .nl domain € 2,99 excl. VAT per year; free installation for selected servers; 'no hidden costs' (homepage).",
+      "pricing_model": "Subscription",
+      "free_plan": "Unknown",
+      "platforms": "",
+      "features": [
+        "Anti-DDoS Infrastructure",
+        "DDoS Protection Game",
+        "Anti-DDoS on webshop hosting",
+        "DNSSEC",
+        "SSL Gateway"
+      ],
+      "summary": "OVHcloud ranks 7 for solo developers in pre-production. OVHcloud's homepage describes it as a cloud computing and web hosting provider offering public and private cloud, dedicated servers, VPS.",
+      "verdict": "OVHcloud holds rank 7 on this page. OVHcloud's homepage describes it as a cloud computing and web hosting provider offering public and private cloud, dedicated servers, VPS. The homepage describes Anti-DDoS Infrastructure as rolled out by default on all products. The homepage lists dedicated servers (Eco) from € 13,99 excl. Dedicated servers (Eco) from € 13,99 excl. VAT per month; promotional .nl domain € 2,99 excl. VAT per year; free installation for selected servers; 'no hidden costs' (homepage).",
+      "weaknesses": "The homepage describes Anti-DDoS Infrastructure as rolled out by default on all products. For OVHcloud, confirm anti-ddos infrastructure and support terms with the vendor.",
+      "wrong_for": "OVHcloud is built for anti-ddos infrastructure. Vultr is the better read when the brief turns on cloud compute. Compare that entry before deciding.",
+      "sources": [
+        {
+          "fact": "OVHcloud's homepage describes it as a cloud computing and web hosting provider offering public and private cloud, dedicated servers, VPS, domains and email.",
+          "url": "https://ovhcloud.com"
+        },
+        {
+          "fact": "The homepage lists dedicated servers (Eco) from € 13,99 excl. VAT per month.",
+          "url": "https://ovhcloud.com"
+        },
+        {
+          "fact": "The homepage describes Anti-DDoS Infrastructure as rolled out by default on all products.",
+          "url": "https://ovhcloud.com"
+        }
+      ]
+    },
+    {
+      "slug": "vultr",
+      "name": "Vultr",
+      "site": "https://www.vultr.com/",
+      "company": "",
+      "country": "",
+      "tagline": "Cloud infrastructure provider",
+      "best_for": "Small studios in production",
+      "pricing": "Not readable on the opened pages. The vendor homepage and pricing page returned an access block to the fetch helper; the docs site opened.",
+      "pricing_model": "",
+      "free_plan": "Unknown",
+      "platforms": "",
+      "features": [
+        "Cloud Compute",
+        "Kubernetes",
+        "GPU",
+        "Marketplace"
+      ],
+      "summary": "Vultr ranks 8 for small studios in production. Vultr's documentation site describes the platform as The Everywhere Cloud, with cloud compute, Kubernetes and GPU tutorials.",
+      "verdict": "Vultr holds rank 8 on this page. Vultr's documentation site describes the platform as The Everywhere Cloud, with cloud compute, Kubernetes and GPU tutorials. Vultr's documentation is organised into product documentation, platform documentation and support documentation. Vultr pricing could not be read on any opened Vultr page, so no price is recorded. Not readable on the opened pages. The vendor homepage and pricing page returned an access block to the fetch helper; the docs site opened.",
+      "weaknesses": "Vultr pricing could not be read on any opened Vultr page, so no price is recorded. For Vultr, confirm cloud compute and support terms with the vendor.",
+      "wrong_for": "Vultr is built for cloud compute. Gcore is the better read when the brief turns on ddos protection. Compare that entry before deciding.",
+      "sources": [
+        {
+          "fact": "Vultr's documentation site describes the platform as The Everywhere Cloud, with cloud compute, Kubernetes and GPU tutorials.",
+          "url": "https://docs.vultr.com"
+        },
+        {
+          "fact": "Vultr's documentation is organised into product documentation, platform documentation and support documentation.",
+          "url": "https://docs.vultr.com"
+        },
+        {
+          "fact": "Vultr pricing could not be read on any opened Vultr page, so no price is recorded.",
+          "url": "https://docs.vultr.com"
+        }
+      ]
+    },
+    {
+      "slug": "gcore",
+      "name": "Gcore",
+      "site": "https://gcore.com/",
+      "company": "",
+      "country": "",
+      "tagline": "Gcore offers cloud, edge network, security and AI products",
+      "best_for": "Teams that need a free tier",
+      "pricing": "Homepage: 'Start for FREE' and 'Keep your citizen-facing sites and APIs protected at no cost until 31 December 2026.' A Pricing link is shown but no prices appear on the opened page.",
+      "pricing_model": "Freemium",
+      "free_plan": "Free plan",
+      "platforms": "",
+      "features": [
+        "DDoS Protection",
+        "Edge Proxy",
+        "WAF",
+        "Bot Management",
+        "API Security"
+      ],
+      "summary": "Gcore ranks 9 for teams that need a free tier. The homepage links a Pricing page, but no prices are shown on the opened homepage.",
+      "verdict": "Gcore holds rank 9 on this page. The homepage links a Pricing page, but no prices are shown on the opened homepage. Gcore's homepage describes its cloud, edge network, security and AI products as available through one platform. The homepage says citizen-facing sites and APIs are protected at no cost until 31 December 2026. Homepage: 'Start for FREE' and 'Keep your citizen-facing sites and APIs protected at no cost until 31 December 2026.' A Pricing link is shown but no prices appear on the opened page.",
+      "weaknesses": "The homepage links a Pricing page, but no prices are shown on the opened homepage. For Gcore, confirm ddos protection and support terms with the vendor.",
+      "wrong_for": "Gcore is built for ddos protection. CoreWeave is the better read when the brief turns on gpu compute. Compare that entry before deciding.",
+      "sources": [
+        {
+          "fact": "Gcore's homepage describes its cloud, edge network, security and AI products as available through one platform.",
+          "url": "https://gcore.com"
+        },
+        {
+          "fact": "The homepage links a Pricing page, but no prices are shown on the opened homepage.",
+          "url": "https://gcore.com"
+        },
+        {
+          "fact": "The homepage cites 200Tbps of DDoS filtering capacity.",
+          "url": "https://gcore.com"
+        }
+      ]
+    },
+    {
+      "slug": "coreweave",
+      "name": "CoreWeave",
+      "site": "https://coreweave.com/",
+      "company": "",
+      "country": "",
+      "tagline": "AI cloud platform for training and serving AI models",
+      "best_for": "Studios comparing vendor terms",
+      "pricing": "The pricing page lists on-demand GPU instance prices per hour (for example $42.00 per hour for one listed configuration, and spot prices for others); several rows say Contact sales.",
+      "pricing_model": "Usage-based",
+      "free_plan": "Unknown",
+      "platforms": "Cloud infrastructure (GPU and CPU compute, AI object storage, managed Kubernetes)",
+      "features": [
+        "GPU compute",
+        "CPU compute",
+        "Bare metal compute",
+        "AI object storage",
+        "Dedicated storage"
+      ],
+      "summary": "CoreWeave ranks 10 for studios comparing vendor terms. CoreWeave was founded in New Jersey and has been publicly listed on Nasdaq since March 2025.",
+      "verdict": "CoreWeave holds rank 10 on this page. CoreWeave was founded in New Jersey and has been publicly listed on Nasdaq since March 2025. CoreWeave calls itself The Essential Cloud for AI and says it was founded in 2017. The CoreWeave pricing page lists on-demand GPU instance prices per hour, for example $42.00 per hour, and some configurations are.",
+      "weaknesses": "CoreWeave describes its platform as an AI cloud purpose-built for training and serving models at scale. For CoreWeave, confirm gpu compute and support terms with the vendor.",
+      "wrong_for": "CoreWeave is built for gpu compute. Akamai is the better read when the brief turns on prolexic. Compare that entry before deciding.",
+      "sources": [
+        {
+          "fact": "CoreWeave calls itself The Essential Cloud for AI and says it was founded in 2017.",
+          "url": "https://coreweave.com/about-us"
+        },
+        {
+          "fact": "CoreWeave describes its platform as an AI cloud purpose-built for training and serving models at scale.",
+          "url": "https://coreweave.com/"
+        },
+        {
+          "fact": "The CoreWeave pricing page lists on-demand GPU instance prices per hour, for example $42.00 per hour, and some configurations are marked Contact sales.",
+          "url": "https://coreweave.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "akamai",
+      "name": "Akamai",
+      "site": "https://akamai.com/",
+      "company": "Akamai Technologies",
+      "country": "",
+      "tagline": "Akamai provides cloud computing, cybersecurity and content delivery (CDN) services",
+      "best_for": "Teams that want to test first",
+      "pricing": "Homepage: 'Try Akamai Cloud with US$100 in credits' (footnoted); free trials are linked under Security and Delivery pricing.",
+      "pricing_model": "",
+      "free_plan": "Free trial",
+      "platforms": "",
+      "features": [
+        "Prolexic",
+        "DDoS Protection",
+        "App & API Protector",
+        "Bot Manager",
+        "Edge DNS"
+      ],
+      "summary": "Akamai ranks 11 for teams that want to test first. The homepage links to free trials under Security and Delivery pricing.",
+      "verdict": "Akamai holds rank 11 on this page. The homepage links to free trials under Security and Delivery pricing. The homepage says 'Try Akamai Cloud with US$100 in credits'. The homepage lists Prolexic and a DDoS Protection solution among its security products. Homepage: 'Try Akamai Cloud with US$100 in credits' (footnoted); free trials are linked under Security and Delivery pricing.",
+      "weaknesses": "The homepage lists Prolexic and a DDoS Protection solution among its security products. For Akamai, confirm prolexic and support terms with the vendor.",
+      "wrong_for": "Akamai is built for prolexic. Cloudflare is the better read when the brief turns on workers serverless platform. Compare that entry before deciding.",
+      "sources": [
+        {
+          "fact": "Akamai's homepage describes the company as providing cloud computing, cybersecurity and content delivery (CDN) services.",
+          "url": "https://akamai.com"
+        },
+        {
+          "fact": "The homepage lists Prolexic and a DDoS Protection solution among its security products.",
+          "url": "https://akamai.com"
+        },
+        {
+          "fact": "The homepage says 'Try Akamai Cloud with US$100 in credits'.",
+          "url": "https://akamai.com"
+        }
+      ]
+    },
+    {
+      "slug": "cloudflare",
+      "name": "Cloudflare",
+      "site": "https://cloudflare.com/",
+      "company": "",
+      "country": "",
+      "tagline": "Global network platform whose homepage features the Workers serverless",
+      "best_for": "Teams shipping to multiple platforms",
+      "pricing": "Homepage: 'Pay for What You Use', with CPU-time based billing, not wall-clock time. A 'See what it costs' link points to a plans page that was not opened.",
+      "pricing_model": "Usage-based",
+      "free_plan": "Unknown",
+      "platforms": "Runs on Cloudflare's global network of data centers; homepage lists JavaScript, TypeScript, Python, Rust and WASM as languages.",
+      "features": [
+        "Workers serverless platform",
+        "Global network",
+        "WAF",
+        "Bot Mitigation",
+        "Rate Limiting"
+      ],
+      "summary": "Cloudflare ranks 12 for teams shipping to multiple platforms. Plan prices are not shown on the opened homepage; a 'See what it costs' link points to a plans page.",
+      "verdict": "Cloudflare holds rank 12 on this page. Plan prices are not shown on the opened homepage; a 'See what it costs' link points to a plans page. Cloudflare's homepage describes Cloudflare Workers as a serverless platform that runs code across Cloudflare's global network of data centers. The homepage states pricing is 'Pay for What You Use', with CPU-time based billing rather than wall-clock time.",
+      "weaknesses": "Plan prices are not shown on the opened homepage; a 'See what it costs' link points to a plans page. For Cloudflare, confirm workers serverless platform and support terms with the vendor.",
+      "wrong_for": "Cloudflare is built for workers serverless platform. Amazon GameLift is the better read when the brief turns on predictive game server scaling.",
+      "sources": [
+        {
+          "fact": "Cloudflare's homepage describes Cloudflare Workers as a serverless platform that runs code across Cloudflare's global network of data centers.",
+          "url": "https://cloudflare.com"
+        },
+        {
+          "fact": "The homepage states pricing is 'Pay for What You Use', with CPU-time based billing rather than wall-clock time.",
+          "url": "https://cloudflare.com"
+        },
+        {
+          "fact": "Plan prices are not shown on the opened homepage; a 'See what it costs' link points to a plans page.",
+          "url": "https://cloudflare.com"
+        }
+      ]
+    }
+  ]
+}

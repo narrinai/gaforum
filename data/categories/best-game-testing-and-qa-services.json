@@ -1,0 +1,541 @@
+{
+  "slug": "best-game-testing-and-qa-services",
+  "name": "game testing and QA services",
+  "title": "Best Game Testing and QA Services in 2026",
+  "group": "Game development",
+  "hub": "games",
+  "published": "2026-12-08",
+  "reviewed": "2026-12-08",
+  "summary_line": "A ranking of the managed testing, playtesting and crowdtesting services that studios use to find bugs and player problems before launch.",
+  "definition": "Game testing and QA services provide people, process and tooling for checking a game: functional QA, compatibility testing, playtesting and user research. They differ from test automation tools because the vendor supplies testers or participants, not only software. The category covers managed QA partners and playtest platforms used by game studios.",
+  "intro": "A bug report from a player is expensive; a bug found in a paid playtest is cheaper. Studios hire testing services when the internal team cannot cover devices, languages or player types, or when a publisher requires independent evidence. The market mixes managed QA partners, crowdtesting platforms and playtest research tools, and their pricing models are not comparable line for line. We read the vendor pages for twelve services and compared what each publishes about participants, test types, reporting and cost. No test was commissioned. The order favors a studio that needs a clear scope and a readable report.",
+  "criteria": [
+    {
+      "heading": "Who supplies the testers",
+      "text": "A managed QA partner brings its own testers and process. A playtest platform recruits players from a panel or your own community. A crowdtesting service mixes both. We checked what each vendor says about recruitment, tester experience and panel size, because the quality of the feedback depends on who is testing. PlaytestCloud puts it this way: PlaytestCloud names AI Analysis, Video, audio and touch recording and Transcripts and surveys among its features. Testlio puts it this way: Testlio names Managed crowdsourced testing, Payment testing and AI agent testing among its features. The Applause page states: Applause names Functional Testing, Test Automation and Accessibility Testing among its features."
+    },
+    {
+      "heading": "Test types and coverage",
+      "text": "Functional QA, compatibility testing, localization QA, usability research and live playtests answer different questions. We recorded the test types each page names, including device labs, moderated sessions and automated passes, and separated services that cover the whole cycle from tools built for one stage. On Userlytics, the page says: Userlytics names AI Moderation, AI Study Designer and Branching Logic among its features. UserTesting puts it this way: UserTesting names MCP Server, Advanced Targeting and AI Moderation among its features. At Lookback, the page reports: Lookback names Moderated research, Unmoderated research and AI follow-ups among its features."
+    },
+    {
+      "heading": "Reporting and evidence",
+      "text": "A test is only useful if the output reaches the team in a form it can act. We looked for published reporting formats, video capture, severity classification, dashboards and re-test options. Where a vendor describes AI analysis, we note it as a vendor claim rather than a guarantee. On dscout, the page says: The homepage says dscout recruits its verified Scouts or lets customers invite their own users. For Solsten, the vendor writes: Solsten does not publish prices on the opened pages; the site offers a Request demo option. At modl.ai, the page reports: The homepage says testing needs no SDK, plugin or code change: you upload a build and define tasks in plain language."
+    },
+    {
+      "heading": "Pricing model and commitment",
+      "text": "Testing services are sold per project, per session, per tester hour or as a subscription. Many pages publish no amount at all. We recorded the pricing model each vendor describes and treated a quote-only page as unknown, not free. The cheapest headline can hide recruitment or setup fees. PlaytestCloud puts it this way: No plan prices or per-tester rates on the page. Free trial lets you watch two players play for up to 30 minutes. The page mentions special pricing for small studios. At Testlio, the page reports: Not published on the opened pricing page, which links to Contact sales. On Applause, the page says: 'Contracts are tailored based on complexity, solution mix and the scale of your needs.' No free plan is stated."
+    }
+  ],
+  "market_notes": [
+    "Of the 12 tools, 3 state a price, rate or monthly amount on the page we read, 3 offer a free tier, free trial or open-source licence, and 0 are open source. 5 publish a platform or device list; for the rest, the page leaves the supported systems to a support question.",
+    "Managed QA partners cost more per hour but bring process, device labs and accountability. Playtest platforms are better at player experience but not at deep technical regression. Crowdtesting sits in between and depends heavily on how the crowd is screened. The cheapest option is rarely the one that finds the bug that would have delayed a launch."
+  ],
+  "how_to_choose": [
+    {
+      "title": "Write the question the test must answer",
+      "text": "A compatibility pass, a first-time-user playtest and a monetization study need different participants and scripts. State the question before comparing vendors. A broad QA partner may be wrong for a narrow usability question, and a playtest panel may not reproduce a device-specific crash. The PlaytestCloud page adds: PlaytestCloud names AI Analysis, Video, audio and touch recording and Transcripts and surveys among its features."
+    },
+    {
+      "title": "Ask who the participants are",
+      "text": "Find out whether testers are professional QA staff, casual players, target-genre players or your own community. Ask how they are recruited and how their feedback is structured. A large panel is not automatically a good panel for a niche genre. For example, UserTesting publishes this detail: UserTesting names MCP Server, Advanced Targeting and AI Moderation among its features. If the page is silent, ask the vendor and keep the reply with the project notes."
+    },
+    {
+      "title": "Price the re-test, not only the first pass",
+      "text": "Bugs found in a test often need a second pass after fixes. Ask whether re-testing is included, how long results stay available, and what a follow-up session costs. The first quote can look low while the full cycle costs much more. For example, modl.ai publishes this detail: Not published on the opened homepage; visitors are asked to book a demo or click Get started (contact page)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the best game testing and QA service in 2026?",
+      "a": "PlaytestCloud is first for studios that need recorded playtests with recruited players and a clear research output. Testlio is the stronger managed QA partner for functional and compatibility coverage, and Applause fits teams that want a large crowdtesting community with device coverage."
+    },
+    {
+      "q": "What is the difference between QA and playtesting?",
+      "a": "QA checks whether the game works: crashes, broken states, device compatibility and regressions. Playtesting checks whether players understand and enjoy it. A studio usually needs both, but they use different participants and produce different reports. Do not ask a QA vendor to answer a design question."
+    },
+    {
+      "q": "Which services offer a free trial?",
+      "a": "PlaytestCloud, Lookback and BrowserStack describe a free trial on their pages. Applause, Testlio, UserTesting, Userlytics, dscout, Solsten, modl.ai and Perfecto direct buyers to a quote or demo. A trial usually covers a limited session or feature set, not a full production test."
+    },
+    {
+      "q": "How much does a playtest cost?",
+      "a": "Most playtest vendors do not publish a per-session price. Lookback lists a Freelance plan at $299 per year with 10 sessions and one panel participant. PlaytestCloud does not show plan prices on the page we read. Ask for a quote that includes recruitment, incentives and analysis."
+    },
+    {
+      "q": "Can these services test a game before it is public?",
+      "a": "Yes, that is the normal use. Managed QA and playtest platforms work with pre-release builds under confidentiality terms. Confirm the NDA, build distribution method and data retention policy before uploading a build. Some services require a signed agreement before they see the game."
+    },
+    {
+      "q": "Do I need a testing service if I have an internal QA team?",
+      "a": "Internal QA covers known devices and daily regression work. A service adds scale, unusual devices, target-market players or independent evidence for a publisher. Many studios keep both: internal QA for speed and an external partner for coverage or a launch milestone."
+    },
+    {
+      "q": "What should be in the final report?",
+      "a": "A useful report names the build tested, the devices and regions covered, the steps to reproduce each issue, a severity rating and video or logs where possible. It should also state what was not tested. Ask for a sample report before you buy."
+    }
+  ],
+  "related": [
+    "best-game-art-and-animation-software",
+    "best-audio-editing-and-sound-design-software-for-games",
+    "best-game-server-hosting-providers",
+    "best-app-store-optimization-tools-for-games"
+  ],
+  "tools": [
+    {
+      "slug": "playtestcloud",
+      "name": "PlaytestCloud",
+      "site": "https://playtestcloud.com/",
+      "company": "PlaytestCloud GmbH",
+      "country": "",
+      "tagline": "Player Insights Platform for recruiting, recording and analyzing playtests",
+      "best_for": "Teams that want to test first",
+      "pricing": "No plan prices or per-tester rates on the page. Free trial lets you watch two players play for up to 30 minutes. The page mentions special pricing for small studios.",
+      "pricing_model": "",
+      "free_plan": "Free trial",
+      "platforms": "PC (browser and Steam) and mobile on Android and iOS; console is not explicitly listed",
+      "features": [
+        "AI Analysis",
+        "Video, audio and touch recording",
+        "Transcripts and surveys",
+        "Player Panel",
+        "PlaytestCloud MCP"
+      ],
+      "summary": "PlaytestCloud ranks 1 for teams that want to test first. The home page offers a free trial in which you can watch two players play your game for up.",
+      "verdict": "PlaytestCloud holds rank 1 on this page. The home page offers a free trial in which you can watch two players play your game for up. PlaytestCloud describes itself on its home page as a Player Insights Platform. The home page says there is special pricing for small studios and gives no plan prices. No plan prices or per-tester rates on the page. Free trial lets you watch two players play for up to 30 minutes.",
+      "weaknesses": "The home page offers a free trial in which you can watch two players play your game for up to 30 minutes. For PlaytestCloud, confirm ai analysis and support terms with the vendor.",
+      "wrong_for": "PlaytestCloud is built for ai analysis. Testlio is the better read when the brief turns on managed crowdsourced testing. Compare that entry before deciding.",
+      "sources": [
+        {
+          "fact": "PlaytestCloud describes itself on its home page as a Player Insights Platform.",
+          "url": "https://playtestcloud.com/"
+        },
+        {
+          "fact": "The home page offers a free trial in which you can watch two players play your game for up to 30 minutes.",
+          "url": "https://playtestcloud.com/"
+        },
+        {
+          "fact": "The PlaytestCloud footer names PlaytestCloud GmbH as the company.",
+          "url": "https://playtestcloud.com/"
+        }
+      ]
+    },
+    {
+      "slug": "testlio",
+      "name": "Testlio",
+      "site": "https://www.testlio.com/",
+      "company": "Testlio",
+      "country": "",
+      "tagline": "Software testing partner combining a managed model, a curated",
+      "best_for": "Studios that buy on quote",
+      "pricing": "Not published on the opened pricing page, which links to Contact sales.",
+      "pricing_model": "Quote only",
+      "free_plan": "Unknown",
+      "platforms": "Mobile apps, web, voice, conversational AI, streaming and location testing",
+      "features": [
+        "Managed crowdsourced testing",
+        "Payment testing",
+        "AI agent testing",
+        "Mobile app testing",
+        "Voice testing"
+      ],
+      "summary": "Testlio ranks 2 for studios that buy on quote. The homepage announces LeoSuccess, an AI copilot for managing test cases, plans and issues in plain language.",
+      "verdict": "Testlio holds rank 2 on this page. The homepage announces LeoSuccess, an AI copilot for managing test cases, plans and issues in plain language. Testlio describes itself as a software testing partner with a managed model and a curated community of expert testers. The opened pricing page shows no prices and links to Contact sales. Not published on the opened pricing page, which links to Contact sales.",
+      "weaknesses": "The opened pricing page shows no prices and links to Contact sales. For Testlio, confirm managed crowdsourced testing and support terms with the vendor.",
+      "wrong_for": "Testlio is built for managed crowdsourced testing. Applause is the better read when the brief turns on functional testing. Compare that entry before deciding.",
+      "sources": [
+        {
+          "fact": "Testlio describes itself as a software testing partner with a managed model and a curated community of expert testers.",
+          "url": "https://www.testlio.com/"
+        },
+        {
+          "fact": "The opened pricing page shows no prices and links to Contact sales.",
+          "url": "https://www.testlio.com/pricing"
+        },
+        {
+          "fact": "The homepage announces LeoSuccess, an AI copilot for managing test cases, plans and issues in plain language.",
+          "url": "https://www.testlio.com/"
+        }
+      ]
+    },
+    {
+      "slug": "applause",
+      "name": "Applause",
+      "site": "https://applause.com/",
+      "company": "Applause App Quality, Inc.",
+      "country": "",
+      "tagline": "Managed software testing and digital quality provider combining real-world",
+      "best_for": "Pipeline leads on a budget",
+      "pricing": "'Contracts are tailored based on complexity, solution mix and the scale of your needs.' No free plan is stated.",
+      "pricing_model": "Quote only",
+      "free_plan": "Unknown",
+      "platforms": "",
+      "features": [
+        "Functional Testing",
+        "Test Automation",
+        "Accessibility Testing",
+        "Localization Testing",
+        "AI Evaluation & Benchmarking"
+      ],
+      "summary": "Applause ranks 3 for pipeline leads on a budget. The homepage states 'Contracts are tailored based on complexity, solution mix and the scale of your needs'.",
+      "verdict": "Applause holds rank 3 on this page. The homepage states 'Contracts are tailored based on complexity, solution mix and the scale of your needs'. The homepage names Audi, Microsoft, Cisco, Western Union and Peet's Coffee among its clients. The homepage describes Applause as a managed software testing and digital quality provider combining real-world testing, AI and automation. 'Contracts are tailored based on complexity, solution mix and the scale of your needs.' No free plan is stated.",
+      "weaknesses": "Applause App Quality, Inc. For Applause, confirm functional testing and support terms with the vendor. Confirm the terms for Applause before committing.",
+      "wrong_for": "Applause is built for functional testing. Userlytics is the better read when the brief turns on ai moderation. Compare that entry before deciding.",
+      "sources": [
+        {
+          "fact": "Applause App Quality, Inc. is named as the company on the Applause homepage.",
+          "url": "https://applause.com"
+        },
+        {
+          "fact": "The homepage states 'Contracts are tailored based on complexity, solution mix and the scale of your needs'.",
+          "url": "https://applause.com"
+        },
+        {
+          "fact": "The homepage describes Applause as a managed software testing and digital quality provider combining real-world testing, AI and automation.",
+          "url": "https://applause.com"
+        }
+      ]
+    },
+    {
+      "slug": "userlytics",
+      "name": "Userlytics",
+      "site": "https://www.userlytics.com/",
+      "company": "",
+      "country": "",
+      "tagline": "Remote user testing and UX research platform for moderated",
+      "best_for": "Pipeline leads on a budget",
+      "pricing": "Pricing page describes pay-per-session and subscription options across plans named Project-based, Enterprise, Self-recruitment, Limitless and Custom; prices not shown on the opened text.",
+      "pricing_model": "Usage-based",
+      "free_plan": "Unknown",
+      "platforms": "",
+      "features": [
+        "AI Moderation",
+        "AI Study Designer",
+        "Branching Logic",
+        "AI Sentiment Analysis",
+        "AI Video Analysis"
+      ],
+      "summary": "Userlytics ranks 4 for pipeline leads on a budget. The homepage offers a Global Participant Panel, Specialized Recruitment and Bring Your Own Participants.",
+      "verdict": "Userlytics holds rank 4 on this page. The homepage offers a Global Participant Panel, Specialized Recruitment and Bring Your Own Participants. The pricing page lists Project-based, Enterprise, Self-recruitment, Limitless and Custom plans. Userlytics describes itself as an all-in-one user testing and UX research platform for websites, apps and digital experiences. Pricing page describes pay-per-session and subscription options across plans named Project-based, Enterprise, Self-recruitment, Limitless and Custom; prices not shown on the opened text.",
+      "weaknesses": "The pricing page says customers can pay per session or choose a subscription. For Userlytics, confirm ai moderation and support terms with the vendor.",
+      "wrong_for": "Userlytics is built for ai moderation. UserTesting is the better read when the brief turns on mcp server. Compare that entry before deciding.",
+      "sources": [
+        {
+          "fact": "Userlytics describes itself as an all-in-one user testing and UX research platform for websites, apps and digital experiences.",
+          "url": "https://www.userlytics.com/"
+        },
+        {
+          "fact": "The pricing page says customers can pay per session or choose a subscription.",
+          "url": "https://www.userlytics.com/user-experience-research/pricing-and-plans/"
+        },
+        {
+          "fact": "The pricing page lists Project-based, Enterprise, Self-recruitment, Limitless and Custom plans.",
+          "url": "https://www.userlytics.com/user-experience-research/pricing-and-plans/"
+        }
+      ]
+    },
+    {
+      "slug": "usertesting",
+      "name": "UserTesting",
+      "site": "https://www.usertesting.com/",
+      "company": "",
+      "country": "",
+      "tagline": "Human insight platform for customer experience, product and digital",
+      "best_for": "Studios that buy on quote",
+      "pricing": "Pricing is not published on the plans page; it offers Request pricing and Book a demo.",
+      "pricing_model": "Quote only",
+      "free_plan": "Unknown",
+      "platforms": "",
+      "features": [
+        "MCP Server",
+        "Advanced Targeting",
+        "AI Moderation",
+        "UserTesting AI",
+        "Insights Hub"
+      ],
+      "summary": "UserTesting ranks 5 for studios that buy on quote. The homepage says Forrester names UserTesting a Leader in the Experience Research Platforms Wave.",
+      "verdict": "UserTesting holds rank 5 on this page. The homepage says Forrester names UserTesting a Leader in the Experience Research Platforms Wave. The plans page offers Request pricing and Book a demo instead of published prices. UserTesting describes itself as a Human Insight Platform for customer experience insights. Pricing is not published on the plans page; it offers Request pricing and Book a demo.",
+      "weaknesses": "The homepage lists popular features including an MCP Server, Advanced Targeting, UserTesting AI, AI Moderation and Insights Hub. For UserTesting, confirm mcp server and support terms with the vendor.",
+      "wrong_for": "UserTesting is built for mcp server. Lookback is the better read when the brief turns on moderated research. Compare that entry before deciding.",
+      "sources": [
+        {
+          "fact": "UserTesting describes itself as a Human Insight Platform for customer experience insights.",
+          "url": "https://www.usertesting.com/"
+        },
+        {
+          "fact": "The homepage lists popular features including an MCP Server, Advanced Targeting, UserTesting AI, AI Moderation and Insights Hub.",
+          "url": "https://www.usertesting.com/"
+        },
+        {
+          "fact": "The homepage says Forrester names UserTesting a Leader in the Experience Research Platforms Wave.",
+          "url": "https://www.usertesting.com/"
+        }
+      ]
+    },
+    {
+      "slug": "lookback",
+      "name": "Lookback",
+      "site": "https://www.lookback.com/",
+      "company": "",
+      "country": "",
+      "tagline": "AI-assisted user research platform for moderated and unmoderated interviews",
+      "best_for": "Teams that want to test first",
+      "pricing": "Freelance $299/year (10 sessions, 1 panel participant included); Team $1,782/year (100 sessions, 10 collaborators); Insights Hub $4,122/year (300 sessions, 30 collaborators); Enterprise custom pricing; extra session packages from $29.90 per session on Freelance.",
+      "pricing_model": "Subscription",
+      "free_plan": "Free trial",
+      "platforms": "",
+      "features": [
+        "Moderated research",
+        "Unmoderated research",
+        "AI follow-ups",
+        "AI suggested findings",
+        "Smart headlines"
+      ],
+      "summary": "Lookback ranks 6 for teams that want to test first. The Team plan costs $1,782 per year with 100 sessions, and the Insights Hub plan costs $4,122 per.",
+      "verdict": "Lookback holds rank 6 on this page. The Team plan costs $1,782 per year with 100 sessions, and the Insights Hub plan costs $4,122 per year. Lookback is described as the AI-powered user research platform for interviews, usability testing, and analysis. The Freelance plan costs $299 per year and includes 10 sessions and one panel participant.",
+      "weaknesses": "The Freelance plan costs $299 per year and includes 10 sessions and one panel participant. For Lookback, confirm moderated research and support terms with the vendor.",
+      "wrong_for": "Lookback is built for moderated research. dscout is the better read when the brief turns on usability testing. Compare that entry before deciding.",
+      "sources": [
+        {
+          "fact": "Lookback is described as the AI-powered user research platform for interviews, usability testing, and analysis.",
+          "url": "https://www.lookback.com/"
+        },
+        {
+          "fact": "The Team plan costs $1,782 per year with 100 sessions, and the Insights Hub plan costs $4,122 per year with 300 sessions.",
+          "url": "https://www.lookback.com/pricing"
+        },
+        {
+          "fact": "The Freelance plan costs $299 per year and includes 10 sessions and one panel participant.",
+          "url": "https://www.lookback.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "dscout",
+      "name": "dscout",
+      "site": "https://www.dscout.com/",
+      "company": "",
+      "country": "",
+      "tagline": "AI-powered experience research and feedback platform that recruits participants",
+      "best_for": "Studios that buy on quote",
+      "pricing": "Pricing is not published on the opened pricing page; the homepage offers Schedule a demo.",
+      "pricing_model": "Quote only",
+      "free_plan": "Unknown",
+      "platforms": "",
+      "features": [
+        "Usability testing",
+        "Website intercepts",
+        "Field studies",
+        "Diary studies",
+        "Media-rich surveys"
+      ],
+      "summary": "dscout ranks 7 for studios that buy on quote. The pricing page does not show published prices and the homepage offers a demo request.",
+      "verdict": "dscout holds rank 7 on this page. The pricing page does not show published prices and the homepage offers a demo request. The homepage lists methods including usability testing, website intercepts, field studies, diary studies, media-rich surveys, interviews and AI-moderated studies. dscout describes itself as an AI-powered feedback and testing platform. Pricing is not published on the opened pricing page; the homepage offers Schedule a demo.",
+      "weaknesses": "The homepage lists methods including usability testing, website intercepts, field studies, diary studies, media-rich surveys, interviews and AI-moderated studies. For dscout, confirm usability testing and support terms with the vendor.",
+      "wrong_for": "dscout is built for usability testing. Solsten is the better read when the brief turns on elaris. Compare that entry before deciding.",
+      "sources": [
+        {
+          "fact": "dscout describes itself as an AI-powered feedback and testing platform.",
+          "url": "https://www.dscout.com/"
+        },
+        {
+          "fact": "The homepage says dscout recruits its verified Scouts or lets customers invite their own users.",
+          "url": "https://www.dscout.com/"
+        },
+        {
+          "fact": "The homepage lists methods including usability testing, website intercepts, field studies, diary studies, media-rich surveys, interviews and AI-moderated studies.",
+          "url": "https://www.dscout.com/"
+        }
+      ]
+    },
+    {
+      "slug": "solsten",
+      "name": "Solsten",
+      "site": "https://solsten.io",
+      "company": "Solsten",
+      "country": "",
+      "tagline": "AI consumer insights platform with products Elaris, Traits",
+      "best_for": "Studios that buy on quote",
+      "pricing": "Not published on the opened pages; the site offers a Request demo call to action.",
+      "pricing_model": "",
+      "free_plan": "Unknown",
+      "platforms": "",
+      "features": [
+        "Elaris",
+        "Traits",
+        "Navigator",
+        "Games user research",
+        "On-demand consumer insights"
+      ],
+      "summary": "Solsten ranks 8 for studios that buy on quote. Solsten describes itself as an AI consumer insights platform, with products Elaris, Traits and Navigator.",
+      "verdict": "Solsten holds rank 8 on this page. Solsten describes itself as an AI consumer insights platform, with products Elaris, Traits and Navigator. Solsten lists Games User Research among its solutions and gaming among the industries it serves. Solsten does not publish prices on the opened pages; the site offers a Request demo option. Not published on the opened pages; the site offers a Request demo call to action.",
+      "weaknesses": "Solsten describes itself as an AI consumer insights platform, with products Elaris, Traits and Navigator. For Solsten, confirm elaris and support terms with the vendor.",
+      "wrong_for": "Solsten is built for elaris. modl.ai is the better read when the brief turns on integrationless testing, no sdk.",
+      "sources": [
+        {
+          "fact": "Solsten describes itself as an AI consumer insights platform, with products Elaris, Traits and Navigator.",
+          "url": "https://solsten.io"
+        },
+        {
+          "fact": "Solsten's About page names Joe Schaeppi and Bastian Bergmann as the founders.",
+          "url": "https://solsten.io/about"
+        },
+        {
+          "fact": "Solsten lists Games User Research among its solutions and gaming among the industries it serves.",
+          "url": "https://solsten.io"
+        }
+      ]
+    },
+    {
+      "slug": "modl-ai",
+      "name": "modl.ai",
+      "site": "https://modl.ai/",
+      "company": "modl.ai",
+      "country": "",
+      "tagline": "AI agent service that automates game testing and QA",
+      "best_for": "Studios that buy on quote",
+      "pricing": "Not published on the opened homepage; visitors are asked to book a demo or click Get started (contact page).",
+      "pricing_model": "Quote only",
+      "free_plan": "Unknown",
+      "platforms": "",
+      "features": [
+        "Integrationless testing, no SDK",
+        "Plain-language test instructions",
+        "Exploratory AI testing",
+        "Automatic bug reporting",
+        "CI pipeline triggers"
+      ],
+      "summary": "modl.ai ranks 9 for studios that buy on quote. modl.ai uses AI agents and analysts to automate game testing and QA, according to its homepage.",
+      "verdict": "modl.ai holds rank 9 on this page. modl.ai uses AI agents and analysts to automate game testing and QA, according to its homepage. The homepage shows no prices and directs visitors to a Book a Demo contact page. The homepage says test runs can be started from the dashboard or triggered automatically in a CI pipeline. Not published on the opened homepage; visitors are asked to book a demo or click Get started (contact page).",
+      "weaknesses": "The homepage shows no prices and directs visitors to a Book a Demo contact page. For modl.ai, confirm integrationless testing, no sdk and support terms with the vendor.",
+      "wrong_for": "modl.ai is built for integrationless testing, no sdk. BrowserStack is the better read when the brief turns on live cross-browser testing.",
+      "sources": [
+        {
+          "fact": "modl.ai uses AI agents and analysts to automate game testing and QA, according to its homepage.",
+          "url": "https://modl.ai/"
+        },
+        {
+          "fact": "The homepage says testing needs no SDK, plugin or code change: you upload a build and define tasks in plain language.",
+          "url": "https://modl.ai/"
+        },
+        {
+          "fact": "The homepage shows no prices and directs visitors to a Book a Demo contact page.",
+          "url": "https://modl.ai/"
+        }
+      ]
+    },
+    {
+      "slug": "browserstack",
+      "name": "BrowserStack",
+      "site": "https://www.browserstack.com/",
+      "company": "BrowserStack",
+      "country": "",
+      "tagline": "Cloud platform for cross-browser web testing and real-device mobile",
+      "best_for": "Teams that want to test first",
+      "pricing": "Plans start at $12.50 a month according to the pricing page title; monthly or annual plans for freelancers, teams and enterprises.",
+      "pricing_model": "Subscription",
+      "free_plan": "Free trial",
+      "platforms": "Browsers; real iOS and Android devices",
+      "features": [
+        "Live cross-browser testing",
+        "App Live real-device testing",
+        "Automate browser automation cloud",
+        "App Automate",
+        "Test Management"
+      ],
+      "summary": "BrowserStack ranks 10 for teams that want to test first. The pricing page title states plans start at $12.50 a month, with monthly and annual plans.",
+      "verdict": "BrowserStack holds rank 10 on this page. The pricing page title states plans start at $12.50 a month, with monthly and annual plans. The homepage claims instant access to 3500+ browsers and real iOS and Android devices. The homepage offers a free trial and the pricing page says Get Started for Free. Plans start at $12.50 a month according to the pricing page title; monthly or annual plans for freelancers, teams and enterprises.",
+      "weaknesses": "The pricing page title states plans start at $12.50 a month, with monthly and annual plans. For BrowserStack, confirm live cross-browser testing and support terms with the vendor.",
+      "wrong_for": "BrowserStack is built for live cross-browser testing. Kobiton is the better read when the brief turns on real-device testing.",
+      "sources": [
+        {
+          "fact": "BrowserStack offers cross-browser and real-device mobile app testing in the cloud, according to its homepage.",
+          "url": "https://www.browserstack.com/"
+        },
+        {
+          "fact": "The homepage offers a free trial and the pricing page says Get Started for Free.",
+          "url": "https://www.browserstack.com/pricing"
+        },
+        {
+          "fact": "The pricing page title states plans start at $12.50 a month, with monthly and annual plans.",
+          "url": "https://www.browserstack.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "kobiton",
+      "name": "Kobiton",
+      "site": "https://kobiton.com/",
+      "company": "Kobiton",
+      "country": "",
+      "tagline": "Mobile device testing platform for testing mobile apps",
+      "best_for": "Small studios in production",
+      "pricing": "Self-serve plans starting at $83 per month; a higher plan starting at $399 per month; quotes for larger needs through a contact page.",
+      "pricing_model": "Subscription",
+      "free_plan": "Unknown",
+      "platforms": "Real iOS and Android devices (device cloud and device lab)",
+      "features": [
+        "Real-device testing",
+        "Device Lab Management",
+        "Mobile Device Cloud",
+        "Appium Script Generation",
+        "Appium Self-Healing"
+      ],
+      "summary": "Kobiton ranks 11 for small studios in production. The pricing page lists self-serve plans starting at $83 per month and plans starting at $399 per month.",
+      "verdict": "Kobiton holds rank 11 on this page. The pricing page lists self-serve plans starting at $83 per month and plans starting at $399 per month. The pricing page links to a contact page for requesting pricing. The homepage lists Appium Script Generation and Appium Self-Healing among its capabilities. Self-serve plans starting at $83 per month; a higher plan starting at $399 per month; quotes for larger needs through a contact page.",
+      "weaknesses": "The pricing page links to a contact page for requesting pricing. For Kobiton, confirm real-device testing and support terms with the vendor.",
+      "wrong_for": "Kobiton is built for real-device testing. Perfecto is the better read when the brief turns on cross-browser testing.",
+      "sources": [
+        {
+          "fact": "Kobiton is a mobile device testing platform for testing mobile apps on real devices, according to its homepage.",
+          "url": "https://kobiton.com/"
+        },
+        {
+          "fact": "The homepage lists Appium Script Generation and Appium Self-Healing among its capabilities.",
+          "url": "https://kobiton.com/"
+        },
+        {
+          "fact": "The pricing page links to a contact page for requesting pricing.",
+          "url": "https://kobiton.com/pricing/"
+        }
+      ]
+    },
+    {
+      "slug": "perfecto",
+      "name": "Perfecto",
+      "site": "https://www.perforce.com/products/perfecto",
+      "company": "Perforce Software",
+      "country": "",
+      "tagline": "AI-powered web, mobile and desktop testing platform, sold by",
+      "best_for": "Studios that buy on quote",
+      "pricing": "No price shown on the opened product page; it links to Contact Us.",
+      "pricing_model": "",
+      "free_plan": "Unknown",
+      "platforms": "Web, mobile and desktop applications",
+      "features": [
+        "Cross-browser testing",
+        "Real device testing",
+        "Accessibility validation",
+        "AI-powered test automation"
+      ],
+      "summary": "Perfecto ranks 12 for studios that buy on quote. The Perforce site lists Perfecto Enterprise Mobile and Web Testing under its Quality products.",
+      "verdict": "Perfecto holds rank 12 on this page. The Perforce site lists Perfecto Enterprise Mobile and Web Testing under its Quality products. Perforce Perfecto is an AI-powered web, mobile and desktop testing platform, according to the Perforce product page. The product page shows no price and links to a Contact Us page. No price shown on the opened product page; it links to Contact Us.",
+      "weaknesses": "The product page shows no price and links to a Contact Us page. For Perfecto, confirm cross-browser testing and support terms with the vendor.",
+      "wrong_for": "Perfecto is built for cross-browser testing. PlaytestCloud is the better read when the brief turns on ai analysis. Compare that entry before deciding.",
+      "sources": [
+        {
+          "fact": "Perforce Perfecto is an AI-powered web, mobile and desktop testing platform, according to the Perforce product page.",
+          "url": "https://www.perforce.com/products/perfecto"
+        },
+        {
+          "fact": "The Perforce site lists Perfecto Enterprise Mobile and Web Testing under its Quality products.",
+          "url": "https://www.perforce.com/products/perfecto"
+        },
+        {
+          "fact": "The product page shows no price and links to a Contact Us page.",
+          "url": "https://www.perforce.com/products/perfecto"
+        }
+      ]
+    }
+  ]
+}

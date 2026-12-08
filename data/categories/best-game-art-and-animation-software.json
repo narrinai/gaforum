@@ -1,0 +1,576 @@
+{
+  "slug": "best-game-art-and-animation-software",
+  "name": "game art and animation software",
+  "title": "Best Game Art and Animation Software in 2026",
+  "group": "Game development",
+  "hub": "games",
+  "published": "2026-12-08",
+  "reviewed": "2026-12-08",
+  "summary_line": "A ranking of the modeling, sculpting, texturing and 2D or 3D animation tools that game studios use to turn ideas into engine-ready assets.",
+  "definition": "Game art and animation software covers the programs that turn sketches, sculpts and rigs into assets a game engine can import: 3D modeling and sculpting packages, texture painters, and 2D or 3D animation editors. The category overlaps with general design software, but the products here publish game-specific export paths, runtime libraries or engine integrations.",
+  "intro": "An art pipeline fails in quiet ways. A texture tool exports a format the engine cannot read, a rig loses its constraints on the way out, or a licence blocks the second artist you need to hire. The twelve products below cover different parts of that pipeline, from sculpting and PBR painting to sprite rigs and character animation. We read vendor pages, licence statements and feature lists, then compared what each one says about export formats, engine support, platforms and cost. We did not run art tests, and where a page omits a price or format, we say so. The order favors a small studio that needs a coherent pipeline rather than one expensive tool with no path to the engine.",
+  "criteria": [
+    {
+      "heading": "Pipeline fit from asset to engine",
+      "text": "The first question is not which tool sculpts best but whether its output reaches your engine without a converter you have to maintain. We looked for named export formats, runtime libraries and engine integrations on each vendor page. A tool that lists a Unity or Unreal path, or ships a runtime for sprites and rigs, saves a custom exporter later. The Blender page states: Blender names Open-source 3D creation suite, Open source and Linux, macOS, Windows among its features. The Substance 3D Painter page states: Substance 3D Painter names Real-time texture painting, Painter 11.0 features and 3D painting software among its features. On Spine, the page says: Spine names Skeletal animation, Meshes (Professional) and Runtimes for games among its features."
+    },
+    {
+      "heading": "Licence and cost at studio scale",
+      "text": "Art software is priced in three ways: a one-time licence, a subscription per seat, or an open-source release with no fee. Each model changes how a studio grows. We recorded published prices where the page showed them, noted free trials and free tiers, and treated an unreadable or missing price as unknown rather than free. On ZBrush, the page says: Sold as a subscription; every ZBrush subscription includes ZBrush on desktop and iPad with premium features, and Redshift rendering; prices not in the text captured. 3D-Coat puts it this way: Licence listed at EUR 379; subsequent update at EUR 45 (from month 13) or EUR 90 (from month 25) with 12 months of free updates; a 3DCoatTextura version is also offered. On Houdini, the page says: Free trial available; the licensing menu lists Commercial, Indie and Education licences (prices not readable in the text captured)."
+    },
+    {
+      "heading": "Animation and rigging depth",
+      "text": "A 2D sprite rig, a 3D character rig and a procedural effects setup are different jobs, and no single page proves all three. We separated tools that publish skeletal animation runtimes from those built around sculpting or texture painting, and checked whether rigging, keyframes, mocap cleanup or procedural animation appear in the vendor feature list. For Marmoset Toolbag, the vendor writes: Marmoset Toolbag names Bake, Texture and Render among its features. On Mari, the page says: Mari names 3D texture painting, Digital painting and 3D texture among its features. The Krita page states: Krita names Digital painting, Multilingual interface and Professional among its features."
+    },
+    {
+      "heading": "Platforms and file formats",
+      "text": "The editor has to run on your machines, and the assets have to survive the trip to Windows, consoles, mobile or the web. We noted the operating systems each vendor names and the file formats or runtimes it publishes. A missing platform list is a support question, not proof that the tool cannot run there. On ArmorPaint, the page says: Stand-alone desktop software. Live2D Cubism puts it this way: Cubism SDK for Unity, Native, Web, Java, Unreal Engine and Cocos Creator (as listed on the vendor site); Editor platforms not captured. The Cascadeur page states: Desktop application (system requirements on the vendor site)."
+    }
+  ],
+  "market_notes": [
+    "Of the 13 tools, 4 state a price, rate or monthly amount on the page we read, 9 offer a free tier, free trial or open-source licence, and 3 are open source. 9 publish a platform or device list; for the rest, the page leaves the supported systems to a support question.",
+    "The trade-off in this niche is breadth against specialization. Blender covers many jobs at no licence cost, but a dedicated painter or rig tool may shorten a specific step. Commercial suites add support and pipeline integrations, yet their prices are often quoted rather than published. A small team usually gets further with one broad open tool plus one specialist than with a shelf of subscriptions."
+  ],
+  "how_to_choose": [
+    {
+      "title": "Map the assets your next build needs",
+      "text": "List the art jobs in the production plan: sculpted characters, tiled environments, PBR materials, sprite animations or full 3D cutscenes. Then match each job to a tool that names that workflow on its own page. A studio that only needs stylized 2D art should not pay for a sculpting suite it will never open. The Blender page adds: Blender names Open-source 3D creation suite, Open source and Linux, macOS, Windows among its features."
+    },
+    {
+      "title": "Trace one asset through the engine",
+      "text": "Take a single character or prop and ask each finalist to show the export path into your engine. Look for a documented format, a runtime library or an official integration. If the vendor page is silent, ask support for a sample project. The answer is worth more than a feature table. As a check, the 3D-Coat page lists: 3D-Coat names Voxel sculpting, Retopology and Texturing among its features."
+    },
+    {
+      "title": "Price the second and fifth seat",
+      "text": "Calculate the cost for the team you expect in twelve months, not only the first licence. Check whether the price is per seat, per year, or capped by revenue, and whether a free tier covers commercial work. Open-source tools remove licence cost but may add support and training time. As a check, the Krita page lists: Free and open source."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the best game art and animation software in 2026?",
+      "a": "Blender takes first place for a small studio because it covers modeling, sculpting, animation and rendering in one open-source package. Substance 3D Painter is the stronger pick when PBR texture painting is the main job, and Spine wins when the game needs 2D skeletal animation with engine runtimes."
+    },
+    {
+      "q": "Which game art tools are free?",
+      "a": "Blender is free and open source, and Krita is a free painting program. ArmorPaint publishes no price on the page we read, so it is not confirmed as free. Several commercial tools offer trials, including Substance 3D Painter, Houdini, Marmoset Toolbag, Mari and Spine, but a trial is not a free commercial licence."
+    },
+    {
+      "q": "Is Blender enough for a small game studio?",
+      "a": "Blender covers modeling, sculpting, UV work, animation, rendering and video editing in one install, and its manual is published openly. Studios still add a dedicated texture painter for complex PBR work and a 2D rig tool when the art style needs sprites. The gap is workflow depth, not basic capability."
+    },
+    {
+      "q": "What is the difference between Spine, Live2D and Moho?",
+      "a": "Spine and Live2D Cubism build animated 2D characters for games and publish runtimes for engines, while Moho is a general 2D animation program with vector and frame-by-frame tools. Spine lists $69 and $99 tiers, Live2D has a free Cubism Editor tier with a 42-day PRO trial, and Moho sells Pro 14 at $399.99."
+    },
+    {
+      "q": "Which tools publish a price on their own page?",
+      "a": "Among the twelve, 3D-Coat lists EUR 379 with a EUR 45 update from month 13, Mari lists EUR 1,009, Moho lists $399.99 and $59.99, and Spine lists $69 and $99. Adobe, Maxon, Houdini and Marmoset direct buyers to quote or plan pages where amounts were not readable in the text we opened."
+    },
+    {
+      "q": "Do these tools export to Unity and Unreal Engine?",
+      "a": "Spine publishes runtimes for Unity, C#, cocos2d-x, iOS, Android and C++, and Live2D ships an SDK for Unity and Unreal Engine. Blender exports through FBX and glTF, which both engines import, though the vendor manual is the place to confirm version support. Always test the exact export path before production."
+    },
+    {
+      "q": "What should a studio check before committing to a pipeline?",
+      "a": "Confirm three things on the vendor pages: the export format your engine accepts, the licence terms for the number of artists you will hire, and whether the tool runs on your operating systems. Then build one real asset end to end. A weekend test exposes format and rig problems that a feature list hides."
+    }
+  ],
+  "related": [
+    "best-audio-editing-and-sound-design-software-for-games",
+    "best-game-server-hosting-providers",
+    "best-game-testing-and-qa-services",
+    "best-app-store-optimization-tools-for-games"
+  ],
+  "tools": [
+    {
+      "slug": "blender",
+      "name": "Blender",
+      "site": "https://docs.blender.org/manual/en/latest/",
+      "company": "",
+      "country": "",
+      "tagline": "Open-source 3D creation suite",
+      "best_for": "Open-source-first teams",
+      "pricing": "No price shown on the manual pages opened; the manual has a section titled 'About Free Software and the GPL'.",
+      "pricing_model": "Open source",
+      "free_plan": "Open source",
+      "platforms": "Linux, macOS, Windows (installation guides); Steam (installation guide)",
+      "features": [
+        "Open-source 3D creation suite",
+        "Open source",
+        "Linux, macOS, Windows",
+        "Vendor documentation"
+      ],
+      "summary": "Blender ranks 1 for open-source-first teams. The GitHub repository blender/blender is described as the official mirror of Blender.",
+      "verdict": "Blender holds rank 1 on this page. The GitHub repository blender/blender is described as the official mirror of Blender. The official Blender Manual is titled Blender 5.3 Manual and documents installation on Linux, macOS, Windows and Steam. The Blender Manual has a section titled 'About Free Software and the GPL'. No price shown on the manual pages opened; the manual has a section titled 'About Free Software and the GPL'.",
+      "weaknesses": "The official Blender Manual is titled Blender 5.3 Manual and documents installation on Linux, macOS, Windows and Steam. For Blender, confirm open-source 3d creation suite and support terms with the vendor.",
+      "wrong_for": "Blender is built for open-source 3d creation suite. Substance 3D Painter is the better read when the brief turns on real-time texture painting.",
+      "sources": [
+        {
+          "fact": "The official Blender Manual is titled Blender 5.3 Manual and documents installation on Linux, macOS, Windows and Steam.",
+          "url": "https://docs.blender.org/manual/en/latest/"
+        },
+        {
+          "fact": "The Blender Manual has a section titled 'About Free Software and the GPL'.",
+          "url": "https://docs.blender.org/manual/en/latest/getting_started/about/license.html"
+        },
+        {
+          "fact": "The GitHub repository blender/blender is described as the official mirror of Blender.",
+          "url": "https://github.com/blender/blender"
+        }
+      ]
+    },
+    {
+      "slug": "substance-3d-painter",
+      "name": "Substance 3D Painter",
+      "site": "https://adobe.com/products/substance3d-painter",
+      "company": "Adobe",
+      "country": "",
+      "tagline": "3D painting software for real-time texturing, sold by Adobe",
+      "best_for": "Teams that want to test first",
+      "pricing": "30 day free trial, then Buy now; the page says businesses can call for a consultation. Prices were not in the readable text.",
+      "pricing_model": "",
+      "free_plan": "Free trial",
+      "platforms": "",
+      "features": [
+        "Real-time texture painting",
+        "Painter 11.0 features",
+        "3D painting software",
+        "Real-time texturing"
+      ],
+      "summary": "Substance 3D Painter ranks 2 for teams that want to test first. The page says 'Get started with a 30 day free trial' and has a Buy now button.",
+      "verdict": "Substance 3D Painter holds rank 2 on this page. The page says 'Get started with a 30 day free trial' and has a Buy now button. The Adobe product page is titled '3D painting software for texturing' and describes Substance 3D Painter. The page says 'Paint significant textures in real time' and offers Try Painter and the Substance 3D Collection.",
+      "weaknesses": "The page says 'Get started with a 30 day free trial' and has a Buy now button. For Substance 3D Painter, confirm real-time texture painting and support terms with the vendor.",
+      "wrong_for": "Substance 3D Painter is built for real-time texture painting. Spine is the better read when the brief turns on skeletal animation.",
+      "sources": [
+        {
+          "fact": "The Adobe product page is titled '3D painting software for texturing' and describes Substance 3D Painter.",
+          "url": "https://adobe.com/products/substance3d-painter"
+        },
+        {
+          "fact": "The page says 'Paint significant textures in real time' and offers Try Painter and the Substance 3D Collection.",
+          "url": "https://adobe.com/products/substance3d-painter"
+        },
+        {
+          "fact": "The page says 'Get started with a 30 day free trial' and has a Buy now button.",
+          "url": "https://adobe.com/products/substance3d-painter"
+        }
+      ]
+    },
+    {
+      "slug": "spine",
+      "name": "Spine",
+      "site": "https://esotericsoftware.com",
+      "company": "Esoteric Software LLC",
+      "country": "",
+      "tagline": "2D skeletal animation software for video games, with runtimes",
+      "best_for": "Teams that want to test first",
+      "pricing": "Free trial. Spine Essential shown at $69 (page shows $99 and $69); Spine Professional shown at $379 (page shows $449 and $379); one-time licence with free future updates. Businesses above $500,000 USD annual revenue need an Enterprise licence.",
+      "pricing_model": "One-time license",
+      "free_plan": "Free trial",
+      "platforms": "Windows, Mac and Linux (free trial); runtimes for Unity, C#, cocos2d-x, iOS, Android, C++, HTML5 and JS",
+      "features": [
+        "Skeletal animation",
+        "Meshes (Professional)",
+        "Runtimes for games",
+        "Sliders",
+        "Transform constraints"
+      ],
+      "summary": "Spine ranks 3 for teams that want to test first. Esoteric Software's site footer states copyright 2013-2026 Esoteric Software LLC.",
+      "verdict": "Spine holds rank 3 on this page. Esoteric Software's site footer states copyright 2013-2026 Esoteric Software LLC. Esoteric Software's purchase page lists Spine Essential at $99 and $69, and Spine Professional at $449 and $379. Esoteric Software's purchase page says businesses with more than $500,000 USD annual revenue require a Spine Enterprise licence. Free trial. Spine Essential shown at $69 (page shows $99 and $69); Spine Professional shown at $379 (page shows $449 and $379); one-time licence with free future updates.",
+      "weaknesses": "Esoteric Software's purchase page says all future updates are included without additional charges and that a Spine licence also permits use of the Spine Runtimes. For Spine, confirm skeletal animation and support terms with the vendor.",
+      "wrong_for": "Spine is built for skeletal animation. ZBrush is the better read when the brief turns on sculpting. Compare that entry before deciding.",
+      "sources": [
+        {
+          "fact": "Esoteric Software describes Spine as 2D skeletal animation software for video games.",
+          "url": "https://esotericsoftware.com"
+        },
+        {
+          "fact": "Esoteric Software's purchase page says all future updates are included without additional charges and that a Spine licence also permits use of the Spine Runtimes in games.",
+          "url": "https://esotericsoftware.com/spine-purchase"
+        },
+        {
+          "fact": "Esoteric Software's site footer states copyright 2013-2026 Esoteric Software LLC.",
+          "url": "https://esotericsoftware.com"
+        }
+      ]
+    },
+    {
+      "slug": "zbrush",
+      "name": "ZBrush",
+      "site": "https://www.maxon.net/en/zbrush",
+      "company": "Maxon",
+      "country": "",
+      "tagline": "Digital sculpting application with a dynamic brush system, base",
+      "best_for": "Solo developers in pre-production",
+      "pricing": "Sold as a subscription; every ZBrush subscription includes ZBrush on desktop and iPad with premium features, and Redshift rendering; prices not in the text captured.",
+      "pricing_model": "Subscription",
+      "free_plan": "Unknown",
+      "platforms": "Desktop, ZBrush on iPad, Windows on Arm (per Maxon page)",
+      "features": [
+        "Sculpting",
+        "Dynamic brush system",
+        "Base mesh creation",
+        "Remeshing",
+        "ZBrush on iPad"
+      ],
+      "summary": "ZBrush ranks 4 for solo developers in pre-production. Maxon's ZBrush page lists free access to Redshift CPU and ZBrush Classroom as subscription inclusions.",
+      "verdict": "ZBrush holds rank 4 on this page. Maxon's ZBrush page lists free access to Redshift CPU and ZBrush Classroom as subscription inclusions. Maxon's ZBrush page says every ZBrush subscription includes ZBrush on desktop, iPad and Windows on Arm devices with premium features. Maxon's ZBrush page describes a dynamic brush system, base mesh creation tools and remeshing for sculpting. Sold as a subscription; every ZBrush subscription includes ZBrush on desktop and iPad with premium features, and Redshift rendering; prices not in the text captured.",
+      "weaknesses": "Maxon's ZBrush page lists free access to Redshift CPU and ZBrush Classroom as subscription inclusions. For ZBrush, confirm sculpting and support terms with the vendor.",
+      "wrong_for": "ZBrush is built for sculpting. 3D-Coat is the better read when the brief turns on voxel sculpting. Compare that entry before deciding.",
+      "sources": [
+        {
+          "fact": "Maxon's ZBrush page describes a dynamic brush system, base mesh creation tools and remeshing for sculpting.",
+          "url": "https://www.maxon.net/en/zbrush"
+        },
+        {
+          "fact": "Maxon's ZBrush page says every ZBrush subscription includes ZBrush on desktop, iPad and Windows on Arm devices with premium features.",
+          "url": "https://www.maxon.net/en/zbrush"
+        },
+        {
+          "fact": "Maxon's ZBrush page lists free access to Redshift CPU and ZBrush Classroom as subscription inclusions.",
+          "url": "https://www.maxon.net/en/zbrush"
+        }
+      ]
+    },
+    {
+      "slug": "3d-coat",
+      "name": "3D-Coat",
+      "site": "https://3dcoat.com",
+      "company": "",
+      "country": "",
+      "tagline": "3D modelling and texturing application that combines voxel sculpting",
+      "best_for": "Teams building a first prototype",
+      "pricing": "Licence listed at EUR 379; subsequent update at EUR 45 (from month 13) or EUR 90 (from month 25) with 12 months of free updates; a 3DCoatTextura version is also offered.",
+      "pricing_model": "One-time license",
+      "free_plan": "Unknown",
+      "platforms": "Windows, macOS, Linux (buy page)",
+      "features": [
+        "Voxel sculpting",
+        "Retopology",
+        "Texturing",
+        "GPU node system for texturing",
+        "Photogrammetry"
+      ],
+      "summary": "3D-Coat ranks 5 for teams building a first prototype. 3DCoat's buy page says the subsequent update costs EUR 45 from month 13 or EUR 90 from month 25, each.",
+      "verdict": "3D-Coat holds rank 5 on this page. 3DCoat's buy page says the subsequent update costs EUR 45 from month 13 or EUR 90 from month 25, each. 3DCoat's homepage describes the application as combining voxels and polygons for 3D model creation. 3DCoat's buy page says Professional, Educational and Floating licences are available for Windows, macOS and Linux. Licence listed at EUR 379; subsequent update at EUR 45 (from month 13) or EUR 90 (from month 25) with 12 months of free updates; a 3DCoatTextura version is also offered.",
+      "weaknesses": "3DCoat's buy page says Professional, Educational and Floating licences are available for Windows, macOS and Linux. For 3D-Coat, confirm voxel sculpting and support terms with the vendor.",
+      "wrong_for": "3D-Coat is built for voxel sculpting. Houdini is the better read when the brief turns on procedural modelling. Compare that entry before deciding.",
+      "sources": [
+        {
+          "fact": "3DCoat's homepage describes the application as combining voxels and polygons for 3D model creation.",
+          "url": "https://3dcoat.com"
+        },
+        {
+          "fact": "3DCoat's buy page lists a licence at EUR 379.",
+          "url": "https://3dcoat.com/buy/"
+        },
+        {
+          "fact": "3DCoat's buy page says the subsequent update costs EUR 45 from month 13 or EUR 90 from month 25, each with 12 months of free updates.",
+          "url": "https://3dcoat.com/buy/"
+        }
+      ]
+    },
+    {
+      "slug": "houdini",
+      "name": "Houdini",
+      "site": "https://www.sidefx.com/products/houdini/",
+      "company": "SideFX",
+      "country": "",
+      "tagline": "3D procedural software for modelling, rigging, animation, VFX, look",
+      "best_for": "Teams that want to test first",
+      "pricing": "Free trial available; the licensing menu lists Commercial, Indie and Education licences (prices not readable in the text captured).",
+      "pricing_model": "",
+      "free_plan": "Free trial",
+      "platforms": "",
+      "features": [
+        "Procedural modelling",
+        "Characters and CFX",
+        "VFX",
+        "Lookdev",
+        "Karma renderer"
+      ],
+      "summary": "Houdini ranks 6 for teams that want to test first. SideFX's site footer states copyright 2026 SideFX. SideFX's Houdini page describes Houdini as 3D procedural software for modelling, rigging, animation.",
+      "verdict": "Houdini holds rank 6 on this page. SideFX's site footer states copyright 2026 SideFX. SideFX's Houdini page describes Houdini as 3D procedural software for modelling, rigging, animation, VFX, look development, lighting and rendering in film, TV. SideFX's Houdini page offers a free trial with the call to action 'Try Houdini for FREE'. Free trial available; the licensing menu lists Commercial, Indie and Education licences (prices not readable in the text captured).",
+      "weaknesses": "SideFX's Houdini page describes Houdini as 3D procedural software for modelling, rigging, animation, VFX, look development, lighting and rendering in film, TV, advertising and video game. For Houdini, confirm procedural modelling and support terms with the vendor.",
+      "wrong_for": "Houdini is built for procedural modelling. Marmoset Toolbag is the better read when the brief turns on bake. Compare that entry before deciding.",
+      "sources": [
+        {
+          "fact": "SideFX's Houdini page describes Houdini as 3D procedural software for modelling, rigging, animation, VFX, look development, lighting and rendering in film, TV, advertising and video game pipelines.",
+          "url": "https://www.sidefx.com/products/houdini/"
+        },
+        {
+          "fact": "SideFX's site footer states copyright 2026 SideFX.",
+          "url": "https://www.sidefx.com/"
+        },
+        {
+          "fact": "SideFX's Houdini licensing menu lists Commercial, Indie and Education licences.",
+          "url": "https://www.sidefx.com/products/houdini/"
+        }
+      ]
+    },
+    {
+      "slug": "marmoset-toolbag",
+      "name": "Marmoset Toolbag",
+      "site": "https://marmoset.co",
+      "company": "Marmoset LLC",
+      "country": "",
+      "tagline": "All-in-one 3D software package for baking, texturing, rendering",
+      "best_for": "Teams that want to test first",
+      "pricing": "Homepage links to a free trial and a Buy Now page; prices were not in the text captured.",
+      "pricing_model": "",
+      "free_plan": "Free trial",
+      "platforms": "",
+      "features": [
+        "Bake",
+        "Texture",
+        "Render",
+        "Asset library",
+        "Viewer"
+      ],
+      "summary": "Marmoset Toolbag ranks 7 for teams that want to test first. Marmoset's homepage footer states copyright Marmoset LLC.",
+      "verdict": "Marmoset Toolbag holds rank 7 on this page. Marmoset's homepage footer states copyright Marmoset LLC. Marmoset's homepage says Toolbag 5 is available now, with UDIMs, a Bevel shader and new painting tools. Marmoset's homepage has Free Trial and Buy Now links. Homepage links to a free trial and a Buy Now page; prices were not in the text captured. The page names Bake and Texture.",
+      "weaknesses": "Marmoset's homepage has Free Trial and Buy Now links. For Marmoset Toolbag, confirm bake and support terms with the vendor.",
+      "wrong_for": "Marmoset Toolbag is built for bake. Mari is the better read when the brief turns on 3d texture painting. Compare that entry before deciding.",
+      "sources": [
+        {
+          "fact": "Marmoset's homepage describes Toolbag as the all-in-one creative software package for 3D artists to bake, texture and render.",
+          "url": "https://marmoset.co"
+        },
+        {
+          "fact": "Marmoset's homepage footer states copyright Marmoset LLC.",
+          "url": "https://marmoset.co"
+        },
+        {
+          "fact": "Marmoset's homepage says Toolbag 5 is available now, with UDIMs, a Bevel shader and new painting tools.",
+          "url": "https://marmoset.co"
+        }
+      ]
+    },
+    {
+      "slug": "mari",
+      "name": "Mari",
+      "site": "https://www.foundry.com/products/mari",
+      "company": "The Foundry Visionmongers Limited",
+      "country": "",
+      "tagline": "3D texture and digital painting software from The Foundry",
+      "best_for": "Teams that want to test first",
+      "pricing": "Subscribe EUR 1,009 (per the page), rent EUR 859 per quarter, subscribe EUR 629 per year or EUR 78 per month; free trial available.",
+      "pricing_model": "Subscription",
+      "free_plan": "Free trial",
+      "platforms": "",
+      "features": [
+        "3D texture painting",
+        "Digital painting",
+        "3D texture",
+        "Foundry lists a Mari Individual"
+      ],
+      "summary": "Mari ranks 8 for teams that want to test first. The Foundry's Mari page lists subscribe at EUR 629 per year or EUR 78 per month, rent at EUR 859.",
+      "verdict": "Mari holds rank 8 on this page. The Foundry's Mari page lists subscribe at EUR 629 per year or EUR 78 per month, rent at EUR 859. The Foundry's Mari page describes Mari as 3D painting software that handles all aspects of 3D texture and digital painting. The Foundry's Mari page offers a free trial download. Subscribe EUR 1,009 (per the page), rent EUR 859 per quarter, subscribe EUR 629 per year or EUR 78 per month; free trial available.",
+      "weaknesses": "The Foundry's Mari page lists subscribe at EUR 629 per year or EUR 78 per month, rent at EUR 859 per quarter and subscribe at EUR. For Mari, confirm 3d texture painting and support terms with the vendor.",
+      "wrong_for": "Mari is built for 3d texture painting. Krita is the better read when the brief turns on digital painting. Compare that entry before deciding.",
+      "sources": [
+        {
+          "fact": "The Foundry's Mari page describes Mari as 3D painting software that handles all aspects of 3D texture and digital painting.",
+          "url": "https://www.foundry.com/products/mari"
+        },
+        {
+          "fact": "The Foundry's Mari page lists subscribe at EUR 629 per year or EUR 78 per month, rent at EUR 859 per quarter and subscribe at EUR 1,009.",
+          "url": "https://www.foundry.com/products/mari"
+        },
+        {
+          "fact": "The Foundry's Mari page footer names The Foundry Visionmongers Limited.",
+          "url": "https://www.foundry.com/products/mari"
+        }
+      ]
+    },
+    {
+      "slug": "krita",
+      "name": "Krita",
+      "site": "https://krita.org/en/",
+      "company": "",
+      "country": "",
+      "tagline": "Professional, free and open source painting program for digital artists",
+      "best_for": "Open-source-first teams",
+      "pricing": "Free and open source.",
+      "pricing_model": "Open source",
+      "free_plan": "Open source",
+      "platforms": "Desktop download (download page lists the current release)",
+      "features": [
+        "Digital painting",
+        "Multilingual interface",
+        "Professional",
+        "Open source painting program",
+        "Digital artists"
+      ],
+      "summary": "Krita ranks 9 for open-source-first teams. Krita's download page lists more than 25 interface languages. Krita's site describes it as a professional, free and open source painting program.",
+      "verdict": "Krita holds rank 9 on this page. Krita's download page lists more than 25 interface languages. Krita's site describes it as a professional, free and open source painting program made by artists. Krita's download page lists Krita 5.3.4.1 as the current download, released on 7 October 2026. Free and open source. The page names Digital painting and Multilingual interface.",
+      "weaknesses": "Krita's download page lists Krita 5.3.4.1 as the current download, released on 7 October 2026. For Krita, confirm digital painting and support terms with the vendor.",
+      "wrong_for": "Krita is built for digital painting. ArmorPaint is the better read when the brief turns on 3d painting. Compare that entry before deciding.",
+      "sources": [
+        {
+          "fact": "Krita's site describes it as a professional, free and open source painting program made by artists.",
+          "url": "https://krita.org/en/"
+        },
+        {
+          "fact": "Krita's download page lists more than 25 interface languages.",
+          "url": "https://krita.org/en/download/"
+        },
+        {
+          "fact": "Krita's download page lists Krita 5.3.4.1 as the current download, released on 7 October 2026.",
+          "url": "https://krita.org/en/download/"
+        }
+      ]
+    },
+    {
+      "slug": "armorpaint",
+      "name": "ArmorPaint",
+      "site": "https://armorpaint.org",
+      "company": "",
+      "country": "",
+      "tagline": "Stand-alone software for physically-based (PBR) texture painting on 3D",
+      "best_for": "Studios that buy on quote",
+      "pricing": "No price shown on the pages opened; the homepage says its AI models are published under open source licences.",
+      "pricing_model": "",
+      "free_plan": "Unknown",
+      "platforms": "Stand-alone desktop software",
+      "features": [
+        "3D painting",
+        "2D painting",
+        "Node-based materials",
+        "Fill layers",
+        "Brush nodes"
+      ],
+      "summary": "ArmorPaint ranks 10 for studios that buy on quote. ArmorPaint's homepage describes it as stand-alone software for physically-based texture painting on 3D models.",
+      "verdict": "ArmorPaint holds rank 10 on this page. ArmorPaint's homepage describes it as stand-alone software for physically-based texture painting on 3D models. ArmorPaint's homepage says it uses node-based materials, fill layers and brush nodes. ArmorPaint's homepage says its AI models are published under open source licences and run locally, with a recommended minimum. No price shown on the pages opened; the homepage says its AI models are published under open source licences.",
+      "weaknesses": "ArmorPaint's homepage says its AI models are published under open source licences and run locally, with a recommended minimum of 6 GB of video memory. For ArmorPaint, confirm 3d painting and support terms with the vendor.",
+      "wrong_for": "ArmorPaint is built for 3d painting. Live2D Cubism is the better read when the brief turns on single illustration to 2d model.",
+      "sources": [
+        {
+          "fact": "ArmorPaint's homepage describes it as stand-alone software for physically-based texture painting on 3D models.",
+          "url": "https://armorpaint.org"
+        },
+        {
+          "fact": "ArmorPaint's homepage says it uses node-based materials, fill layers and brush nodes.",
+          "url": "https://armorpaint.org"
+        },
+        {
+          "fact": "ArmorPaint's homepage says its AI models are published under open source licences and run locally, with a recommended minimum of 6 GB of video memory.",
+          "url": "https://armorpaint.org"
+        }
+      ]
+    },
+    {
+      "slug": "live2d-cubism",
+      "name": "Live2D Cubism",
+      "site": "https://www.live2d.com/",
+      "company": "株式会社 Live2D",
+      "country": "Japan",
+      "tagline": "Live2D Cubism Editor is a 2D modeling tool",
+      "best_for": "Teams that need a free tier",
+      "pricing": "Cubism Editor comes in PRO and FREE versions. PRO can be tried for 42 days, then the FREE version continues. PRO is sold through the Live2D Store; amounts are not on the opened pages.",
+      "pricing_model": "Subscription",
+      "free_plan": "Free plan",
+      "platforms": "Cubism SDK for Unity, Native, Web, Java, Unreal Engine and Cocos Creator (as listed on the vendor site); Editor platforms not captured",
+      "features": [
+        "Single illustration to 2D model",
+        "PRO and FREE editions",
+        "Cubism SDK for game engines",
+        "Cubism MOC3 Consistency Checker",
+        "Photoshop and After Effects plug-ins"
+      ],
+      "summary": "Live2D Cubism ranks 11 for teams that need a free tier. The Cubism SDK is offered for Unity, Native, Web, Java, Unreal Engine and Cocos Creator on the vendor site.",
+      "verdict": "Live2D Cubism holds rank 11 on this page. The Cubism SDK is offered for Unity, Native, Web, Java, Unreal Engine and Cocos Creator on the vendor site. The Live2D site names 株式会社 Live2D as the operating company. Cubism Editor PRO can be tried for 42 days, after which users continue with the FREE version. Cubism Editor comes in PRO and FREE versions. PRO can be tried for 42 days, then the FREE version continues.",
+      "weaknesses": "The Live2D Student Discount Program offers a 76% OFF coupon for a 3-year Cubism Editor PRO subscription to eligible students. For Live2D Cubism, confirm single illustration to 2d model and support terms with the vendor.",
+      "wrong_for": "Live2D Cubism is built for single illustration to 2d model. Cascadeur is the better read when the brief turns on character animation.",
+      "sources": [
+        {
+          "fact": "Live2D Cubism Editor creates 2D-based three-dimensional expression from a single illustration, per the vendor's product page.",
+          "url": "https://www.live2d.com/cubism/about/"
+        },
+        {
+          "fact": "Cubism Editor PRO can be tried for 42 days, after which users continue with the FREE version.",
+          "url": "https://www.live2d.com/en/cubism/"
+        },
+        {
+          "fact": "The Cubism SDK is offered for Unity, Native, Web, Java, Unreal Engine and Cocos Creator on the vendor site.",
+          "url": "https://www.live2d.com/"
+        }
+      ]
+    },
+    {
+      "slug": "cascadeur",
+      "name": "Cascadeur",
+      "site": "https://cascadeur.com",
+      "company": "Nekki Limited",
+      "country": "",
+      "tagline": "3D animation software for character animation, mocap cleanup, AI",
+      "best_for": "Teams building a first prototype",
+      "pricing": "A free plan; paid plans in euros, including EUR 19 per month and EUR 49 per month (EUR 8 and EUR 33 per month billed annually); a student licence is listed.",
+      "pricing_model": "Subscription",
+      "free_plan": "Free",
+      "platforms": "Desktop application (system requirements on the vendor site)",
+      "features": [
+        "Character animation",
+        "Mocap cleanup",
+        "AI motion generation",
+        "AI-assisted keyframe animation"
+      ],
+      "summary": "Cascadeur ranks 12 for teams building a first prototype. Cascadeur's plans page says yearly Indie and Yearly Pro licences include perpetual licence builds of the released versions during.",
+      "verdict": "Cascadeur holds rank 12 on this page. Cascadeur's plans page says yearly Indie and Yearly Pro licences include perpetual licence builds of the released versions during. Cascadeur's plans page lists Free, Pro, Business and Enterprise plans. Cascadeur's site footer states copyright 2018-2026 Nekki Limited. A free plan; paid plans in euros, including EUR 19 per month and EUR 49 per month (EUR 8 and EUR 33 per month billed annually); a student licence is listed.",
+      "weaknesses": "Cascadeur's plans page lists Free, Pro, Business and Enterprise plans. For Cascadeur, confirm character animation and support terms with the vendor.",
+      "wrong_for": "Cascadeur is built for character animation. Moho is the better read when the brief turns on 2d rigging. Compare that entry before deciding.",
+      "sources": [
+        {
+          "fact": "Cascadeur's homepage describes it as 3D animation software for character animation, mocap cleanup, AI motion generation and editing.",
+          "url": "https://cascadeur.com"
+        },
+        {
+          "fact": "Cascadeur's plans page lists paid plans at EUR 19 per month and EUR 49 per month, or EUR 8 and EUR 33 per month billed annually.",
+          "url": "https://cascadeur.com/plans"
+        },
+        {
+          "fact": "Cascadeur's site footer states copyright 2018-2026 Nekki Limited.",
+          "url": "https://cascadeur.com"
+        }
+      ]
+    },
+    {
+      "slug": "moho",
+      "name": "Moho",
+      "site": "https://moho.lostmarble.com",
+      "company": "LOSTMARBLE LLC",
+      "country": "",
+      "tagline": "2D animation program for movies, cartoons, vector animation, stop",
+      "best_for": "Studios comparing vendor terms",
+      "pricing": "One-time purchase: Moho Pro 14 at $399.99 and Moho Debut 14 at $59.99; discounted upgrade to Moho Pro 14 for owners of earlier versions.",
+      "pricing_model": "One-time license",
+      "free_plan": "Unknown",
+      "platforms": "Desktop application; exports to game engines (per homepage)",
+      "features": [
+        "2D rigging",
+        "Inverse kinematics",
+        "Physics",
+        "Distortion meshes",
+        "Graph editor"
+      ],
+      "summary": "Moho ranks 13 for studios comparing vendor terms. The Moho buy page lists Moho Pro 14 as a one-time purchase at $399.99 and Moho Debut 14.",
+      "verdict": "Moho holds rank 13 on this page. The Moho buy page lists Moho Pro 14 as a one-time purchase at $399.99 and Moho Debut 14 at $59.99. The Moho buy page offers a discounted upgrade to Moho Pro 14 for owners of Moho Pro 13.x, Moho Pro 12. Moho's site footer states copyright 2026 LOSTMARBLE LLC.",
+      "weaknesses": "The Moho buy page offers a discounted upgrade to Moho Pro 14 for owners of Moho Pro 13.x, Moho Pro 12 or Moho Debut 14. For Moho, confirm 2d rigging and support terms with the vendor.",
+      "wrong_for": "Moho is built for 2d rigging. Blender is the better read when the brief turns on open-source 3d creation suite.",
+      "sources": [
+        {
+          "fact": "Moho's homepage describes it as animation software for 2D movies, films, commercials, cartoons, vector animation, stop motion and frame-by-frame animation.",
+          "url": "https://moho.lostmarble.com"
+        },
+        {
+          "fact": "Moho's site footer states copyright 2026 LOSTMARBLE LLC.",
+          "url": "https://moho.lostmarble.com"
+        },
+        {
+          "fact": "The Moho buy page offers a discounted upgrade to Moho Pro 14 for owners of Moho Pro 13.x, Moho Pro 12 or Moho Debut 14.",
+          "url": "https://moho.lostmarble.com/pages/buy"
+        }
+      ]
+    }
+  ]
+}

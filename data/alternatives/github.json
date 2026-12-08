@@ -1,0 +1,197 @@
+{
+  "slug": "github",
+  "subject": "GitHub",
+  "subject_site": "https://github.com/",
+  "title": "GitHub Alternatives in 2026",
+  "published": "2026-12-08",
+  "description": "Looking beyond GitHub? Compare 8 options for 2026, from GitLab, Bitbucket, Gitea. Read the GitHub alternatives against their own published terms. A 2026.",
+  "category": "best-version-control-for-game-development",
+  "intro": "GitHub offers repository hosting, code review and collaboration, with Copilot, Actions and package tools. Game studios use it for code, but large binaries, art assets and Perforce-style file locking often push them toward a different system. Teams look elsewhere for self-hosting, large-file handling, a graphical client or a version control model built for assets. This page lists eight alternatives and states what each publishes about hosting, large files, pricing and game workflow. It does not claim that code hosting and asset version control are the same job.",
+  "why_switch": [
+    "The project stores large art assets.",
+    "The studio needs file locking for binary files.",
+    "A self-hosted or air-gapped repository is required.",
+    "The team wants a graphical client rather than a command line."
+  ],
+  "picks": [
+    {
+      "slug": "gitlab",
+      "name": "GitLab",
+      "site": "https://gitlab.com/",
+      "best_for": "Small studios in production",
+      "pricing": "Free: $0 per user/month ('No credit card required'). Premium: $29 per user/month billed annually. Ultimate: custom pricing with a 'Contact us' option.",
+      "free_plan": "Free",
+      "note": "Against GitHub, GitLab makes another call on the entry cost. The GitLab pricing page states 'Hosted and managed by GitLab, Inc.' in its Dedicated FAQ. No invoice at the outset is the upside; a smaller support footprint than a paid platform is the downside. Features include Static Application Security Testing. The GitLab pricing page describes GitLab as an intelligent orchestration platform for DevSecOps.",
+      "sources": [
+        {
+          "fact": "The GitLab pricing page states 'Hosted and managed by GitLab, Inc.' in its Dedicated FAQ.",
+          "url": "https://about.gitlab.com/pricing/"
+        },
+        {
+          "fact": "The pricing page names NVIDIA, Barclays, Lockheed Martin, Thales, Ericsson and Deutsche Telekom among its customers.",
+          "url": "https://about.gitlab.com/pricing/"
+        }
+      ]
+    },
+    {
+      "slug": "bitbucket",
+      "name": "Bitbucket",
+      "site": "https://bitbucket.org",
+      "best_for": "Studios comparing vendor terms",
+      "pricing": "Free for up to 5 users with unlimited public and private repositories; paid cloud plans at $3.65 and $8 per user per month; Bitbucket Server starts at $10 for ten users.",
+      "free_plan": "Free",
+      "note": "Where GitHub sets the baseline, Bitbucket takes a different line on the entry cost. Bitbucket's homepage describes CI/CD, packages, cloud security, code review and Jira integrations as features. The free tier opens the door cheaply, and the subject may still supply more hand-holding for a fee. Its page names Cloud; Bitbucket Server for self-hosting. Bitbucket's pricing page says Bitbucket Cloud is free for teams of 5 and that Bitbucket Server starts at $10 for ten users.",
+      "sources": [
+        {
+          "fact": "Bitbucket's homepage describes CI/CD, packages, cloud security, code review and Jira integrations as features.",
+          "url": "https://bitbucket.org"
+        },
+        {
+          "fact": "Bitbucket's homepage footer states copyright 2026 Atlassian.",
+          "url": "https://bitbucket.org"
+        }
+      ]
+    },
+    {
+      "slug": "gitea",
+      "name": "Gitea",
+      "site": "https://about.gitea.com/",
+      "best_for": "Open-source-first teams",
+      "pricing": "Gitea is free and open source when self-hosted; Gitea Cloud offers a free 30-day trial; Gitea Enterprise is self-hosted with SSO, audit logs and SLA support (no price on the page opened).",
+      "free_plan": "Open source",
+      "note": "The contrast with GitHub sits in the licence model. Gitea's official site describes it as painless self-hosted all-in-one software development service with Git hosting, code review, team collaboration, package registry and CI/CD. The open licence pulls teams in; a managed roadmap and vendor-backed support are what stay behind. The platform list covers Self-hosted; Gitea Cloud managed service; Gitea Runner for CI/CD.",
+      "sources": [
+        {
+          "fact": "Gitea's official site describes it as painless self-hosted all-in-one software development service with Git hosting, code review, team collaboration, package registry and CI/CD.",
+          "url": "https://about.gitea.com/"
+        },
+        {
+          "fact": "Gitea's official site offers Gitea Cloud free for 30 days and lists Gitea Enterprise with SSO, audit logs and SLA support.",
+          "url": "https://about.gitea.com/"
+        }
+      ]
+    },
+    {
+      "slug": "assembla",
+      "name": "Assembla",
+      "site": "https://get.assembla.com/",
+      "best_for": "Teams that want a trial",
+      "pricing": "Start free for 14 days with no credit card; the pricing page says to request a quote or book a demo.",
+      "free_plan": "Free trial",
+      "note": "The decisive difference from GitHub comes down to the product scope. Assembla describes itself as a source code management platform for Perforce, SVN and Git teams, with managed hosting. This product reframes the job instead of copying the subject, which is the whole trade. The platform list covers Perforce, SVN and Git hosting (managed cloud). Assembla's homepage says the platform is SOC 2 certified and includes project management.",
+      "sources": [
+        {
+          "fact": "Assembla describes itself as a source code management platform for Perforce, SVN and Git teams, with managed hosting.",
+          "url": "https://get.assembla.com/"
+        },
+        {
+          "fact": "Assembla's homepage says the platform is SOC 2 certified and includes project management.",
+          "url": "https://get.assembla.com/"
+        }
+      ]
+    },
+    {
+      "slug": "azure-devops",
+      "name": "Azure DevOps",
+      "site": "https://azure.microsoft.com/en-us/products/devops/",
+      "best_for": "Buyers who request a quote",
+      "pricing": "Plan prices are not stated; the page mentions 'flexible licensing options for bundles and individual services' and 'Pay as you go'. No free tier user limits are stated.",
+      "free_plan": "Unknown",
+      "note": "Put Azure DevOps next to GitHub and the product scope is the first thing to compare. The Azure DevOps product page describes it as a set of cloud development services for planning, collaborating and shipping software. A different centre of gravity is the gain, and the subject familiarity is the cost. On platforms, the page says: Pipelines run in parallel on Linux, macOS and Windows and can deploy to any cloud or on-premises environment.",
+      "sources": [
+        {
+          "fact": "The Azure DevOps product page describes it as a set of cloud development services for planning, collaborating and shipping software.",
+          "url": "https://azure.microsoft.com/en-us/products/devops/"
+        },
+        {
+          "fact": "The page names Novo Nordisk, Visma, Vodafone and Lumen among its customers.",
+          "url": "https://azure.microsoft.com/en-us/products/devops/"
+        }
+      ]
+    },
+    {
+      "slug": "subversion",
+      "name": "Subversion",
+      "site": "https://subversion.apache.org/",
+      "best_for": "Open-source-first teams",
+      "pricing": "Not stated; Subversion is an open source project.",
+      "free_plan": "Open source",
+      "note": "Where GitHub sets the baseline, Subversion takes a different line on the licence model. The Subversion homepage describes it as an open source version control system. The code becomes yours to read and patch; the formal support route does not travel with it. The page says Subversion is developed as a project of the Apache Software Foundation. Ask the vendor for the current terms before a commitment.",
+      "sources": [
+        {
+          "fact": "The Subversion homepage describes it as an open source version control system.",
+          "url": "https://subversion.apache.org"
+        },
+        {
+          "fact": "Pricing is not stated on the opened page.",
+          "url": "https://subversion.apache.org"
+        }
+      ]
+    },
+    {
+      "slug": "sourcetree",
+      "name": "Sourcetree",
+      "site": "https://www.sourcetreeapp.com/",
+      "best_for": "Studios comparing vendor terms",
+      "pricing": "Homepage: 'Download Sourcetree for free'; no paid tiers are described on the opened page.",
+      "free_plan": "Free",
+      "note": "Beside GitHub, Sourcetree is a different answer on the entry cost. The Sourcetree homepage describes it as a free Git graphical client for Windows and Mac. No invoice at the outset is the upside; a smaller support footprint than a paid platform is the downside. Its page names Mac OS X and Windows; works with Git and Mercurial (Hg). The footer copyright reads '© 2026 Atlassian'.",
+      "sources": [
+        {
+          "fact": "The Sourcetree homepage describes it as a free Git graphical client for Windows and Mac.",
+          "url": "https://www.sourcetreeapp.com"
+        },
+        {
+          "fact": "The homepage lists Git Large File Support, Git-flow and submodule support among its features.",
+          "url": "https://www.sourcetreeapp.com"
+        }
+      ]
+    },
+    {
+      "slug": "perforce-helix-core",
+      "name": "Perforce Helix Core",
+      "site": "https://www.perforce.com/products/helix-core",
+      "best_for": "Pipeline leads on a budget",
+      "pricing": "P4 is free for up to 5 users and 20 workspaces; P4 Cloud is listed at 'only $39/user/month' for teams under 100.",
+      "free_plan": "Free",
+      "note": "The contrast with GitHub sits in the entry cost. The Perforce product page copyright line reads '© 2026 Perforce Software Inc.'. Starting free lowers the bill, but a paying team may still want more managed support. The platform note reads: Operating systems not stated; integrations include GitHub, GitLab, Bitbucket, Jenkins, Unity, Unreal Engine, Visual Studio, Jira, Maya and Slack.",
+      "sources": [
+        {
+          "fact": "The Perforce product page copyright line reads '© 2026 Perforce Software Inc.'.",
+          "url": "https://www.perforce.com/products/helix-core"
+        },
+        {
+          "fact": "The page says P4 is free for up to 5 users and 20 workspaces, and lists P4 Cloud at 'only $39/user/month' for teams under 100.",
+          "url": "https://www.perforce.com/products/helix-core"
+        }
+      ]
+    }
+  ],
+  "how_to_pick": "Separate source code from art assets. Code fits Git well; large binaries often need Git LFS, Perforce or a dedicated asset system. Then decide whether you need self-hosting, file locking and a graphical client. Test a real asset commit and a branch merge with two artists before moving the studio. A repository that works for engineers can still fail when a 2 GB scene file enters the history. Compare the GitHub options on the work your team does every week.",
+  "faqs": [
+    {
+      "q": "What is the best GitHub alternative for game studios in 2026?",
+      "a": "GitLab is first for a team that wants an integrated DevSecOps platform with self-hosting options. Perforce Helix Core fits a studio with large binary assets and file locking needs, and Bitbucket suits a team already using Atlassian tools."
+    },
+    {
+      "q": "Which alternatives are self-hosted?",
+      "a": "GitLab, Gitea, Assembla and Subversion support self-hosted or managed hosting options. GitHub is primarily a hosted service. Self-hosting lowers per-seat cost but adds server maintenance, backups and security work."
+    },
+    {
+      "q": "How do game studios handle large files?",
+      "a": "Git LFS keeps large files on a remote server while the repository stores pointers. Perforce Helix Core is built for large digital assets and file locking. Some studios split code and art into different systems. Test a real scene file before standardising on a Git-only workflow."
+    },
+    {
+      "q": "Is GitHub good for game development?",
+      "a": "GitHub works well for code, review and CI. It is less suited to large binary assets without Git LFS or a separate asset system, and it does not provide the file locking some art teams need. Many studios use GitHub for code and another system for assets."
+    },
+    {
+      "q": "What is the difference between Git and Perforce?",
+      "a": "Git is distributed and branch-friendly, which suits code. Perforce is centralized and built for large files and locking, which suits art pipelines. A studio can use both: Git for code and Perforce for assets. The split adds tooling work but avoids forcing one model onto every file."
+    },
+    {
+      "q": "Which alternative has the best free tier?",
+      "a": "GitHub, GitLab, Bitbucket and Gitea all offer free tiers or open-source editions with limits. Check the storage, CI minutes and private repository rules. A free tier that covers code may not cover the large-file storage a game project needs."
+    }
+  ]
+}

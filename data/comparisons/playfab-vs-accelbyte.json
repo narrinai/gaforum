@@ -1,0 +1,151 @@
+{
+  "slug": "playfab-vs-accelbyte",
+  "a": "playfab",
+  "b": "accelbyte",
+  "a_name": "PlayFab",
+  "b_name": "AccelByte",
+  "title": "PlayFab vs AccelByte: Which Game Backend Fits in 2026?",
+  "description": "PlayFab and AccelByte sell usage-based game backends. Compare free development tiers, platform lists, live features and vendor terms in both vendor pages.",
+  "category": "best-game-backend-platforms",
+  "intro": "PlayFab is Microsoft's set of backend services for live games, and AccelByte is a modular game backend sold as a service. Both price on usage, both publish a free way to start, and both list the platforms a studio needs. The difference is in what each free tier covers, how the paid bill is described, and which services sit inside the platform rather than beside it. This page reads the two vendor pages side by side. It does not benchmark latency or test a production launch.",
+  "verdict": "PlayFab is the safer first call for a studio already inside the Microsoft ecosystem, because it is presented as part of Microsoft Gaming and names a free-to-start tier with a clear Development Mode cap. AccelByte is the stronger comparison when the studio wants modular services and a usage estimate it can put in a budget, with 30 free CCU during development and an example of about $350 per month for 50,000 monthly players at roughly 500 peak concurrency. Neither page replaces a load test.",
+  "pick_a": "Pick PlayFab if you want a Microsoft-backed backend, Unity and Unreal SDKs, and a free development mode that lets you evaluate the service before paying.",
+  "pick_b": "Pick AccelByte if you want modular services, a published usage estimate and a free development allowance measured in concurrent users rather than account creations.",
+  "rows": [
+    {
+      "label": "Owner",
+      "a": "Part of Microsoft Gaming, per the product page",
+      "b": "Independent game backend vendor"
+    },
+    {
+      "label": "Pricing model",
+      "a": "Usage-based, pay as you go",
+      "b": "Usage-based, scales with peak concurrent players"
+    },
+    {
+      "label": "Free entry",
+      "a": "Free-to-start tier; Development Mode free to evaluate",
+      "b": "First 30 CCU free during development; no monthly platform fee on Public Cloud after the trial"
+    },
+    {
+      "label": "Published example",
+      "a": "No dollar figures on the page",
+      "b": "About $350 per month for 50,000 monthly players and about 500 peak CCU, labeled an estimate"
+    },
+    {
+      "label": "Development limit",
+      "a": "1,000 lifetime player account creations per title and 10 titles per account",
+      "b": "30 concurrent users free during development"
+    },
+    {
+      "label": "Platforms named",
+      "a": "PC, console, mobile and streaming, with Xbox, Steam, PlayStation 4 and 5, Switch, App Store and Google Play integrations",
+      "b": "Windows, PlayStation, Xbox, Android, Apple, Switch and Linux, with 15+ platform integrations"
+    },
+    {
+      "label": "Engine support",
+      "a": "Unreal and Unity SDKs plus custom engines",
+      "b": "Unity, Unreal and other engines"
+    },
+    {
+      "label": "Named customers",
+      "a": "Minecraft, Forza Horizon 5, Sea of Thieves and Street Fighter 6",
+      "b": "2K, Krafton, SNK and Telltale Games"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Two ways to sell a game backend",
+      "text": [
+        "PlayFab is framed as complete backend services for live games that connect players wherever they play, and the page places it inside Microsoft Gaming. That framing matters for a studio already using Azure, Xbox services or Microsoft tooling, because procurement and identity may be simpler. It also means the product is described as one broad set of services rather than a menu of separately priced modules.",
+        "AccelByte describes itself as a multiplatform game backend with modular online services. The word modular is the key difference: a studio can read the service list as parts it may adopt separately. The page names player accounts, cloud save, achievements, leaderboards, matchmaking, game sessions, entitlements and multiplayer servers, and presents them as one platform with usage pricing."
+      ]
+    },
+    {
+      "h2": "What the free tiers actually allow",
+      "text": [
+        "PlayFab offers a free-to-start tier at no additional cost and a Development Mode that is free to evaluate. The page puts a hard limit on that mode: 1,000 lifetime player account creations per title and 10 titles per account. A studio can test the integration and a small player base, but the limit is counted in accounts, not time or concurrency.",
+        "AccelByte says the first 30 CCU are free during development and that there is no monthly platform fee on Public Cloud after the trial. That is a concurrency allowance, which suits a studio testing a multiplayer loop with a small group. The two free tiers measure different things, so a direct comparison depends on whether the test is account-heavy or session-heavy."
+      ]
+    },
+    {
+      "h2": "How the paid bill is described",
+      "text": [
+        "PlayFab says pricing is pay-as-you-go as games scale and shows no dollar figures on the product page. A buyer has to go to the pricing documentation or ask sales for a model. The absence of a number is not a red flag, but it does mean the first budget needs a vendor conversation.",
+        "AccelByte publishes an estimate of about $350 per month for 50,000 monthly players at roughly 500 peak concurrent users, explicitly labeled as an estimate. That is more than a rate card, but less than a quote. It gives a studio a starting point for a budget while leaving the final number to the vendor."
+      ]
+    },
+    {
+      "h2": "Platform and engine coverage",
+      "text": [
+        "PlayFab lists Unreal and Unity SDKs plus support for custom engines, and names PC, console, mobile and streaming as targets. The integrations include Xbox, Steam, PlayStation 4 and 5, Nintendo Switch, the App Store and Google Play. That breadth is the reason a cross-platform studio shortlists it.",
+        "AccelByte lists Windows, PlayStation, Xbox, Android, Apple, Nintendo Switch and Linux, with 15+ platform integrations, and names Unity, Unreal and other engines. The platform list is broad enough for a multiplatform release. The engine page is less specific about custom engines, so a proprietary engine needs a direct question."
+      ]
+    },
+    {
+      "h2": "Live-service features",
+      "text": [
+        "PlayFab groups community, identity, multiplayer, player progression, game data streaming, economy and monetization, UGC and live service management. The feature names describe a full live-operations stack rather than a database with functions. A studio should still map each name to a concrete workflow before assuming it covers the design.",
+        "AccelByte names player accounts, cloud save, achievements, leaderboards, matchmaking, game sessions, entitlements and multiplayer servers. The list is more service-by-service, which makes it easier to compare with a design document. Both vendors describe a live-service platform; the difference is how the pieces are packaged and priced."
+      ]
+    },
+    {
+      "h2": "The questions both pages leave open",
+      "text": [
+        "Neither page gives a full latency picture by region, a complete data-export procedure or a detailed exit plan. Those are the questions that decide a production commitment. A studio should ask both vendors for the same load test, the same export sample and the same support terms before choosing.",
+        "The customer lists are vendor claims, not independent references. A studio should ask for a reference in its genre and region, and for the name of a studio that has migrated away. The answer to the second question is often more useful than the logo wall."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which is better, PlayFab or AccelByte?",
+      "a": "PlayFab fits a studio already in the Microsoft ecosystem that wants a broad live-game service set and a free development mode. AccelByte fits a studio that wants modular services and a published usage estimate. Neither page proves latency or fit, so a load test in your engine is the tie-breaker."
+    },
+    {
+      "q": "Is PlayFab or AccelByte free?",
+      "a": "PlayFab offers a free-to-start tier and a free Development Mode limited to 1,000 lifetime account creations per title and 10 titles per account. AccelByte gives the first 30 CCU free during development and no monthly platform fee on Public Cloud after the trial. Both have limits."
+    },
+    {
+      "q": "How much does AccelByte cost?",
+      "a": "The page gives an estimate of about $350 per month for 50,000 monthly players with peak concurrency around 500, labeled as an estimate. The actual bill depends on peak CCU and the services used. Ask for a quote at your own numbers."
+    },
+    {
+      "q": "Can I use these backends with Unity and Unreal?",
+      "a": "PlayFab lists Unreal and Unity SDKs plus custom engines. AccelByte lists Unity, Unreal and other engines. Check the current SDK version for your engine and test login, save and one multiplayer flow before committing."
+    },
+    {
+      "q": "What should I test before choosing a game backend?",
+      "a": "Test login, cloud save, inventory and one matchmaking or session flow. Measure latency from your player regions and confirm data export. Ask what happens if you leave, because migrating a live game after launch is expensive."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "PlayFab is described on the Microsoft product page as complete backend services for live games, connecting players wherever they want to play.",
+      "url": "https://developer.microsoft.com/en-us/games/products/playfab/"
+    },
+    {
+      "fact": "The page limits Development Mode to 1,000 lifetime player account creations per title and 10 titles per account.",
+      "url": "https://developer.microsoft.com/en-us/games/products/playfab/"
+    },
+    {
+      "fact": "The page says PlayFab is part of Microsoft's Gaming ecosystem.",
+      "url": "https://developer.microsoft.com/en-us/games/products/playfab/"
+    },
+    {
+      "fact": "AccelByte describes itself on the homepage as a multiplatform game backend that provides modular online services for game developers.",
+      "url": "https://accelbyte.io/"
+    },
+    {
+      "fact": "The homepage says pricing is usage-based and scales with peak concurrent players, with an estimate of about $350 per month for 50,000 monthly players, labeled as an estimate.",
+      "url": "https://accelbyte.io/"
+    },
+    {
+      "fact": "The homepage says the first 30 CCU are free during development and there is no monthly platform fee on Public Cloud after the trial.",
+      "url": "https://accelbyte.io/"
+    }
+  ],
+  "published": "2026-12-08",
+  "a_site": "https://playfab.com/",
+  "b_site": "https://accelbyte.io/"
+}

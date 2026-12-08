@@ -1,0 +1,235 @@
+{
+  "slug": "slack",
+  "subject": "Slack",
+  "subject_site": "https://slack.com/",
+  "title": "Slack Alternatives in 2026",
+  "published": "2026-12-08",
+  "description": "10 alternatives to Slack in 2026, including Mattermost, Rocket.Chat, Zulip. See what each Slack alternative publishes about licence, price and platforms.",
+  "category": "best-community-chat-platforms-for-gaming-communities",
+  "intro": "Slack is an AI work platform for team messaging in channels, with huddles, canvas docs, lists and workflows. Studios use it for internal production, but gaming communities and voice teams often need something different: self-hosting, open-source code, low-latency voice, or a chat system that can run beside a game server. This page lists ten alternatives and states what each publishes about hosting, voice, federation and price. It does not claim a workplace chat tool and a gaming community platform are the same product.",
+  "why_switch": [
+    "The team wants a self-hosted or open-source chat system.",
+    "Voice latency matters more than documents and workflows.",
+    "The community needs roles and moderation built for a game server.",
+    "A decentralized or federated protocol is a requirement."
+  ],
+  "picks": [
+    {
+      "slug": "mattermost",
+      "name": "Mattermost",
+      "site": "https://mattermost.com",
+      "best_for": "Teams building a first prototype",
+      "pricing": "All plans are quote-based; the pricing page directs buyers to contact sales.",
+      "free_plan": "Unknown",
+      "note": "Where Slack sets the baseline, Mattermost takes a different line on the product scope. Mattermost describes itself as zero-trust collaboration, automation and AI in private cloud, self-hosted and air-gapped environments. The product answers a related but separate need, so expect extra setup next to the subject. Supported systems include Self-hosted, private cloud, air-gapped environments, Mattermost Cloud Enterprise.",
+      "sources": [
+        {
+          "fact": "Mattermost describes itself as zero-trust collaboration, automation and AI in private cloud, self-hosted and air-gapped environments.",
+          "url": "https://mattermost.com"
+        },
+        {
+          "fact": "The Mattermost pricing page describes its offering as self-hosted and air-gap ready for national security, defense, critical infrastructure and regulated enterprises.",
+          "url": "https://mattermost.com/pricing/"
+        }
+      ]
+    },
+    {
+      "slug": "rocket-chat",
+      "name": "Rocket.Chat",
+      "site": "https://rocket.chat",
+      "best_for": "Open-source-first teams",
+      "pricing": "Commercial, Government and Defense plans; pricing is obtained through sales contact (the plans page links to a pricing request).",
+      "free_plan": "Open source",
+      "note": "Where Slack sets the baseline, Rocket.Chat takes a different line on the licence model. Rocket.Chat's homepage describes one secure platform for messaging, voice, video and governed AI for defense and government. The code becomes yours to read and patch; the formal support route does not travel with it. The platform list covers Self-hosted and enterprise deployments (per plans page); mission-grade communications for defense.",
+      "sources": [
+        {
+          "fact": "Rocket.Chat's homepage describes one secure platform for messaging, voice, video and governed AI for defense and government.",
+          "url": "https://rocket.chat"
+        },
+        {
+          "fact": "Rocket.Chat's about page says the company was founded in 2015 in Porto Alegre, Brazil.",
+          "url": "https://rocket.chat/company/about-us"
+        }
+      ]
+    },
+    {
+      "slug": "zulip",
+      "name": "Zulip",
+      "site": "https://zulip.com",
+      "best_for": "Teams shipping to multiple platforms",
+      "pricing": "A free plan (free for many organizations and eligible open-source projects); paid Zulip Cloud plans at $6.67 per user per month billed annually or $8 billed monthly, and $10 per user per month billed annually or $12 billed monthly.",
+      "free_plan": "Free",
+      "note": "Unlike Slack, Zulip changes the entry cost. Zulip describes itself as an organized team chat app for distributed teams of all sizes. A free start is the pull, and the paid support and managed roadmap are the loss. Its page names Web, desktop and mobile apps; Zulip Cloud or self-hosting. The Zulip plans page says customers can sign up for a managed cloud solution or self-host its 100% open-source software.",
+      "sources": [
+        {
+          "fact": "Zulip describes itself as an organized team chat app for distributed teams of all sizes.",
+          "url": "https://zulip.com"
+        },
+        {
+          "fact": "The Zulip plans page says customers can sign up for a managed cloud solution or self-host its 100% open-source software.",
+          "url": "https://zulip.com/plans/"
+        }
+      ]
+    },
+    {
+      "slug": "element",
+      "name": "Element",
+      "site": "https://element.io/en",
+      "best_for": "Teams building a first prototype",
+      "pricing": "The self-hosted frontend and backend are free of charge; the Element Server Suite is priced per seat per month, and enterprise plans are on the pricing page.",
+      "free_plan": "Free",
+      "note": "Unlike Slack, Element changes the entry cost. Element describes itself as secure collaboration and messaging, with Element, Element Server Suite and self-hosted options. A free start is the pull, and the paid support and managed roadmap are the loss. Its page names Self-hosted and air-gapped deployments (as stated on the site). The Element plans page lists the self-hosted frontend and backend as free of charge.",
+      "sources": [
+        {
+          "fact": "Element describes itself as secure collaboration and messaging, with Element, Element Server Suite and self-hosted options.",
+          "url": "https://element.io/en"
+        },
+        {
+          "fact": "The Element plans page says the Element Server Suite is priced per seat per month.",
+          "url": "https://element.io/en/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "matrix",
+      "name": "Matrix",
+      "site": "https://matrix.org",
+      "best_for": "Open-source-first teams",
+      "pricing": "Open protocol; the site shows no commercial pricing.",
+      "free_plan": "Open source",
+      "note": "Unlike Slack, Matrix changes the licence model. Matrix describes itself as the open protocol for secure decentralised communications. The gain is an open-source licence and code you can inspect; the cost is the support and training the vendor supplied before. Features include Open protocol. The Matrix.org site describes an open network for secure, decentralised communication. Ask the vendor for the current terms before a commitment.",
+      "sources": [
+        {
+          "fact": "Matrix describes itself as the open protocol for secure decentralised communications.",
+          "url": "https://matrix.org"
+        },
+        {
+          "fact": "The Matrix.org site describes an open network for secure, decentralised communication.",
+          "url": "https://matrix.org"
+        }
+      ]
+    },
+    {
+      "slug": "telegram",
+      "name": "Telegram",
+      "site": "https://telegram.org",
+      "best_for": "Teams shipping to multiple platforms",
+      "pricing": "No pricing is shown on the page opened; the page says the API and source code are free for everyone.",
+      "free_plan": "Unknown",
+      "note": "Set against Slack, Telegram reads differently on the product scope. Telegram describes itself as a cloud-based mobile and desktop messaging app with a focus on security and speed. The scope differs by design, while the subject may cover more of the familiar job. The platform list covers Mobile and desktop apps. Telegram says it has an open API and source code free for everyone.",
+      "sources": [
+        {
+          "fact": "Telegram describes itself as a cloud-based mobile and desktop messaging app with a focus on security and speed.",
+          "url": "https://telegram.org"
+        },
+        {
+          "fact": "Telegram says it has an open API and source code free for everyone.",
+          "url": "https://telegram.org"
+        }
+      ]
+    },
+    {
+      "slug": "teamspeak",
+      "name": "TeamSpeak",
+      "site": "https://teamspeak.com/en/",
+      "best_for": "Teams building a first prototype",
+      "pricing": "Server hosting licences are described on the licensing page; TeamSpeak 6 server licences are being moved to myTeamSpeak. Prices were not in the text read.",
+      "free_plan": "Unknown",
+      "note": "Put TeamSpeak next to Slack and the product scope is the first thing to compare. TeamSpeak describes itself as the trusted voice communication platform for gaming, business and communities. A different centre of gravity is the gain, and the subject familiarity is the cost. Its feature list includes Voice chat. The TeamSpeak home page says one-to-one voice and video calls are now available in TeamSpeak 6.",
+      "sources": [
+        {
+          "fact": "TeamSpeak describes itself as the trusted voice communication platform for gaming, business and communities.",
+          "url": "https://teamspeak.com/en/"
+        },
+        {
+          "fact": "The TeamSpeak home page says one-to-one voice and video calls are now available in TeamSpeak 6.",
+          "url": "https://teamspeak.com/en/"
+        }
+      ]
+    },
+    {
+      "slug": "mumble",
+      "name": "Mumble",
+      "site": "https://www.mumble.info",
+      "best_for": "Open-source-first teams",
+      "pricing": "Free and open source, per the site description.",
+      "free_plan": "Open source",
+      "note": "Set against Slack, Mumble reads differently on the licence model. Mumble describes itself as a free, open source, low latency, high quality voice chat application. The open licence pulls teams in; a managed roadmap and vendor-backed support are what stay behind. On platforms, the page says: Windows and macOS client and server downloads; Linux distributions package their own builds",
+      "sources": [
+        {
+          "fact": "Mumble describes itself as a free, open source, low latency, high quality voice chat application.",
+          "url": "https://www.mumble.info"
+        },
+        {
+          "fact": "The Mumble site notes that Linux distributions may provide their own packages with their own maintainers.",
+          "url": "https://www.mumble.info/downloads/"
+        }
+      ]
+    },
+    {
+      "slug": "stoat",
+      "name": "Stoat",
+      "site": "https://stoat.chat",
+      "best_for": "Open-source-first teams",
+      "pricing": "Free and open source, now and forever, per the vendor site; no subscription is needed for the extras it lists.",
+      "free_plan": "Open source",
+      "note": "Stoat departs from Slack in the licence model. Stoat is an open-source group chat app for friends and communities, with servers, channels, voice chat and file sharing. You swap a commercial contract for community backing and a codebase your team maintains. The platform list covers Desktop downloads (including Apple Silicon) and an open web app. Stoat says it is free and open source, now and forever.",
+      "sources": [
+        {
+          "fact": "Stoat is an open-source group chat app for friends and communities, with servers, channels, voice chat and file sharing.",
+          "url": "https://stoat.chat"
+        },
+        {
+          "fact": "Stoat says it has no ads and no data mining.",
+          "url": "https://stoat.chat"
+        }
+      ]
+    },
+    {
+      "slug": "spacebar",
+      "name": "Spacebar",
+      "site": "https://spacebar.chat",
+      "best_for": "Open-source-first teams",
+      "pricing": "Free and open source, per the site.",
+      "free_plan": "Open source",
+      "note": "The contrast with Slack sits in the licence model. Spacebar describes itself as a free and open source, full stack reverse engineering and re-implementation of Discord. The open licence pulls teams in; a managed roadmap and vendor-backed support are what stay behind. The platform list covers Self-hosted server with a web app. Spacebar says it is a self-hosted, secure communication platform that users are already familiar.",
+      "sources": [
+        {
+          "fact": "Spacebar describes itself as a free and open source, full stack reverse engineering and re-implementation of Discord.",
+          "url": "https://spacebar.chat"
+        },
+        {
+          "fact": "Spacebar says it is a self-hosted, secure communication platform that users are already familiar.",
+          "url": "https://spacebar.chat"
+        }
+      ]
+    }
+  ],
+  "how_to_pick": "Separate workplace chat from community chat. A studio needs files, threads and integrations; a gaming community needs roles, moderation, voice channels and often a bot ecosystem. Then decide whether you will host it yourself. Self-hosting lowers per-seat cost but adds upgrades, backups and moderation work. Test voice quality on the devices and networks your members actually use before migrating a community. If the Slack page is silent, ask support before you commit. Test the Slack choice on one real task, not a demo.",
+  "faqs": [
+    {
+      "q": "What is the best Slack alternative in 2026?",
+      "a": "Mattermost is first for a team that wants a self-hosted, private collaboration platform with messaging and workflows. Rocket.Chat fits an organization that wants an open-source chat platform it can host, and Zulip suits teams that prefer threaded conversations."
+    },
+    {
+      "q": "Which Slack alternatives are open source?",
+      "a": "Mattermost, Rocket.Chat, Zulip, Element, Matrix, Mumble, Stoat and Spacebar describe open-source or self-hosted options. The licences and hosting models differ, so check whether the open-source edition includes the features you need or whether they sit behind a commercial plan."
+    },
+    {
+      "q": "What is the best alternative for gaming voice?",
+      "a": "TeamSpeak and Mumble are built around low-latency voice for gaming and communities. Discord is not on this list because it is the subject of another page, but it is the common community choice. TeamSpeak and Mumble suit groups that want a dedicated voice server rather than a full chat platform."
+    },
+    {
+      "q": "Can I self-host these platforms?",
+      "a": "Mattermost, Rocket.Chat, Zulip, Element, Matrix, Mumble, Stoat and Spacebar support self-hosting in some form. You supply the server, backups, updates and moderation. For a small team, a managed plan may be cheaper than the engineering time; for a large community, self-hosting can reduce per-member cost."
+    },
+    {
+      "q": "Which platform is best for a large gaming community?",
+      "a": "A community with roles, moderation and voice usually needs a platform built for that, not a workplace chat tool. Stoat and Spacebar describe open-source group chat for communities, while Mattermost and Rocket.Chat focus on team collaboration. Match the moderation tools to the size and risk of the community."
+    },
+    {
+      "q": "Do these alternatives integrate with game servers?",
+      "a": "Some do through bots and APIs, but the pages we read do not all describe game-server integrations. Check the bot ecosystem and API before choosing. A platform with a strong API can be connected to a server, match result or moderation tool; one without it may need custom work."
+    }
+  ]
+}

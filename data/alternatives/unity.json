@@ -1,0 +1,273 @@
+{
+  "slug": "unity",
+  "subject": "Unity",
+  "subject_site": "https://unity.com/",
+  "title": "Unity Alternatives in 2026",
+  "published": "2026-12-08",
+  "description": "12 options for teams moving away from Unity in 2026, starting with Godot, Unreal Engine, GameMaker. The practical differences, with the Unity gaps named.",
+  "category": "best-3d-game-engines-for-small-studios",
+  "intro": "Unity is a real-time 3D and 2D engine whose homepage says you can start free or find a plan, lists desktop, mobile, console, web and headset targets, and announces Unity 7 as the next major version. Studios look elsewhere for many reasons: a licence model that needs a quote, a wish for open-source code, a 2D-only pipeline, a Rust or C# codebase, or a no-code editor for designers. This page lists twelve engines that overlap with Unity and states what each one publishes about licence, platforms and price. It does not claim any of them is a drop-in replacement.",
+  "why_switch": [
+    "The studio wants an engine whose source code and licence it can read without a sales call.",
+    "The project is 2D-only and a dedicated sprite and tilemap tool would remove unused 3D weight.",
+    "The team writes Rust or C# and prefers an engine built around that language.",
+    "Designers need a no-code or event-based editor rather than a programmer-first workflow."
+  ],
+  "picks": [
+    {
+      "slug": "godot",
+      "name": "Godot",
+      "site": "https://godotengine.org/",
+      "best_for": "Open-source-first teams",
+      "pricing": "Free and open source. The homepage says 'Your free, open-source game engine' and makes no other pricing statement; the license name is not given in the page text.",
+      "free_plan": "Open source",
+      "note": "Set against Unity, Godot reads differently on the licence model. Godot is described on the vendor homepage as a free, open-source 2D and 3D game engine. The open licence pulls teams in; a managed roadmap and vendor-backed support are what stay behind. On platforms, the page says: The only editor download link on the homepage is for Windows. Exports to desktop, mobile and the web; consoles are supported through third-party publishers.",
+      "sources": [
+        {
+          "fact": "Godot is described on the vendor homepage as a free, open-source 2D and 3D game engine.",
+          "url": "https://godotengine.org/"
+        },
+        {
+          "fact": "The homepage names Juan Linietsky and Ariel Manzur as creators and says the project is hosted by the Godot Foundation.",
+          "url": "https://godotengine.org/"
+        }
+      ]
+    },
+    {
+      "slug": "unreal-engine",
+      "name": "Unreal Engine",
+      "site": "https://unrealengine.com/",
+      "best_for": "Pipeline leads on a budget",
+      "pricing": "Free for game developers below $1 million USD in gross product revenue; royalties apply after $1 million USD gross product revenue, per the license page.",
+      "free_plan": "Free",
+      "note": "Beside Unity, Unreal Engine is a different answer on the entry cost. The Unreal Engine homepage is titled 'The most capable real-time 3D creation tool - Unreal Engine'. No invoice at the outset is the upside; a smaller support footprint than a paid platform is the downside. Its feature list includes Real-time 3D creation. The license page says game developers are free under $1 million USD in revenue, and royalties apply after $1 million USD gross product revenue.",
+      "sources": [
+        {
+          "fact": "The Unreal Engine homepage is titled 'The most capable real-time 3D creation tool - Unreal Engine'.",
+          "url": "https://unrealengine.com/"
+        },
+        {
+          "fact": "The license page says game developers are free under $1 million USD in revenue, and royalties apply after $1 million USD gross product revenue.",
+          "url": "https://unrealengine.com/en-US/license"
+        }
+      ]
+    },
+    {
+      "slug": "gamemaker",
+      "name": "GameMaker",
+      "site": "https://gamemaker.io/",
+      "best_for": "Teams that need a free tier",
+      "pricing": "Free: completely free, no credit card required. Professional: allows commercial release, no price shown. Enterprise: adds console release, no price shown. Education licenses exist, no figures.",
+      "free_plan": "Free plan",
+      "note": "The case for GameMaker over Unity rests on the entry cost. GameMaker is described on the vendor homepage as a free 2D game engine, 'The Friendly Indie Game Engine'. The free tier opens the door cheaply, and the subject may still supply more hand-holding for a fee. On platforms, the page says: Lists Windows, Mac, Linux, Android, iOS, HTML5, Xbox Series X|S, PlayStation 5 and Nintendo Switch as game targets; the page does not say which platforms the editor runs.",
+      "sources": [
+        {
+          "fact": "GameMaker is described on the vendor homepage as a free 2D game engine, 'The Friendly Indie Game Engine'.",
+          "url": "https://gamemaker.io/"
+        },
+        {
+          "fact": "The free tier is described as completely free with no credit card required; no trial is mentioned on the homepage.",
+          "url": "https://gamemaker.io/"
+        }
+      ]
+    },
+    {
+      "slug": "defold",
+      "name": "Defold",
+      "site": "https://defold.com/",
+      "best_for": "Teams shipping to multiple platforms",
+      "pricing": "Free forever, source available under a developer-friendly license. No up-front cost, no licensing cost, no royalties, no runtime fee.",
+      "free_plan": "Free",
+      "note": "Defold departs from Unity in the entry cost. Defold is described on the homepage as a free, capable, all-in-one game engine for cross-platform 2D and 3D games. The entry price drops to nothing, while paid help and a vendor roadmap are left on the table. On platforms, the page says: Xbox, PlayStation 5, PlayStation 4, Nintendo Switch, Steam, Linux, Windows, macOS, iOS, Android, HTML5, Poki and Facebook, as listed on the homepage.",
+      "sources": [
+        {
+          "fact": "Defold is described on the homepage as a free, capable, all-in-one game engine for cross-platform 2D and 3D games.",
+          "url": "https://defold.com/"
+        },
+        {
+          "fact": "The homepage lists targets including Xbox, PlayStation 5, PlayStation 4, Nintendo Switch, Steam, iOS, Android and HTML5.",
+          "url": "https://defold.com/"
+        }
+      ]
+    },
+    {
+      "slug": "gdevelop",
+      "name": "GDevelop",
+      "site": "https://gdevelop.io/",
+      "best_for": "Open-source-first teams",
+      "pricing": "Two paid plans, Silver and Gold, are listed on the homepage but the prices do not appear in the page text. The engine is described as open source; no license name is given.",
+      "free_plan": "Open source",
+      "note": "Put GDevelop next to Unity and the licence model is the first thing to compare. GDevelop is described on the vendor homepage as a free, open-source, no-code game engine for 2D and 3D games. The gain is an open-source licence and code you can inspect; the cost is the support and training the vendor supplied before. On platforms, the page says: Desktop, web and mobile export with one-click exporting. The homepage mentions publishing to web, Android, Steam and iOS; iOS is listed on the higher-tier plan.",
+      "sources": [
+        {
+          "fact": "GDevelop is described on the vendor homepage as a free, open-source, no-code game engine for 2D and 3D games.",
+          "url": "https://gdevelop.io/"
+        },
+        {
+          "fact": "The homepage lists Silver and Gold paid plans, but the prices are not shown in the page text.",
+          "url": "https://gdevelop.io/"
+        }
+      ]
+    },
+    {
+      "slug": "stride",
+      "name": "Stride",
+      "site": "https://stride3d.net/",
+      "best_for": "Open-source-first teams",
+      "pricing": "Free. The MIT license covers the editor and runtime source code, per the homepage; an Open Collective donation option is linked.",
+      "free_plan": "Open source",
+      "note": "The decisive difference from Unity comes down to the licence model. Stride is described on its homepage as a free and open-source cross-platform C# game engine. You swap a commercial contract for community backing and a codebase your team maintains. The platform note reads: Desktop and VR named as targets; Vulkan and Direct3D 12 support; C# 14 scripting on .NET 10.",
+      "sources": [
+        {
+          "fact": "Stride is described on its homepage as a free and open-source cross-platform C# game engine.",
+          "url": "https://stride3d.net/"
+        },
+        {
+          "fact": "The homepage announces Stride 4.4, dated October 9, 2026, with a Vulkan and Direct3D 12 rewrite and Native AOT support.",
+          "url": "https://stride3d.net/"
+        }
+      ]
+    },
+    {
+      "slug": "bevy",
+      "name": "Bevy",
+      "site": "https://bevy.org/",
+      "best_for": "Open-source-first teams",
+      "pricing": "Free. The page states there are no contracts, license fees or sales cuts, and lists optional monthly donor tiers from $25 to $6,000 per month.",
+      "free_plan": "Open source",
+      "note": "Where Unity sets the baseline, Bevy takes a different line on the licence model. Bevy is described on its homepage as 'A refreshingly simple data-driven game engine built in Rust'. The code becomes yours to read and patch; the formal support route does not travel with it. Its page names Windows, macOS, Linux, Web, iOS and Android. The homepage says Bevy is open source under the permissive MIT or Apache 2.0 licenses.",
+      "sources": [
+        {
+          "fact": "Bevy is described on its homepage as 'A refreshingly simple data-driven game engine built in Rust'.",
+          "url": "https://bevy.org/"
+        },
+        {
+          "fact": "The homepage states there are no contracts, license fees or sales cuts, and lists optional donor tiers from $25 to $6,000 per month.",
+          "url": "https://bevy.org/"
+        }
+      ]
+    },
+    {
+      "slug": "flax-engine",
+      "name": "Flax Engine",
+      "site": "https://flaxengine.com/",
+      "best_for": "Studios comparing vendor terms",
+      "pricing": "The homepage says 'Full source code' and links to a Licensing page; no license name, royalty terms or prices are in the page text.",
+      "free_plan": "Unknown",
+      "note": "Put Flax Engine next to Unity and the product scope is the first thing to compare. Flax Engine describes itself on the homepage as 'The most agile game engine is now available' and advertises full source code. A different centre of gravity is the gain, and the subject familiarity is the cost. Features include C++, C# and Visual Scripting support.",
+      "sources": [
+        {
+          "fact": "Flax Engine describes itself on the homepage as 'The most agile game engine is now available' and advertises full source code.",
+          "url": "https://flaxengine.com/"
+        },
+        {
+          "fact": "The homepage links to a Licensing page; the license name and pricing are not stated in the page text.",
+          "url": "https://flaxengine.com/"
+        }
+      ]
+    },
+    {
+      "slug": "o3de",
+      "name": "O3DE",
+      "site": "https://o3de.org/",
+      "best_for": "Open-source-first teams",
+      "pricing": "No pricing stated. The page promotes a donation option and membership through 'Become a Member'. The engine's software license is not named.",
+      "free_plan": "Open source",
+      "note": "Where Unity sets the baseline, O3DE takes a different line on the licence model. O3DE is described on its homepage as an open source, community-driven and continuously evolving 3D engine. The code becomes yours to read and patch; the formal support route does not travel with it. The platform note reads: Cross Platform is listed as a feature; the homepage names no specific platforms and links to a Supported Platforms page.",
+      "sources": [
+        {
+          "fact": "O3DE is described on its homepage as an open source, community-driven and continuously evolving 3D engine.",
+          "url": "https://o3de.org/"
+        },
+        {
+          "fact": "The homepage credits the Open 3D Foundation, with the Linux Foundation running the site's policies.",
+          "url": "https://o3de.org/"
+        }
+      ]
+    },
+    {
+      "slug": "cryengine",
+      "name": "CryEngine",
+      "site": "https://cryengine.com/",
+      "best_for": "Teams shipping to multiple platforms",
+      "pricing": "Free to use. A 5% royalty applies when you ship, and the first $5K of annual revenue per project is royalty-free. Full source code access is listed.",
+      "free_plan": "Free",
+      "note": "Beside Unity, CryEngine is a different answer on the entry cost. CRYENGINE is described on its homepage as Crytek's game development platform with a real-time editor and full source code available. No invoice at the outset is the upside; a smaller support footprint than a paid platform is the downside. On platforms, the page says: PC, Xbox, PlayStation and Oculus named; the page says it supports all of today's high end platforms.",
+      "sources": [
+        {
+          "fact": "CRYENGINE is described on its homepage as Crytek's game development platform with a real-time editor and full source code available.",
+          "url": "https://cryengine.com/"
+        },
+        {
+          "fact": "The homepage lists Kingdom Come: Deliverance, Prey, Star Citizen and the Sniper: Ghost Warrior series as showcased titles.",
+          "url": "https://cryengine.com/"
+        }
+      ]
+    },
+    {
+      "slug": "cocos-creator",
+      "name": "Cocos Creator",
+      "site": "https://cocos.com/",
+      "best_for": "Teams building a first prototype",
+      "pricing": "No pricing or product license statement on the homepage. It shows a download button and a link to a store.",
+      "free_plan": "Unknown",
+      "note": "Set against Unity, Cocos Creator reads differently on the product scope. Cocos Creator is described on the vendor homepage as a cross-platform graphics engine and real-time 3D content creation platform. The scope differs by design, while the subject may cover more of the familiar job. On platforms, the page says: The homepage mentions cross-platform capability and multi-platform publishing without listing specific platforms. Homepage text is in Chinese; facts are summarized in English.",
+      "sources": [
+        {
+          "fact": "Cocos Creator is described on the vendor homepage as a cross-platform graphics engine and real-time 3D content creation platform.",
+          "url": "https://cocos.com/"
+        },
+        {
+          "fact": "The homepage gives no price and no product license statement; it shows a download button and a link to a store.",
+          "url": "https://cocos.com/"
+        }
+      ]
+    },
+    {
+      "slug": "construct",
+      "name": "Construct",
+      "site": "https://www.construct.net/",
+      "best_for": "Teams that need a free tier",
+      "pricing": "Personal, Startup, Business and Educational plans; free edition limited to 50 events, 2 layers and 2 effects. Personal price not captured in page text.",
+      "free_plan": "Free plan",
+      "note": "The case for Construct over Unity rests on the entry cost. The Construct buy page describes Construct 3 as a video game maker for building games for mobiles, desktops, consoles and web. The free tier opens the door cheaply, and the subject may still supply more hand-holding for a fee. On platforms, the page says: Browser-based editor; the vendor page says games can be made for mobiles, desktops, consoles and web.",
+      "sources": [
+        {
+          "fact": "The Construct buy page describes Construct 3 as a video game maker for building games for mobiles, desktops, consoles and web.",
+          "url": "https://www.construct.net/en/make-games/buy-construct"
+        },
+        {
+          "fact": "The Personal License is not permitted for purchase by registered businesses.",
+          "url": "https://www.construct.net/en/make-games/buy-construct"
+        }
+      ]
+    }
+  ],
+  "how_to_pick": "Score the shortlist on four things: the platforms you must ship to, the language your team already writes, the licence you can live with after launch, and the editor your designers will open every day. Then build the same small vertical slice in the top two. A feature table cannot show whether the workflow fits, and a free tier cannot answer what console release costs. Keep the engine you can debug when something breaks at 2 a.m. If the Unity page is silent, ask support before you commit.",
+  "faqs": [
+    {
+      "q": "What is the best Unity alternative in 2026?",
+      "a": "Godot is the usual first answer for a small team that wants open-source code and a 2D and 3D editor. Unreal Engine is the stronger choice for high-end 3D and a royalty-based licence, and GameMaker fits a 2D studio that wants a focused tool with a free starting tier."
+    },
+    {
+      "q": "Which Unity alternatives are free?",
+      "a": "Godot, Bevy, O3DE and Flax Engine describe open-source or source-available routes, though their licences differ. GDevelop is free and open source, and Defold is free with no royalties according to its page. GameMaker and Construct have free tiers with paid release tiers."
+    },
+    {
+      "q": "What is the best free alternative to Unity for 3D?",
+      "a": "Godot has a dedicated 3D engine and an open-source licence, and O3DE is an open-source 3D engine supported by the Open 3D Foundation. Bevy is a Rust engine with an open-source codebase. Check console support and middleware before choosing, because those are where open engines often need extra work."
+    },
+    {
+      "q": "Can I move a Unity project to another engine?",
+      "a": "Not directly. Scripts, scenes, prefabs and shaders are engine-specific, so a move is a port rather than an import. Prototype the same small level in the new engine before committing the team. Assets such as models, textures and audio usually survive; logic and tooling do not."
+    },
+    {
+      "q": "Which alternative is best for 2D games?",
+      "a": "GameMaker is built only for 2D and lists console targets, Defold is a free 2D and 3D engine with console targets, and GDevelop is a no-code 2D and 3D engine. Construct is browser-based and event-driven. The right pick depends on whether you want code, events or a dedicated sprite workflow."
+    },
+    {
+      "q": "Do any alternatives offer console release?",
+      "a": "GameMaker lists Xbox Series X|S, PlayStation 5 and Switch, with console release behind its Enterprise tier. Defold lists Xbox, PlayStation and Switch. Godot routes console release through third-party publishers. Unreal Engine and Cryengine also target consoles. Confirm the current terms on each vendor page."
+    }
+  ]
+}
