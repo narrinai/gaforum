@@ -1,0 +1,151 @@
+{
+  "slug": "fmod-vs-cri-adx",
+  "a": "fmod",
+  "b": "cri-adx",
+  "a_name": "FMOD",
+  "b_name": "CRI ADX",
+  "a_site": "https://fmod.com/",
+  "b_site": "https://game.criware.com/",
+  "category": "best-game-audio-middleware",
+  "title": "FMOD vs CRI ADX: Game Audio Licensing and Features in 2026",
+  "description": "FMOD publishes a free indie tier and per-game license fees. CRI ADX covers streaming audio and embedded platforms but does not publish prices on its pages.",
+  "published": "2026-12-09",
+  "intro": "FMOD is audio middleware from Firelight Technologies with a published license ladder: a free indie tier, then $6,000 or $18,000 per game depending on budget. CRI ADX is CRI Middleware's audio middleware for real-time interactive applications, built for streaming playback and precise runtime control across games and embedded platforms. The two overlap on game audio but differ in how openly they price and where they put their feature weight. This comparison uses the vendors' own pages for licensing, platform coverage, audio features and support terms.",
+  "verdict": "FMOD suits studios that want adaptive audio tooling and a license they can price before production. CRI ADX suits teams that need streaming playback, embedded platform reach and the wider CRIWARE suite, and that are prepared to request a quote. Budget certainty favors FMOD; embedded and console work may favor CRI.",
+  "pick_a": "Pick FMOD if your budget fits a published per-game fee and you want FMOD Studio, FMOD for Unity, FMOD Core and FMOD.io for adaptive audio, with email support included on the paid tiers.",
+  "pick_b": "Pick CRI ADX if streaming playback, precise runtime control and embedded platform support matter more than a public price list, and your team can work through a vendor quote and contact page.",
+  "rows": [
+    {
+      "label": "Company and base",
+      "a": "Firelight Technologies Pty Ltd; the site footer reads 'Made in Melbourne'.",
+      "b": "CRI Middleware Co., Ltd., a Japanese company founded in 2001."
+    },
+    {
+      "label": "Pricing model",
+      "a": "One-time license per game.",
+      "b": "Not stated on the pages opened; questions go through a contact page."
+    },
+    {
+      "label": "Entry price or terms",
+      "a": "Free Indie License under $200k revenue and a development budget under $600k; Basic $6,000 per game; Premium $18,000 per game, all in USD.",
+      "b": "The vendor page does not publish a price."
+    },
+    {
+      "label": "Free option",
+      "a": "Free Indie License for studios under the revenue and budget caps.",
+      "b": "No free tier is stated on the opened pages."
+    },
+    {
+      "label": "Platforms",
+      "a": "The licensing page lists 'All' platforms for each tier.",
+      "b": "Consoles, PCs, mobile devices and embedded systems, per the about page."
+    },
+    {
+      "label": "Main strength",
+      "a": "Adaptive audio, with FMOD Studio, FMOD for Unity, FMOD Core and FMOD.io named on the homepage.",
+      "b": "Streaming playback and precise runtime control for games and embedded platforms."
+    },
+    {
+      "label": "Main limit",
+      "a": "Free use stops at $200k annual revenue or a $600k development budget; larger projects pay per game.",
+      "b": "No price or free-tier wording on the opened pages, so a budget needs a sales conversation."
+    },
+    {
+      "label": "Best for",
+      "a": "Independent studios that want adaptive audio and a published license ladder.",
+      "b": "Teams that need streaming audio and embedded support and can work through a quote."
+    },
+    {
+      "label": "Suite products",
+      "a": "FMOD Studio, FMOD for Unity, FMOD Core and FMOD.io.",
+      "b": "CRIWARE suite with ADX, Sofdec video middleware and LipSync, plus Sound xR Core by Yamaha."
+    },
+    {
+      "label": "Support and track record",
+      "a": "Level 1 email support is 1 year with Basic and 2 years with Premium, per the licensing table; no title count is stated on the opened pages.",
+      "b": "The homepage says more than 10,000 titles; ADX launched in 1995 during Sega Saturn development."
+    }
+  ],
+  "sections": [
+    {
+      "h2": "How each vendor prices a game",
+      "text": [
+        "FMOD's licensing page is the clearer of the two. The Free Indie License covers developers with less than $200k in annual revenue and a development budget under $600k. Above that, Basic costs $6,000 per game for budgets between $600k and $1.8M, and Premium costs $18,000 per game for budgets over $1.8M. The page states that all pricing is in USD and that non-game pricing is by quote.",
+        "CRI's homepage says it powers more than 10,000 titles and directs questions to its contact page. The pages opened for this comparison do not show a price, a free tier or a license ladder. A studio comparing the two will therefore price FMOD from the page and price CRI through a sales conversation."
+      ]
+    },
+    {
+      "h2": "Audio features and the wider suite",
+      "text": [
+        "FMOD's homepage calls the product 'the solution for adaptive audio' and lists FMOD Studio, FMOD for Unity, FMOD Core and FMOD.io. That points to an authoring tool plus runtime pieces for Unity and core integrations.",
+        "CRI ADX is described as audio middleware for real-time interactive applications, with streaming playback and precise runtime control across games and embedded platforms. The feature list adds Sound xR Core by Yamaha and the CRIWARE suite, which includes Sofdec video middleware and LipSync. The two products are not feature-for-feature equivalents, and the pack does not contain a shared benchmark."
+      ]
+    },
+    {
+      "h2": "Platform coverage and embedded work",
+      "text": [
+        "FMOD's licensing page lists 'All' platforms for each tier, which is a broad statement rather than a per-console list. Studios should confirm the exact target platforms with the vendor before committing.",
+        "CRI's about page describes consoles, PCs, mobile devices and embedded systems. That embedded emphasis is the clearest split in the pack: CRI names embedded platforms in its product description, while FMOD's opened pages do not use that term."
+      ]
+    },
+    {
+      "h2": "Support and track record",
+      "text": [
+        "The FMOD licensing table gives Level 1 email support for 1 year with Basic and 2 years with Premium. No support term is stated for the free indie tier on the opened pages.",
+        "CRI's timeline dates ADX to 1995, during its work on the Sega Saturn, and CRI Middleware was founded in 2001. Those dates sit alongside the homepage claim of more than 10,000 titles. The pack does not include CRI support terms, so that item needs the contact page."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is FMOD free for indie developers?",
+      "a": "Yes, under the caps. The licensing page offers a Free Indie License to developers with less than $200k revenue per year and a development budget under $600k. Above those limits the Basic and Premium per-game fees apply. The page also notes that the Indie tier is free or $2,000, so confirm the current terms before you budget."
+    },
+    {
+      "q": "What does FMOD cost for a larger game?",
+      "a": "Basic is $6,000 per game for development budgets between $600k and $1.8M, and Premium is $18,000 per game for budgets over $1.8M, according to the licensing page. All pricing is in USD. Non-game use is priced by quote."
+    },
+    {
+      "q": "Does CRI ADX publish its pricing?",
+      "a": "The pages opened for this comparison do not show a price, a free tier or a license name for CRI ADX. The homepage invites questions through a contact page. A team that needs a budget figure should request a quote and confirm platform support at the same time."
+    },
+    {
+      "q": "Which product covers embedded platforms?",
+      "a": "CRI ADX's description names games and embedded platforms, and its about page lists consoles, PCs, mobile devices and embedded systems. FMOD's licensing page says 'All' platforms for each tier without listing them. Check each target device with the vendor rather than assume coverage."
+    },
+    {
+      "q": "How do the audio feature sets differ?",
+      "a": "FMOD leads with adaptive audio and names FMOD Studio, FMOD for Unity, FMOD Core and FMOD.io. CRI ADX leads with streaming playback and precise runtime control, and adds Sound xR Core by Yamaha plus the CRIWARE suite with Sofdec and LipSync. The pack does not compare audio quality or performance."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "The FMOD homepage describes FMOD as 'Made for games' and 'the solution for adaptive audio'.",
+      "url": "https://fmod.com/"
+    },
+    {
+      "fact": "The FMOD site footer names Firelight Technologies Pty Ltd and reads 'Made in Melbourne'.",
+      "url": "https://fmod.com/"
+    },
+    {
+      "fact": "The licensing page offers a Free Indie License for developers with less than $200k revenue per year and a development budget under $600k.",
+      "url": "https://fmod.com/licensing"
+    },
+    {
+      "fact": "The licensing page lists a Basic fee of $6,000 per game for development budgets between $600k and $1.8M, and a Premium fee of $18,000 for budgets over $1.8M.",
+      "url": "https://fmod.com/licensing"
+    },
+    {
+      "fact": "ADX is CRIWARE's audio middleware for real-time interactive applications, providing streaming playback and precise runtime control across games and embedded platforms.",
+      "url": "https://game.criware.com/"
+    },
+    {
+      "fact": "CRI Middleware was founded in 2001 and is a technology company specializing in middleware for real-time interactive applications.",
+      "url": "https://game.criware.com/about-cri"
+    },
+    {
+      "fact": "The CRI homepage says it powers more than 10,000 titles and invites questions through its contact page; pricing is not shown on the pages opened.",
+      "url": "https://game.criware.com/"
+    }
+  ]
+}

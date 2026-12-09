@@ -1,0 +1,163 @@
+{
+  "slug": "crowdin-vs-lokalise",
+  "a": "crowdin",
+  "b": "lokalise",
+  "a_name": "Crowdin",
+  "b_name": "Lokalise",
+  "a_site": "https://crowdin.com/",
+  "b_site": "https://lokalise.com/",
+  "category": "best-game-localization-platforms",
+  "title": "Crowdin vs Lokalise: Free Plan or Published Subscription?",
+  "description": "Crowdin has a free localization plan and annual organization billing. Lokalise lists Explorer at USD 149 a month, Growth at USD 379 and Advanced at USD 1,049.",
+  "published": "2026-12-09",
+  "intro": "Free entry versus printed monthly rates is the split between Crowdin and Lokalise, and their pricing pages answer different questions. Crowdin adds paid Team and Enterprise plans, with organization plans billed annually only. Lokalise prints three monthly rates, starting at USD 149 for Explorer, and offers a 14-day trial without a credit card. One page is built around a free entry; the other around a visible monthly price and a trial. The comparison below follows those two structures.",
+  "verdict": "A small team that wants to start without a subscription should read Crowdin's free plan and its annual organization billing before committing. A team that prefers a published monthly rate and a short trial can compare Lokalise's Explorer, Growth and Advanced prices, then ask for an Enterprise quote if the seats grow. The decision turns on billing shape more than on feature lists.",
+  "pick_a": "Pick Crowdin if a free plan matters at the start, your organization can pay annually, and a catalog of 700+ apps and integrations, including Git sync, is the integration test you apply before choosing a localization tool.",
+  "pick_b": "Pick Lokalise if you want a monthly price on the page, a 14-day trial with no credit card, and AI scoring or custom AI profiles inside the translation workflow so reviewers can compare machine output before a human edit.",
+  "rows": [
+    {
+      "label": "Company",
+      "a": "Crowdin",
+      "b": "Lokalise"
+    },
+    {
+      "label": "Headquarters",
+      "a": "Not stated on the pages opened",
+      "b": "Not stated on the pages opened"
+    },
+    {
+      "label": "Founded",
+      "a": "2009, by Serhiy Dmytryshyn, who is still sole owner",
+      "b": "2017, per its about page"
+    },
+    {
+      "label": "Pricing model",
+      "a": "Subscription; free plan plus Team and Enterprise",
+      "b": "Subscription; three monthly plans plus Enterprise"
+    },
+    {
+      "label": "Entry price",
+      "a": "Free plan; paid plans via Contact Sales",
+      "b": "Explorer USD 149 per month"
+    },
+    {
+      "label": "Billing terms",
+      "a": "Organization plans billed annually only",
+      "b": "Explorer, Growth and Advanced priced monthly; Enterprise by demo"
+    },
+    {
+      "label": "Free option",
+      "a": "Free plan",
+      "b": "14-day free trial, no credit card"
+    },
+    {
+      "label": "Platforms",
+      "a": "Not stated on the pages opened",
+      "b": "Not stated on the pages opened"
+    },
+    {
+      "label": "Main strength",
+      "a": "A free plan plus 700+ apps and integrations, including Git sync",
+      "b": "Published monthly rates with AI scoring, custom AI profiles and an MCP server"
+    },
+    {
+      "label": "Main limit",
+      "a": "Paid plans require a sales quote and organization billing is annual",
+      "b": "Enterprise is quote only and the entry plan costs USD 149 per month"
+    },
+    {
+      "label": "Best for",
+      "a": "Teams that want a free start and a large integration catalog",
+      "b": "Teams that want a visible monthly rate and AI scoring"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "The free plan question",
+      "text": [
+        "Crowdin's pricing page says a free plan is available. That single sentence changes the first conversation: a producer can test the workflow on a small string set before a purchase order is raised.",
+        "Lokalise takes a different route. Its page offers a 14-day trial with no credit card, then three monthly plans. The trial is a window, not a permanent tier, so a team that needs a long evaluation should plan the dates."
+      ]
+    },
+    {
+      "h2": "What the monthly numbers cover",
+      "text": [
+        "Lokalise lists Explorer at USD 149 per month, Growth at USD 379 per month and Advanced at USD 1,049 per month when billed monthly. Enterprise is quote only through a demo. Those are the only plan prices printed on the page opened.",
+        "Crowdin's paid Team and Enterprise plans use a Contact Sales route, and organization plans are billed annually only. The page opened does not print a monthly figure, so the first-year cost depends on a quote."
+      ]
+    },
+    {
+      "h2": "Integrations and the game pipeline",
+      "text": [
+        "Crowdin describes 700+ apps and integrations, with Git integrations for automated content sync, branch-based translation management and over-the-air updates for mobile apps. A game team that keeps strings in Git can map those features to its build.",
+        "Lokalise names Figma, GitHub, GitLab and Jira among its integrations, and lists a Translation API, automated workflows and an MCP server. The page opened does not give an integration count, so compare the named tools with your own stack."
+      ]
+    },
+    {
+      "h2": "Company age and public claims",
+      "text": [
+        "Crowdin's about page says Serhiy Dmytryshyn founded the company in 2009 and remains its sole owner. It also claims 270K+ localization projects and 3.4M+ registered users, and the homepage cites 763 G2 reviews.",
+        "Lokalise says it launched in 2017 as a language-tech B2B SaaS company. Its homepage claims 3,000+ companies, and its about page lists a 97% CSAT score. Treat both sets of numbers as vendor claims, not audited counts."
+      ]
+    },
+    {
+      "h2": "Which page to open first",
+      "text": [
+        "If the question is whether you can start this week, open Crowdin's free plan and check the annual billing rule for organizations. If the question is what a monthly seat costs, open Lokalise's pricing page and read the three plan names.",
+        "Then run the same sample project through both trials or free accounts. Measure the time to import strings, translate a screen and export a build-ready file. The pricing shape matters less if the workflow does not fit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Crowdin have a free plan?",
+      "a": "Yes. Crowdin's pricing page says a free plan is available. Paid Team and Enterprise plans use a Contact Sales option, and organization plans are billed annually only. The free plan is the cheapest way to test the workflow before anyone signs a purchase order."
+    },
+    {
+      "q": "How much does Lokalise cost?",
+      "a": "Lokalise lists Explorer at USD 149 per month, Growth at USD 379 per month and Advanced at USD 1,049 per month when billed monthly. Enterprise is quote only through a demo. Every plan includes a 14-day trial without a credit card."
+    },
+    {
+      "q": "Which platform lists more integrations?",
+      "a": "Crowdin describes 700+ apps and integrations. Lokalise names Figma, GitHub, GitLab and Jira, but the page opened gives no total. Count the integrations you actually use rather than comparing headline numbers, since the tools your own pipeline calls, such as Git, a design tool or a tracker, matter more than the total."
+    },
+    {
+      "q": "Can I try Lokalise without paying?",
+      "a": "Yes. Lokalise says all plans come with a free 14-day trial and no credit card is required. After the trial, the Explorer plan starts at USD 149 per month when billed monthly. Plan the evaluation before the window closes, and decide before the trial ends who owns the account."
+    },
+    {
+      "q": "Which is older?",
+      "a": "Crowdin, founded in 2009 by Serhiy Dmytryshyn, who remains sole owner, according to its about page. Lokalise says it launched in 2017. Company age is not a quality measure; the dates simply record how long each vendor has sold localization software."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Crowdin describes itself as an AI-powered localization platform with custom workflows, vendor management and 700+ apps and integrations.",
+      "url": "https://crowdin.com/"
+    },
+    {
+      "fact": "Crowdin's pricing page says a free plan is available and that organization plans are billed annually only.",
+      "url": "https://crowdin.com/pricing"
+    },
+    {
+      "fact": "Crowdin's about page says Serhiy Dmytryshyn founded the company in 2009 and is still its sole owner.",
+      "url": "https://crowdin.com/about"
+    },
+    {
+      "fact": "Crowdin's about page claims 270K+ localization projects and 3.4M+ registered users.",
+      "url": "https://crowdin.com/about"
+    },
+    {
+      "fact": "Lokalise lists Explorer at USD 149 per month, Growth at USD 379 per month and Advanced at USD 1,049 per month when billed monthly.",
+      "url": "https://lokalise.com/pricing/"
+    },
+    {
+      "fact": "Lokalise says all plans come with a free 14-day trial and no credit card is required.",
+      "url": "https://lokalise.com/pricing/"
+    },
+    {
+      "fact": "Lokalise's about page says it was launched in 2017 and is a language-tech B2B SaaS company.",
+      "url": "https://lokalise.com/about/"
+    }
+  ]
+}

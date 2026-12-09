@@ -1,0 +1,151 @@
+{
+  "slug": "how-to-protect-a-game-server-from-ddos",
+  "title": "How to Protect a Game Server from DDoS Attacks",
+  "description": "DDoS defense for game servers: attack layers, scrubbing routes, latency questions, provider fit and an incident runbook that your team can rehearse together.",
+  "kind": "Field guide",
+  "topic": "Game development",
+  "published": "2026-12-09",
+  "intro": "A game server is a public target with a known address, a fixed port and players who notice every second of downtime, so DDoS protection is the set of network arrangements that absorb hostile traffic before it reaches that address. The choice among providers comes down to where traffic is cleaned, how much latency the detour adds, what attack types are covered and what the contract costs at your size. Cloudflare, Akamai, DDoS-Guard and TCPShield each describe their approach on their own pages, and what follows is the order of work, with a drill and a runbook at the end.",
+  "key_takeaways": [
+    "Know which layer the game is exposed on before you shop; a web-facing launcher and a UDP game port need different defenses.",
+    "Ask where scrubbing happens and what route clean traffic takes, because the detour is where latency is added.",
+    "Match the provider to the community: TCPShield names Minecraft and gaming networks, while Cloudflare and Akamai sell broader network security.",
+    "Read what the free tier includes before assuming it covers a production server.",
+    "Rehearse an attack before one arrives, with a runbook and a named contact who can act at 3 a.m."
+  ],
+  "sections": [
+    {
+      "h2": "Map what an attacker can reach",
+      "paras": [
+        "Start with an inventory, not a vendor call. List every address players connect to: the game port, the login service, the launcher and patch CDN, the website, the status page and any voice service. Note the protocol for each, because TCP and UDP fail in different ways under flood. Then note which of them you control and which sit behind a host or a platform. A protection plan that covers the website but not the game port leaves the most visible service exposed. Rank the list by how much of the player experience each address carries, and protect the top of the list first."
+      ]
+    },
+    {
+      "h2": "Separate volumetric floods from application attacks",
+      "paras": [
+        "Network operators describe protection in layers, and the layers map to different parts of your inventory. DDoS-Guard lists DDoS protection, network protection, a web application firewall and bot mitigation among its features. Cloudflare lists DNS, CDN, WAF, load balancing, rate limiting and bot mitigation on its homepage. Akamai lists Prolexic and a DDoS Protection solution, App & API Protector, Bot Manager, Edge DNS and API security. TCPShield lists Layer 7 filtering, load balancing and fault tolerance. Use those lists to check coverage against your own services; a large volumetric filter does not help with a slow application request pattern, and a WAF does not protect a raw game port."
+      ]
+    },
+    {
+      "h2": "Understand anycast and the scrubbing detour",
+      "paras": [
+        "Most providers advertise a network rather than a single appliance. Cloudflare says its Workers platform runs across a global network of data centers. DDoS-Guard states 4 Tbps of scrubbing capacity and 882,000+ projects under protection on its homepage. Akamai describes itself as a provider of cloud computing, cybersecurity and content delivery. The technical question is not the headline capacity but the path: does clean traffic enter the provider near the player and exit near the server, or take a longer route? Ask for the expected added latency from your three largest player regions, and test it with your own traffic before signing."
+      ]
+    },
+    {
+      "h2": "Match the provider type to the game",
+      "paras": [
+        "Different games attract different operators. TCPShield describes itself as a DDoS protection platform for Minecraft and gaming networks, has operated since 2015 and names MineSuperior, Minehut and Pika Network among its customers. That focus is useful if your server is a Minecraft network with a proxy and many backend instances. Cloudflare and Akamai sell broader network and security services: Cloudflare's homepage leads with Workers and lists network services beside it; Akamai's homepage covers cloud, security and CDN, with free trials linked under Security and Delivery pricing. DDoS-Guard combines DDoS protection with cloud solutions and website protection, with services since 2011 through IQWeb FZ-LLC."
+      ]
+    },
+    {
+      "h2": "Read the commercial model carefully",
+      "paras": [
+        "Cloudflare's homepage says pricing is pay for what you use, with CPU-time based billing rather than wall-clock time, and points to a plans page that was not opened for this guide. Akamai promotes US$100 in credits for Akamai Cloud and links free trials under Security and Delivery pricing. DDoS-Guard's homepage advertises no hidden charges and an Activate protection button, but prices are not shown on the pages reviewed. TCPShield says to start protecting your network at no cost and to get protected for free, with plan names and prices on a pricing page that was not opened. In each case, ask for a written quote at your expected peak traffic and a statement of what happens when you exceed it."
+      ]
+    },
+    {
+      "h2": "Ask where the traffic is cleaned and who configures it",
+      "paras": [
+        "The operating model matters as much as the technology. Some providers route traffic through their network by changing DNS; others use a tunnel, a proxy or a dedicated scrubbing center. Ask each vendor to draw the path from player to game server, name every hop, and say which settings you control in a dashboard. For a game studio without a network engineer, a provider that configures the protection and monitors it is worth more than a lower headline price. For a team with its own operations staff, a self-service rule set may be preferable."
+      ]
+    },
+    {
+      "h2": "Run a failover drill",
+      "paras": [
+        "Do not wait for a real attack to learn how the setup behaves. Book a maintenance window and rehearse the parts you can control."
+      ],
+      "list": [
+        "Record baseline latency and packet loss from three regions with protection on and off.",
+        "Change the game server's origin address and confirm the protected hostname still resolves.",
+        "Simulate a traffic spike within the limits of your own infrastructure, or ask the provider for a controlled test.",
+        "Watch the provider dashboard and your game metrics side by side for the same ten minutes.",
+        "Kill one protected route and confirm the fallback path carries players.",
+        "Time how long it takes to reach a human at the provider during the drill."
+      ],
+      "ordered": true,
+      "after": [
+        "Write the numbers down. A provider's support response during a scheduled drill is a fair preview of its response during an incident."
+      ]
+    },
+    {
+      "h2": "Write the incident runbook",
+      "paras": [
+        "An attack is a bad time to discover that the vendor contact lives in an inbox on the server that is down. Keep a one-page runbook in a place the on-call person can reach from a phone."
+      ],
+      "list": [
+        "Who declares an incident, and in which channel?",
+        "Which addresses and hostnames are in scope, and who can change DNS or routing?",
+        "What does the provider need to open a ticket: account ID, attack start time, target IP and sample traffic?",
+        "Which status page or player message goes out, and who writes it?",
+        "What is the rollback step if protection itself causes the outage?",
+        "Where are the vendor contacts stored outside the systems that might be down?"
+      ]
+    },
+    {
+      "h2": "Review what the attack taught you",
+      "paras": [
+        "After an event, compare the attack start time with the first player report, the first provider alert and the first mitigation action. If players knew before the dashboard did, add monitoring that sees what they see. If mitigation started before anyone could log in, fix the access path. Keep a short log of attacks with dates, targets, peak traffic if the provider reports it, and the time to recovery. Renewal negotiations get easier with that file, and so does the decision to change providers."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does DDoS protection for a game server cost?",
+      "a": "Pricing models differ. Cloudflare's homepage describes pay-for-what-you-use billing based on CPU time and points to a plans page. Akamai promotes US$100 in cloud credits and lists free trials under Security and Delivery pricing. DDoS-Guard does not show prices on the pages reviewed here. TCPShield says you can start at no cost, with plan prices on a separate pricing page. Ask each for a quote at your peak traffic."
+    },
+    {
+      "q": "Will DDoS protection add latency to my game?",
+      "a": "It can, because clean traffic may travel through a scrubbing network. The size of the effect depends on where traffic enters the provider network and where it exits toward your server. Ask for expected added latency from your main player regions, then measure it with protection on and off. Cloudflare describes a global network of data centers; DDoS-Guard cites 4 Tbps of scrubbing capacity; neither number tells you the route your players will take."
+    },
+    {
+      "q": "What is scrubbing capacity?",
+      "a": "It is the amount of hostile traffic a provider says its network can absorb and filter. DDoS-Guard's homepage states 4 Tbps of scrubbing capacity and 882,000+ projects under protection. Capacity is a vendor claim and not a guarantee for your server, so ask how the figure is measured, whether it is per location or global, and what happens when an attack exceeds it."
+    },
+    {
+      "q": "Does TCPShield only work for Minecraft?",
+      "a": "TCPShield describes itself as a DDoS protection platform for Minecraft and gaming networks, and its homepage names Minecraft networks among its customers. Its feature list includes Layer 7 filtering, load balancing, low latency, fault tolerance and version insights. For other game types, ask the vendor directly about protocol support before planning around it, because the pages reviewed do not describe a non-Minecraft deployment."
+    },
+    {
+      "q": "What should I ask a DDoS provider before signing?",
+      "a": "Ask where traffic is scrubbed, which routes clean traffic takes, and what added latency to expect in your main regions. Ask which attack types are covered by the plan and which cost extra. Get a written quote at your peak traffic and a statement of overage terms. Finally, ask how support works during an incident and whether you can run a controlled test before launch."
+    }
+  ],
+  "related_categories": [
+    "best-ddos-protection-for-game-servers",
+    "best-game-server-hosting-providers",
+    "best-dedicated-game-server-orchestration-platforms"
+  ],
+  "related_guides": [
+    "how-to-host-a-dedicated-server-for-an-indie-game",
+    "how-to-build-a-multiplayer-game-backend",
+    "how-to-set-up-anti-cheat-for-a-multiplayer-game"
+  ],
+  "sources": [
+    {
+      "title": "Cloudflare homepage",
+      "url": "https://cloudflare.com",
+      "publisher": "Cloudflare"
+    },
+    {
+      "title": "Akamai homepage",
+      "url": "https://akamai.com",
+      "publisher": "Akamai Technologies"
+    },
+    {
+      "title": "About DDoS-Guard",
+      "url": "https://ddos-guard.net/about-us",
+      "publisher": "DDoS-Guard"
+    },
+    {
+      "title": "DDoS-Guard homepage",
+      "url": "https://ddos-guard.net/",
+      "publisher": "DDoS-Guard"
+    },
+    {
+      "title": "TCPShield homepage",
+      "url": "https://tcpshield.com",
+      "publisher": "TCPShield"
+    }
+  ]
+}

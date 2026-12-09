@@ -1,0 +1,161 @@
+{
+  "slug": "how-to-plan-and-run-a-game-jam",
+  "title": "How to Plan and Run a Game Jam",
+  "description": "A game jam plan for small teams: rules, theme reveal, engine choice, itch.io submissions, judging, prizes and a schedule the organizers can run again.",
+  "kind": "Field guide",
+  "topic": "Game development",
+  "published": "2026-12-09",
+  "reviewed": "2026-12-09",
+  "intro": "A game jam is a timed build event where teams make a small playable game around a shared theme, then submit it for judging. The organizer's job is to make the constraints clear, keep the build window short enough to finish, and run a submission and judging process that treats every entrant the same. This guide covers the rules page, engine choice, the itch.io submission flow, moderation, scoring and the follow-up that makes the next jam easier.",
+  "key_takeaways": [
+    "Write the rules, theme and deadline before you invite anyone, so every entrant works from the same constraints.",
+    "Choose the engine for the team's existing skills, not for the feature list on the homepage.",
+    "Test the upload flow on the host platform before deadline day, not during it.",
+    "Publish the judging rubric with the rules so scores can be checked against stated criteria.",
+    "Keep the jam page and developer logs after the event; they are the record entrants will link to."
+  ],
+  "sections": [
+    {
+      "h2": "Fix the format before the theme",
+      "paras": [
+        "A jam has five decisions that shape everything else: whether it runs online or in person, whether teams or solo entrants are allowed, how long the build window lasts, what the theme is, and how entries are judged. Make those decisions in writing before the announcement. Changing the length or the team rules halfway through is the fastest way to lose trust.",
+        "The theme should be narrow enough to spark an idea and open enough that several genres fit. A single word works better than a sentence, because it leaves room for interpretation and gives judges something concrete to score. Publish the theme at the start of the build window, not weeks ahead, unless the format is explicitly a long-running challenge.",
+        "Decide where the jam lives. itch.io lists Game jams in its main navigation and presents itself as a place to find and share indie games for free, which makes it a natural home for a small event. The jam page there can hold the rules, the theme, the deadline and the submissions in one place."
+      ]
+    },
+    {
+      "h2": "Put the rules on one page",
+      "paras": [
+        "Every dispute after a jam traces back to a rule nobody wrote down. Cover eligibility, team size, asset sourcing, tools, content limits, licensing, the deadline and the late policy. Say whether pre-made assets are allowed and, if they are, whether they must be credited. Say whether the game must be made during the window."
+      ],
+      "list": [
+        "Who can enter: age, location, team or solo, number of people per team.",
+        "What must be new: code, art, audio, and whether engine templates count as new work.",
+        "What must be credited: third-party assets, fonts, music, tools and tutorials.",
+        "What is banned: hateful content, ripped assets, unlicensed music, harassment of other entrants.",
+        "How the game is submitted: build format, browser or download, and any file size limit the host allows.",
+        "When the deadline falls, in which timezone, and what happens to a late upload.",
+        "Who judges, what criteria they use, and how ties are broken.",
+        "What rights entrants keep and what permission they give the organizer to show their game."
+      ],
+      "after": [
+        "Keep the page short enough to read in one sitting. A rules page that runs to several screens will not be read, and an unread rule cannot be enforced fairly."
+      ]
+    },
+    {
+      "h2": "Pick an engine the team already knows",
+      "paras": [
+        "The engine decision is a scheduling decision. A team that spends the early part of the jam learning a new tool will not finish. Ask each team which engine they can open and build in without a tutorial, and let them use it. The organizer's job is to make sure the submission format works with whatever they choose.",
+        "Two free options cover most small teams. Godot is a free, open-source 2D and 3D engine, with a node and scene system, GDScript, C#, C++ or GDExtension for code, and export to desktop, mobile and the web. Its homepage lists a Windows editor download and notes that console exports go through third-party publishers, which matters if the jam has a console category. GameMaker is a 2D engine the vendor calls a free, friendly indie game engine; the free tier needs no credit card and includes upload to GX.games, while commercial release needs the Professional tier and console release the Enterprise tier, with no prices shown on the homepage.",
+        "Check the output format against the host. itch.io's homepage lists Free games, On Sale and With demo as browse categories and offers a desktop app for installing and managing games, so a downloadable build and a browser build can both find an audience. If the jam requires a browser-playable entry, confirm the engine's web export works before the theme drops; Godot's homepage notes that C# on the web needs Godot 3, which is the kind of detail to discover early. For a wider comparison, see the [2D engine ranking](/software/best-2d-game-engines)."
+      ]
+    },
+    {
+      "h2": "Run the build window on a published clock",
+      "paras": [
+        "A schedule that lives only in the organizer's head produces confusion at the end, when it is most expensive. Publish the clock at the start: theme reveal, any midpoint check-in, the soft deadline for uploading a test build, the hard deadline, and the judging window.",
+        "Use one timezone as the reference and show the equivalent in UTC. Put the deadline on the jam page and repeat it in every update. If the host platform shows a countdown, check that it matches the written time before entrants rely on it."
+      ],
+      "ordered": true,
+      "list": [
+        "Announce the theme and open submissions at the same moment.",
+        "Post a midpoint update with the remaining time and a reminder of the submission fields.",
+        "Open a test upload window before the deadline so teams can confirm their build runs on the host.",
+        "Close new submissions at the published time and mark the jam as in judging.",
+        "Publish the shortlist and the scoring window.",
+        "Announce results and open the jam page for feedback."
+      ],
+      "after": [
+        "A test upload window is the single most useful item on that list. Treat upload as a failure point in its own right: a finished game that will not upload is a missing entry."
+      ]
+    },
+    {
+      "h2": "Make the submission form do the work",
+      "paras": [
+        "The submission form is where a jam succeeds or fails operationally. Ask for the build, a short description, the controls, the team credits, the engine and a cover image. Require the credits field even for solo entrants, because asset attribution is the most common gap in jam entries.",
+        "On itch.io, the jam page collects entries and the site's navigation includes Developer Logs, which gives teams a place to write up what they built. Point entrants at that option in the rules if you want post-jam write-ups; it gives judges context and gives the next jam a record.",
+        "Test the form yourself with a dummy entry before opening it. Upload a build from each supported engine, open it on a clean machine, and check that the page shows the controls and credits. Fix the form then, while nobody is waiting."
+      ]
+    },
+    {
+      "h2": "Moderate entries and the chat around them",
+      "paras": [
+        "A code of conduct with no enforcement is decoration. Name a moderator, give entrants a private reporting route, and state what happens when a report is upheld: the entry is removed, the entrant is disqualified, or both. Keep the decision log so the same case is handled the same way next time.",
+        "Asset checks matter as much as behavior. Ripped art, unlicensed music and stolen code are common in timed events, and a jam that publishes such entries inherits the problem. Check the credits against the assets, and ask for a source file or purchase record when something looks out of place.",
+        "Moderate the organizer's own updates too. A single clear post per milestone beats a stream of messages that entrants mute. If the jam has a chat space, pin the rules and the deadline and keep the rest of the channel for questions."
+      ]
+    },
+    {
+      "h2": "Score entries against a published rubric",
+      "paras": [
+        "Judging is the part entrants remember. Publish the criteria with the rules and use the same scale for every entry. A workable set is theme use, fun in the first few minutes, polish, originality and technical execution, with each criterion scored on a small fixed scale and the total used to rank.",
+        "Separate the judges from the entries. A judge with a team in the jam should not score that team's entry, and a judge who helped build an entry should declare it. If the pool is small, bring in outside judges for the top places.",
+        "Record scores per criterion, not just a final rank. When an entrant asks why their game placed where it did, a per-criterion sheet answers the question without an argument. Publish the winners and, if the entrants agree, a short note on what the top entries did well."
+      ]
+    },
+    {
+      "h2": "Decide prizes before the winners",
+      "paras": [
+        "Prize decisions belong in the rules, not in the results post. Say what the prizes are, how many places get one, whether they are per category or overall, and how a winner claims them. A digital key or a store credit is easy to deliver; hardware, a contract or a trip needs an owner and a deadline.",
+        "A prize that depends on a sponsor should be confirmed in writing before the jam opens. If the sponsor withdraws, the rules should say what replaces the prize or that the category is judged for recognition only. Entrants forgive a smaller prize more easily than a promised one that never arrives.",
+        "Ask winners before publishing their real names or links, and keep the delivery record with the results. A jam that pays out promptly gets a reputation that carries into the next edition."
+      ]
+    },
+    {
+      "h2": "Close the jam and keep the record",
+      "paras": [
+        "The event ends at the results post, but the value comes from what you keep. Ask winners and finalists for permission to feature their games, keep the jam page live, and collect the build links in one list. itch.io's homepage lists Sales and Bundles among its sections, which gives an organizer a route to a later bundle if entrants opt in.",
+        "Write a short postmortem while the details are fresh: how many entries arrived, which engines were used, where the submission flow broke, how many reports were upheld, and what you would change. The numbers come from your own form and host, not from a benchmark, and they are the only reliable guide for the next run.",
+        "Set the date for the next jam before the postmortem ends. A repeatable event needs a repeatable calendar, and the second run is where the rules page, the form and the rubric start to pay back the work."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long should a game jam last?",
+      "a": "There is no fixed length. Pick a window your team can staff for moderation and judging, and one that matches the scope you ask for. A short window pushes entrants toward small, finished games; a longer one allows more polish but raises the chance teams abandon their entry. Publish the exact start and end times with a timezone, and do not move them after the theme is out."
+    },
+    {
+      "q": "Do game jams need a theme?",
+      "a": "A theme gives judges a common criterion and gives entrants a starting point, so most jams use one. Keep it to a word or a short phrase and reveal it when the build window opens. If you skip the theme, replace it with another constraint such as a genre, a mechanic or an asset pack, or the entries will be too different to compare."
+    },
+    {
+      "q": "Should a jam allow pre-made assets?",
+      "a": "Many jams allow them if they are credited, because art and audio take time that small teams do not have. State the rule either way: which asset types are allowed, whether they must be created before the window, and how they appear in the credits. Unlicensed music and ripped art should be banned outright, with removal as the penalty."
+    },
+    {
+      "q": "What engine should a first-time jam team use?",
+      "a": "The one the team can already build in. Godot is free and open source, covers 2D and 3D, and exports to desktop, mobile and the web; GameMaker is a 2D engine with a free tier that includes upload to GX.games and needs a paid tier for commercial release. Neither charges for its free tier, so familiarity and export format should decide."
+    },
+    {
+      "q": "How should a jam handle late submissions?",
+      "a": "Write the rule before the deadline and apply it to everyone. Options include a short grace period announced in advance, accepting the last uploaded build without exception, or marking late entries as non-competing. Whichever you choose, make the host's clock the reference and say so on the jam page, so no entrant is surprised by the cutoff."
+    }
+  ],
+  "related_categories": [
+    "best-2d-game-engines",
+    "best-open-source-game-engines",
+    "best-version-control-for-game-development"
+  ],
+  "related_guides": [
+    "how-to-choose-a-game-engine",
+    "how-to-run-a-game-playtest"
+  ],
+  "sources": [
+    {
+      "title": "itch.io",
+      "url": "https://itch.io/",
+      "publisher": "itch.io"
+    },
+    {
+      "title": "Godot Engine",
+      "url": "https://godotengine.org/",
+      "publisher": "Godot Foundation"
+    },
+    {
+      "title": "GameMaker",
+      "url": "https://gamemaker.io/",
+      "publisher": "GameMaker"
+    }
+  ]
+}

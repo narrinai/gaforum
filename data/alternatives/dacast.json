@@ -1,0 +1,220 @@
+{
+  "slug": "dacast",
+  "subject": "Dacast",
+  "subject_site": "https://www.dacast.com",
+  "title": "Dacast Alternatives in 2026",
+  "published": "2026-12-09",
+  "description": "Seven video platforms to weigh against Dacast, from Brightcove and Vimeo to Mux and Cloudflare Stream, with the pricing each vendor shows and the trade-offs.",
+  "category": "best-video-hosting-platforms-for-business",
+  "intro": "Dacast is a live streaming and video hosting platform for organizations that broadcast on a schedule, with plans at $39, $63 and $165 per month and a 14-day free trial on its pricing page. It covers RTMP, SRT and HLS streaming, OTT and video on demand. Teams move away when they want per-minute billing, a developer API, a free plan or a platform built around events and webinars. The seven services below all host or stream business video. Each note says where the pricing model differs and what a team gives up, with figures only where the page states them.",
+  "why_switch": [
+    "You want usage-based pricing instead of a monthly plan, which api.video and Mux both offer per minute.",
+    "You need a video API for your own product, which Mux, api.video and Cloudflare Stream provide.",
+    "You want a free plan rather than a trial, which Vimeo offers with Start for free.",
+    "You want a platform that also runs webinars or virtual classrooms, as Kaltura and Vimeo do.",
+    "You need on-premises or air-gapped streaming, which Wowza's Streaming Engine supports.",
+    "You already run on Cloudflare and want video from the same vendor, which Cloudflare Stream provides."
+  ],
+  "picks": [
+    {
+      "slug": "brightcove",
+      "name": "Brightcove",
+      "site": "https://www.brightcove.com",
+      "best_for": "Enterprise video with OTT",
+      "pricing": "No prices shown on the site; the vendor directs visitors to Contact Sales and Request a Demo.",
+      "free_plan": "Unknown",
+      "note": "Brightcove describes its platform as video hosting and streaming for organizations that host, share and monetize video, with live streaming, OTT and developer APIs on the product list. The homepage offers Contact Sales and Request a Demo instead of prices, so cost is a conversation rather than a table. Against Dacast's three published plans, that means more sales contact and a wider enterprise feature set. It suits a media or brand operation that needs OTT and an API.",
+      "sources": [
+        {
+          "fact": "Brightcove describes its platform as a secure, scalable video hosting and streaming platform for hosting, sharing and monetizing video.",
+          "url": "https://www.brightcove.com"
+        },
+        {
+          "fact": "The Brightcove site footer reads 2026 Brightcove Inc.",
+          "url": "https://www.brightcove.com"
+        },
+        {
+          "fact": "The Brightcove homepage lists live streaming, OTT and developer APIs among its product features.",
+          "url": "https://www.brightcove.com"
+        },
+        {
+          "fact": "The Brightcove homepage offers Contact Sales and Request a Demo instead of published prices.",
+          "url": "https://www.brightcove.com"
+        }
+      ]
+    },
+    {
+      "slug": "vimeo",
+      "name": "Vimeo",
+      "site": "https://vimeo.com",
+      "best_for": "Hosting, webinars and OTT",
+      "pricing": "Free plan with Start for free; paid plans through the upgrade page; enterprise plans via Contact sales.",
+      "free_plan": "Free plan",
+      "note": "Vimeo is an all-in-one video platform for creating, managing and sharing video, with webinars, live streaming, OTT and on-demand sales among its products. A Start for free option sits on the homepage and the upgrade page describes plans from free to enterprise, without prices in the text read. It gives a team a free plan rather than Dacast's 14-day trial, but the monthly figures need the upgrade page. Pick it when hosting and webinars share one tool.",
+      "sources": [
+        {
+          "fact": "Vimeo describes itself as an all-in-one video platform for creating, managing and sharing video.",
+          "url": "https://vimeo.com"
+        },
+        {
+          "fact": "The Vimeo homepage offers a Start for free option, and its upgrade page describes plans from free to enterprise.",
+          "url": "https://vimeo.com/upgrade-plan"
+        },
+        {
+          "fact": "The Vimeo homepage lists webinars, live streaming, Vimeo OTT and Vimeo On Demand among its products.",
+          "url": "https://vimeo.com"
+        }
+      ]
+    },
+    {
+      "slug": "api-video",
+      "name": "api.video",
+      "site": "https://api.video/",
+      "best_for": "Developer API with per-minute pricing",
+      "pricing": "Pay-as-you-go with free encoding; hosting from $0.00285 per minute stored per month and delivery from $0.0017 per minute delivered.",
+      "free_plan": "Free",
+      "note": "api.video is a video API for hosting, managing and delivering on-demand and live video inside websites and apps, and the pricing page publishes per-minute rates: $0.00285 per minute stored per month and $0.0017 per minute delivered, with free encoding. The free sandbox limits videos to 30 seconds, adds a watermark and deletes them after 24 hours. That is a very different cost model from Dacast's monthly plans. Choose it when your developers own the player experience.",
+      "sources": [
+        {
+          "fact": "api.video is a video API platform that lets developers host, manage and deliver on-demand and live-streaming video in their websites and apps.",
+          "url": "https://api.video/"
+        },
+        {
+          "fact": "Pricing is pay-as-you-go with free encoding, hosting from $0.00285 per minute stored per month and delivery from $0.0017 per minute delivered.",
+          "url": "https://api.video/pricing/"
+        },
+        {
+          "fact": "The free plan is a sandbox with all features where videos are limited to 30 seconds, carry a watermark and are deleted after 24 hours.",
+          "url": "https://api.video/pricing/"
+        }
+      ]
+    },
+    {
+      "slug": "mux",
+      "name": "Mux",
+      "site": "https://www.mux.com/",
+      "best_for": "Video API with usage credits",
+      "pricing": "Pay as you go is free to start with no platform or per-seat fee, a $20 monthly usage credit, and usage rates such as live 1080p Plus encoding at $0.03125 per minute and storage at $0.003 per minute per month.",
+      "free_plan": "Free",
+      "note": "Mux is a video API for developers covering streaming, moderation, search, analytics and video transformation, with a Mux Player and data product. Its pricing page lists live 1080p Plus encoding at $0.03125 per minute, storage at $0.003 per minute per month, 100,000 free delivery minutes each month, and Launch and Scale plans at $20 and $500 per month. A Dacast customer gets a developer-first platform and loses the flat monthly bundle.",
+      "sources": [
+        {
+          "fact": "Mux is a video API platform for developers covering streaming, moderation, search, analytics and video transformation.",
+          "url": "https://www.mux.com/"
+        },
+        {
+          "fact": "Mux states it is free to start with no credit card required and that Pay as you go has no platform fee and no per-seat fee.",
+          "url": "https://www.mux.com/pricing"
+        },
+        {
+          "fact": "The pricing page lists live 1080p Plus encoding at $0.03125 per minute and storage at $0.003 per minute per month, with 100,000 delivery minutes free each month.",
+          "url": "https://www.mux.com/pricing"
+        },
+        {
+          "fact": "The pricing page lists plans Launch ($20/month for a $100 credit) and Scale ($500/month for a $1,000 credit).",
+          "url": "https://www.mux.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "cloudflare-stream",
+      "name": "Cloudflare Stream",
+      "site": "https://www.cloudflare.com/products/cloudflare-stream/",
+      "best_for": "Video inside Cloudflare",
+      "pricing": "The page does not state per-minute prices or a free tier; it describes pricing as simple and predictable and links to a separate pricing page.",
+      "free_plan": "Unknown",
+      "note": "Cloudflare Stream stores, encodes and delivers live and on-demand video, with RTMP and SRT ingest, HLS and DASH output, automatic encoding and a built-in player. The product page describes pricing as simple and predictable and points to a separate pricing page, so the rate is not in the text read. For a team already on Cloudflare, keeping video in the same account is the draw. What Dacast adds is a managed interface and a published plan.",
+      "sources": [
+        {
+          "fact": "Cloudflare Stream is a managed video platform for storing, encoding and delivering live and on-demand video.",
+          "url": "https://www.cloudflare.com/products/cloudflare-stream/"
+        },
+        {
+          "fact": "The product page lists RTMP/SRT ingest and HLS/DASH output, with automatic encoding and global delivery.",
+          "url": "https://www.cloudflare.com/products/cloudflare-stream/"
+        },
+        {
+          "fact": "Per-minute prices are not shown on the product page; the vendor refers to a separate pricing page.",
+          "url": "https://www.cloudflare.com/products/cloudflare-stream/"
+        }
+      ]
+    },
+    {
+      "slug": "kaltura",
+      "name": "Kaltura",
+      "site": "https://corp.kaltura.com",
+      "best_for": "Events, webinars and classrooms",
+      "pricing": "Plans include a free trial and a limited trial; other plans are quoted (Get a quote).",
+      "free_plan": "Free trial",
+      "note": "Kaltura is an enterprise video company with a video portal, events and webinars, virtual classrooms, a streaming platform and a content management system, plus conversational AI avatars. The pricing page offers a free trial and a limited trial, then quoted plans that can be mixed and matched with sales. Where Dacast sells a streaming package, Kaltura sells an event and learning platform. Choose it when webinars or classrooms are the use case; accept that the price is a quote.",
+      "sources": [
+        {
+          "fact": "Kaltura describes itself as an enterprise video company with products for video portals, events and webinars, virtual classrooms and streaming.",
+          "url": "https://corp.kaltura.com"
+        },
+        {
+          "fact": "The Kaltura pricing page offers a free trial and a limited trial, and lists quoted plans for webinars, virtual events and digital video.",
+          "url": "https://corp.kaltura.com/pricing/"
+        },
+        {
+          "fact": "The Kaltura homepage lists education, media and telecom suites, and a developer suite.",
+          "url": "https://corp.kaltura.com"
+        },
+        {
+          "fact": "Kaltura's pricing page states visitors can get a quote from sales to mix and match solutions.",
+          "url": "https://corp.kaltura.com/pricing/"
+        }
+      ]
+    },
+    {
+      "slug": "wowza",
+      "name": "Wowza",
+      "site": "https://www.wowza.com",
+      "best_for": "Self-hosted streaming server",
+      "pricing": "Pricing page offers a trial and premium support plans; no price amounts appear in the pages opened.",
+      "free_plan": "Free trial",
+      "note": "Wowza sells Streaming Engine as video streaming server software for live and on-demand video, deployable on-premises, in the cloud, at the edge or air-gapped, plus Flowplayer OVP as a managed platform. The pricing page offers a trial and premium support plans without amounts in the pages read. It is the option for a broadcaster that wants to run the server itself, which Dacast's hosted plans do not offer. Expect to own the infrastructure work.",
+      "sources": [
+        {
+          "fact": "Wowza describes its Streaming Engine as video streaming server software for live and on-demand video, deployable on-prem, in the cloud, at the edge or air-gapped.",
+          "url": "https://www.wowza.com"
+        },
+        {
+          "fact": "Wowza's product list includes Flowplayer OVP, described as a fully managed, cloud-based streaming platform for live and on-demand video.",
+          "url": "https://www.wowza.com"
+        },
+        {
+          "fact": "The Wowza pricing page offers a Start a Trial option and lists premium support plans.",
+          "url": "https://www.wowza.com/pricing"
+        },
+        {
+          "fact": "The Wowza site footer reads 2007-2026 Wowza Media Systems, LLC.",
+          "url": "https://www.wowza.com"
+        }
+      ]
+    }
+  ],
+  "how_to_pick": "Work out who operates the video. If your developers build the product and want an API, start with Mux, api.video or Cloudflare Stream, all of which bill for use. If a marketing or events team needs a tool it can run without engineers, look at Vimeo and Kaltura, or stay with Dacast's published plans. If the requirement is on-premises or air-gapped delivery, Wowza is the only page here that lists those deployments. Then match the price model to your volume: per-minute billing rewards low and uneven usage, while a monthly plan is easier to budget when you stream on a schedule.",
+  "faqs": [
+    {
+      "q": "Which Dacast alternative has the lowest published entry price?",
+      "a": "The pages read do not give a clean comparison. Dacast lists $39 per month as its first plan with a 14-day trial. api.video charges $0.00285 per minute stored and $0.0017 per minute delivered with free encoding. Mux has a $20 monthly usage credit and 100,000 free delivery minutes. Vimeo offers a free plan without a price in the text."
+    },
+    {
+      "q": "Can I avoid a monthly subscription?",
+      "a": "Mux and api.video bill by usage, with free starting allowances. Cloudflare Stream describes pricing as simple and predictable on a separate page. Dacast's plans are monthly at $39, $63 and $165. A monthly plan is easier to forecast; usage billing follows your actual minutes, which can be cheaper in a quiet month and dearer in a busy one."
+    },
+    {
+      "q": "Which option supports on-premises streaming?",
+      "a": "Wowza's Streaming Engine can run on-premises, in the cloud, at the edge or air-gapped, and its Flowplayer OVP is a fully managed cloud option. No other page in this group lists an on-premises deployment for its core product. Dacast is a hosted platform with RTMP, SRT and HLS streaming."
+    },
+    {
+      "q": "What does Dacast charge extra for?",
+      "a": "The Dacast pricing page states that multi-CDN and China live and VOD are add-ons at an extra charge, and that high-volume plans are quoted. The base plans are $39, $63 and $165 per month with a 14-day free trial. Add-on costs are not given in the text read, so ask for a quote if you need either."
+    },
+    {
+      "q": "Which platform covers webinars and virtual classrooms?",
+      "a": "Kaltura lists events and webinars, virtual classrooms and a video portal, and offers a free trial and a limited trial before quotes. Vimeo lists webinars alongside hosting and OTT. Dacast's pages describe live streaming, video on demand, OTT and an API, not class or webinar tooling. Match the platform to the format your team actually runs."
+    }
+  ]
+}

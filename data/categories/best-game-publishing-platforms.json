@@ -1,0 +1,474 @@
+{
+  "slug": "best-game-publishing-platforms",
+  "name": "game publishing platforms",
+  "title": "Best Game Publishing Platforms in 2026",
+  "group": "Game development",
+  "hub": "games",
+  "published": "2026-12-09",
+  "reviewed": "2026-12-09",
+  "summary_line": "Where studios publish and sell games, from Steam and GOG to browser portals such as CrazyGames and Poki, ranked for indie and mid-size teams.",
+  "definition": "A game publishing platform is a storefront or distribution service where a developer lists a finished game for players to buy, download or play in a browser. The platform supplies the store page, payment handling, download or streaming delivery and usually some discovery, review and community features. Some platforms also sell bundles, run subscriptions or process in-game purchases for the studio.",
+  "intro": "Shipping a game is one decision, and publishing it is another. A studio can put the same build on a PC storefront, an indie marketplace and a browser portal, and each route brings different reach, file requirements and payment terms. This ranking covers ten places to publish, from Valve's Steam store to HTML5 portals such as CrazyGames, Poki and GameDistribution, plus a bundle seller and a webstore service. We read the vendor pages opened for this batch, compared the platforms, engines and features each one lists, and noted which publish a price, a commission or neither. No storefront supplied a revenue-share percentage on its opened page, so the entries say that plainly rather than filling the gap. The order reflects fit for an indie or mid-size studio that wants reach without a publisher deal.",
+  "criteria": [
+    {
+      "heading": "Audience reach the platform actually claims",
+      "text": "Every storefront here makes a size claim, and the claims differ in kind. Poki's developer page cites 100 million monthly players across browsers, CrazyGames cites 20,000,000 players for its HTML5 and WebGL catalog, Amazon points to customers in over 236 countries and territories, and GameDistribution lists 3K+ puzzle, 5K+ exclusive and 22K+ casual games. Steam and GOG describe store features but put no audience number on the pages opened. Treat each figure as the vendor's own count, and weigh whether the audience matches your genre rather than the headline total."
+    },
+    {
+      "heading": "Commission, payout and what the store keeps",
+      "text": "Revenue terms are the least documented part of this niche. None of the ten vendors printed a commission percentage on the page opened for this batch. CrazyGames says developers can earn revenue, Poki says developers get paid and Tebex sells store checkout through a sales conversation, but all three leave the rate out. Amazon Appstore says a developer account is free and shows no commission figure. Humble Bundle is the exception on price, listing Humble Choice at EUR 12.99 per month. Ask for the payout terms in writing before you upload a build."
+    },
+    {
+      "heading": "Build formats and engine coverage",
+      "text": "A portal only takes what its runtime can run. CrazyGames names Unity WebGL exports plus Phaser, Construct, Cocos and Godot, which tells a browser team its engine is likely supported. GOG sells Windows, Mac and Linux downloads, itch.io lets players browse browser, macOS and Linux titles, and Amazon Appstore lists Fire OS, Android, iOS, PC, Mac and cross-platform publishing. Xbox Store covers Xbox consoles and PC, and Steam does not state a platform list on the opened page. Check the export target before you plan a port."
+    },
+    {
+      "heading": "Store tools that cut work after launch",
+      "text": "The listing is the start, and the surrounding tools decide how much you build yourself. Steam links Discussions, Workshop, Market and Broadcasts under its Community menu and offers Remote Play. itch.io runs game jams, developer logs, sales and bundles, and ships a desktop app for installing games. Poki handles playtesting, in-house QA, player acquisition and brand protection for its developers. Amazon Appstore lists a Developer Promotions Console and AI-powered porting tools. Tebex adds webstores, checkout and store protection for studios selling outside a storefront."
+    }
+  ],
+  "market_notes": [
+    "Price disclosure is thin across the ten listings. Only Humble Bundle shows a figure on its opened page, Humble Choice at EUR 12.99 per month with an annual plan under $13 per month. Three platforms state a free route in plain terms: itch.io describes free play and sharing, Poki offers free playtesting, and Amazon Appstore says developer registration is free. Humble Bundle lists no free tier, and six vendors leave the free option unknown. One vendor fills a country field, GameDistribution at Schiphol-Rijk in the Netherlands; the others name a company, or none, but give no location on the pages opened.",
+    "The list divides into four kinds of outlet. PC storefronts (Steam, GOG, Xbox Store, Humble Bundle) sell premium downloads or subscriptions. Browser portals (CrazyGames, Poki, GameDistribution) run HTML5 and WebGL games inside a page. itch.io is an open indie marketplace with jams and dev logs, Amazon Appstore is a device store for Fire hardware, and Tebex is a monetization layer rather than a discovery store. The trade-off is control against reach: a portal brings an audience and its ad or revenue terms, while a direct store page keeps the relationship and asks you to bring the traffic."
+  ],
+  "how_to_choose": [
+    {
+      "title": "Match the outlet to how the game runs",
+      "text": "Decide first whether the build is a download or a browser game, because that choice removes half the list. A Windows, Mac or Linux build points to Steam, GOG or itch.io. A Unity WebGL or HTML5 build points to CrazyGames, Poki or GameDistribution. A Fire tablet or Fire TV title points to Amazon Appstore, and a console release points to Xbox Store. Listing the same game in two categories is possible, but each outlet has its own submission and file rules to meet."
+    },
+    {
+      "title": "Ask for the payout terms in writing",
+      "text": "Because no vendor in this batch printed a commission rate, the rate has to come from a conversation or a contract. Ask each platform what share it keeps, when it pays, what it deducts for refunds and payment fees, and whether a minimum payout applies. Tebex routes this through Talk to sales, and Poki and CrazyGames both say developers earn money without a number on the page. Put the answers beside your sales forecast so a headline audience figure does not hide a weak split."
+    },
+    {
+      "title": "Check discovery, not just distribution",
+      "text": "A storefront that lists your game but never surfaces it is only hosting. Look at what each platform does to put titles in front of players: Steam has a discovery queue, wishlists and a community menu, itch.io has jams, dev logs and sales, and Poki and CrazyGames run their own portals with player bases. Read whether the platform promises placement, curation or promotion, and treat any claim as the vendor's own until you see the terms. Budget some traffic of your own either way."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the best game publishing platform in 2026?",
+      "a": "Steam is the strongest default for a studio selling a PC download, because it combines a store, wishlists, a discovery queue, Workshop and community tools in one place. itch.io is the better first stop for a small indie release, a game jam build or a free title, since it is built around open publishing. CrazyGames is the better choice when the game is HTML5 or Unity WebGL and you want browser players."
+    },
+    {
+      "q": "Can one game go on Steam, itch.io and a browser portal at once?",
+      "a": "Yes, and many studios do, but the builds differ. Steam, GOG and itch.io take downloadable builds, while CrazyGames, Poki and GameDistribution run HTML5 or WebGL versions in a browser. Xbox Store covers Xbox consoles and PC, and Amazon Appstore lists Fire OS, Android, iOS, PC and Mac. Each outlet sets its own submission rules, so plan separate exports rather than assuming one file fits all."
+    },
+    {
+      "q": "Which platforms let a developer start without paying?",
+      "a": "itch.io is the clearest case, describing free finding and sharing of indie games. Poki offers its playtesting free to developers, and Amazon Appstore says registering a developer account is free. Steam, GOG, Xbox Store, GameDistribution and Tebex do not state a signup fee on the pages opened, and Humble Bundle lists no free plan. A free start does not settle the payout rate, so ask about that separately."
+    },
+    {
+      "q": "Where do browser portals fit for a PC studio?",
+      "a": "They are a second audience, not a replacement for a PC store. CrazyGames says it reaches 20,000,000 players with HTML5 and WebGL games, Poki cites 100 million monthly players, and GameDistribution supplies HTML5 games to websites and messengers. A studio with a Unity project can export to WebGL, which CrazyGames lists alongside Phaser, Construct, Cocos and Godot. The catch is that a browser build must run on modest hardware and inside a page."
+    },
+    {
+      "q": "Is GOG only for old games?",
+      "a": "No. GOG describes itself as offering classic and new games for Windows, Mac and Linux, all DRM-free, with free goodies and a 30-day money-back guarantee. The homepage tagline talks about keeping classics alive, but the catalog covers current releases too, sold as one-time purchases through Buy now or Pre-order. A studio that wants a DRM-free edition alongside a Steam release can treat GOG as a second storefront rather than an archive."
+    },
+    {
+      "q": "Do I need a publisher or just a storefront?",
+      "a": "A storefront only lists and sells the game. Steam, GOG, Xbox Store and itch.io provide the page, delivery and some community tools, and the marketing and funding stay with you. Steam does not state a revenue share on the opened page, and neither GOG nor Xbox Store prints a commission there. A publisher deal brings money and promotion but takes a share and often control, so compare the two before signing."
+    },
+    {
+      "q": "How does Tebex differ from a storefront?",
+      "a": "Tebex is a monetization layer rather than a place players browse for new games. It provides webstores, checkout and store protection for studios selling directly, and its homepage claims $1.5B processed, 45K+ businesses, 130+ payment methods and 70+ countries. Pricing is not stated, and the site routes buyers to Talk to sales or Open Account. Use it alongside a storefront when you want to sell items or currency on your own site."
+    }
+  ],
+  "related": [
+    "best-game-payment-and-web-shop-platforms",
+    "best-game-launchers-and-library-managers",
+    "best-in-game-advertising-platforms",
+    "best-mobile-game-ad-networks-and-mediation",
+    "best-game-market-intelligence-tools",
+    "best-game-analytics-software"
+  ],
+  "tools": [
+    {
+      "slug": "steam",
+      "name": "Steam",
+      "site": "https://store.steampowered.com",
+      "company": "Valve Corporation",
+      "country": "",
+      "tagline": "Valve's PC store, community and Workshop in one place",
+      "best_for": "PC studios wanting one broad storefront",
+      "pricing": "No prices are shown on the pages opened.",
+      "pricing_model": "Not stated",
+      "free_plan": "Unknown",
+      "platforms": "Not stated on the vendor page",
+      "features": [
+        "Game store",
+        "Community discussions",
+        "Workshop",
+        "Market",
+        "Broadcasts",
+        "Remote Play"
+      ],
+      "summary": "Valve's store is the widest PC audience, with wishlists, a discovery queue, Workshop and community pages on the same platform.",
+      "verdict": "Steam earns the top place because it bundles the store, wishlists, a discovery queue, community discussions, Workshop, a Market and broadcasts in one Valve-run platform. The homepage is titled Welcome to Steam and links those areas from its menus, so a studio can sell a game and run its community without a second service. Remote Play adds a way to stream a title to another device, and a mobile app exists. Steam does not print prices or a platform list on the pages opened, so the commercial terms need a separate conversation.",
+      "weaknesses": "The opened pages show no price, revenue share or submission fee, and no list of supported platforms, so a studio cannot model costs from the public site alone. The store is also crowded, and the page makes no promise of placement. Community tools bring moderation work that someone on the team must own.",
+      "wrong_for": "Teams shipping only a browser game should look at CrazyGames or Poki; those wanting a DRM-free download store can add GOG.",
+      "sources": [
+        {
+          "fact": "The Steam store home page is titled Welcome to Steam and lists the store, discovery queue, wishlist and community sections.",
+          "url": "https://store.steampowered.com"
+        },
+        {
+          "fact": "The Steam store links to Discussions, Workshop, Market and Broadcasts under its Community menu.",
+          "url": "https://store.steampowered.com"
+        },
+        {
+          "fact": "The Steam Remote Play page is copyright Valve Corporation.",
+          "url": "https://store.steampowered.com/remoteplay"
+        }
+      ]
+    },
+    {
+      "slug": "itch-io",
+      "name": "itch.io",
+      "site": "https://itch.io/",
+      "company": "",
+      "country": "",
+      "tagline": "Open indie marketplace with jams, dev logs and a desktop app",
+      "best_for": "Indies publishing free or small games",
+      "pricing": "Homepage describes finding and sharing indie games online for free; no paid plan for players is listed on the opened page",
+      "pricing_model": "Free",
+      "free_plan": "Free",
+      "platforms": "Browser, macOS and Linux titles browsable by tag; desktop app for installing and managing games",
+      "features": [
+        "Indie game store",
+        "Game jams",
+        "Developer logs",
+        "Sales and bundles",
+        "Desktop app",
+        "Community"
+      ],
+      "summary": "The simplest route from a finished build to a public page, with jams, dev logs and sales built into the marketplace.",
+      "verdict": "itch.io places second because it removes the gatekeeping that stops small games from shipping. The homepage describes a simple way to find and share indie games online for free, and the navigation lists game jams, developer logs, community, sales and bundles, so a release can arrive with a dev diary and a jam entry beside it. Players can browse free games, on-sale titles and demos, and a desktop app installs and manages what they download. A studio can publish without a fee shown on the page.",
+      "weaknesses": "The opened page gives no audience count, no revenue terms and no submission checklist, so the commercial side stays unclear. Discovery depends on tags, jams and sales rather than a large storefront algorithm. Premium PC buyers may still expect a Steam listing, so itch.io rarely replaces it.",
+      "wrong_for": "A studio that needs console certification or a large premium PC storefront should start with Steam or Xbox Store instead.",
+      "sources": [
+        {
+          "fact": "itch.io describes itself as a simple way to find and share indie games online for free.",
+          "url": "https://itch.io/"
+        },
+        {
+          "fact": "The homepage offers a desktop app to install and manage games.",
+          "url": "https://itch.io/"
+        },
+        {
+          "fact": "The homepage navigation lists Game jams, Developer Logs, Community, Sales and Bundles.",
+          "url": "https://itch.io/"
+        }
+      ]
+    },
+    {
+      "slug": "crazygames",
+      "name": "CrazyGames",
+      "site": "https://developer.crazygames.com",
+      "company": "",
+      "country": "",
+      "tagline": "Browser portal for HTML5 and Unity WebGL games",
+      "best_for": "Browser games seeking a large portal",
+      "pricing": "The developer portal says developers can earn revenue; no revenue share figure is shown on the page opened.",
+      "pricing_model": "Not stated",
+      "free_plan": "Unknown",
+      "platforms": "Web browsers; HTML5 and WebGL; Unity WebGL, Phaser, Construct, Cocos, Godot supported",
+      "features": [
+        "HTML5 game publishing",
+        "Unity WebGL support",
+        "Game monetization",
+        "Game management dashboard"
+      ],
+      "summary": "A portal built for browser builds, with named engine support and a stated reach of 20 million players.",
+      "verdict": "CrazyGames takes third because it gives a browser build a ready audience and states its engine coverage. The developer portal says a studio can publish, manage and monetize browser games, and it lists Unity WebGL exports alongside Phaser, Construct, Cocos and Godot, which covers most small-team stacks. The portal claims a reach of 20,000,000 players for HTML5 and WebGL games. For a studio with a WebGL prototype, that is a faster route to players than a download store, and the management dashboard keeps updates in one place.",
+      "weaknesses": "No revenue share appears on the page, so the earnings side cannot be budgeted from it. The platform takes browser games only, which rules out a premium download or console release. The 20 million figure is the vendor's own claim and says nothing about how a new title will be placed.",
+      "wrong_for": "Studios with a Windows or console build should use Steam or Xbox Store; those wanting playtesting support may prefer Poki.",
+      "sources": [
+        {
+          "fact": "The CrazyGames Developer Portal says developers can publish, manage and monetize their browser games.",
+          "url": "https://developer.crazygames.com"
+        },
+        {
+          "fact": "The developer portal says it reaches 20,000,000 players with HTML5 and WebGL games.",
+          "url": "https://developer.crazygames.com"
+        },
+        {
+          "fact": "The developer portal lists support for game engines including Unity WebGL exports, Phaser, Construct, Cocos and Godot.",
+          "url": "https://developer.crazygames.com"
+        }
+      ]
+    },
+    {
+      "slug": "poki",
+      "name": "Poki",
+      "site": "https://developers.poki.com/",
+      "company": "",
+      "country": "",
+      "tagline": "Web game platform with playtesting and QA for developers",
+      "best_for": "Web developers wanting playtesting and reach",
+      "pricing": "Poki Playtesting is offered for free to developers; the developer page says developers get paid but states no revenue share figure on the page opened.",
+      "pricing_model": "Not stated",
+      "free_plan": "Free",
+      "platforms": "Web browsers, across all devices (per developer page)",
+      "features": [
+        "Playtesting",
+        "In-house QA",
+        "Player acquisition",
+        "Brand protection",
+        "Custom game analytics"
+      ],
+      "summary": "A developer program around a large web audience, with free playtesting and in-house QA alongside player acquisition.",
+      "verdict": "Poki ranks fourth for teams that want help beyond a listing. Its developer page describes a web gaming platform with 100 million monthly players and a program that handles in-house QA, player acquisition, brand protection and monetization for developers. Playtesting is offered free, which is unusual in this batch, and the page says developers can apply to be showcased and get paid in a few steps. The audience is browser players across devices, so a premium download or console title does not belong here.",
+      "weaknesses": "The revenue share is not printed on the page, and neither is a submission checklist or a platform list beyond browsers. The 100 million monthly player and 500+ developer figures are vendor claims. A studio keeps less control over store presentation than on Steam or its own site.",
+      "wrong_for": "A PC or console studio should choose Steam or GOG; a studio with a small HTML5 test build might try CrazyGames first for its named engine support.",
+      "sources": [
+        {
+          "fact": "Poki for Developers describes Poki as a web gaming platform with 100 million monthly players.",
+          "url": "https://developers.poki.com/"
+        },
+        {
+          "fact": "Poki for Developers says Poki Playtesting gives developers instant feedback for free.",
+          "url": "https://developers.poki.com/"
+        },
+        {
+          "fact": "The Poki developer page says developers can apply to be showcased on the platform and get paid in a few steps.",
+          "url": "https://developers.poki.com/"
+        }
+      ]
+    },
+    {
+      "slug": "gog",
+      "name": "GOG",
+      "site": "https://www.gog.com/en/",
+      "company": "GOG sp. z o.o.",
+      "country": "",
+      "tagline": "DRM-free store for classic and new PC games",
+      "best_for": "DRM-free premium PC releases",
+      "pricing": "Games are bought individually (Buy now or Pre-order), and some items are listed as free. The homepage advertises a 30-day money-back guarantee.",
+      "pricing_model": "One-time license",
+      "free_plan": "Unknown",
+      "platforms": "Windows, Mac, Linux",
+      "features": [
+        "DRM-free games",
+        "Windows, Mac and Linux downloads",
+        "Free goodies",
+        "30-day money-back guarantee"
+      ],
+      "summary": "A curated DRM-free PC storefront with a 30-day money-back guarantee, sold through one-time purchases rather than a subscription.",
+      "verdict": "GOG fills the DRM-free slot in a PC release plan. The store sells classic and new games for Windows, Mac and Linux without DRM, adds free goodies and backs purchases with a 30-day money-back guarantee. Individual games use Buy now or Pre-order, some titles are free, and the homepage tagline speaks to players keeping classics alive. A studio that wants a second PC storefront with a different audience can list here beside Steam, though the page gives no commission rate or audience count to weigh.",
+      "weaknesses": "The opened pages show no revenue share, no audience figure and no submission requirements. The catalog leans on curated PC titles, so a mobile or browser game has no route in. Some players read the store as a home for older games, which can affect how a new release is discovered.",
+      "wrong_for": "A studio with a browser or mobile game should publish through CrazyGames, Poki or Amazon Appstore; a Steam-first release can treat GOG as a second listing.",
+      "sources": [
+        {
+          "fact": "GOG offers the best classic and new games for Windows, Mac and Linux, DRM-free, with free goodies and a 30-day money-back guarantee.",
+          "url": "https://www.gog.com/en/"
+        },
+        {
+          "fact": "GOG product pages offer Buy now and Pre-order options for individual games, as well as free titles.",
+          "url": "https://www.gog.com/en/"
+        },
+        {
+          "fact": "The copyright notice on the GOG about page is held by GOG sp. z o.o.",
+          "url": "https://www.gog.com/about_gog"
+        }
+      ]
+    },
+    {
+      "slug": "xbox-store",
+      "name": "Xbox Store",
+      "site": "https://www.xbox.com/nl-NL/",
+      "company": "",
+      "country": "",
+      "tagline": "Microsoft's console and PC store with Game Pass",
+      "best_for": "Console and PC releases on Xbox",
+      "pricing": "Games are sold individually, Game Pass is offered as a subscription, and free-to-play games are listed, with no prices stated in the opened text.",
+      "pricing_model": "Not stated",
+      "free_plan": "Unknown",
+      "platforms": "Xbox consoles and PC (Xbox on PC)",
+      "features": [
+        "PC game store",
+        "Game Pass subscription",
+        "Xbox Cloud Gaming",
+        "Free-to-play games",
+        "Backward compatible games",
+        "Xbox Play Anywhere"
+      ],
+      "summary": "The console route into Microsoft's store, with Game Pass, Cloud Gaming and Play Anywhere as the main draw for players.",
+      "verdict": "Xbox Store is the pick for a studio with a console build. The official site sells consoles, games and accessories, including PC games and Game Pass, and lists Xbox Cloud Gaming, Xbox Play Anywhere and free-to-play games among its store categories. A Game Pass purchase option sits beside the game purchase options, so a title can reach subscribers as well as buyers. The page names no commission, no submission steps and no prices in the opened text, so the deal terms are not visible from the store alone.",
+      "weaknesses": "Prices, revenue share and certification requirements are absent from the opened page, which makes planning hard for a small team. The store is tied to Xbox consoles and PC, so PlayStation, Switch and browser players need other outlets. A Game Pass deal is negotiated separately and is not described on the page.",
+      "wrong_for": "A studio without a console build should start with Steam or itch.io, and a browser game belongs on CrazyGames or Poki.",
+      "sources": [
+        {
+          "fact": "The Xbox official site offers consoles, games and accessories, including PC games and Game Pass.",
+          "url": "https://www.xbox.com/nl-NL/"
+        },
+        {
+          "fact": "The Xbox site lists Xbox Cloud Gaming, Xbox Play Anywhere and free-to-play games among its store categories.",
+          "url": "https://www.xbox.com/nl-NL/"
+        },
+        {
+          "fact": "The Xbox site has a Game Pass purchase option alongside game purchase options.",
+          "url": "https://www.xbox.com/nl-NL/"
+        }
+      ]
+    },
+    {
+      "slug": "amazon-appstore",
+      "name": "Amazon Appstore",
+      "site": "https://developer.amazon.com/apps-and-games",
+      "company": "Amazon.com, Inc.",
+      "country": "",
+      "tagline": "Amazon's app and game store for Fire devices",
+      "best_for": "Fire tablet and Fire TV releases",
+      "pricing": "Developer account registration is free; the pages opened state no commission figure.",
+      "pricing_model": "Not stated",
+      "free_plan": "Free",
+      "platforms": "Fire OS, Android, iOS, PC, Mac and cross platform; Fire TV and Fire tablets",
+      "features": [
+        "Fire TV distribution",
+        "Fire tablet distribution",
+        "Vega OS and Vega SDK 2.0",
+        "Developer Promotions Console",
+        "Device specs documentation",
+        "AI-powered porting tools"
+      ],
+      "summary": "A route to Fire tablets and Fire TV, with a free developer account and a stated reach of 236 countries.",
+      "verdict": "Amazon Appstore earns a place for studios that target Fire hardware. The developer portal says a team can test and publish apps and games for Fire OS, Android, iOS, PC, Mac and cross platform, and that apps reach customers in over 236 countries and territories. Registering a developer account is free, and the portal offers device specs, a Developer Promotions Console, Vega OS with the Vega SDK 2.0, and AI-powered porting tools. That mix suits a mobile or living-room title more than a premium PC release.",
+      "weaknesses": "No commission percentage appears on the opened pages, so the payout is unclear. The store's identity is tied to Amazon devices even though the portal lists wider platforms. A studio outside the Fire ecosystem gets less from the listing, and no audience number for games is given.",
+      "wrong_for": "A PC-first studio should use Steam or GOG, while a browser game belongs on CrazyGames, Poki or GameDistribution instead of a device store.",
+      "sources": [
+        {
+          "fact": "Amazon Appstore's developer portal says developers can test and publish apps and games for Fire OS, Android, iOS, PC, Mac and cross platform.",
+          "url": "https://developer.amazon.com/apps-and-games"
+        },
+        {
+          "fact": "The developer portal says registering a developer account is easy and free.",
+          "url": "https://developer.amazon.com/apps-and-games"
+        },
+        {
+          "fact": "The developer portal says apps can reach customers in over 236 countries and territories.",
+          "url": "https://developer.amazon.com/apps-and-games"
+        },
+        {
+          "fact": "The developer portal footer names Amazon.com, Inc. or its affiliates as the copyright holder.",
+          "url": "https://developer.amazon.com/apps-and-games"
+        }
+      ]
+    },
+    {
+      "slug": "gamedistribution",
+      "name": "GameDistribution",
+      "site": "https://gamedistribution.com/",
+      "company": "Azerion (copyright line on the about page)",
+      "country": "Netherlands",
+      "tagline": "HTML5 game distribution for websites and messengers",
+      "best_for": "HTML5 games for publisher websites",
+      "pricing": "Not published on the opened pages; the site has a Games For Business section and a Dev Panel link.",
+      "pricing_model": "Not stated",
+      "free_plan": "Unknown",
+      "platforms": "Websites and messengers (HTML5 games), per the homepage",
+      "features": [
+        "HTML5 games",
+        "White label gaming solution",
+        "Direct game integration",
+        "Licensed content",
+        "Dev Panel"
+      ],
+      "summary": "A distribution network that places HTML5 games on other sites, with a white label option and a large catalog.",
+      "verdict": "GameDistribution is a different kind of outlet: it supplies HTML5 games to websites and messengers rather than running one consumer portal. The homepage describes a Games For Business section, a White Label Gaming Solution and Direct Game Integration, and lists 3K+ puzzle games, 5K+ exclusive games and 22K+ casual games. The about page gives an address in Schiphol-Rijk, the Netherlands, and a copyright line for Azerion. A web studio that wants its game embedded across partner sites can use that network.",
+      "weaknesses": "The opened pages carry no revenue share, no submission terms and no audience count, so a developer cannot judge the payout from the site. The model suits casual HTML5 titles, not premium downloads. The catalog totals are vendor figures and include games from many studios, which says little about any single release.",
+      "wrong_for": "A studio with a premium PC game should choose Steam or GOG, and one wanting a consumer portal with playtesting should look at Poki.",
+      "sources": [
+        {
+          "fact": "The GameDistribution homepage describes HTML5 games for websites and messengers, with a Games For Business section.",
+          "url": "https://gamedistribution.com/"
+        },
+        {
+          "fact": "The homepage lists a White Label Gaming Solution and 'Direct Game Integration'.",
+          "url": "https://gamedistribution.com/"
+        },
+        {
+          "fact": "The about page gives the address Boeing Avenue 30, 1119 PE Schiphol-Rijk, The Netherlands.",
+          "url": "https://gamedistribution.com/about"
+        }
+      ]
+    },
+    {
+      "slug": "humble-bundle",
+      "name": "Humble Bundle",
+      "site": "https://www.humblebundle.com/",
+      "company": "Humble Bundle Inc.",
+      "country": "",
+      "tagline": "Pay-what-you-want bundles plus the Humble Choice subscription",
+      "best_for": "Bundles, charity drives and subscriptions",
+      "pricing": "Humble Choice is listed at EUR 12.99 per month on the homepage, and an annual plan works out to under $13 per month; bundles are pay what you want, and 5% of Humble Choice supports charity.",
+      "pricing_model": "Subscription",
+      "free_plan": "None",
+      "platforms": "Web",
+      "features": [
+        "Humble Choice monthly subscription",
+        "Pay-what-you-want bundles",
+        "Store with member savings",
+        "Charity contributions"
+      ],
+      "summary": "A bundle store and a monthly subscription that puts games in front of deal hunters and supports charity.",
+      "verdict": "Humble Bundle is less a storefront and more a promotion channel. Its about page describes limited-time collections of games, books and software where buyers pay what they want and choose where the money goes. The homepage lists Humble Choice at EUR 12.99 per month, with an annual plan under $13 per month, and says 5% of membership supports charity. The about page claims over 47,000,000 bundles sold and names Humble Bundle Inc. as a brand of IGN Entertainment. A bundle can lift a back catalog.",
+      "weaknesses": "There is no free plan, and the opened pages say nothing about what a developer receives per bundle or how a title is selected. Bundles are time-limited promotions rather than a permanent store page. The 47 million figure covers books and software as well as games.",
+      "wrong_for": "A studio wanting a permanent listing should use Steam or itch.io; one that needs a webstore and checkout can look at Tebex.",
+      "sources": [
+        {
+          "fact": "Humble Bundles are limited-time collections of games, books and software, where you can pay what you want and choose where your money goes.",
+          "url": "https://www.humblebundle.com/about"
+        },
+        {
+          "fact": "The homepage lists Humble Choice for EUR 12.99 per month and says an annual plan costs less than $13 USD per month.",
+          "url": "https://www.humblebundle.com/"
+        },
+        {
+          "fact": "The Humble Bundle about page states that Humble Bundle Inc. is a brand of IGN Entertainment, Inc.",
+          "url": "https://www.humblebundle.com/about"
+        }
+      ]
+    },
+    {
+      "slug": "tebex",
+      "name": "Tebex",
+      "site": "https://www.tebex.io/",
+      "company": "Tebex",
+      "country": "",
+      "tagline": "Webstores, checkout and store protection for game studios",
+      "best_for": "Studios selling items directly",
+      "pricing": "Not stated on the page; the site offers Talk to sales and Open Account buttons.",
+      "pricing_model": "Not stated",
+      "free_plan": "Unknown",
+      "platforms": "Not stated on the vendor page",
+      "features": [
+        "Webstores",
+        "Checkout",
+        "Store Protection",
+        "D2C",
+        "Server monetization",
+        "Operations"
+      ],
+      "summary": "A monetization layer for direct sales, with webstores, checkout and store protection behind a sales conversation with the vendor.",
+      "verdict": "Tebex sits last because it does not bring players the way a storefront does. It describes itself as a game monetization extension that carries the operational complexity behind game monetization, and its menu lists Webstores, Checkout and Store Protection. The homepage claims $1.5B processed, 45K+ businesses monetizing, 130+ payment methods and 70+ countries. Pricing is not stated, and the site offers Talk to sales and Open Account buttons. It is the piece to add when a studio sells currency or items on its own site.",
+      "weaknesses": "No price or rate is printed, so cost only arrives through a sales call. The service handles payments and store operations, not discovery, so it cannot replace a listing on a storefront. The processed volume and business counts are vendor claims, not audited figures.",
+      "wrong_for": "A studio that still needs an audience should publish on Steam or CrazyGames first, then consider Tebex for direct sales.",
+      "sources": [
+        {
+          "fact": "Tebex describes itself as a game monetization extension that carries the operational complexity behind game monetization.",
+          "url": "https://www.tebex.io/"
+        },
+        {
+          "fact": "The products in the menu are Webstores, Checkout and Store Protection.",
+          "url": "https://www.tebex.io/"
+        },
+        {
+          "fact": "Pricing is not stated on the page; it offers Talk to sales and Open Account buttons.",
+          "url": "https://www.tebex.io/"
+        }
+      ]
+    }
+  ]
+}

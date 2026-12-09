@@ -1,0 +1,227 @@
+{
+  "slug": "mari",
+  "subject": "Mari",
+  "subject_site": "https://www.foundry.com/products/mari",
+  "title": "Mari Alternatives in 2026",
+  "published": "2026-12-09",
+  "category": "best-game-art-and-animation-software",
+  "description": "Eight Mari alternatives for 3D texture painting, including Substance 3D Painter, 3D-Coat, ArmorPaint and Blender, with license terms from each vendor page.",
+  "intro": "Mari is The Foundry Visionmongers' 3D texture and digital painting software, which the vendor says handles all aspects of 3D texture and digital painting. It is sold by subscription: EUR 629 per year or EUR 78 per month, rent at EUR 859 per quarter, or a EUR 1,009 subscribe option, with a free trial. Studios weigh alternatives when they want a lower commitment, a trial-first start, a one-time license, or procedural material authoring that happens before painting. The eight tools below cover those cases, each described with the terms its vendor page publishes.",
+  "why_switch": [
+    "The yearly subscription is EUR 629, and the other options charge differently: 3D-Coat sells a EUR 379 license and Blender and Krita cost nothing.",
+    "Substance 3D Painter starts with a 30-day free trial, so the choice can be made after painting real assets rather than on a first invoice.",
+    "3D-Coat adds retopology and voxel sculpting to the painting stage in one EUR 379 license.",
+    "Material Maker authors PBR materials procedurally from graphs of over 200 nodes before any brush touches the model.",
+    "Toolbag 5 brings baking and rendering next to texturing, which reduces hand-offs across separate tools.",
+    "Blender and Krita are open source, which suits studios that want the painting step inside a free suite or a free 2D canvas."
+  ],
+  "picks": [
+    {
+      "slug": "substance-3d-painter",
+      "name": "Substance 3D Painter",
+      "site": "https://adobe.com/products/substance3d-painter",
+      "best_for": "Real-time texturing with a trial",
+      "pricing": "A 30-day free trial and a Buy now step, with no amount in the page text.",
+      "free_plan": "Free trial",
+      "note": "Substance 3D Painter is Adobe's 3D painting software for texturing, and the vendor page promises real-time texture painting through Try Painter and the Substance 3D Collection. The route in is a 30-day free trial, then Buy now; the page text gives no figures, so a studio has to confirm the price elsewhere. For a Mari user the appeal is a free start, against Mari's EUR 629-per-year subscription or a EUR 859 quarterly rent. What you give up is Mari's dedicated texture focus, which Adobe's page does not match stage for stage. 3D-Coat lists a EUR 379 license.",
+      "sources": [
+        {
+          "fact": "The page says 'Paint game-changing textures in real time' and offers Try Painter and the Substance 3D Collection.",
+          "url": "https://adobe.com/products/substance3d-painter"
+        },
+        {
+          "fact": "The page says 'Get started with a 30 day free trial' and has a Buy now button.",
+          "url": "https://adobe.com/products/substance3d-painter"
+        },
+        {
+          "fact": "The Adobe product page is titled '3D painting software for texturing' and describes Substance 3D Painter.",
+          "url": "https://adobe.com/products/substance3d-painter"
+        }
+      ]
+    },
+    {
+      "slug": "3d-coat",
+      "name": "3D-Coat",
+      "site": "https://3dcoat.com",
+      "best_for": "One-time license with retopology",
+      "pricing": "License EUR 379, with updates at EUR 45 from month 13 or EUR 90 from month 25, each including 12 months of free updates.",
+      "free_plan": "Unknown",
+      "note": "3D-Coat combines voxels and polygons for model creation, and its buy page adds retopology, texturing, a GPU node system and photogrammetry on a EUR 379 license. Updates cost EUR 45 from month 13 or EUR 90 from month 25, each with 12 months of free updates, and it runs on Windows, macOS and Linux. A Mari subscriber gains a one-time price and retopology in the same window. The trade-off is that the money buys a modeling package with painting inside it, not a subscription to a painting-only tool. Substance 3D Painter starts with a trial.",
+      "sources": [
+        {
+          "fact": "3DCoat's buy page lists a licence at EUR 379.",
+          "url": "https://3dcoat.com/buy/"
+        },
+        {
+          "fact": "3DCoat's buy page says the subsequent update costs EUR 45 from month 13 or EUR 90 from month 25, each with 12 months of free updates.",
+          "url": "https://3dcoat.com/buy/"
+        },
+        {
+          "fact": "3DCoat's homepage describes the application as combining voxels and polygons for 3D model creation.",
+          "url": "https://3dcoat.com"
+        }
+      ]
+    },
+    {
+      "slug": "armorpaint",
+      "name": "ArmorPaint",
+      "site": "https://armorpaint.org",
+      "best_for": "Node-based PBR painting, stand-alone",
+      "pricing": "No price is shown on the pages opened.",
+      "free_plan": "Unknown",
+      "note": "ArmorPaint is stand-alone software for physically-based texture painting on 3D models, built on node-based materials, fill layers and brush nodes. Its AI models are published under open source licenses and run locally, with a recommended 6 GB of video memory. No price appears on the vendor pages we opened. A Mari user looking for a lighter painting tool gains a node-driven texture setup and no visible subscription on the page. What you give up is published support terms and a known license price, since neither is stated. 3D-Coat lists a EUR 379 license.",
+      "sources": [
+        {
+          "fact": "ArmorPaint's homepage describes it as stand-alone software for physically-based texture painting on 3D models.",
+          "url": "https://armorpaint.org"
+        },
+        {
+          "fact": "ArmorPaint's homepage says it uses node-based materials, fill layers and brush nodes.",
+          "url": "https://armorpaint.org"
+        },
+        {
+          "fact": "ArmorPaint's homepage says its AI models are published under open source licences and run locally, with a recommended minimum of 6 GB of video memory.",
+          "url": "https://armorpaint.org"
+        }
+      ]
+    },
+    {
+      "slug": "material-maker",
+      "name": "Material Maker",
+      "site": "https://materialmaker.org",
+      "best_for": "Open-source procedural PBR materials",
+      "pricing": "Open source, with donations taken through Patreon.",
+      "free_plan": "Open source",
+      "note": "Material Maker is an open source procedural materials tool that builds PBR materials from graphs of over 200 nodes and exports them for game engines and movie assets. It sits upstream of painting: a Mari user gains a free way to author the base materials that later get painted and switched out. It gives up direct brush work on the model, because the vendor describes a procedural authoring tool rather than a 3D painting stage. Downloads are on itch.io and Steam. 3D-Coat covers the painting step.",
+      "sources": [
+        {
+          "fact": "Material Maker's homepage describes it as the open source procedural materials authoring tool.",
+          "url": "https://materialmaker.org"
+        },
+        {
+          "fact": "Material Maker's homepage says it creates PBR materials using graphs of over 200 nodes.",
+          "url": "https://materialmaker.org"
+        },
+        {
+          "fact": "Material Maker's homepage says materials can be exported for use in game engines and movie assets.",
+          "url": "https://materialmaker.org"
+        }
+      ]
+    },
+    {
+      "slug": "marmoset-toolbag",
+      "name": "Marmoset Toolbag",
+      "site": "https://marmoset.co",
+      "best_for": "Bake, paint and render together",
+      "pricing": "Free Trial and Buy Now links, with no price shown in the page text.",
+      "free_plan": "Free trial",
+      "note": "Toolbag 5 is Marmoset's all-in-one package to bake, texture and render, with UDIMs, a Bevel shader and new painting tools. The homepage offers a free trial and a Buy Now link without a price in the captured text. For a Mari artist, the gain is baking and rendering next to the painting viewport, which trims hand-offs between tools. What it gives up is Mari's dedicated focus on 3D texture and digital painting; Toolbag spreads its effort across bake, texture, render and viewing. 3D-Coat sells a EUR 379 license.",
+      "sources": [
+        {
+          "fact": "Marmoset's homepage describes Toolbag as the all-in-one creative software package for 3D artists to bake, texture and render.",
+          "url": "https://marmoset.co"
+        },
+        {
+          "fact": "Marmoset's homepage says Toolbag 5 is available now, with UDIMs, a Bevel shader and new painting tools.",
+          "url": "https://marmoset.co"
+        },
+        {
+          "fact": "Marmoset's homepage has Free Trial and Buy Now links.",
+          "url": "https://marmoset.co"
+        }
+      ]
+    },
+    {
+      "slug": "blender",
+      "name": "Blender",
+      "site": "https://docs.blender.org/manual/en/latest/",
+      "best_for": "Free suite with a GPL license",
+      "pricing": "No price is shown on the manual pages opened, which document free software under the GPL.",
+      "free_plan": "Open source",
+      "note": "Blender is an open-source 3D creation suite: the manual is titled Blender 5.3 Manual, installs on Linux, macOS, Windows and Steam, and includes a section on free software and the GPL. For a studio paying EUR 629 per year for Mari, the gain is a zero-cost suite that also covers modeling, sculpting, animation and rendering. What you give up is depth in texture tools; a dedicated painting package still fits better once a project needs sustained texture work across a large asset library. 3D-Coat lists a EUR 379 license.",
+      "sources": [
+        {
+          "fact": "The official Blender Manual is titled Blender 5.3 Manual and documents installation on Linux, macOS, Windows and Steam.",
+          "url": "https://docs.blender.org/manual/en/latest/"
+        },
+        {
+          "fact": "The Blender Manual has a section titled 'About Free Software and the GPL'.",
+          "url": "https://docs.blender.org/manual/en/latest/getting_started/about/license.html"
+        },
+        {
+          "fact": "The GitHub repository blender/blender is described as the official mirror of Blender.",
+          "url": "https://github.com/blender/blender"
+        }
+      ]
+    },
+    {
+      "slug": "houdini",
+      "name": "Houdini",
+      "site": "https://www.sidefx.com/products/houdini/",
+      "best_for": "Proc-built environments around textures",
+      "pricing": "A free trial plus Commercial, Indie and Education licenses, with unreadable prices.",
+      "free_plan": "Free trial",
+      "note": "Houdini is procedural software covering modeling, rigging, animation, VFX, look development, lighting and rendering for film, TV, advertising and game pipelines. It pairs with a texture artist by generating the variations and layouts that are then painted. A free trial is available and the licensing menu lists Commercial, Indie and Education licenses, with no readable prices. The gain is procedural scale; the give-up is Mari's direct painting, which stays a separate purchase for most teams. 3D-Coat lists a one-time price.",
+      "sources": [
+        {
+          "fact": "SideFX's Houdini page describes Houdini as 3D procedural software for modelling, rigging, animation, VFX, look development, lighting and rendering in film, TV, advertising and video game pipelines.",
+          "url": "https://www.sidefx.com/products/houdini/"
+        },
+        {
+          "fact": "SideFX's Houdini licensing menu lists Commercial, Indie and Education licences.",
+          "url": "https://www.sidefx.com/products/houdini/"
+        },
+        {
+          "fact": "SideFX's Houdini page offers a free trial with the call to action 'Try Houdini for FREE'.",
+          "url": "https://www.sidefx.com/products/houdini/"
+        }
+      ]
+    },
+    {
+      "slug": "krita",
+      "name": "Krita",
+      "site": "https://krita.org/en/",
+      "best_for": "Free 2D art feeding textures",
+      "pricing": "Free and open source.",
+      "free_plan": "Open source",
+      "note": "Krita is a professional, free and open source painting program made by artists, with version 5.3.4.1 released on October 7, 2026 and an interface in more than 25 languages. It handles the 2D source art that goes into textures rather than painting on the model itself. A texture artist gains a free canvas for decals and hand-painted details; what it gives up is the 3D projection and channel painting a Mari subscription covers. 3D-Coat lists a one-time price.",
+      "sources": [
+        {
+          "fact": "Krita's site describes it as a professional, free and open source painting program made by artists.",
+          "url": "https://krita.org/en/"
+        },
+        {
+          "fact": "Krita's download page lists more than 25 interface languages.",
+          "url": "https://krita.org/en/download/"
+        },
+        {
+          "fact": "Krita's download page lists Krita 5.3.4.1 as the current download, released on 7 October 2026.",
+          "url": "https://krita.org/en/download/"
+        }
+      ]
+    }
+  ],
+  "how_to_pick": "Start with the billing unit. If annual spend is the blocker, put Blender, Krita and Material Maker first, then 3D-Coat's EUR 379 one-time license. If real-time painting with a trial matters more, test Substance 3D Painter. If the texture stage keeps requiring bakes or renders, look at Toolbag. Check what each tool assumes about the model: ArmorPaint recommends 6 GB of video memory, and Houdini carries licenses in several tiers whose prices were not readable. Run one hero asset through a trial before a team commits.",
+  "faqs": [
+    {
+      "q": "Is Substance 3D Painter a fair replacement for Mari?",
+      "a": "Both paint textures, so it is the most direct comparison. Substance 3D Painter offers real-time texture painting and a 30-day free trial before a Buy now step, while Mari costs EUR 629 per year or EUR 78 per month with a free trial. The Adobe page shows no plan price in the readable text, so a studio should confirm the ongoing cost before treating the trial as the full picture."
+    },
+    {
+      "q": "What is the cheapest way to keep 3D texture work in-house?",
+      "a": "Blender and Krita are free and open source, and Material Maker is open source with donations through Patreon. ArmorPaint shows no price on the pages opened, so its cost is not confirmed. For a paid, one-time option, 3D-Coat lists EUR 379 with updates at EUR 45 or EUR 90 depending on timing. Substance 3D Painter, Toolbag and Houdini offer trials but do not show readable prices."
+    },
+    {
+      "q": "Does 3D-Coat include more than painting?",
+      "a": "Yes. 3D-Coat's homepage describes voxels and polygons for 3D model creation, and its listed features cover retopology, texturing, a GPU node system and photogrammetry. The EUR 379 license buys that wider toolset on Windows, macOS and Linux. If you only need painting, 3D-Coat carries more than the job requires; if your team retopologizes and paints in one pass, it combines two steps."
+    },
+    {
+      "q": "How does ArmorPaint charge?",
+      "a": "The ArmorPaint homepage we read states no license amount. The homepage states that its AI models are published under open source licenses and run locally, and recommends at least 6 GB of video memory. A team should check the download page for the current terms before planning a budget around it."
+    },
+    {
+      "q": "Which tools produce textures without painting on the model?",
+      "a": "Material Maker builds PBR materials from procedural graphs of over 200 nodes and exports them for game engines. Krita supplies 2D source art that feeds into textures. Houdini generates environments and variations procedurally. These feed the painting step that Mari serves; they supplement it rather than replace it, and Material Maker and Krita are open source."
+    }
+  ]
+}

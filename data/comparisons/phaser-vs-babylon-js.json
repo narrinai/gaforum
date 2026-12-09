@@ -1,0 +1,158 @@
+{
+  "slug": "phaser-vs-babylon-js",
+  "a": "phaser",
+  "b": "babylon-js",
+  "a_name": "Phaser",
+  "b_name": "Babylon.js",
+  "a_site": "https://github.com/phaserjs/phaser",
+  "b_site": "https://www.babylonjs.com/",
+  "category": "best-open-source-game-engines",
+  "title": "Phaser vs Babylon.js: 2D Game Framework or 3D Web Renderer in 2026",
+  "description": "Phaser is an MIT-licensed 2D HTML5 framework; Babylon.js is a web rendering engine with 3D features but no license shown. Compare scope, license and targets.",
+  "published": "2026-12-09",
+  "intro": "Phaser is a 2D framework for browser games, licensed MIT and maintained by Phaser Studio with an open source community. Babylon.js is a web rendering engine aimed at 3D scenes, with a homepage that lists lighting, atmosphere and Gaussian splat features and does not state a license or a price. One is a complete 2D game stack; the other is a renderer you build on. The choice turns on how much structure the project needs and how much licensing clarity the team wants.",
+  "verdict": "Pick Phaser if the game is 2D, runs in a browser and you want an MIT-licensed framework with a long release history and a large GitHub following. Pick Babylon.js if the project is a 3D scene or a 3D game and you are prepared to confirm license terms with the vendor. For 2D browser work, Phaser answers the licensing question on its own page.",
+  "pick_a": "Pick Phaser if you are shipping a 2D HTML5 game and want a permissive license, JavaScript or TypeScript, and channels such as Discord activities and Twitch overlays. The MIT terms cover commercial releases without a royalty.",
+  "pick_b": "Pick Babylon.js if the scene is 3D, targets WebGPU and needs lighting, atmosphere and material features that a 2D framework does not cover. Confirm the license with the project before a commercial build.",
+  "rows": [
+    {
+      "label": "What it is",
+      "a": "2D game framework for HTML5 games",
+      "b": "Web rendering engine"
+    },
+    {
+      "label": "License",
+      "a": "MIT",
+      "b": "Not stated on the homepage"
+    },
+    {
+      "label": "Price",
+      "a": "Free",
+      "b": "Not stated on the homepage"
+    },
+    {
+      "label": "Rendering",
+      "a": "Canvas and WebGL",
+      "b": "The web and WebGPU"
+    },
+    {
+      "label": "Dimensional focus",
+      "a": "2D",
+      "b": "3D features such as clustered lighting and physically based atmosphere"
+    },
+    {
+      "label": "Language",
+      "a": "JavaScript or TypeScript",
+      "b": "Not named on the homepage"
+    },
+    {
+      "label": "Where it runs",
+      "a": "Desktop and mobile browsers, YouTube Playables, Discord Activities, Reddit games, Twitch overlays",
+      "b": "The web and WebGPU, with Native Runtime and React Native"
+    },
+    {
+      "label": "Tooling",
+      "a": "Node-based render architecture, unified filters, SpriteGPULayer and TilemapGPULayer",
+      "b": "Desktop Babylon.js Editor, Babylon Native Runtime"
+    },
+    {
+      "label": "Release history",
+      "a": "v4.2.1 current; over 13 years of development; 40.7k GitHub stars",
+      "b": "9.0 current; Babylon.js Lite listed for June 17, 2026"
+    },
+    {
+      "label": "Best for",
+      "a": "2D browser games and overlay experiences",
+      "b": "3D scenes and games on the web"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "A framework and a renderer are not the same product",
+      "text": [
+        "Phaser describes itself as a 2D game framework for HTML5 games that run in desktop and mobile browsers. A framework supplies the game loop, sprites, input and the other parts a 2D game expects. That is why its feature list reads like a game toolkit rather than a graphics paper.",
+        "Babylon.js describes itself as a web rendering engine and lists rendering features: clustered lighting, textured area lights, Gaussian splat support, frame graph, dynamic IBL shadows and a physically based atmosphere. Those are scene-level capabilities. A team choosing it is choosing a renderer and then deciding how much game logic to build around it."
+      ]
+    },
+    {
+      "h2": "Licensing: one page answers, one does not",
+      "text": [
+        "Phaser's repository page states the project is licensed under the MIT license, and calls the framework free. That is a clean answer for a legal review, and it matches the project's commercial backing by Phaser Studio alongside the open source community.",
+        "Babylon.js's homepage does not state a license or a price. The omission is not a claim that the engine is paid; it is simply information the page leaves to the repository or documentation. A studio that needs to know the terms before a prototype should open those files first."
+      ]
+    },
+    {
+      "h2": "Where the games run",
+      "text": [
+        "Phaser's platform list goes beyond the browser tab. It names YouTube Playables, Discord Activities, Reddit games and Twitch overlays, and it says iOS, Android, Steam and native apps are reachable through third-party tools. Those channels suit small games that live inside a larger platform.",
+        "Babylon.js centres on the web and WebGPU. The homepage also lists Babylon Native Runtime, Babylon React Native and a desktop Babylon.js Editor. The combination points at 3D experiences that may need a native shell rather than at 2D games embedded in chat or streaming platforms."
+      ]
+    },
+    {
+      "h2": "Release cadence and signals",
+      "text": [
+        "Phaser's repository page references v4.2.1 as the current release and says Phaser 4 is built on a new WebGL renderer. It also reports 40.7k GitHub stars and more than 13 years of active development. Those numbers give a buyer a sense of community size and continuity.",
+        "Babylon.js's homepage welcomes readers to version 9.0 and lists Babylon.js Lite as coming on June 17, 2026. A version number and a scheduled release show active work, though the page does not give a star count or an age for the project. Different signals, both useful."
+      ]
+    },
+    {
+      "h2": "Team skills and the first prototype",
+      "text": [
+        "Phaser asks for JavaScript or TypeScript and gives a 2D structure to fill in. A web developer can often get a sprite moving on day one. The framework's render architecture and filter system are there when the game needs them, but a simple game does not have to use every part.",
+        "Babylon.js asks the team to think in 3D scenes: lights, materials, atmosphere and a frame graph. The desktop editor helps, but the mental model is different from a 2D sprite loop. A studio with 3D artists and a graphics programmer will feel at home sooner than a two-person 2D team."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is Phaser really free?",
+      "a": "Yes. Its official GitHub repository states the project is licensed under the MIT license and describes it as free. The same page names Phaser Studio Inc as the commercial developer working with the open source community. MIT terms let you ship commercial games without a royalty."
+    },
+    {
+      "q": "What license does Babylon.js use?",
+      "a": "The homepage does not say. It also does not show a price, so the page alone cannot tell you whether the engine is free or under what terms. The repository and documentation are the places to confirm the license before a commercial project depends on it."
+    },
+    {
+      "q": "Can Phaser make 3D games?",
+      "a": "Phaser's pages describe a 2D framework for HTML5 games. Its feature list covers Canvas and WebGL rendering, sprites, tilemaps and filters, not 3D scenes. A 3D project belongs with a rendering engine such as Babylon.js rather than with a 2D framework."
+    },
+    {
+      "q": "Which one runs inside Discord or Twitch?",
+      "a": "Phaser names Discord Activities, Twitch overlays, YouTube Playables and Reddit games among the places its games run. Babylon.js's homepage lists the web, WebGPU, a native runtime and React Native, without naming those platform programs. For an embedded 2D game, Phaser documents the channel."
+    },
+    {
+      "q": "Do I need TypeScript for Phaser?",
+      "a": "No. The repository page says Phaser is written for JavaScript or TypeScript, so either works. Teams that already use TypeScript get type definitions; teams that prefer plain JavaScript can start there. The framework does not require a build step on its own."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Phaser is described on its official GitHub repository as a fun, free and fast 2D game framework for HTML5 games.",
+      "url": "https://github.com/phaserjs/phaser"
+    },
+    {
+      "fact": "The repository page states the project is licensed under the MIT license.",
+      "url": "https://github.com/phaserjs/phaser"
+    },
+    {
+      "fact": "The repository page references v4.2.1 as the current release, with Phaser 4 built on a new WebGL renderer.",
+      "url": "https://github.com/phaserjs/phaser"
+    },
+    {
+      "fact": "The repository page says Phaser Studio Inc develops the framework commercially together with an open source community.",
+      "url": "https://github.com/phaserjs/phaser"
+    },
+    {
+      "fact": "The homepage welcomes readers to Babylon.js 9.0.",
+      "url": "https://www.babylonjs.com/"
+    },
+    {
+      "fact": "The homepage lists Babylon Native Runtime, Babylon React Native and a desktop Babylon.js Editor.",
+      "url": "https://www.babylonjs.com/"
+    },
+    {
+      "fact": "The homepage does not state a license or pricing.",
+      "url": "https://www.babylonjs.com/"
+    }
+  ]
+}

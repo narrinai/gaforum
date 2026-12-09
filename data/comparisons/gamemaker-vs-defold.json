@@ -1,0 +1,154 @@
+{
+  "slug": "gamemaker-vs-defold",
+  "a": "gamemaker",
+  "b": "defold",
+  "a_name": "GameMaker",
+  "b_name": "Defold",
+  "a_site": "https://gamemaker.io/",
+  "b_site": "https://defold.com/",
+  "category": "best-2d-game-engines",
+  "title": "GameMaker vs Defold: What Free Covers Before You Ship in 2026",
+  "description": "GameMaker puts commercial and console release in paid tiers; Defold says it is free forever with no royalties. Compare how each 2D engine handles a launch.",
+  "published": "2026-12-09",
+  "intro": "GameMaker and Defold both target 2D games and both let a studio start without paying. They draw the line in different places. GameMaker keeps commercial release and console release in paid tiers, while Defold says it is free forever with no royalties or runtime fee and lists consoles among its export targets. A team comparing the two is really comparing a free download with a paid release step against one free license with a source-available codebase.",
+  "verdict": "Pick GameMaker if you want a guided 2D toolchain with tutorials, a marketplace and GX.games hosting, and you accept that shipping commercially moves you to a paid tier. Pick Defold if you want the license question settled before the first line of code. Ask both vendors for console terms in writing.",
+  "pick_a": "Pick GameMaker if the team is new to 2D development and values tutorials, asset bundles and a marketplace more than a zero-cost commercial license. Budget for the Professional tier before the game earns money.",
+  "pick_b": "Pick Defold if a console launch is likely and you want no royalty, no runtime fee and no upgrade requirement before the game can be sold. The homepage states those terms directly.",
+  "rows": [
+    {
+      "label": "Entry cost",
+      "a": "Free tier, no credit card required",
+      "b": "Free forever, no up-front or licensing cost"
+    },
+    {
+      "label": "Commercial release",
+      "a": "Professional tier allows commercial release; no price shown",
+      "b": "Covered by the free license; no royalties or runtime fee"
+    },
+    {
+      "label": "Console release",
+      "a": "Enterprise tier adds console release; no price shown",
+      "b": "Consoles listed; Xbox free for approved developers from 1.14.0"
+    },
+    {
+      "label": "Free tier extras",
+      "a": "Upload to GX.games",
+      "b": "Live Update, hot reload, profiler and debugger"
+    },
+    {
+      "label": "Game targets",
+      "a": "Windows, Mac, Linux, Android, iOS, HTML5, Xbox Series X|S, PS5, Switch",
+      "b": "Xbox, PS5, PS4, Switch, Steam, Linux, Windows, macOS, iOS, Android, HTML5, Poki, Facebook"
+    },
+    {
+      "label": "Language",
+      "a": "GML",
+      "b": "Not named on the homepage"
+    },
+    {
+      "label": "Editor tooling",
+      "a": "Tutorials, asset bundles, marketplace",
+      "b": "Visual, code and scene editors, ParticleFX and tilemap editors"
+    },
+    {
+      "label": "Editor languages",
+      "a": "Not stated on the homepage",
+      "b": "English, Russian, Chinese and Portuguese"
+    },
+    {
+      "label": "Best for",
+      "a": "New 2D teams that want guided learning",
+      "b": "Teams that want a free license at every stage"
+    },
+    {
+      "label": "Main limit",
+      "a": "Commercial and console shipping sit behind paid tiers with no published prices",
+      "b": "The homepage leaves the scripting language and editor platforms unstated"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "What the free download allows",
+      "text": [
+        "GameMaker's free tier is described as completely free with no credit card required, and the vendor mentions no trial on the homepage. The same page says the free tier includes upload to GX.games, its browser game channel. That gives a new team a place to publish a prototype without buying anything.",
+        "Defold's free license has no tier above it on the page. The homepage says free forever, source available, with no up-front cost, licensing cost, royalties or runtime fee. Live Update, hot reload, a profiler and a debugger are listed as part of the engine rather than as paid extras."
+      ]
+    },
+    {
+      "h2": "The step to a commercial release",
+      "text": [
+        "GameMaker separates a free download from commercial release. The Professional tier allows commercial release, and Enterprise adds release on major console platforms. The homepage gives no price for either tier and lists education licenses without figures. A studio can plan the product, but not the release cost, from this page alone.",
+        "Defold folds commercial use into the free license. The claim is unusually direct: no royalties and no runtime fee. For a small studio, that removes a percentage question from the revenue model. It also means the vendor page does not need a Professional tier for a game that sells."
+      ]
+    },
+    {
+      "h2": "Consoles and the approval path",
+      "text": [
+        "GameMaker places console release in the Enterprise tier, which the homepage does not price. The game target list names Xbox Series X|S, PlayStation 5 and Nintendo Switch, so the capability exists at the top of the ladder. Budgeting starts with a conversation with the vendor.",
+        "On the Defold side, Xbox, PlayStation 5, PlayStation 4 and Nintendo Switch all appear among the targets, and Xbox support from version 1.14.0 is free of charge for approved Xbox developers. Approval by the platform holder still governs access. The difference is that Defold presents consoles as part of the free engine rather than as a separate tier."
+      ]
+    },
+    {
+      "h2": "Tooling and the first project",
+      "text": [
+        "GameMaker lists GML as its language, alongside tutorials, asset bundles and a marketplace. The combination shortens the path from a tutorial to a working prototype. It also means the team learns a language that belongs to this engine, so a later move carries a cost.",
+        "Defold lists separate visual, code and scene editors, plus ParticleFX and tilemap editors for the parts of 2D work that usually need custom tooling. The editor itself is localized in English, Russian, Chinese and Portuguese. The homepage does not name the scripting language, so the docs are the next stop."
+      ]
+    },
+    {
+      "h2": "Track record and storefronts",
+      "text": [
+        "GameMaker's homepage cites UNDERTALE, Hyper Light Drifter and Chicory: A Colorful Tale as backed titles. Those are shipped games with public reputations, which gives a new team a sense of the ceiling. The marketplace adds a second signal: other developers build and sell assets for the tool.",
+        "Defold lists Poki and Facebook among its targets, alongside Steam and the console stores. That range suits small web and social games as well as premium releases. Neither homepage discusses royalties beyond the free claim, so the license file remains the authority for a legal review."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I sell a GameMaker game on the free tier?",
+      "a": "No. The homepage says the free tier is free, while the Professional tier is the one that allows commercial release and Enterprise adds console release. Neither paid tier shows a price on the page, so the cost of selling a game has to come from the vendor."
+    },
+    {
+      "q": "Does Defold take a share of revenue?",
+      "a": "The homepage says Defold is free forever, source available under a developer-friendly license, with no royalties and no runtime fee. That is the vendor's statement, and it is specific enough to quote in a budget. Read the license text for the formal terms."
+    },
+    {
+      "q": "Which engine documents an Xbox path?",
+      "a": "Defold lists Xbox as a target and says support arrives from Defold 1.14.0, free of charge for approved Xbox developers. GameMaker lists Xbox Series X|S as a game target but puts console release in the Enterprise tier, whose price the homepage does not show."
+    },
+    {
+      "q": "What do I give up with Defold?",
+      "a": "The homepage does not name the scripting language, the editor's operating systems or a company behind the project. GameMaker, by contrast, names GML, a marketplace and a tutorial library. Defold asks more of a team that wants everything explained on one page."
+    },
+    {
+      "q": "Which is cheaper for a studio that never ships?",
+      "a": "Defold is free with no tier above it, and GameMaker's free tier costs nothing and needs no credit card. For prototypes that never reach a store, both are zero cost. The difference appears at the moment a game earns money, when GameMaker requires a paid tier."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "GameMaker is described on the vendor homepage as a free 2D game engine, 'The Friendly Indie Game Engine'.",
+      "url": "https://gamemaker.io/"
+    },
+    {
+      "fact": "The free tier is described as completely free with no credit card required; no trial is mentioned on the homepage.",
+      "url": "https://gamemaker.io/"
+    },
+    {
+      "fact": "Professional allows commercial release and Enterprise adds release on major console platforms; the homepage gives no prices for either.",
+      "url": "https://gamemaker.io/"
+    },
+    {
+      "fact": "The homepage lists Windows, Mac, Linux, Android, iOS, HTML5, Xbox Series X|S, PlayStation 5 and Nintendo Switch as game targets.",
+      "url": "https://gamemaker.io/"
+    },
+    {
+      "fact": "The homepage states Defold is free forever, source available under a developer-friendly license, with no royalties and no runtime fee.",
+      "url": "https://defold.com/"
+    },
+    {
+      "fact": "The homepage says Xbox support is available from Defold 1.14.0, free of charge for approved Xbox developers.",
+      "url": "https://defold.com/"
+    }
+  ]
+}

@@ -1,0 +1,489 @@
+{
+  "slug": "best-cloud-workstations-for-game-artists",
+  "name": "cloud workstations for game artists",
+  "title": "Best Cloud Workstations for Game Artists in 2026",
+  "group": "Game development",
+  "hub": "games",
+  "published": "2026-12-09",
+  "reviewed": "2026-12-09",
+  "summary_line": "Cloud workstations put a GPU desktop for modeling, texturing, rendering and animation in a browser, so artists can work without local hardware.",
+  "definition": "A cloud workstation is a rented machine in a data center that the artist reaches over the network, usually in a browser or a thin client. It carries the GPU, RAM and storage that modeling, sculpting, texturing, animation and rendering software expects, while the local device only decodes the picture and sends input. Billing follows the machine by the hour, minute or month.",
+  "intro": "A game artist's machine is a strange purchase. It must carry the GPU, memory and disk that a modeling, sculpting, texturing or lighting package expects, and it sits idle between milestones while the studio still pays for it. Cloud workstations move that hardware to a data center and stream the desktop to whatever screen the artist has. This ranking looks at ten services that touch that job, from per-minute creator desktops to GPU clouds, remote-access apps and one open source streaming client. We read vendor home pages, pricing pages and help centers, compared the billing shapes they publish, noted which ones name a price and which send buyers to sales, and weighed fit for art teams that work in bursts. We ran no benchmark, so every capability below is the vendor's own description. Where a page shows no price or no platform list, the entry says so.",
+  "criteria": [
+    {
+      "heading": "Color fidelity under compression",
+      "text": "An artist judges textures, lighting and gradients by eye, and a stream that crushes color is worse than a slow one. Parsec's pricing page ties a 4:4:4 color mode to its professional plan, which is the clearest color statement in this list. Moonlight lists up to 4K with HDR. Eagle 3D Streaming pushes Unreal Engine 5 scenes to a browser, where reviewers see the project as the engine renders it. Ask each vendor how it handles color subsampling before you approve a look on a remote screen."
+    },
+    {
+      "heading": "Storage that survives between sessions",
+      "text": "Art work moves in large files: layered textures, cached simulations, and engine projects that grow week by week. Vagon lists storage plans, Shadow offers Shadow Drive, and CoreWeave lists AI object storage and dedicated storage. Paperspace, Parsec, Jump Desktop, AnyDesk and TeamViewer list no storage of their own in the text we read. Check how much space comes with the machine, what happens to files when a session ends, and how a team shares project data."
+    },
+    {
+      "heading": "Billing that fits milestone work",
+      "text": "Art production is bursty: a quiet blockout month, then a heavy push for a trailer or a publisher build. Vagon bills by the minute, Paperspace bills per second, CoreWeave lists hourly on-demand and spot GPU instances, and Parsec, Eagle 3D Streaming and TeamViewer sell subscriptions that run monthly or yearly. A per-minute machine can cost less across a stop-start month, while a subscription is easier to budget. Model a crunch week and a quiet week before choosing a billing shape."
+    },
+    {
+      "heading": "Reaching the machine from the devices on hand",
+      "text": "Some artists work on a studio laptop, others on a home PC or a tablet. Vagon runs in any browser, Shadow offers a Launch Shadow PC in Browser option, and Eagle 3D Streaming delivers to any web browser with no high-end GPU needed at the viewer's end. Moonlight lists clients for Windows, macOS, Linux, iOS, Android, Steam Link and Xbox consoles. Parsec, Jump Desktop, AnyDesk and TeamViewer are installed apps, and the pages we read do not list platforms, so confirm your device before signing."
+    }
+  ],
+  "market_notes": [
+    "Only three of the ten vendors print a dollar amount in the text we could read. Vagon lists $0.25 per hour, a $7.99 monthly fee and a one-hour trial at $0.99; CoreWeave lists $42.00 per hour for one on-demand GPU configuration plus spot prices; Parsec lists Pro at $9.99 or $8.33 and Teams at $35 or $30. Paperspace gives no exact figure, only per-second billing and a claim of up to 70% savings, and Moonlight lists no price. Shadow, Eagle 3D Streaming, Jump Desktop, AnyDesk and TeamViewer show no rate, and the Jump Desktop pricing page returned a 404 while AnyDesk returned a 403.",
+    "The list falls into three groups: creator cloud desktops (Vagon, Shadow, Paperspace), streaming and delivery (Eagle 3D Streaming, Moonlight, Parsec) and general remote access (Jump Desktop, AnyDesk, TeamViewer). One tool is open source, Moonlight, and six of the ten offer some free start, whether a trial, a free plan or a free sign-up. Headquarters data is thin: CoreWeave says it was founded in New Jersey in 2017 and has been on Nasdaq since March 2025, while the other vendors' pages we read give no headquarters."
+  ],
+  "how_to_choose": [
+    {
+      "title": "Test with a real scene, not a demo",
+      "text": "Ask the vendor for a trial on a file your team actually ships: a heavy environment, a character with dense textures, or a lighting setup with volumetrics. Vagon's one-hour trial at $0.99 is short, so prepare the file before the clock starts. Compare how the viewport responds to camera moves and how long an export takes. A browser demo of a sample project says little about a production scene with a full texture set and a large engine level."
+    },
+    {
+      "title": "Decide who owns the machine",
+      "text": "Some services rent the hardware, others connect you to hardware you already own. Vagon, Shadow, Paperspace and CoreWeave supply the machine; Parsec, Jump Desktop, AnyDesk and TeamViewer supply the link; Moonlight is a client for a host you run. Rentals remove capital cost and shift maintenance to the vendor, while connections keep the pipeline exactly as it is. Pick the model that matches whether your studio has spare workstations and someone to maintain them."
+    },
+    {
+      "title": "Map access and admin before rollout",
+      "text": "Count the people who need in, and how each one signs in. Vagon lists teams management, Parsec sells a Teams plan, Jump Desktop has a For Teams path with enterprise licensing, and AnyDesk sells licenses from Solo to Ultimate with registration and subscription management. TeamViewer adds device monitoring. Then check the small things: whether an artist can install tools, whether files are shared or private, and who can revoke access when a contractor leaves."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the best cloud workstation for game artists in 2026?",
+      "a": "Vagon is the best fit for most art teams because it rents a creator cloud computer by the minute, streams it to any browser and lists teams management and storage plans. Shadow is better when you want a persistent Windows desktop with Shadow Drive, and Paperspace is better when your work leans on GPU compute billed per second rather than a daily desktop."
+    },
+    {
+      "q": "How much does a cloud workstation cost for art work?",
+      "a": "Published rates are scarce. Vagon lists $0.25 per hour for a performance tier, a $7.99 monthly fee and a $0.99 one-hour trial. CoreWeave lists $42.00 per hour for one on-demand GPU configuration. Parsec adds a smaller line item at $9.99 or $8.33 for Pro and $35 or $30 for Teams, depending on billing. Shadow, Eagle 3D Streaming, Jump Desktop, AnyDesk and TeamViewer show no rate in the text we read."
+    },
+    {
+      "q": "Can an artist run Unreal Engine or a digital content creation tool on these machines?",
+      "a": "The vendor pages we read rarely name applications. Eagle 3D Streaming says it streams Unreal Engine 5 applications to a browser, and Vagon describes high-performance workstations for creators in a browser. For Maya, Blender, Substance or Houdini, the vendor pages give no per-tool support list. Ask each vendor to confirm the tool and version you use, and test on your own project file before committing a team."
+    },
+    {
+      "q": "Which of these run in a browser?",
+      "a": "Vagon runs in any browser. Shadow lists a Launch Shadow PC in Browser option. Eagle 3D Streaming sends Unreal Engine 5 applications to any web browser, and its page says viewers do not need a high-end GPU. Moonlight, Parsec, Jump Desktop, AnyDesk and TeamViewer install as clients or apps, and the pages we read do not list their platforms, so check the device you plan to use."
+    },
+    {
+      "q": "Is Moonlight a cloud workstation service?",
+      "a": "No. Moonlight is an open source game streaming client, an implementation of NVIDIA's GameStream protocol, and it streams from a PC you already own. The site lists a self-hosted cloud gaming server when paired with Sunshine. The vendor lists no price for the client, but the GPU, the hosting and the maintenance stay with your studio. Rent a desktop from Vagon, Shadow or Paperspace if you have no machine to stream from."
+    },
+    {
+      "q": "How does a team share access to a remote workstation?",
+      "a": "Vagon lists teams management, Parsec sells a Teams plan with a Start Trial, Jump Desktop has a For Teams path and enterprise licensing, AnyDesk sells licenses from Solo to Ultimate, and TeamViewer covers device monitoring and management across a fleet. Ask how many named users a plan allows, where project files live, and how an admin revokes access for a contractor. The pages we read give few seat counts."
+    },
+    {
+      "q": "Why do some of these vendors show no prices?",
+      "a": "Several sell through sales rather than self-serve. Jump Desktop's pricing URL returned HTTP 404 and AnyDesk's pricing pages returned HTTP 403, while Shadow's plan prices do not appear in the text we could read and TeamViewer's Dutch pricing page listed annual subscriptions and a 30-day trial without amounts. Treat a missing price as a signal to request a written quote with your own scene sizes and user count."
+    }
+  ],
+  "related": [
+    "best-cloud-pc-and-remote-desktop-services",
+    "best-game-art-and-animation-software",
+    "best-remote-play-and-game-streaming-software",
+    "best-pixel-streaming-and-cloud-game-streaming-platforms",
+    "best-cloud-gaming-services"
+  ],
+  "tools": [
+    {
+      "slug": "vagon",
+      "name": "Vagon",
+      "site": "https://vagon.io/",
+      "company": "",
+      "country": "",
+      "tagline": "Creator cloud computers and app streaming in a browser",
+      "best_for": "Artists needing a GPU desktop per minute",
+      "pricing": "Billed by the minute from $0.25/hr, with a $7.99/mo monthly fee listed; a trial with 1 hour is listed at $0.99.",
+      "pricing_model": "Usage-based",
+      "free_plan": "Free trial",
+      "platforms": "Any device through a browser",
+      "features": [
+        "Cloud computer",
+        "App streaming",
+        "Teams management",
+        "Pay per minute",
+        "Storage plans"
+      ],
+      "summary": "Vagon rents creator cloud computers by the minute and streams them to a browser, which suits art teams that ramp up around milestones and slow down between them.",
+      "verdict": "Vagon takes first place because its product matches the artist's problem most directly: a cloud computer for creators that runs in any browser, with app streaming and secure cloud computers for teams according to the vendor site. The pricing page bills by the minute and lists $0.25/hr for a performance tier, a $7.99 monthly fee and a one-hour trial at $0.99. That mix lets a texture or lighting artist rent a fast machine for a crunch week and drop it after review, without buying a desktop.",
+      "weaknesses": "The pricing page pairs a per-minute rate with a $7.99 monthly fee, and the pages we read do not explain what the monthly fee covers. GPU models, RAM and storage limits do not appear in the vendor text we worked from. Browser streaming also leans on the artist's own connection.",
+      "wrong_for": "A studio that needs a persistent, fully managed Windows desktop with a named storage drive should compare Shadow before choosing Vagon.",
+      "sources": [
+        {
+          "fact": "Vagon offers cloud computers for creators in any browser, plus app streaming and secure cloud computers for teams.",
+          "url": "https://vagon.io/"
+        },
+        {
+          "fact": "The pricing page says Vagon bills by the minute, with $0.25/hr listed for a performance tier.",
+          "url": "https://vagon.io/pricing"
+        },
+        {
+          "fact": "The pricing page lists a $7.99/mo monthly fee and a trial with 1 hour for $0.99.",
+          "url": "https://vagon.io/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "shadow",
+      "name": "Shadow",
+      "site": "https://shadow.tech/eu/",
+      "company": "",
+      "country": "",
+      "tagline": "Full Windows PC in the cloud, opened in a browser",
+      "best_for": "Artists wanting a persistent Windows desktop",
+      "pricing": "Plan prices do not appear in the extracted text of the opened pages.",
+      "pricing_model": "",
+      "free_plan": "Unknown",
+      "platforms": "Windows PC in the cloud, launched in a browser or on devices",
+      "features": [
+        "Full Windows PC in the cloud",
+        "Launch in browser",
+        "Shadow Drive storage",
+        "Regional sites"
+      ],
+      "summary": "Shadow sells a whole Windows desktop rather than a single app, so an artist can install the studio's own tools and keep files on Shadow Drive between sessions.",
+      "verdict": "Second place goes to Shadow for giving the artist an actual Windows PC in the cloud, described on the site as the power of a gaming PC on the user's devices, with a Launch Shadow PC in Browser option and Shadow Drive storage. Regional pages cover Europe, North America, France, Germany, the United Kingdom and Spain. That breadth helps a distributed art team, and a full desktop means the studio's existing pipeline installs as it would on a local machine.",
+      "weaknesses": "Plan prices are absent from the text we could read, so a budget needs a direct quote. The site says nothing about GPU models, RAM tiers or storage size on the pages we opened. A full desktop also means the studio manages updates and licenses inside the remote machine.",
+      "wrong_for": "Teams that want a pay-per-minute machine for short crunch periods should look at Vagon rather than at a monthly desktop plan.",
+      "sources": [
+        {
+          "fact": "Shadow PC is described as the full Windows PC in the cloud, with the power of a gaming PC on the user's devices.",
+          "url": "https://shadow.tech/eu/"
+        },
+        {
+          "fact": "The site offers a Launch Shadow PC in Browser option and Shadow Drive.",
+          "url": "https://shadow.tech/eu/"
+        },
+        {
+          "fact": "The site has regional pages including Europe, North America, France, Germany, the United Kingdom and Spain.",
+          "url": "https://shadow.tech/eu/"
+        },
+        {
+          "fact": "Shadow plan prices do not appear in the extracted text of the opened pages.",
+          "url": "https://shadow.tech/eu/"
+        }
+      ]
+    },
+    {
+      "slug": "paperspace",
+      "name": "Paperspace",
+      "site": "https://paperspace.com",
+      "company": "Paperspace dba DigitalOcean",
+      "country": "",
+      "tagline": "Cloud GPU desktops and machines for AI work",
+      "best_for": "GPU desktops billed by the second",
+      "pricing": "Exact prices not shown on the homepage; it states low-cost GPUs with per-second billing and savings of up to 70% on compute costs.",
+      "pricing_model": "Usage-based",
+      "free_plan": "Free",
+      "platforms": "Cloud GPU machines, hosted Notebooks, Workstream cloud desktops; client platforms not stated on the homepage",
+      "features": [
+        "Gradient Notebooks",
+        "Gradient Machines",
+        "Per-second billing",
+        "Full API",
+        "Deploy LLMs",
+        "Fine-tune foundation models"
+      ],
+      "summary": "A GPU cloud with per-second billing and a Workstream desktop product, aimed at AI teams but usable for render and simulation jobs an artist sends to a remote machine.",
+      "verdict": "Paperspace comes third. It pairs cloud GPUs with per-second billing and lists Workstream cloud desktops among its products, which is the closest thing here to a workstation an artist can log into and hand off. The homepage says users can save up to 70% on compute costs and offers free GPUs on hosted Notebooks with a Sign up free route. Its marketing leans toward AI training and deployment rather than art, so the desktop path needs a direct question to sales.",
+      "weaknesses": "The homepage shows no exact prices, only a 70% savings claim and per-second billing. The product names center on Notebooks, Machines and Deployments, and it does not list art applications or a supported client platform. Artists would be using a tool built for AI teams.",
+      "wrong_for": "An art lead who wants a ready browser desktop with app streaming should start with Vagon or Shadow rather than a GPU cloud.",
+      "sources": [
+        {
+          "fact": "Paperspace is a cloud GPU platform for developing, training and deploying AI applications, according to its homepage.",
+          "url": "https://paperspace.com"
+        },
+        {
+          "fact": "The homepage footer names the legal entity as Paperspace dba DigitalOcean.",
+          "url": "https://paperspace.com"
+        },
+        {
+          "fact": "The homepage offers low-cost GPUs with per-second billing and says users can save up to 70% on compute costs.",
+          "url": "https://paperspace.com"
+        },
+        {
+          "fact": "The homepage lists Gradient (Notebooks, Machines, Deployments), Workflows (Beta), CORE and Workstream as products.",
+          "url": "https://paperspace.com"
+        }
+      ]
+    },
+    {
+      "slug": "parsec",
+      "name": "Parsec",
+      "site": "https://parsec.app/",
+      "company": "",
+      "country": "",
+      "tagline": "Low-latency remote desktop with a color-accurate mode",
+      "best_for": "Color review on a remote studio machine",
+      "pricing": "The pricing page shows the Pro plan at $9.99 and $8.33 (the page toggles between monthly and annual billing) and a Teams plan at $35 and $30, with a Start Trial button.",
+      "pricing_model": "Subscription",
+      "free_plan": "Free trial",
+      "platforms": "Not stated on the vendor page",
+      "features": [
+        "Low-latency remote desktop",
+        "4:4:4 color mode",
+        "Teams plan",
+        "Game streaming"
+      ],
+      "summary": "Parsec connects an artist to a machine the studio already owns, and its 4:4:4 color mode targets the color banding that ruins texture and lighting review over a stream.",
+      "verdict": "Parsec holds fourth place for a narrower job done well: reaching a work machine from elsewhere with a low-latency remote desktop and a 4:4:4 color mode that the pricing page ties to the professional plan. Pro is listed at $9.99 or $8.33 depending on billing, and Teams at $35 or $30 with a Start Trial. The vendor supplies the connection, not the GPU, so the studio still buys and maintains the machine.",
+      "weaknesses": "The vendor supplies the connection, not the workstation, so hardware cost stays with the studio. The pricing page does not say how many users a Teams seat covers in the text we read, and the site lists no client platforms. The 4:4:4 color mode is tied to the paid plan.",
+      "wrong_for": "A solo artist with no studio machine to connect to should rent a desktop from Vagon or Shadow instead of buying a remote-access plan.",
+      "sources": [
+        {
+          "fact": "Parsec describes itself as a remote desktop for connecting to work, games or projects wherever you are.",
+          "url": "https://parsec.app/"
+        },
+        {
+          "fact": "The pricing page shows $9.99 and $8.33 for the Pro plan, with a toggle between monthly and annual billing.",
+          "url": "https://parsec.app/pricing"
+        },
+        {
+          "fact": "The pricing page lists a Teams plan at $35 and $30 and offers a Start Trial.",
+          "url": "https://parsec.app/pricing"
+        },
+        {
+          "fact": "The pricing page mentions improved colors through 4:4:4 color mode in its professional plan.",
+          "url": "https://parsec.app/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "eagle-3d-streaming",
+      "name": "Eagle 3D Streaming",
+      "site": "https://www.eagle3dstreaming.com/",
+      "company": "",
+      "country": "",
+      "tagline": "Unreal Engine 5 pixel streaming in a browser",
+      "best_for": "Showing UE5 scenes to remote reviewers",
+      "pricing": "Free plan and free trial with no credit card required; Core plan; monthly or annual billing, with 2 free months on annual billing.",
+      "pricing_model": "Subscription",
+      "free_plan": "Free trial",
+      "platforms": "Any web browser; end users do not need a high-end GPU",
+      "features": [
+        "Unreal Engine 5 pixel streaming",
+        "Browser delivery",
+        "Free plan",
+        "Core plan",
+        "Annual billing with two free months"
+      ],
+      "summary": "Eagle 3D Streaming pushes an Unreal Engine 5 build to a browser, which suits art directors and outsourcers who need to walk through a scene without installing the editor.",
+      "verdict": "Fifth place is the delivery option. Eagle 3D Streaming streams Unreal Engine 5 applications to any web browser, and the home page says end users do not need a high-end GPU, so art directors, publishers and external studios can walk through a scene without installing the editor. A free plan and a free trial with no credit card are listed, plus a Core plan and annual billing with 2 free months.",
+      "weaknesses": "It is built around Unreal Engine 5, so a studio working in another engine gets little from it. The pricing page names a free plan and a Core plan but gives no dollar amounts in the text we read. It delivers a running application, not an editable desktop an artist can model in.",
+      "wrong_for": "A texture or animation artist who needs a full desktop for art tools should pick Vagon or Shadow rather than a pixel streaming service.",
+      "sources": [
+        {
+          "fact": "Eagle 3D Streaming lets users stream Unreal Engine 5 applications to any web browser.",
+          "url": "https://www.eagle3dstreaming.com/"
+        },
+        {
+          "fact": "The home page says end users do not need a high-end GPU.",
+          "url": "https://www.eagle3dstreaming.com/"
+        },
+        {
+          "fact": "The pricing page offers a free trial with no credit card required and a plan that starts free before scaling with Core.",
+          "url": "https://www.eagle3dstreaming.com/pricing"
+        },
+        {
+          "fact": "The pricing page shows an annual option with 2 free months.",
+          "url": "https://www.eagle3dstreaming.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "coreweave",
+      "name": "CoreWeave",
+      "site": "https://coreweave.com/",
+      "company": "",
+      "country": "",
+      "tagline": "GPU and CPU cloud for AI training and serving",
+      "best_for": "Studios running large GPU render jobs",
+      "pricing": "The pricing page lists on-demand GPU instance prices per hour (for example $42.00 per hour for one listed configuration, and spot prices for others); several rows say Contact sales.",
+      "pricing_model": "Usage-based",
+      "free_plan": "Unknown",
+      "platforms": "Cloud infrastructure (GPU and CPU compute, AI object storage, managed Kubernetes)",
+      "features": [
+        "GPU compute",
+        "CPU compute",
+        "Bare metal compute",
+        "AI object storage",
+        "CoreWeave Kubernetes Service",
+        "Zero egress migration"
+      ],
+      "summary": "CoreWeave sells raw GPU capacity with hourly on-demand and spot pricing, aimed at training and serving models rather than at an artist's day-to-day desktop.",
+      "verdict": "CoreWeave brings the most compute to the list, with GPU and CPU compute, bare metal, AI object storage, dedicated storage and a managed Kubernetes service. The pricing page lists on-demand GPU instances by the hour, including $42.00 per hour for one configuration, and spot prices for others, though several rows say Contact sales. Its About page says it was founded in New Jersey in 2017 and has been listed on Nasdaq since March 2025, which points to an infrastructure buyer rather than a single artist.",
+      "weaknesses": "The product is infrastructure, not a managed artist desktop, so a studio needs someone to configure it. Many pricing rows say Contact sales, and no free tier appears on the pages we read. The About page's scale and Nasdaq listing signal an enterprise sales process.",
+      "wrong_for": "A small art team without a DevOps person should use the browser desktops from Vagon or Shadow instead of raw GPU infrastructure.",
+      "sources": [
+        {
+          "fact": "CoreWeave calls itself The Essential Cloud for AI and says it was founded in 2017.",
+          "url": "https://coreweave.com/about-us"
+        },
+        {
+          "fact": "CoreWeave was founded in New Jersey and has been publicly listed on Nasdaq since March 2025.",
+          "url": "https://coreweave.com/about-us"
+        },
+        {
+          "fact": "CoreWeave describes its platform as an AI cloud purpose-built for training and serving models at scale.",
+          "url": "https://coreweave.com/"
+        },
+        {
+          "fact": "The CoreWeave pricing page lists on-demand GPU instance prices per hour, for example $42.00 per hour, and some configurations are marked Contact sales.",
+          "url": "https://coreweave.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "moonlight",
+      "name": "Moonlight",
+      "site": "https://moonlight-stream.org",
+      "company": "",
+      "country": "",
+      "tagline": "Open source game streaming client for your own PC",
+      "best_for": "Self-hosted streaming on a studio PC",
+      "pricing": "The vendor site lists no price; Moonlight is described as an open source client.",
+      "pricing_model": "Open source",
+      "free_plan": "Open source",
+      "platforms": "Windows, macOS, Linux, Steam Link, Raspberry Pi 4, iOS, Apple TV, Android, Amazon FireOS, ChromeOS, Xbox One and Xbox Series S|X, plus several homebrew consoles and TVs",
+      "features": [
+        "Game streaming from a PC",
+        "Up to 4K streaming with HDR",
+        "Up to 120 FPS streaming",
+        "Self-hosted cloud gaming server (with Sunshine)",
+        "Open source client"
+      ],
+      "summary": "Moonlight is free to download and turns a studio PC into the workstation, streaming it at up to 4K HDR and 120 FPS to the devices an artist already owns.",
+      "verdict": "Moonlight is free to download and turns a studio PC into the workstation, streaming it at up to 4K HDR and 120 FPS to the devices an artist already owns. The site lists clients for Windows, macOS, Linux, Steam Link, Raspberry Pi 4, iOS, Apple TV, Android, FireOS, ChromeOS and Xbox consoles, and describes a self-hosted cloud gaming server when paired with Sunshine. For a studio that owns a strong PC already, this is a cheap way to reach it from a laptop.",
+      "weaknesses": "It is a client, so the fast machine and its upkeep are the studio's problem. The site names no license in the text we read, which matters before a commercial rollout. Setup pairs it with a host such as Sunshine, and the page does not promise support.",
+      "wrong_for": "A team with no spare workstation to host should rent one from Shadow or Vagon rather than adopt a client that needs its own hardware.",
+      "sources": [
+        {
+          "fact": "Moonlight is an open source game streaming client that lets users play their PC games remotely on almost any device.",
+          "url": "https://moonlight-stream.org"
+        },
+        {
+          "fact": "Moonlight is an open source implementation of NVIDIA's GameStream protocol.",
+          "url": "https://moonlight-stream.org"
+        },
+        {
+          "fact": "The Moonlight site says it can stream at up to 4K with HDR and at up to 120 FPS with the PC client.",
+          "url": "https://moonlight-stream.org"
+        },
+        {
+          "fact": "The Moonlight site lists client downloads for Windows, macOS, Linux, Steam Link, iOS, Android, Amazon FireOS, ChromeOS and Xbox One and Xbox Series S|X.",
+          "url": "https://moonlight-stream.org"
+        }
+      ]
+    },
+    {
+      "slug": "jump-desktop",
+      "name": "Jump Desktop",
+      "site": "https://jumpdesktop.com",
+      "company": "",
+      "country": "",
+      "tagline": "Remote desktop for individuals and teams",
+      "best_for": "Studios standardizing remote access for teams",
+      "pricing": "The home page links to a Pricing page, but the URL jumpdesktop.com/pricing returned HTTP 404 and no prices were read; Enterprise licensing is handled through business inquiries.",
+      "pricing_model": "",
+      "free_plan": "Unknown",
+      "platforms": "Not stated on the vendor page",
+      "features": [
+        "Remote desktop",
+        "Automatic setup",
+        "Teams product",
+        "Enterprise licensing"
+      ],
+      "summary": "Jump Desktop offers remote access with a separate Teams product and enterprise licensing, but its pricing page did not load during research and the site names no platforms.",
+      "verdict": "Jump Desktop lands eighth. It is a remote desktop app for any computer with separate paths For Individuals and For Teams, automatic setup and enterprise licensing through business inquiries, and the site links to Teams documentation and a Teams security paper. Those team materials suggest a studio rollout, which is its main argument here. The pricing page returned HTTP 404 when we tried it, so there is no rate to compare.",
+      "weaknesses": "No price was readable, because the pricing URL returned HTTP 404. The site does not list platforms or a free tier in the text we read. It connects to a machine the studio runs, and it names no GPU or rendering features for art work.",
+      "wrong_for": "An artist who needs a hosted GPU desktop rather than a connection to an existing PC should compare Vagon or Paperspace.",
+      "sources": [
+        {
+          "fact": "Jump Desktop describes itself as fast, secure remote desktop for any computer.",
+          "url": "https://jumpdesktop.com"
+        },
+        {
+          "fact": "The Jump Desktop home page offers separate paths For Individuals and For Teams, and lists enterprise licensing.",
+          "url": "https://jumpdesktop.com"
+        },
+        {
+          "fact": "The Jump Desktop home page links to Teams documentation and a Teams security paper.",
+          "url": "https://jumpdesktop.com"
+        }
+      ]
+    },
+    {
+      "slug": "anydesk",
+      "name": "AnyDesk",
+      "site": "https://support.anydesk.com",
+      "company": "",
+      "country": "",
+      "tagline": "Remote access software sold as tiered licenses",
+      "best_for": "IT-run remote access across studio machines",
+      "pricing": "Licenses from Solo to Ultimate, managed as a subscription; the license prices were not in the text read (the AnyDesk pricing pages returned HTTP 403).",
+      "pricing_model": "Subscription",
+      "free_plan": "Unknown",
+      "platforms": "Not stated on the vendor page",
+      "features": [
+        "Remote access",
+        "License registration and management",
+        "Standard, Advanced and Ultimate licenses",
+        "Help center in 10 languages"
+      ],
+      "summary": "AnyDesk is a remote access client with licenses from Solo to Ultimate, documented through a help center rather than a product page with prices.",
+      "verdict": "AnyDesk comes ninth. The help center covers getting started, pricing, license and billing, and client user guides, and the documentation index lists licenses from Solo to Ultimate with pages on buying, registering, managing and upgrading a subscription. A studio whose IT lead wants a known license ladder can work with that. Every pricing page we tried returned HTTP 403, so no rate could be checked, and the help center says nothing about GPU desktops.",
+      "weaknesses": "Every pricing page we tried returned HTTP 403, so cost is unknown from the vendor text. The site describes remote access and license management, not hosted GPUs, storage or render hardware. The help center is written for administrators, which leaves artists dependent on IT.",
+      "wrong_for": "A studio that wants artists to rent their own GPU desktop by the hour should use Vagon or Shadow instead of an access license.",
+      "sources": [
+        {
+          "fact": "The AnyDesk help center covers getting started, pricing, licence and billing, and user guides for the AnyDesk client.",
+          "url": "https://support.anydesk.com"
+        },
+        {
+          "fact": "The AnyDesk documentation index lists AnyDesk licences from Solo to Ultimate.",
+          "url": "https://support.anydesk.com/llms.txt"
+        },
+        {
+          "fact": "The AnyDesk documentation index includes pages on purchasing a licence, registering it, managing the subscription and upgrading the licence.",
+          "url": "https://support.anydesk.com/llms.txt"
+        }
+      ]
+    },
+    {
+      "slug": "teamviewer",
+      "name": "TeamViewer",
+      "site": "https://www.teamviewer.com/nl/",
+      "company": "",
+      "country": "",
+      "tagline": "Remote access and device management for workplaces",
+      "best_for": "Managed device fleets in larger studios",
+      "pricing": "Annual subscriptions, paid and renewed yearly; a free 30-day trial is listed for the products on the pricing overview (page in Dutch; prices not read).",
+      "pricing_model": "Subscription",
+      "free_plan": "Free trial",
+      "platforms": "Not stated on the vendor page",
+      "features": [
+        "Remote access",
+        "Remote support",
+        "Device monitoring and management",
+        "TeamViewer ONE platform",
+        "Digital employee experience (DEX)"
+      ],
+      "summary": "TeamViewer is a workplace platform for remote access, support and device management, with annual subscriptions and a 30-day trial but no published rates in the text we read.",
+      "verdict": "TeamViewer closes the list at tenth. It is a digital workplace platform with products named TeamViewer Remote, Tensor, DEX, Frontline and ONE, covering remote access, remote support and device monitoring across a fleet. The pricing overview says subscriptions are annual and paid and renewed yearly, and lists a free 30-day trial. That suits an IT department managing many machines, but the page we read was in Dutch and gave no amounts.",
+      "weaknesses": "The pricing overview we read was the Dutch page, and no rates appear in its text. The product is built around workplace device management rather than GPU desktops for art. Annual billing commits a studio for a year, and a 30-day trial is the only free route listed.",
+      "wrong_for": "An art team that needs GPU machines by the minute rather than a device management platform should choose Vagon or CoreWeave.",
+      "sources": [
+        {
+          "fact": "TeamViewer describes itself as a digital workplace platform with products including TeamViewer Remote, Tensor, DEX, Frontline and ONE.",
+          "url": "https://www.teamviewer.com/nl/"
+        },
+        {
+          "fact": "The TeamViewer pricing overview lists a free 30-day trial for its products.",
+          "url": "https://www.teamviewer.com/nl/pricing/overview/"
+        },
+        {
+          "fact": "TeamViewer says it offers annual subscriptions, which are paid and renewed on a yearly basis.",
+          "url": "https://www.teamviewer.com/nl/pricing/overview/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,362 @@
+{
+  "slug": "ddos-guard",
+  "subject": "DDoS-Guard",
+  "subject_site": "https://ddos-guard.net/",
+  "title": "DDoS-Guard Alternatives in 2026",
+  "published": "2026-12-09",
+  "description": "Twelve alternatives to DDoS-Guard for game servers, from Cloudflare, Akamai and Imperva to TCPShield, Gcore, Link11, Corero and OVHcloud, with capacity notes.",
+  "category": "best-ddos-protection-for-game-servers",
+  "intro": "DDoS protection and cloud hosting are what DDoS-Guard sells, and its about page says the company has been in the business since 2011, with IQWeb FZ-LLC named as the managing company. The homepage claims 4 Tbps of scrubbing capacity and 882,000+ projects under protection, and advertises 'No hidden charges' without posting a price. Teams that leave usually want something specific: filtering built for a game, a scrubbing network with published capacity, a host that bundles protection, or contract terms visible before signing. The twelve options below map onto those needs.",
+  "why_switch": [
+    "DDoS-Guard's opened pages show no price; the homepage advertises 'No hidden charges' and an Activate protection button, so buyers who need a published rate card start elsewhere.",
+    "Minecraft communities often want filtering built for that traffic, and TCPShield describes itself as a DDoS protection platform for Minecraft and gaming networks, operating since 2015.",
+    "Studios that already rent bare metal may prefer protection bundled with the server, and OVHcloud says Anti-DDoS Infrastructure is rolled out by default on all products, with a DDoS Protection Game offer.",
+    "Buyers who want a large scrubbing footprint can compare published figures: Gcore cites 200Tbps of DDoS filtering capacity and StormWall more than 10 Tbps.",
+    "Enterprises that need on-premises filtering shortlist Corero, whose page lists On-Premises and Hybrid deployment, or Nexusguard, which lists cloud, on-premises and true-hybrid options."
+  ],
+  "picks": [
+    {
+      "slug": "cloudflare",
+      "name": "Cloudflare",
+      "site": "https://cloudflare.com/",
+      "best_for": "Edge network with usage-based billing",
+      "pricing": "The homepage states pricing is 'Pay for What You Use', with CPU-time based billing rather than wall-clock time, and plan prices are not shown on the opened page.",
+      "free_plan": "Unknown",
+      "note": "Cloudflare approaches the problem from the network side: the homepage lists DNS, CDN, WAF, Load Balancing, Rate Limiting and Bot Mitigation alongside the Workers serverless platform. For a game backend, that means filtering can sit in front of web APIs, launchers and dashboards without a separate scrubbing contract. What you give up against DDoS-Guard is a single product page that names scrubbing capacity; Cloudflare's homepage quotes no Tbps figure. Plan prices sit on a linked page, and billing is by CPU time, not wall clock.",
+      "sources": [
+        {
+          "fact": "Cloudflare's homepage describes Cloudflare Workers as a serverless platform that runs code across Cloudflare's global network of data centers.",
+          "url": "https://cloudflare.com"
+        },
+        {
+          "fact": "The homepage lists network services including DNS, CDN, WAF, Load Balancing, Rate Limiting and Bot Mitigation.",
+          "url": "https://cloudflare.com"
+        },
+        {
+          "fact": "The homepage states pricing is 'Pay for What You Use', with CPU-time based billing rather than wall-clock time.",
+          "url": "https://cloudflare.com"
+        },
+        {
+          "fact": "Plan prices are not shown on the opened homepage; a 'See what it costs' link points to a plans page.",
+          "url": "https://cloudflare.com"
+        }
+      ]
+    },
+    {
+      "slug": "akamai",
+      "name": "Akamai",
+      "site": "https://akamai.com/",
+      "best_for": "Prolexic scrubbing inside a CDN business",
+      "pricing": "The homepage says 'Try Akamai Cloud with US$100 in credits' and links to free trials under Security and Delivery pricing.",
+      "free_plan": "Free trial",
+      "note": "Akamai sells DDoS protection inside a wider cloud and delivery business, with Prolexic and a DDoS Protection product named on its homepage. The reason to move from DDoS-Guard is scale and adjacency: the same vendor handles CDN, app and API protection, bot management and edge DNS. The reason to hesitate is transparency up front, because the homepage promotes US$100 in cloud credits and free trials but no plan price. Ask for a quote that covers game traffic.",
+      "sources": [
+        {
+          "fact": "Akamai's homepage describes the company as providing cloud computing, cybersecurity and content delivery (CDN) services.",
+          "url": "https://akamai.com"
+        },
+        {
+          "fact": "The homepage lists Prolexic and a DDoS Protection solution among its security products.",
+          "url": "https://akamai.com"
+        },
+        {
+          "fact": "The homepage says 'Try Akamai Cloud with US$100 in credits'.",
+          "url": "https://akamai.com"
+        },
+        {
+          "fact": "The homepage links to free trials under Security and Delivery pricing.",
+          "url": "https://akamai.com"
+        }
+      ]
+    },
+    {
+      "slug": "imperva",
+      "name": "Imperva",
+      "site": "https://imperva.com/",
+      "best_for": "Application security with DDoS alongside",
+      "pricing": "The homepage shows 'Start for Free' and 'Free Trial' buttons; no prices are stated.",
+      "free_plan": "Free trial",
+      "note": "Imperva puts DDoS protection inside an application security stack, next to a web application firewall, DNS protection, advanced bot protection and a unified API security platform. That helps when a game's web shop, launcher API and login service share rules with the marketing site. Against DDoS-Guard you trade a dedicated scrubbing pitch for breadth, and you give up published capacity figures: Imperva's homepage names no Tbps number and no plan prices, only free and trial buttons. Confirm what the free tier covers.",
+      "sources": [
+        {
+          "fact": "Imperva's homepage title identifies the company as Imperva, Inc., a cybersecurity company offering application, API and data security products.",
+          "url": "https://imperva.com"
+        },
+        {
+          "fact": "The homepage lists DDoS Protection, DNS Protection and Web Application Firewall among its products.",
+          "url": "https://imperva.com"
+        },
+        {
+          "fact": "The homepage shows 'Start for Free' and 'Free Trial' buttons; no prices are stated.",
+          "url": "https://imperva.com"
+        },
+        {
+          "fact": "The homepage names Tower, Smallpdf, Discovery Inc. and Banco Popular Dominicano among its customers.",
+          "url": "https://imperva.com"
+        }
+      ]
+    },
+    {
+      "slug": "stormwall",
+      "name": "StormWall",
+      "site": "https://stormwall.pro/",
+      "best_for": "High-capacity filtering with BGP option",
+      "pricing": "The homepage states that new customers get a free test period and that only legitimate traffic is paid for.",
+      "free_plan": "Free trial",
+      "note": "StormWall is a Russian provider that covers websites, networks, services and IT infrastructure, and its homepage states a global cleaning network with more than 10 Tbps of filtering capacity. The connection options are the practical difference: classic DNS-based and BGP, both described as working without disclosing SSL private keys. Billing follows legitimate traffic only, after a free test period, which suits game traffic that spikes in a launch window. The trade-off is geography, since the vendor is based in Russia; check data location and contract terms first.",
+      "sources": [
+        {
+          "fact": "StormWall's homepage describes it as a Russian provider of DDoS protection for websites, networks, services and IT infrastructure.",
+          "url": "https://stormwall.pro"
+        },
+        {
+          "fact": "The homepage states that new customers get a free test period, and that only legitimate traffic is paid for.",
+          "url": "https://stormwall.pro"
+        },
+        {
+          "fact": "The homepage states a global cleaning network with more than 10 Tbps of filtering capacity.",
+          "url": "https://stormwall.pro"
+        },
+        {
+          "fact": "The homepage describes classic DNS-based and BGP connection options, both without disclosing SSL private keys.",
+          "url": "https://stormwall.pro"
+        }
+      ]
+    },
+    {
+      "slug": "tcpshield",
+      "name": "TCPShield",
+      "site": "https://tcpshield.com/",
+      "best_for": "Protection built for Minecraft networks",
+      "pricing": "The homepage states 'Start protecting your network at no cost' and 'Get Protected for Free'; plan prices are not shown on the opened page.",
+      "free_plan": "Free",
+      "note": "TCPShield is the most game-specific option here: its homepage calls it a DDoS protection platform for Minecraft and gaming networks, operating since 2015, and it lists Minecraft networks such as MineSuperior, Minehut and Pika Network as customers. Features named on the page include Layer 7 filtering, load balancing, low latency and fault tolerance. If your community runs Minecraft servers under attack, this is built for that traffic in a way a general web security vendor is not. The no-cost promise is on the homepage, with plans on a separate page.",
+      "sources": [
+        {
+          "fact": "TCPShield's homepage describes it as a DDoS protection platform for Minecraft and gaming networks.",
+          "url": "https://tcpshield.com"
+        },
+        {
+          "fact": "The homepage footer says 'A DatPixel Entertainment Inc. company'.",
+          "url": "https://tcpshield.com"
+        },
+        {
+          "fact": "The homepage states 'Start protecting your network at no cost' and 'Get Protected for Free'; plan prices are not shown on the opened page.",
+          "url": "https://tcpshield.com"
+        },
+        {
+          "fact": "The homepage lists Layer 7 filtering, load balancing and fault tolerance among its features.",
+          "url": "https://tcpshield.com"
+        }
+      ]
+    },
+    {
+      "slug": "nexusguard",
+      "name": "Nexusguard",
+      "site": "https://nexusguard.com/",
+      "best_for": "Carrier-grade filtering for service providers",
+      "pricing": "The homepage offers a virtual demo; no pricing is stated.",
+      "free_plan": "Unknown",
+      "note": "Nexusguard targets communications service providers rather than game studios, and its homepage lists Application Protection, Network Protection, DNS Protection and Clean Pipe, with cloud, on-premises and true-hybrid deployment. The deployment choices matter if you run your own network or colocation. The page offers a virtual demo and names TIM in the Philippines, Ezecom / Cellcard in Cambodia and Wind Telecom in the Dominican Republic as customers. No pricing is stated, so the evaluation starts with a demo rather than a rate card.",
+      "sources": [
+        {
+          "fact": "Nexusguard's homepage describes it as a DDoS protection provider for Communications Service Providers.",
+          "url": "https://nexusguard.com"
+        },
+        {
+          "fact": "The homepage lists Application Protection, Network Protection, DNS Protection and Clean Pipe among its products.",
+          "url": "https://nexusguard.com"
+        },
+        {
+          "fact": "The homepage offers a virtual demo; no pricing is stated.",
+          "url": "https://nexusguard.com"
+        },
+        {
+          "fact": "The homepage names TIM (Philippines), Ezecom / Cellcard (Cambodia) and Wind Telecom (Dominican Republic) as customers.",
+          "url": "https://nexusguard.com"
+        }
+      ]
+    },
+    {
+      "slug": "link11",
+      "name": "Link11",
+      "site": "https://link11.com/",
+      "best_for": "German provider with always-on mitigation",
+      "pricing": "The homepage states 'Always-on, no surcharge' for network mitigation; no prices are shown.",
+      "free_plan": "Unknown",
+      "note": "Link11 is a German company that describes itself as a European cybersecurity provider, with network DDoS protection, a NetFlow DDoS detector, clean transit, web DDoS protection and bot management. The phrase to weigh is 'Always-on, no surcharge' for network mitigation, which means mitigation runs continuously rather than switching on after detection. Offices in Frankfurt am Main, Vancouver, Lisbon and Tel Aviv and a customer list that includes SCHUFA, Fraport and DFS Deutsche Flugsicherung suggest an enterprise focus. No prices are shown, so the fit needs a conversation.",
+      "sources": [
+        {
+          "fact": "Link11 GmbH is the company name shown in the homepage footer copyright line.",
+          "url": "https://link11.com"
+        },
+        {
+          "fact": "The homepage describes Link11 as a European cybersecurity provider offering DDoS protection, web application security and application performance.",
+          "url": "https://link11.com"
+        },
+        {
+          "fact": "The homepage states 'Always-on, no surcharge' for network mitigation; no prices are shown.",
+          "url": "https://link11.com"
+        },
+        {
+          "fact": "The homepage names SCHUFA, Fraport, DFS Deutsche Flugsicherung and Hermes among its customers.",
+          "url": "https://link11.com"
+        }
+      ]
+    },
+    {
+      "slug": "corero",
+      "name": "Corero",
+      "site": "https://corero.com/",
+      "best_for": "On-premises and hybrid DDoS defense",
+      "pricing": "The homepage describes Corero's services as subscription-based; no prices are stated.",
+      "free_plan": "Unknown",
+      "note": "Corero's pitch is adaptive, automated defense with an on-premises option: the homepage lists On-Premises and Hybrid deployment alongside SmartWall ONE, CORE, Zero Trust Admission Control and DDoS Protection-as-a-Service. That fits studios that must keep traffic on their own network and cannot route it through a third-party scrubbing center. The subscription model is stated, but no prices are, and the customer names on the page, TierPoint, Forte Telecom and Myriad360, are network operators rather than game studios. Expect a longer sales cycle than a self-serve plan.",
+      "sources": [
+        {
+          "fact": "Corero's homepage describes it as a DDoS protection provider offering adaptive, automated defense.",
+          "url": "https://corero.com"
+        },
+        {
+          "fact": "The homepage lists SmartWall ONE, CORE and DDoS Protection-as-a-Service among its products.",
+          "url": "https://corero.com"
+        },
+        {
+          "fact": "The homepage describes Corero's services as subscription-based; no prices are stated.",
+          "url": "https://corero.com"
+        },
+        {
+          "fact": "The homepage names TierPoint, Forte Telecom and Myriad360 as customers.",
+          "url": "https://corero.com"
+        }
+      ]
+    },
+    {
+      "slug": "voxility",
+      "name": "Voxility",
+      "site": "https://voxility.com/",
+      "best_for": "Infrastructure with anti-DDoS in the bundle",
+      "pricing": "The homepage links a Prices page; no amounts appear on the opened page.",
+      "free_plan": "Unknown",
+      "note": "Voxility is an infrastructure seller first: its homepage navigation lists Anti DDoS next to dedicated servers, storage boxes, internet access and cloud service, under the title 'The secure infrastructure for your amazing Cloud Service'. For a studio that wants servers and filtering on one invoice, the bundling is the draw. DDoS-Guard leads with protection and cloud; Voxility leads with infrastructure. A Prices item sits in the navigation, but no amounts appear on the opened page, so ask for a quote that separates server rental from filtering.",
+      "sources": [
+        {
+          "fact": "The Voxility homepage is titled 'Voxility - The secure infrastructure for your amazing Cloud Service'.",
+          "url": "https://voxility.com/"
+        },
+        {
+          "fact": "The homepage navigation lists Anti DDoS, Dedicated Servers, Storage Boxes and Internet Access.",
+          "url": "https://voxility.com/"
+        },
+        {
+          "fact": "The homepage navigation has a Prices item.",
+          "url": "https://voxility.com/"
+        }
+      ]
+    },
+    {
+      "slug": "gcore",
+      "name": "Gcore",
+      "site": "https://gcore.com/",
+      "best_for": "Edge network with 200Tbps filtering",
+      "pricing": "The homepage says citizen-facing sites and APIs are protected at no cost until 31 December 2026, and no prices are shown on the opened homepage.",
+      "free_plan": "Free plan",
+      "note": "Gcore combines cloud, edge network, security and AI products on one platform, and its homepage cites 200Tbps of DDoS filtering capacity. The offer to protect citizen-facing sites and APIs at no cost until 31 December 2026 is a no-cost window to test the edge. Case studies named on the page include Microsoft, ProSieben, Higgsfield and Fawkes Games. You get more adjacent services; the trade-off is a broader product set to configure.",
+      "sources": [
+        {
+          "fact": "Gcore's homepage describes its cloud, edge network, security and AI products as available through one platform.",
+          "url": "https://gcore.com"
+        },
+        {
+          "fact": "The homepage says citizen-facing sites and APIs are protected at no cost until 31 December 2026.",
+          "url": "https://gcore.com"
+        },
+        {
+          "fact": "The homepage cites 200Tbps of DDoS filtering capacity.",
+          "url": "https://gcore.com"
+        },
+        {
+          "fact": "The homepage links a Pricing page, but no prices are shown on the opened homepage.",
+          "url": "https://gcore.com"
+        }
+      ]
+    },
+    {
+      "slug": "i3d-net",
+      "name": "i3D.net",
+      "site": "https://www.i3d.net/",
+      "best_for": "Game hosting, protection and orchestration",
+      "pricing": "i3D.net does not publish prices on the opened pages; the site offers expert advice and a call scheduling option.",
+      "free_plan": "Unknown",
+      "note": "i3D.net sells managed private cloud and a global network, with Game Online Services that include a Game Server Orchestrator, Anti Cheat, managed game hosting, DDoS Protection and colocation. The orchestrator is the piece a pure DDoS vendor does not offer: automated global scaling of game instances. That makes it an option when you want hosting, filtering and server automation under one contract, though its legal page sets out the terms and no prices are published. DDoS-Guard leads with a protection product and a self-serve activation button; i3D.net is deeper infrastructure sold through a contract.",
+      "sources": [
+        {
+          "fact": "i3D.net describes itself as a managed private cloud and global network provider.",
+          "url": "https://www.i3d.net/"
+        },
+        {
+          "fact": "i3D.net's Game Online Services include a Game Server Orchestrator for scaling game instances with automated global orchestration.",
+          "url": "https://www.i3d.net/"
+        },
+        {
+          "fact": "i3D.net's Game Online Services include Anti Cheat, described as effective server-side and tech-agnostic cheat detection.",
+          "url": "https://www.i3d.net/"
+        },
+        {
+          "fact": "To do business with i3D.net a customer must enter into a contract, and the contract documentation is published on the legal page.",
+          "url": "https://www.i3d.net/legal/"
+        }
+      ]
+    },
+    {
+      "slug": "ovhcloud",
+      "name": "OVHcloud",
+      "site": "https://ovhcloud.com/",
+      "best_for": "Servers with anti-DDoS by default",
+      "pricing": "The homepage lists dedicated servers (Eco) from € 13,99 excl. VAT per month, with free installation for selected servers and 'no hidden costs'.",
+      "free_plan": "Unknown",
+      "note": "OVHcloud is the host option: dedicated servers (Eco) start at € 13,99 excl. VAT per month according to the homepage, and Anti-DDoS Infrastructure is described as rolled out by default on all products. It also lists a DDoS Protection Game offer for video games and e-sports, which is the closest overlap with DDoS-Guard's audience. Moving means you take the server and the filtering together, which simplifies billing and support. You give up a choice of scrubbing vendors and a published capacity figure. Confirm the game offer's terms first.",
+      "sources": [
+        {
+          "fact": "OVHcloud's homepage describes it as a cloud computing and web hosting provider offering public and private cloud, dedicated servers, VPS, domains and email.",
+          "url": "https://ovhcloud.com"
+        },
+        {
+          "fact": "The homepage describes Anti-DDoS Infrastructure as rolled out by default on all products.",
+          "url": "https://ovhcloud.com"
+        },
+        {
+          "fact": "The homepage lists dedicated servers (Eco) from € 13,99 excl. VAT per month.",
+          "url": "https://ovhcloud.com"
+        },
+        {
+          "fact": "The homepage features a DDoS Protection Game offer for video games and e-sports.",
+          "url": "https://ovhcloud.com"
+        }
+      ]
+    }
+  ],
+  "how_to_pick": "Start with what is under attack. A Minecraft community should price TCPShield first. A studio that rents servers should check whether the host already filters, as OVHcloud says it does. Teams that want a large edge network with web security can compare Cloudflare, Akamai, Imperva and Gcore. Carriers and colocation operators should look at Nexusguard, Corero and Link11, where on-premises or hybrid deployment and a quote-based contract are normal. Read capacity, deployment model and billing unit, and treat every Tbps number as a vendor claim until it appears in a contract.",
+  "faqs": [
+    {
+      "q": "Which alternative is built for game servers?",
+      "a": "TCPShield is the most explicit: it calls itself a DDoS protection platform for Minecraft and gaming networks and has operated since 2015. OVHcloud lists a DDoS Protection Game offer and applies anti-DDoS infrastructure by default to its products. i3D.net bundles DDoS Protection with game hosting, a Game Server Orchestrator and anti-cheat. DDoS-Guard itself states 4 Tbps of capacity and 882,000+ protected projects."
+    },
+    {
+      "q": "How do the published capacities compare?",
+      "a": "Only some vendors give a figure. DDoS-Guard claims 4 Tbps, Gcore cites 200Tbps, and StormWall states more than 10 Tbps. Cloudflare, Akamai, Imperva, Corero, Nexusguard, Link11 and Voxility do not quote capacity on the pages opened. Treat every figure as a vendor claim and ask for committed capacity and burst terms."
+    },
+    {
+      "q": "Can I keep traffic on my own network?",
+      "a": "Corero lists On-Premises and Hybrid deployment, Nexusguard lists cloud, on-premises and true-hybrid options, and Link11 sells network mitigation that is always on with no surcharge. Those three name appliance or hybrid models. Cloudflare and Akamai sell protection as part of their own network and delivery services instead. Ask where traffic is filtered before you sign, because that answer decides latency and data residency."
+    },
+    {
+      "q": "What does DDoS-Guard charge, and is anyone clearer?",
+      "a": "DDoS-Guard's opened pages show no price; the homepage advertises 'No hidden charges' and an Activate protection button. OVHcloud lists dedicated servers from € 13,99 excl. VAT per month, but that is a hosting price, not a filtering price. Most of the rest ask for a quote or point to a pricing page that was not opened. Ask for a written rate per scrubbing tier before comparing offers."
+    },
+    {
+      "q": "Which provider suits a European company?",
+      "a": "Link11 is a German company with offices in Frankfurt am Main, Vancouver, Lisbon and Tel Aviv. StormWall's homepage describes it as a Russian provider. The other vendors do not state a country on the pages opened. If data location matters, ask where traffic is scrubbed and which legal entity signs the contract."
+    }
+  ]
+}

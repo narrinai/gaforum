@@ -1,0 +1,227 @@
+{
+  "slug": "colyseus",
+  "subject": "Colyseus",
+  "subject_site": "https://colyseus.io/",
+  "title": "Colyseus Alternatives in 2026",
+  "published": "2026-12-09",
+  "description": "Eight multiplayer options to compare with Colyseus: Nakama, Photon, Mirror, Fish-Networking, Netcode for GameObjects, coherence, Normcore and PlayFab.",
+  "category": "best-multiplayer-networking-sdks",
+  "intro": "Colyseus is an MIT-licensed real-time multiplayer framework for Node.js, and its homepage says it is free forever, even for commercial games, with Colyseus Cloud from $15/mo. The server runs on Node.js, client SDKs cover TypeScript/JavaScript, Unity, Godot and GameMaker in alpha, Defold, Haxe, C in alpha and Construct 3, and the vendor says it can be deployed to AWS, Google Cloud, DigitalOcean, Fly.io, Railway or bare metal across 32 cloud locations. Teams look elsewhere when they need a Unity-only library, a managed relay with voice, or backend services beyond networking. The eight tools here are the usual comparisons.",
+  "why_switch": [
+    "Your project is Unity-only and you want a library that lives in the editor; Mirror and Netcode for GameObjects are both Unity products.",
+    "You want a vendor-run cloud with rooms, voice and chat rather than a Node.js server you operate; Photon lists those services.",
+    "You want player progression, economy and live service management next to networking; PlayFab lists those services.",
+    "You want hosting that can be cloud, peer-to-peer, self-managed or hybrid, which coherence offers.",
+    "You want a free Unity networking option with no CCU caps or paywalls, which Fish-Networking states.",
+    "You want a broader game backend for social multiplayer games rather than networking alone; Nakama describes itself that way."
+  ],
+  "picks": [
+    {
+      "slug": "nakama",
+      "name": "Nakama",
+      "site": "https://heroiclabs.com/",
+      "best_for": "Social game backend around the network layer",
+      "pricing": "No explicit pricing or free-tier wording appears on the homepage; it has a Pricing link and a Download and Install Nakama OSS option, and names no license or price.",
+      "free_plan": "Open source",
+      "note": "Nakama puts networking inside a larger game backend. Its homepage describes a scalable open source game backend for social multiplayer games, with features for social gameplay, rich multiplayer, competitive communities and server customization in JavaScript, Go and Lua. It lists Apple, Android, Steam, PlayStation, Xbox, Nintendo, HTML5, Windows, Apple Vision Pro, HoloLens and Oculus, and claims 2m+ peak CCU. The difference is the license line: Nakama's page names neither a license nor a price, while Colyseus states MIT and a $15/mo cloud entry.",
+      "sources": [
+        {
+          "fact": "Nakama is described on its homepage as a popular scalable open source game backend for building social multiplayer games.",
+          "url": "https://heroiclabs.com/"
+        },
+        {
+          "fact": "The homepage offers 'Download and Install Nakama OSS'; it names no license and no price.",
+          "url": "https://heroiclabs.com/"
+        },
+        {
+          "fact": "The homepage lists Electronic Arts, Paradox Interactive, Remedy, Zynga, Halfbrick, Bandai Namco and Mattel as trusted by.",
+          "url": "https://heroiclabs.com/"
+        }
+      ]
+    },
+    {
+      "slug": "photon",
+      "name": "Photon",
+      "site": "https://photonengine.com/",
+      "best_for": "Managed rooms, voice and cross-play",
+      "pricing": "The homepage does not publish prices; it links to a Try Photon free sign-up and mentions cost-effective pricing plans without figures.",
+      "free_plan": "Unknown",
+      "note": "Photon is the hosted option for teams that do not want to run a Node.js process. It offers Fusion and Quantum engines, realtime matchmaking and rooms, voice with 3D audio and noise reduction, chat, Photon Cloud hosting and cheat protection, with cross-play across its SDKs on mobile, PC, consoles and VR/AR. The homepage claims over 1.4 billion monthly players. The cost is openness: Photon publishes no figures or license, while Colyseus states MIT and a $15/mo cloud entry and lets you self-host.",
+      "sources": [
+        {
+          "fact": "Photon's homepage describes it as a multiplayer development platform with networking engines, voice and chat services, and cloud hosting.",
+          "url": "https://photonengine.com/"
+        },
+        {
+          "fact": "The homepage does not publish prices; it links to a 'Try Photon free' sign-up and mentions cost-effective pricing plans without figures.",
+          "url": "https://photonengine.com/"
+        },
+        {
+          "fact": "The homepage claims over 1.4 billion monthly players in its global Photon Cloud.",
+          "url": "https://photonengine.com/"
+        }
+      ]
+    },
+    {
+      "slug": "mirror",
+      "name": "Mirror",
+      "site": "https://mirror-networking.com/",
+      "best_for": "Unity developers who want open source networking",
+      "pricing": "The page calls Mirror open source and links to a Unity Asset Store download; no license name or price is stated.",
+      "free_plan": "Open source",
+      "note": "Mirror is the shortest path for a Unity team. The homepage describes open source networking for Unity and links to a Unity Asset Store download, with docs on GitBook and source at vis2k/Mirror on GitHub. That keeps the work inside the editor and removes the Node.js server from the stack. The engine reach narrows: Colyseus lists SDKs for TypeScript/JavaScript, Unity, Godot, GameMaker, Defold, Haxe, C and Construct 3, and Mirror's page gives no named license or price.",
+      "sources": [
+        {
+          "fact": "Mirror's homepage describes it as open source networking for Unity.",
+          "url": "https://mirror-networking.com/"
+        },
+        {
+          "fact": "The homepage calls Mirror open source and links to a Unity Asset Store download; no license name or price is stated on the page.",
+          "url": "https://mirror-networking.com/"
+        },
+        {
+          "fact": "The homepage links to documentation at mirror-networking.gitbook.io/docs and to the source on GitHub.",
+          "url": "https://mirror-networking.com/"
+        }
+      ]
+    },
+    {
+      "slug": "fish-networking",
+      "name": "Fish-Networking",
+      "site": "https://fish-networking.gitbook.io/",
+      "best_for": "Free Unity networking without CCU caps",
+      "pricing": "Free, with no CCU caps and no CCU paywalls, per the documentation page.",
+      "free_plan": "Free",
+      "note": "Fish-Networking (FishNet) is a free, server-authoritative Unity solution. The documentation describes dedicated server or host mode, a transport system, a high-level API for state sync, beta feature toggles and release and development channels, with source at FirstGearGames/FishNet on GitHub. The cost model is the point: the page states there are no CCU caps and no CCU paywalls, so player count does not change the bill. Player count is solved, but the multi-engine reach and the Node.js model that Colyseus provides are gone, because FishNet is Unity only.",
+      "sources": [
+        {
+          "fact": "The FishNet documentation describes it as an original free and versatile networking solution for Unity.",
+          "url": "https://fish-networking.gitbook.io/"
+        },
+        {
+          "fact": "The page states there are no CCU caps and no CCU paywalls.",
+          "url": "https://fish-networking.gitbook.io/"
+        },
+        {
+          "fact": "The page links the source code on GitHub at FirstGearGames/FishNet.",
+          "url": "https://fish-networking.gitbook.io/"
+        }
+      ]
+    },
+    {
+      "slug": "netcode-for-gameobjects",
+      "name": "Netcode for GameObjects",
+      "site": "https://unity.com/products/netcode",
+      "best_for": "Unity's own casual co-op netcode",
+      "pricing": "The page states no price for Netcode for GameObjects and links to a View pricing page for Unity gaming services.",
+      "free_plan": "Unknown",
+      "note": "Netcode for GameObjects is Unity's own library, aimed at casual co-op games, with a Distributed Authority mode, matchmaker, multiplayer sessions, Vivox voice and text chat, and leaderboards. The vendor positions Netcode for Entities separately for competitive action games. It is the least disruptive choice for a studio already deep in Unity services. The catch is Unity lock-in and a hidden cost: the page states no price and points to a View pricing page, and the library does not run on non-Unity engines the way Colyseus client SDKs do.",
+      "sources": [
+        {
+          "fact": "Unity's multiplayer page describes Netcode for GameObjects as aimed at casual co-op games and includes a Distributed Authority mode.",
+          "url": "https://unity.com/products/netcode"
+        },
+        {
+          "fact": "The page does not state prices for Netcode for GameObjects; it links to a 'View pricing' page for Unity gaming services.",
+          "url": "https://unity.com/products/netcode"
+        },
+        {
+          "fact": "The page is published by Unity Technologies, per its copyright line.",
+          "url": "https://unity.com/products/netcode"
+        }
+      ]
+    },
+    {
+      "slug": "coherence",
+      "name": "coherence",
+      "site": "https://coherence.io/",
+      "best_for": "Unity multiplayer with flexible hosting",
+      "pricing": "The homepage has a Start for free button but shows no plan prices; the What does coherence cost FAQ answer is not visible.",
+      "free_plan": "Free plan",
+      "note": "coherence describes itself as the simplest way to build and host multiplayer games with Unity, and its hosting can be cloud, peer-to-peer, self-managed or hybrid. That range is the reason to pick it over a fixed cloud service. Customer logos include Devolver Digital and LEGO, and case studies cover Vampire Survivors and Lost Skies. Price visibility is the weak spot: the homepage shows no plan prices and the cost FAQ answer is not visible, and the product is Unity only, while Colyseus ships SDKs for several engines.",
+      "sources": [
+        {
+          "fact": "coherence describes itself on its homepage as the simplest way to build and host multiplayer games with Unity.",
+          "url": "https://coherence.io/"
+        },
+        {
+          "fact": "The homepage has a 'Start for free' button, but no plan prices are shown; the 'What does coherence cost?' FAQ answer is not visible.",
+          "url": "https://coherence.io/"
+        },
+        {
+          "fact": "The homepage names Devolver Digital and LEGO among its customer logos.",
+          "url": "https://coherence.io/"
+        }
+      ]
+    },
+    {
+      "slug": "normcore",
+      "name": "Normcore",
+      "site": "https://normcore.io/",
+      "best_for": "Unity multiplayer with networked physics",
+      "pricing": "Start developing for free and pay only for what you use, with no hidden fees or CCU caps; plan prices are not stated and a Contact Sales button is present.",
+      "free_plan": "Free plan",
+      "note": "Normcore is a Unity networking product from Normal VR LLC in Brooklyn, New York. Its feature list includes automatic sync, online services, global hosting, networked physics, voice chat, private cloud and on-premises hosting, and it targets desktop and console, mobile, VR and AR, and WebGL. The page says it scales automatically to millions of users and that developers pay only for what they use, with no hidden fees or CCU caps. The trade is engine support and price detail: Normcore is Unity only, and its plan prices are not stated.",
+      "sources": [
+        {
+          "fact": "Normcore is a multiplayer networking solution for Unity, published by Normal VR LLC in Brooklyn, NY, per the copyright line.",
+          "url": "https://normcore.io/"
+        },
+        {
+          "fact": "The page says developers can start for free and pay only for what they use, with no hidden fees or CCU caps; plan prices are not stated.",
+          "url": "https://normcore.io/"
+        },
+        {
+          "fact": "The page offers Private Cloud and On-Premises Hosting options and Enterprise Support.",
+          "url": "https://normcore.io/"
+        }
+      ]
+    },
+    {
+      "slug": "playfab",
+      "name": "PlayFab",
+      "site": "https://playfab.com/",
+      "best_for": "Backend services behind the multiplayer layer",
+      "pricing": "Free to start at no additional cost, then pay-as-you-go with no dollar figures on the page; Development Mode is limited to 1,000 lifetime player account creations and 10 titles per account.",
+      "free_plan": "Free plan",
+      "note": "PlayFab is a backend rather than a networking SDK, so it enters this list when a team needs more than state sync. It covers community, identity, multiplayer, player progression, game data streams, economy, monetization, UGC and live service management, with Unreal and Unity SDKs plus custom engine support and integrations for Xbox, Steam, PlayStation, Switch, App Store and Google Play. The page names Minecraft, Forza Horizon 5, Sea of Thieves and Street Fighter 6. You leave the open framework behind: Colyseus is MIT licensed and self-hostable, while PlayFab shows no dollar figures.",
+      "sources": [
+        {
+          "fact": "PlayFab is described on the Microsoft product page as complete backend services for live games, connecting players wherever they want to play.",
+          "url": "https://developer.microsoft.com/en-us/games/products/playfab/"
+        },
+        {
+          "fact": "The page says PlayFab is part of Microsoft's Gaming ecosystem.",
+          "url": "https://developer.microsoft.com/en-us/games/products/playfab/"
+        },
+        {
+          "fact": "The page says PlayFab offers a free-to-start tier at no additional cost, with pay-as-you-go pricing as games scale and no dollar figures shown.",
+          "url": "https://developer.microsoft.com/en-us/games/products/playfab/"
+        }
+      ]
+    }
+  ],
+  "how_to_pick": "Begin with the engine. A Unity-only team can shortlist Mirror, Fish-Networking, Netcode for GameObjects, coherence and Normcore, then choose on license, hosting and price visibility. A team that ships on more than one engine should stay with Colyseus, Nakama or Photon, because their SDK lists cover several targets. If the studio wants the vendor to run rooms, Photon and PlayFab remove server work. If self-hosting is a requirement, Colyseus, Nakama's OSS download and Fish-Networking are the realistic paths. Read the license line in each case, since several pages name no license at all.",
+  "faqs": [
+    {
+      "q": "What license does Colyseus use, and do the alternatives match it?",
+      "a": "Colyseus says its framework is MIT licensed and free forever, even for commercial games. Mirror and Fish-Networking call themselves open source without naming a license on their pages. Nakama offers a Download and Install Nakama OSS option and names no license or price. Colyseus is the only pick here that states MIT in the vendor text."
+    },
+    {
+      "q": "Which alternative works if my game is not built in Unity?",
+      "a": "Colyseus itself ships client SDKs for TypeScript/JavaScript, Unity, Godot and GameMaker in alpha, Defold, Haxe, C in alpha and Construct 3. Nakama lists Apple, Android, Steam, PlayStation, Xbox, Nintendo, HTML5, Windows, Vision Pro, HoloLens and Oculus, with server code in JavaScript, Go and Lua. Photon lists mobile, PC, consoles and VR/AR with cross-play across its SDKs."
+    },
+    {
+      "q": "Do any of these tools publish a monthly price?",
+      "a": "Colyseus publishes $15/mo for Colyseus Cloud and states the framework is free under MIT. None of the eight alternatives on this page shows a monthly plan price: Photon, coherence and Mirror show none, Netcode for GameObjects points to a Unity pricing page, and PlayFab, Nakama, Fish-Networking and Normcore describe free starting points without figures."
+    },
+    {
+      "q": "What do I lose if I move from Colyseus to a Unity-only library?",
+      "a": "Engine coverage. Colyseus lists SDKs for TypeScript/JavaScript, Unity, Godot, GameMaker, Defold, Haxe, C and Construct 3, while Mirror, Fish-Networking, Netcode for GameObjects, coherence and Normcore are Unity products. You also lose the Node.js server model, which lets the same server code serve browser and native clients."
+    },
+    {
+      "q": "Is there an option with voice chat built in?",
+      "a": "Photon lists voice with 3D audio and noise reduction plus chat, alongside its Fusion and Quantum engines. Normcore lists voice chat and networked physics. Netcode for GameObjects includes Vivox voice and text chat through Unity's multiplayer services. Colyseus's listed features are state sync, matchmaking, an authoritative server, multi-platform SDKs and Colyseus Cloud, with no voice product."
+    }
+  ]
+}

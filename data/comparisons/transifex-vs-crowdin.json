@@ -1,0 +1,170 @@
+{
+  "slug": "transifex-vs-crowdin",
+  "a": "transifex",
+  "b": "crowdin",
+  "a_name": "Transifex",
+  "b_name": "Crowdin",
+  "a_site": "https://www.transifex.com/",
+  "b_site": "https://crowdin.com/",
+  "category": "best-game-localization-platforms",
+  "title": "Transifex vs Crowdin: Word-Based Billing or Subscription Tiers?",
+  "description": "Transifex puts every capability in one plan and bills AI-translated words. Crowdin offers a free plan, paid Team and Enterprise tiers, and 700+ integrations.",
+  "published": "2026-12-09",
+  "intro": "One plan with every capability and a bill for AI-translated words is how Transifex prices its localization platform; Crowdin sells a free plan plus Team and Enterprise tiers on an annual cycle. Transifex excludes human review and post-editing from usage. Crowdin routes paid plans through Contact Sales. A producer comparing them is really comparing a usage meter with a subscription ladder, and neither page gives a paid figure that can go straight into a budget. The rows below follow that split.",
+  "verdict": "A studio with a steady translation volume and heavy machine translation should model Transifex's per-word charge before signing, since human review does not count toward usage. A team that wants a free tier, a large integration catalog and a predictable plan name should start with Crowdin. Transifex lists game localization as a use case, and Crowdin names games among the content types it serves, so the billing model is the first tiebreaker.",
+  "pick_a": "Pick Transifex if one plan containing every capability suits your process, and you can forecast AI-translated word volume closely enough to budget a usage-based bill that changes with each release.",
+  "pick_b": "Pick Crowdin if you want a free plan to start, a subscription with named Team and Enterprise tiers, and 700+ integrations including Git sync for automated content changes on every build.",
+  "rows": [
+    {
+      "label": "Company",
+      "a": "Transifex",
+      "b": "Crowdin"
+    },
+    {
+      "label": "Headquarters",
+      "a": "Not stated on the pages opened",
+      "b": "Not stated on the pages opened"
+    },
+    {
+      "label": "Pricing model",
+      "a": "Usage-based; one plan with all capabilities",
+      "b": "Subscription; free plan plus Team and Enterprise"
+    },
+    {
+      "label": "Entry price",
+      "a": "No rate printed on the page opened; quote from sales",
+      "b": "Free plan; paid plans via Contact Sales"
+    },
+    {
+      "label": "Cost basis",
+      "a": "AI-translated words; human review and post-editing excluded",
+      "b": "Plan tier; organization plans billed annually"
+    },
+    {
+      "label": "Free option",
+      "a": "No free plan stated on the page opened",
+      "b": "Free plan"
+    },
+    {
+      "label": "Platforms",
+      "a": "Not stated on the pages opened",
+      "b": "Not stated on the pages opened"
+    },
+    {
+      "label": "Integrations",
+      "a": "46+ integrations, CLI, SDKs and webhooks",
+      "b": "700+ apps and integrations, including Git sync"
+    },
+    {
+      "label": "Main strength",
+      "a": "One plan with every capability, billed on AI-translated words",
+      "b": "A free plan, named tiers and 700+ integrations"
+    },
+    {
+      "label": "Main limit",
+      "a": "The page opened prints no per-word rate",
+      "b": "Paid plans need a sales quote and organization billing is annual"
+    },
+    {
+      "label": "Best for",
+      "a": "Teams with predictable AI word volume and one-plan buying",
+      "b": "Teams that want a free tier and a broad integration catalog"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "One plan against a ladder",
+      "text": [
+        "Transifex's pricing page says every capability is included in one plan. The differentiator is volume: customers pay for AI-translated words, and the rate improves as volume rises. A buyer therefore forecasts words, not seats or tiers.",
+        "Crowdin's pricing page starts with a free plan and moves to Team and Enterprise plans through Contact Sales. Organization plans are billed annually only. The buyer chooses a tier and a billing cycle instead of a word count."
+      ]
+    },
+    {
+      "h2": "What does not count as usage",
+      "text": [
+        "Transifex says human review and post-editing do not count toward usage. A studio that reviews player-facing text after machine translation therefore pays only for the AI output.",
+        "Crowdin does not present a word meter on the page opened. Its cost lines are the plan and the billing cycle, with a CDN add-on that includes up to 1M requests and 10GB of data transfer free. That is a different cost model to forecast."
+      ]
+    },
+    {
+      "h2": "Game localization and integrations",
+      "text": [
+        "Transifex lists Game Localization as one of its use cases and names 46+ integrations. It also lists a developer CLI, SDKs and webhooks, which fit a build pipeline that pulls strings at release time.",
+        "Crowdin describes its platform for software, mobile apps, websites, games and documentation. Its feature list includes Git integrations for automated content sync, branch-based translation management and over-the-air updates for mobile apps."
+      ]
+    },
+    {
+      "h2": "Quality checks and AI",
+      "text": [
+        "Transifex lists Translation QA and Transifex AI among its features. The page opened does not explain how the QA rules are configured, so a localization lead should ask for a demonstration on real strings.",
+        "Crowdin calls itself an AI-powered localization platform and lists built-in QA checks. Its homepage also mentions custom workflows and vendor management, which matter if you work with several translation vendors."
+      ]
+    },
+    {
+      "h2": "A forecasting exercise",
+      "text": [
+        "Take last quarter's word count and split it into machine-translated, human-reviewed and post-edited portions. Apply Transifex's rule that only AI-translated words are billed, then compare the result with Crowdin's plan tiers.",
+        "Add the integrations you need on both sides, then ask each vendor for the annual total. The pages opened do not give Crowdin's paid rates or Transifex's per-word rate, so both numbers must come from a quote."
+      ]
+    },
+    {
+      "h2": "Questions the vendor pages leave open",
+      "text": [
+        "Neither page opened states a headquarters. Crowdin's about page covers its founder and project counts; Transifex's page covers use cases and integrations. That leaves procurement details such as data residency and contracting entity to the sales conversation.",
+        "Write those questions down before the demo. A billing model tells you how the invoice is shaped, not whether the vendor can meet a platform holder's data rules."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How does Transifex charge?",
+      "a": "Transifex says every capability is included in one plan and customers pay for AI-translated words. The rate improves with volume, and human review and post-editing do not count toward usage. The page opened prints no rate, so ask sales for a quote."
+    },
+    {
+      "q": "Is there a free Crowdin plan?",
+      "a": "Yes. Crowdin's pricing page says a free plan is available. Paid Team and Enterprise plans go through Contact Sales, and organization plans are billed annually only. The free plan is a low-risk place to test the workflow with a small string file."
+    },
+    {
+      "q": "Which lists more integrations?",
+      "a": "Transifex lists 46+ integrations on its homepage. Crowdin describes 700+ apps and integrations. The totals are not measured the same way, so list the specific tools your build pipeline calls, such as Git, a design tool and a tracker, before comparing them."
+    },
+    {
+      "q": "Does Transifex handle game localization?",
+      "a": "Yes. Game Localization appears as a use case on Transifex's homepage, alongside 46+ integrations and a developer CLI. The page opened does not describe game-specific features, so ask for a demo with your string files before committing a release calendar."
+    },
+    {
+      "q": "Can I switch billing models later?",
+      "a": "Moving from a word-based bill to a subscription, or the reverse, means renegotiating the contract. The pages opened do not describe migration terms. Ask each vendor how an existing translation memory and glossary transfer, since that history is the part you cannot recreate."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Transifex describes itself through a TMS and Transifex AI, with product teams, localization teams, developer teams and translators as target users.",
+      "url": "https://www.transifex.com/"
+    },
+    {
+      "fact": "Transifex's pricing page says every capability is included in one plan and customers pay for AI-translated words, with human review and post-editing not counted toward usage.",
+      "url": "https://www.transifex.com/pricing"
+    },
+    {
+      "fact": "Transifex's homepage lists Game Localization as one of its use cases and lists 46+ integrations.",
+      "url": "https://www.transifex.com/"
+    },
+    {
+      "fact": "Crowdin describes itself as an AI-powered localization platform with custom workflows, vendor management and 700+ apps and integrations.",
+      "url": "https://crowdin.com/"
+    },
+    {
+      "fact": "Crowdin's pricing page says a free plan is available and that organization plans are billed annually only.",
+      "url": "https://crowdin.com/pricing"
+    },
+    {
+      "fact": "Crowdin's about page says Serhiy Dmytryshyn founded the company in 2009 and is still its sole owner.",
+      "url": "https://crowdin.com/about"
+    },
+    {
+      "fact": "Crowdin's about page claims 270K+ localization projects and 3.4M+ registered users.",
+      "url": "https://crowdin.com/about"
+    }
+  ]
+}

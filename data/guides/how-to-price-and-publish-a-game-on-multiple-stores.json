@@ -1,0 +1,161 @@
+{
+  "slug": "how-to-price-and-publish-a-game-on-multiple-stores",
+  "title": "How to Price and Publish a Game on Multiple Stores",
+  "description": "Publish a game on Steam, GOG and itch.io: revenue checks, tax forms, build rules, regional prices, a direct web shop and a launch checklist for every store.",
+  "kind": "Playbook",
+  "topic": "Game development",
+  "published": "2026-12-09",
+  "reviewed": "2026-12-09",
+  "intro": "Selling a game on several stores is several releases, not one upload with extra destinations. Each store has its own build rules, price settings, tax paperwork, refund terms and review process, and each one asks for the same facts in a different form. The work goes faster when the studio treats the store pages, the build and the price as a single project with one owner. This guide covers Steam, GOG, itch.io and a direct web shop through Xsolla.",
+  "key_takeaways": [
+    "One build does not fit every store; plan a build matrix before the first upload.",
+    "Get each store's revenue share and refund terms from its partner documentation, not from a launch post.",
+    "Set the base price once and derive regional prices with the store's own tool.",
+    "Tax forms and payout details take longer than the store page; start them early.",
+    "A direct web shop is a separate channel with its own payment and support burden."
+  ],
+  "sections": [
+    {
+      "h2": "The release is a matrix, not a checklist",
+      "paras": [
+        "List the stores you intend to sell on, then list what each one needs: a store page, a build, screenshots, a trailer, a price, tax details, a support address and a review. Steam's store home page lists the store, discovery queue, wishlist and community sections, and its Community menu links Discussions, Workshop, Market and Broadcasts. GOG sells DRM-free games for Windows, Mac and Linux. itch.io presents itself as a place to find and share indie games for free, with Free games, On Sale and With demo as browse categories and a desktop app for managing a library.",
+        "Put the stores on one row each and the requirements on the columns. The gaps show where a store needs something the studio has not made: a DRM-free build, a demo, a Linux version, a different age rating."
+      ]
+    },
+    {
+      "h2": "The revenue terms come before the price",
+      "paras": [
+        "A price is only meaningful next to the share the store keeps and the fees that sit on top. The store pages opened for this guide do not publish a revenue split, so the figure has to come from each partner agreement or partner portal. Do that reading before the price discussion, because a split changes what a discount costs.",
+        "Xsolla is the exception in this set. Its homepage says Web Shop lets studios keep up to 95% of each sale, a vendor claim about its direct-to-player channel. Its About page says the company's solutions work in 200+ geographies with 1000+ payment methods and 130+ currencies. The pricing URL does not show a price list; it leads to a contact form, and the homepage says the tools launch with no upfront costs.",
+        "Write the split, the payment fees, the refund policy and the payout schedule in one table. Update it when a store changes its terms; a stale table is worse than none."
+      ]
+    },
+    {
+      "h2": "One base price, then regional prices",
+      "paras": [
+        "Choose one base price in the currency the studio accounts in, then use each store's regional pricing tool rather than a straight currency conversion. Purchasing power, local competition and tax treatment differ, and a converted price can land above or below what players in that region expect.",
+        "The stores handle currencies differently. GOG sells in its own storefront and lists individual games with Buy now or Pre-order options, plus some free titles. Steam's store pages opened for this guide do not show prices. Xsolla's About page cites 130+ currencies for its payment tools, which matters if the studio sells directly.",
+        "Check whether the price includes tax and how the store displays it. A price that looks consistent across regions can produce very different payouts once tax and fees are applied."
+      ]
+    },
+    {
+      "h2": "Tax forms and payout details take the longest",
+      "paras": [
+        "Tax forms, entity details and bank verification are the slowest part of a multi-store launch, and they are the part a studio cannot rush at the end. Each store asks for the legal entity, the tax residence and the payout account in its own portal. GOG's copyright notice names GOG sp. z o.o.; Valve operates Steam; Xsolla describes itself as the global video game commerce company behind its payment and web shop products. Match the entity on the form to the entity on the bank account.",
+        "Keep one folder with the documents each store needs: incorporation certificate, tax identification, address proof, bank letter. Reusing the same set across portals saves back and forth later. If a store asks a question the studio cannot answer, ask an accountant rather than guessing on a tax form."
+      ]
+    },
+    {
+      "h2": "Build rules differ more than studios expect",
+      "paras": [
+        "The same game can need different builds. GOG's offer is DRM-free, which usually means a build that runs without a launcher check. Steam's platform brings Workshop, Remote Play and Broadcasts, which imply optional integrations the studio may want to support. itch.io distributes downloads and browser builds and lists a With demo category, so a demo build has a home there.",
+        "Decide which integrations are worth the work. A Workshop presence needs files and moderation. Remote Play support needs a test pass on the feature. A GOG build needs a clean install and save path. A demo needs its own store page and its own build pipeline.",
+        "Keep the builds in one version control repository with a branch or tag per store, and record the exact commit that went to each. When a patch ships, the record tells you which stores are behind."
+      ]
+    },
+    {
+      "h2": "A web shop trades reach for control",
+      "paras": [
+        "A web shop sells the game from the studio's own site, with its own payment page and its own customer relationship. Xsolla lists Web Shop among its products and says studios can keep up to 95% of each sale. The same homepage lists Publishing Suite, Payments and Xsolla Pay, and the About page cites 200+ geographies, 1000+ payment methods and 130+ currencies.",
+        "The trade is control against reach. A store brings an audience, a wishlist and a review system; a web shop brings a better share and a direct mailing list, but the studio owns support, refunds and fraud. Run the web shop as an additional channel, not as a replacement for the stores where players already look.",
+        "Ask Xsolla for a quote through its contact form, since the pricing page does not publish a price list. Compare the quote with the store split on the same unit, including payment fees and support time."
+      ]
+    },
+    {
+      "h2": "Launch dates are set after review times, not before",
+      "paras": [
+        "Store pages can go live before the game does, and they should. A live page collects wishlists and gives the studio a place to point press and creators. Steam's store home page lists the wishlist as a section, which is the mechanism players use to follow a game before release.",
+        "Decide the order. Some studios open itch.io first for an early build and feedback, then GOG and Steam at launch. Others launch everywhere on the same day to avoid a split conversation. Either way, write the dates and the embargo terms in one calendar and give every store the same release date.",
+        "Check each store's review time before fixing the date. A store page that is rejected for a missing asset or an age rating can move the launch, and a moved date is harder to explain than a later one chosen in advance."
+      ]
+    },
+    {
+      "h2": "The launch checklist",
+      "paras": [
+        "Run this list store by store, with a name against each line. The launch is ready when every line is either done or has an owner and a date."
+      ],
+      "list": [
+        "Every store page is live and proofread in each language it lists.",
+        "The build uploaded to each store matches the tagged commit in the repository.",
+        "The price and regional prices are set and checked against the tax treatment.",
+        "Tax forms and payout accounts are approved, not just submitted.",
+        "The demo build, if any, is separate from the full game and correctly labeled.",
+        "Screenshots and trailers match the current build.",
+        "The support address and refund policy are published and monitored.",
+        "Store-specific features such as Workshop or Remote Play have passed a test.",
+        "The press and creator list has the release date, the price and the store links.",
+        "A patch plan exists for the launch window, with an owner for each store."
+      ]
+    },
+    {
+      "h2": "After launch, keep the stores in step",
+      "paras": [
+        "Patches are where multi-store releases drift. One store approves an update quickly, another takes longer, and players compare versions. Keep a patch table with the store, the submitted build, the approval date and the live date, and publish a short note when a store is behind.",
+        "Refunds and reviews need an owner. GOG advertises a 30-day money-back guarantee, so the support inbox should know the policy before the first request. Steam's community sections give players a public place to report problems, and itch.io's developer logs give the studio a place to answer.",
+        "Review the revenue table after the first payout cycle. The split that looked fine on paper meets payment fees, refunds and tax in the actual statement, and that is the number to plan the next launch around."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does each store take from a sale?",
+      "a": "The store pages opened for this guide do not publish a revenue split, so the figure has to come from each partner agreement or portal. Xsolla is the one exception here: its homepage says Web Shop lets studios keep up to 95% of each sale. Build a table with the split, payment fees, refunds and payout timing before you set a price."
+    },
+    {
+      "q": "Can I use the same build on Steam, GOG and itch.io?",
+      "a": "Not without checks. GOG sells DRM-free games, Steam adds Workshop, Remote Play and Broadcasts, and itch.io distributes downloads and browser builds with a demo category. Plan a build per store, tag the commit that went to each, and test the install and save path on a clean machine for every store."
+    },
+    {
+      "q": "Do I need to set prices for every region?",
+      "a": "Where a store offers regional pricing, use it; a straight currency conversion is a poor substitute. Use each store's regional pricing tool, check whether the displayed price includes tax, and compare the payout after fees. Xsolla cites 130+ currencies for its payment tools, which is the scale a direct web shop has to handle."
+    },
+    {
+      "q": "What is a web shop and does a small studio need one?",
+      "a": "A web shop sells the game directly from the studio's site. Xsolla lists Web Shop among its products and says studios can keep up to 95% of each sale, with pricing handled through a contact form. It can add revenue and a direct customer list, but the studio then owns payment support, refunds and fraud checks, so treat it as an extra channel."
+    },
+    {
+      "q": "When should store pages go live?",
+      "a": "Before the game, so players can wishlist and press can link to a real page. Steam's store home page lists the wishlist as a section. Set the release date only after checking each store's review requirements, and give every store the same date so the launch does not split across weeks."
+    }
+  ],
+  "related_categories": [
+    "best-game-payment-and-web-shop-platforms",
+    "best-game-launchers-and-library-managers"
+  ],
+  "related_guides": [
+    "how-to-pick-a-game-monetization-stack",
+    "how-to-plan-a-game-liveops-calendar"
+  ],
+  "sources": [
+    {
+      "title": "Steam",
+      "url": "https://store.steampowered.com",
+      "publisher": "Valve Corporation"
+    },
+    {
+      "title": "itch.io",
+      "url": "https://itch.io/",
+      "publisher": "itch.io"
+    },
+    {
+      "title": "GOG",
+      "url": "https://www.gog.com/en/",
+      "publisher": "GOG sp. z o.o."
+    },
+    {
+      "title": "About GOG",
+      "url": "https://www.gog.com/about_gog",
+      "publisher": "GOG sp. z o.o."
+    },
+    {
+      "title": "Xsolla",
+      "url": "https://www.xsolla.com/",
+      "publisher": "Xsolla"
+    },
+    {
+      "title": "About Xsolla",
+      "url": "https://xsolla.com/about-us",
+      "publisher": "Xsolla"
+    }
+  ]
+}

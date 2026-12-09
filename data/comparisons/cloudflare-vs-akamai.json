@@ -1,0 +1,160 @@
+{
+  "slug": "cloudflare-vs-akamai",
+  "a": "cloudflare",
+  "b": "akamai",
+  "a_name": "Cloudflare",
+  "b_name": "Akamai",
+  "a_site": "https://cloudflare.com/",
+  "b_site": "https://akamai.com/",
+  "category": "best-ddos-protection-for-game-servers",
+  "title": "Cloudflare vs Akamai for Game DDoS Protection in 2026",
+  "description": "Cloudflare bills by usage with CPU-time metering and lists WAF and bot mitigation. Akamai names Prolexic DDoS protection and offers US$100 in cloud credits.",
+  "published": "2026-12-09",
+  "intro": "Cloudflare's homepage presents a global network platform built around Workers, with security and delivery services such as WAF, CDN, DNS, rate limiting and bot mitigation. Akamai's homepage presents cloud computing, cybersecurity and content delivery, with Prolexic and a DDoS Protection solution listed among its security products. For game servers, the relevant question is which vendor names a DDoS product, how it prices, and what evidence the page offers. Neither opened homepage mentions game servers directly.",
+  "verdict": "Cloudflare fits teams that want usage-based billing across one network and a broad set of security and delivery services, and that will confirm DDoS terms on the plans page. Akamai fits teams that want a named DDoS product, Prolexic, plus security trials before a purchase. Both homepages leave price discovery to another page or a sales conversation.",
+  "pick_a": "Pick Cloudflare if you want pay-for-what-you-use billing, CPU-time metering and one network for Workers, WAF, CDN, DNS, rate limiting and bot mitigation, and you will check the plans page for DDoS terms.",
+  "pick_b": "Pick Akamai if you want a named DDoS product in Prolexic, adjacent security products for apps, APIs and bots, free trials before you commit and US$100 in cloud credits as a starting offer.",
+  "rows": [
+    {
+      "label": "Company and base",
+      "a": "The opened homepage does not name a company or headquarters.",
+      "b": "Akamai Technologies; the homepage does not state a headquarters."
+    },
+    {
+      "label": "Pricing model",
+      "a": "Pay for What You Use, with CPU-time based billing rather than wall-clock time.",
+      "b": "Not stated as a model; the homepage offers US$100 in Akamai Cloud credits and free trials under Security and Delivery pricing."
+    },
+    {
+      "label": "Entry price or terms",
+      "a": "Plan prices are not shown on the opened homepage; a 'See what it costs' link points to a plans page.",
+      "b": "US$100 in credits for Akamai Cloud, footnoted; other prices are not on the homepage."
+    },
+    {
+      "label": "Free option",
+      "a": "No free plan is stated on the homepage.",
+      "b": "Free trials are linked under Security and Delivery pricing, plus US$100 in cloud credits."
+    },
+    {
+      "label": "DDoS products",
+      "a": "The homepage lists WAF, bot mitigation, rate limiting, load balancing, DNS and CDN; DDoS is not named as a separate product on the opened page.",
+      "b": "Prolexic and a DDoS Protection solution are listed among its security products."
+    },
+    {
+      "label": "Network and platform scope",
+      "a": "Runs on Cloudflare's global network of data centers; lists JavaScript, TypeScript, Python, Rust and WASM as languages.",
+      "b": "Cloud computing, cybersecurity and content delivery (CDN); platforms are not stated on the homepage."
+    },
+    {
+      "label": "Main strength",
+      "a": "One network for security and delivery, with Workers serverless and a broad product list that includes Durable Objects, R2, D1, KV and Workers AI.",
+      "b": "A named DDoS product in Prolexic, plus edge security for apps, APIs, bots and DNS."
+    },
+    {
+      "label": "Main limit",
+      "a": "The homepage is centered on Workers and does not publish plan prices or a DDoS capacity figure.",
+      "b": "The homepage does not publish prices beyond the credit offer and does not state platform support."
+    },
+    {
+      "label": "Security bundle",
+      "a": "WAF, bot mitigation, rate limiting, load balancing, DNS and CDN.",
+      "b": "Prolexic, DDoS Protection, App and API Protector, Bot Manager, Edge DNS and API Security."
+    },
+    {
+      "label": "Customer evidence",
+      "a": "The opened homepage does not name customers.",
+      "b": "The homepage names Samsung Life Insurance in a customer story."
+    },
+    {
+      "label": "Best for",
+      "a": "Teams that want usage-based billing on one network for code and security services.",
+      "b": "Teams that want a named DDoS product and security trials before committing."
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Where DDoS appears on each homepage",
+      "text": [
+        "Akamai is explicit. Its homepage lists Prolexic and a DDoS Protection solution among its security products. A buyer can point to a named product and ask for its documentation, limits and terms.",
+        "Cloudflare's homepage lists WAF, bot mitigation, rate limiting, load balancing, DNS and CDN, but it does not name DDoS as a separate product on the page opened here. That does not mean the service is absent, only that the homepage does not present it as a distinct line item. Check the plans page or ask the vendor."
+      ]
+    },
+    {
+      "h2": "Pricing, credits and trials",
+      "text": [
+        "Cloudflare states a billing principle: pay for what you use, with CPU-time based billing rather than wall-clock time. Plan prices are not shown on the opened homepage; a 'See what it costs' link points to a plans page that was not part of the pack.",
+        "Akamai's homepage offers 'Try Akamai Cloud with US$100 in credits' and links to free trials under Security and Delivery pricing. It does not publish prices for Prolexic or the DDoS product on the page. Both vendors therefore require a second step before a budget exists."
+      ]
+    },
+    {
+      "h2": "Network scope and adjacent security",
+      "text": [
+        "Cloudflare's product list reaches beyond security: Workers, Containers, Durable Objects, R2, D1, KV and Workers AI all appear on the homepage, alongside DNS, CDN, WAF, load balancing, rate limiting and bot mitigation. A game team already using Cloudflare for delivery or code has fewer vendors to manage.",
+        "Akamai's list is security and delivery focused: Prolexic, DDoS Protection, App and API Protector, Bot Manager, Edge DNS and API Security, on top of cloud computing and CDN. The overlap is real, but the center of gravity differs."
+      ]
+    },
+    {
+      "h2": "What the pages do not answer",
+      "text": [
+        "Neither homepage mentions game servers, UDP traffic, scrubbing capacity or latency during an attack. Neither publishes a DDoS price on the opened page. The Akamai page names one customer, Samsung Life Insurance, in a customer story; the Cloudflare page names none.",
+        "A game studio should ask both vendors the same questions: which product covers game traffic, what the attack mitigation path looks like, how billing behaves during an attack, and what contract terms apply. The pack supports those questions but cannot answer them."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Cloudflare list a DDoS product?",
+      "a": "The homepage opened for this comparison lists WAF, bot mitigation, rate limiting, load balancing, DNS and CDN, but not DDoS as a separate product. That is a limit of the page, not proof that Cloudflare lacks DDoS protection. Check the plans page or ask the vendor for the specific service."
+    },
+    {
+      "q": "What does Akamai offer for DDoS?",
+      "a": "Akamai's homepage lists Prolexic and a DDoS Protection solution among its security products. It also names App and API Protector, Bot Manager, Edge DNS and API Security. The homepage does not publish prices or capacity figures for Prolexic, so those details need a quote or product page."
+    },
+    {
+      "q": "Can I try either service for free?",
+      "a": "Akamai links to free trials under Security and Delivery pricing and offers US$100 in Akamai Cloud credits. Cloudflare's homepage does not state a free plan. Trial scope and duration are not in the pack, so confirm what each trial covers before you rely on it for a load test."
+    },
+    {
+      "q": "How is Cloudflare priced?",
+      "a": "Cloudflare says pay for what you use, with CPU-time based billing rather than wall-clock time. The homepage does not show plan prices; a 'See what it costs' link points to a plans page. The pack does not include that page, so a budget needs a follow-up."
+    },
+    {
+      "q": "Which is better for a game server?",
+      "a": "Neither opened homepage mentions game servers, so the answer depends on details outside the pack. Akamai names Prolexic and a DDoS Protection solution; Cloudflare lists WAF, bot mitigation and rate limiting. Ask both vendors about UDP game traffic, scrubbing capacity, attack-time billing and contract terms."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Cloudflare's homepage describes Cloudflare Workers as a serverless platform that runs code across Cloudflare's global network of data centers.",
+      "url": "https://cloudflare.com"
+    },
+    {
+      "fact": "The homepage lists network services including DNS, CDN, WAF, Load Balancing, Rate Limiting and Bot Mitigation.",
+      "url": "https://cloudflare.com"
+    },
+    {
+      "fact": "The homepage states pricing is 'Pay for What You Use', with CPU-time based billing rather than wall-clock time.",
+      "url": "https://cloudflare.com"
+    },
+    {
+      "fact": "Plan prices are not shown on the opened homepage; a 'See what it costs' link points to a plans page.",
+      "url": "https://cloudflare.com"
+    },
+    {
+      "fact": "Akamai's homepage describes the company as providing cloud computing, cybersecurity and content delivery (CDN) services.",
+      "url": "https://akamai.com"
+    },
+    {
+      "fact": "The homepage lists Prolexic and a DDoS Protection solution among its security products.",
+      "url": "https://akamai.com"
+    },
+    {
+      "fact": "The homepage says 'Try Akamai Cloud with US$100 in credits'.",
+      "url": "https://akamai.com"
+    },
+    {
+      "fact": "The homepage links to free trials under Security and Delivery pricing.",
+      "url": "https://akamai.com"
+    }
+  ]
+}

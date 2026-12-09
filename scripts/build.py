@@ -131,7 +131,13 @@ def cap1(x):
 # ---------------------------------------------------------------- text helpers
 
 def md(s):
-    s = e(s)
+    s = s if isinstance(s, str) else str(s if s is not None else '')
+    # Markdown links and bold markers are escaped last, so an unclosed [ ] or ** in the text
+    # cannot swallow the markup that follows it into one string.
+    parts = []
+    for piece in re.split(r'(\[[^\]\n]+\]\([^)\s]+\*{0,2}\)|\*\*)', s):
+        parts.append(piece if re.fullmatch(r'\[[^\]\n]+\]\([^)\s]+\)|\*\*', piece) else e(piece))
+    s = ''.join(parts)
     s = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', s)
 
     def link(m):

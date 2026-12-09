@@ -1,0 +1,174 @@
+{
+  "slug": "how-to-set-up-a-cloud-workstation-for-game-art",
+  "title": "How to Set Up a Cloud Workstation for Game Art",
+  "description": "Cloud workstation for game art: GPU fit, link tests, storage, licenses, monthly costs, a pilot with real artists and a go-live checklist for the team.",
+  "kind": "Playbook",
+  "topic": "Game development",
+  "published": "2026-12-09",
+  "reviewed": "2026-12-09",
+  "intro": "A cloud workstation for game art runs the art application on a remote machine and streams the session to the artist's keyboard, tablet and screen. The remote side holds the GPU, memory and project files; the local device only draws the image and sends input. Setting one up well means matching the machine to the art task, measuring latency on the real network, sorting licenses per artist, and piloting before a studio gives up its local desks.",
+  "key_takeaways": [
+    "Pick the machine by task: interactive sculpting and texturing need a different balance from batch rendering.",
+    "Latency and color accuracy are connection problems, so test them from the studio's own network.",
+    "Budget per artist per month, including storage and software seats, not just the hourly rate.",
+    "Run a pilot with a few artists and one real project before moving a team.",
+    "Keep a local fallback for the week the connection or the vendor has a bad day."
+  ],
+  "sections": [
+    {
+      "h2": "What a cloud workstation actually moves",
+      "paras": [
+        "The remote machine runs the art tool and the project; the local device runs a client that decodes video and sends input. That split decides what to test. GPU, memory and disk sit on the remote side. Latency, color fidelity and peripheral support sit on the link. A workstation that renders a scene quickly can still feel wrong if brush strokes arrive late.",
+        "Cloud services package that split in different ways. Vagon offers cloud computers for creators in any browser, plus app streaming and secure cloud computers for teams. Shadow sells a full Windows PC in the cloud that users launch in a browser or on a device. Parsec is a remote desktop for connecting to work, games or projects, which usually means connecting to a machine the studio already controls. Paperspace lists Workstream cloud desktops alongside its GPU products. Read each offer as a different answer to who owns and manages the machine."
+      ]
+    },
+    {
+      "h2": "Choose between a rented desktop and remote access",
+      "paras": [
+        "Three models cover most art teams. A rented cloud desktop, as Vagon and Shadow describe, gives the artist a machine that the vendor hosts and the artist opens in a browser. Remote access, which is what Parsec is for, connects an artist to a workstation the studio owns, in the office or in a data center. A GPU platform such as Paperspace adds cloud desktops and notebook environments next to its training products.",
+        "The choice follows the work. A studio with a rack of workstations can add Parsec and let artists reach their own machines from home, keeping files and licenses where they already are. A studio without hardware can rent a desktop and skip the capital purchase. A team that moves between art and machine learning may prefer a platform that lists both, which is how Paperspace presents its Gradient and Workstream products.",
+        "Write down which model you are buying before comparing prices. The hourly rate of a rented desktop and the subscription of a remote-access client are not the same purchase, and a comparison that ignores the difference will favor the wrong one."
+      ]
+    },
+    {
+      "h2": "Size the GPU and memory to the art task",
+      "paras": [
+        "The opened pages do not list GPU models per tier for these services, so start from the task and ask the vendor for the specification behind the plan you are considering. Sculpting dense meshes, painting 4K textures, simulating cloth and rendering a shot pull on different resources. A machine that is generous for texture work can be short on memory for a dense sculpt.",
+        "Use a representative scene from the studio's own work as the test, not a vendor demo. Open the heaviest asset, enter sculpt or paint mode, and watch memory and frame time. Repeat with a second artist on a second connection. The results tell you whether the tier you picked has headroom for the way the team actually works.",
+        "Paperspace says its platform offers low-cost GPUs with per-second billing and savings of up to 70% on compute costs, a vendor claim worth checking against the studio's own usage pattern. Vagon's pricing page lists a performance tier at $0.25/hr and bills by the minute; check what the tier includes before treating the rate as the cost of a full day."
+      ]
+    },
+    {
+      "h2": "Measure the link the artists will use",
+      "paras": [
+        "Cloud workstation trials often pass on a fast office line and fail on a home connection. Test from the places artists actually work: the studio, home, a hotel. Check input lag with a stylus, color banding on a gradient, and how the client behaves when the connection drops.",
+        "Parsec's pricing page mentions 4:4:4 color mode in its professional plan for improved colors, which matters when the artist is judging hue and value. Its Pro plan is shown at $9.99 and $8.33, with a toggle between monthly and annual billing; a Teams plan is listed at $35 and $30 with a Start Trial option. Vagon runs in any browser, which removes a client install but puts the browser between the artist and the stream. Shadow launches in a browser as well.",
+        "Put a number on the experience the team will accept before the pilot: how long a brush stroke may lag, whether color needs to be exact, and which peripherals must work. Then test against that bar rather than a general impression."
+      ]
+    },
+    {
+      "h2": "Plan storage and file flow",
+      "paras": [
+        "Storage is the part teams underestimate. A project that lives on a cloud desktop has to be backed up somewhere the studio controls, and a project that lives on a studio server has to reach the remote session quickly. Decide which copy is authoritative before the first artist logs in.",
+        "Vagon's pricing page lists storage plans. Shadow offers Shadow Drive. Paperspace lists Workstream cloud desktops as a product. None of those descriptions, as opened for this guide, gives a capacity figure, so ask for the storage included in the plan and the cost of more.",
+        "Keep one rule: a file is edited in one place at a time. Two artists opening the same scene on two cloud machines produces conflicting saves that are hard to untangle. If the team needs simultaneous work, split the asset, not the session."
+      ]
+    },
+    {
+      "h2": "Sort software licenses per artist",
+      "paras": [
+        "A cloud machine does not come with the studio's art software licenses. Each artist needs a seat that the publisher allows on a remote or virtual machine, and some licenses tie activation to a device. Check the terms before the pilot, not after the first invoice.",
+        "Parsec's Teams plan and Vagon's team management features suggest that shared administration is part of the offer, but neither page, as opened, explains how third-party software is licensed. Treat that as a question for the vendor and for each software publisher. Keep a list of every application in the pipeline, its license type and the named artist who holds it.",
+        "Test sign-in on a fresh cloud machine with a real account. Some tools ask for re-authentication when the hardware changes, which can stall a session at the worst moment. A short check now avoids a support ticket during a deadline."
+      ]
+    },
+    {
+      "h2": "Cost the month, not the hour",
+      "paras": [
+        "Hourly pricing is easy to compare and easy to misread. Build a monthly estimate from the hours each artist will actually use, the storage the project needs, the software seats, and any team or management fee. Then add the local device and network cost, which does not disappear when the workstation moves to the cloud.",
+        "Vagon's pricing page lists a $7.99/mo monthly fee, a $0.25/hr performance tier and a trial with one hour for $0.99. Parsec lists Pro at $9.99 and $8.33 and Teams at $35 and $30, with the two figures reflecting monthly and annual billing. Paperspace says it bills per second and claims savings of up to 70%, and offers a free sign-up with free GPUs for hosted Notebooks. Shadow's plan prices do not appear in the text of the pages opened for this guide.",
+        "Put the estimate in a spreadsheet with a low, expected and high usage column. The high column is the one to show finance, because cloud costs rise when a deadline does."
+      ]
+    },
+    {
+      "h2": "Run a pilot with real artists, then decide",
+      "paras": [
+        "A pilot answers the questions a demo cannot: whether the pipeline holds on a real project, whether artists accept the feel, and whether the cost matches the estimate."
+      ],
+      "ordered": true,
+      "list": [
+        "Pick a small group of artists with different tasks, such as a character artist and an environment artist.",
+        "Give each a representative asset from a live project, with the same deadline pressure as normal work.",
+        "Record latency, dropped sessions, export times and any task the artist could not complete.",
+        "Ask each artist to keep a short daily log of what felt different from the local machine.",
+        "Compare the monthly cost of the pilot against the local setup it would replace.",
+        "Decide per role, not for the whole studio; some tasks may stay local."
+      ],
+      "after": [
+        "A pilot that ends with 'it worked' and no notes has wasted the exercise. The log is the deliverable."
+      ]
+    },
+    {
+      "h2": "Checklist before the local machines go",
+      "paras": [
+        "The move is ready when the list below is true for every artist, not for the team lead alone."
+      ],
+      "list": [
+        "Every artist has a named license for every application on the cloud machine.",
+        "The project's authoritative copy is identified and backed up outside the cloud vendor.",
+        "Each artist has tested from home and from the studio, with the tablet or pen they use.",
+        "Color has been checked on a gradient and against a known reference.",
+        "The team knows how to reconnect and where to report a dropped session.",
+        "A local machine remains available during the transition as a fallback.",
+        "The monthly cost has been reviewed against the pilot's actual usage.",
+        "The exit plan is written: how files come back if the vendor or the contract changes."
+      ],
+      "after": [
+        "The exit plan is not pessimism. A cloud workstation is a rental, and the studio should know how it gets its files out before it needs to."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is a cloud workstation good enough for 3D sculpting?",
+      "a": "It can be, if the GPU and memory fit the scene and the link keeps input lag low. Test with a dense sculpt from the studio's own project, on the connection the artist will use, and watch memory and brush response. A machine that handles texture painting may still struggle with a heavy sculpt, so judge each task separately."
+    },
+    {
+      "q": "What is the difference between Vagon, Shadow and Parsec?",
+      "a": "Vagon rents cloud computers and app streaming in a browser; Shadow sells a full Windows PC in the cloud; Parsec is a remote desktop client for reaching a machine you already have. The first two replace the workstation, while Parsec connects an artist to one. Paperspace takes a fourth route, with GPU machines and Workstream cloud desktops."
+    },
+    {
+      "q": "Do artists still need local storage?",
+      "a": "Yes, for a working copy and a fallback. Keep the authoritative project on storage the studio controls, sync the working copy to the cloud machine, and back up locally or on studio servers. None of the pages opened for this guide gives a storage capacity for the base plans, so confirm what is included before you retire a local drive."
+    },
+    {
+      "q": "How do software licenses work on a cloud machine?",
+      "a": "They are separate from the cloud subscription. Each artist needs a seat that the software publisher allows on a remote or virtual machine, and some tools re-check activation when the hardware changes. List every application, its license terms and its named user before the pilot, and test sign-in on a fresh machine."
+    },
+    {
+      "q": "Can a cloud workstation replace a render farm?",
+      "a": "Not for a studio that renders sequences at volume. A cloud workstation is built for interactive work, and the pages opened for this guide do not present these services as batch render managers. Use the workstation for sculpting, texturing and look development, and keep a separate plan for long renders."
+    }
+  ],
+  "related_categories": [
+    "best-cloud-pc-and-remote-desktop-services",
+    "best-game-art-and-animation-software",
+    "best-cloud-gaming-services"
+  ],
+  "related_guides": [
+    "rtmp-srt-webrtc-streaming-latency-explained",
+    "how-to-record-gameplay-without-fps-loss"
+  ],
+  "sources": [
+    {
+      "title": "Vagon",
+      "url": "https://vagon.io/",
+      "publisher": "Vagon"
+    },
+    {
+      "title": "Vagon pricing",
+      "url": "https://vagon.io/pricing",
+      "publisher": "Vagon"
+    },
+    {
+      "title": "Paperspace",
+      "url": "https://paperspace.com",
+      "publisher": "Paperspace dba DigitalOcean"
+    },
+    {
+      "title": "Shadow",
+      "url": "https://shadow.tech/eu/",
+      "publisher": "Shadow"
+    },
+    {
+      "title": "Parsec",
+      "url": "https://parsec.app/",
+      "publisher": "Parsec"
+    },
+    {
+      "title": "Parsec pricing",
+      "url": "https://parsec.app/pricing",
+      "publisher": "Parsec"
+    }
+  ]
+}

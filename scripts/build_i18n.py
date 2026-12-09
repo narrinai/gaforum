@@ -76,8 +76,10 @@ def protect(s):
         return f'⟦{len(ph)-1}⟧'
     s = re.sub(r'https?://\S+|\{[^}]+\}|\[[^\]]+\]\([^)]+\)|&[a-zA-Z]+;|&#\d+;', sub, s)
     # protect product and brand names with tokens so the translator keeps them
-    for name in PROTECT:
-        s = re.sub(re.escape(name), sub, s)
+    names = sorted(PROTECT, key=len, reverse=True)
+    if names:
+        # one pass, word-bounded: "Wwise" inside "Wwise's" is protected, and no brand is protected inside another
+        s = re.sub(r'(?<![A-Za-z0-9])(' + '|'.join(re.escape(n) for n in names) + r')(?![A-Za-z0-9])', sub, s)
     return s, ph
 
 
@@ -206,7 +208,22 @@ class Localizer(HTMLParser):
         return ''.join(self.out)
 
 
-def collect_page(en):
+_ABBR = ('e.g.', 'i.e.', 'vs.', 'U.S.', 'Inc.', 'Ltd.', 'approx.', 'etc.', 'No.', 'St.', 'Dr.', 'B.V.', 'Co.', 'v.', 'Corp.')
+
+
+def split_sentences(text):
+    """Same rule as build.py's chunk(): a string collected here is never cut by a <strong> or link."""
+    parts = re.split(r'(?<=[.!?])\s+(?=[A-Z0-9"\'(\[*])', ' '.join(str(text).split()))
+    out = []
+    for x in parts:
+        if out and out[-1].endswith(_ABBR):
+            out[-1] += ' ' + x
+        else:
+            out.append(x)
+    return out
+
+
+def collect_page(en, with_segments=True):
     h = open(en_file(en), encoding='utf-8').read()
     c = Collector(); c.feed(h)
     vals = list(c.strings)
@@ -214,7 +231,14 @@ def collect_page(en):
         vals.append(html.unescape(m))
     for m in re.findall(r'<meta (?:name="description"|property="og:(?:title|description)") content="([^"]*)"', h):
         vals.append(html.unescape(m))
-    return [v for v in vals if v and v.strip()]
+    vals = [v for v in vals if v and v.strip()]
+    # A data paragraph is rendered as chunk() segments of two sentences; translate each segment,
+    # not only the full paragraph, or the segments of long paragraphs stay English on the twin.
+    for v in (list(vals) if with_segments else []):
+        sents = split_sentences(v)
+        if len(sents) > 2:
+            vals += [' '.join(sents[i:i + 2]) for i in range(0, len(sents), 2)]
+    return list(dict.fromkeys(vals))
 
 
 def localize(en, lang, links):
@@ -307,7 +331,7 @@ def main():
         sitemaps(); print('sitemaps written'); return
     allv = []
     for en in PLAN:
-        allv += collect_page(en)
+        allv += collect_page(en, with_segments=False)
     allv = list(dict.fromkeys(allv))
     for lang in LANGS:
         STORE = load_store(lang)

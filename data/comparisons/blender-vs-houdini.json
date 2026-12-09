@@ -1,0 +1,152 @@
+{
+  "slug": "blender-vs-houdini",
+  "a": "blender",
+  "b": "houdini",
+  "a_name": "Blender",
+  "b_name": "Houdini",
+  "a_site": "https://docs.blender.org/manual/en/latest/",
+  "b_site": "https://www.sidefx.com/products/houdini/",
+  "category": "best-game-art-and-animation-software",
+  "title": "Blender vs Houdini: Open Source Suite or Procedural Pipeline?",
+  "description": "Blender is an open-source 3D suite with no price on its manual pages. Houdini sells procedural modeling, VFX and look development under three license types.",
+  "published": "2026-12-09",
+  "intro": "Blender's official 5.3 manual documents an open-source 3D creation suite, and SideFX's Houdini page sells procedural modeling, rigging, animation, VFX, look development, lighting and rendering for game and film pipelines. The Blender manual covers installation on Linux, macOS, Windows and Steam and a section titled 'About Free Software and the GPL'. Houdini's page offers a free trial and a license menu with Commercial, Indie and Education options. What a studio can confirm before committing differs sharply between the two.",
+  "verdict": "An art team with a limited software budget can start with Blender, whose manual documents an open-source suite and shows no price. A team whose work depends on procedural modeling, look development and a renderer such as Karma should look at Houdini's Commercial, Indie or Education license options and request figures, because the page opened did not show readable prices.",
+  "pick_a": "Pick Blender if you want an open-source suite you can install from the official manual on Linux, macOS, Windows or Steam, and you are willing to own the pipeline decisions that a paid vendor would otherwise document.",
+  "pick_b": "Pick Houdini if procedural modeling, VFX and look development are central to the work, and you accept a free trial followed by a Commercial, Indie or Education license whose price you must confirm with SideFX.",
+  "rows": [
+    {
+      "label": "Company",
+      "a": "Not stated on the pages opened",
+      "b": "SideFX"
+    },
+    {
+      "label": "Headquarters",
+      "a": "Not stated on the pages opened",
+      "b": "Not stated on the pages opened"
+    },
+    {
+      "label": "License model",
+      "a": "Open source; the manual has a section titled 'About Free Software and the GPL'",
+      "b": "Commercial, Indie and Education licenses listed in the menu"
+    },
+    {
+      "label": "Entry price",
+      "a": "No price appears on the manual pages opened",
+      "b": "Not readable on the page opened; a free trial is offered"
+    },
+    {
+      "label": "Free option",
+      "a": "Open source; the official GitHub mirror is at blender/blender",
+      "b": "Free trial"
+    },
+    {
+      "label": "Platforms",
+      "a": "Linux, macOS, Windows and Steam",
+      "b": "Not stated on the page opened"
+    },
+    {
+      "label": "Documentation",
+      "a": "Official Blender 5.3 manual",
+      "b": "Not stated on the page opened"
+    },
+    {
+      "label": "Source access",
+      "a": "Official GitHub mirror at blender/blender",
+      "b": "Not stated on the page opened"
+    },
+    {
+      "label": "Main strength",
+      "a": "A full 3D creation suite documented by an official manual",
+      "b": "Procedural modeling, VFX, look development, Karma and Houdini Engine"
+    },
+    {
+      "label": "Main limit",
+      "a": "The pages opened cover installation and licensing, not commercial support terms",
+      "b": "License prices are not readable on the page opened"
+    },
+    {
+      "label": "Best for",
+      "a": "Teams that want an open-source base and no license fee on the page",
+      "b": "Teams building procedural assets and effects across games and film"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "What the Blender manual establishes",
+      "text": [
+        "The page opened for Blender is the official 5.3 manual. It documents installation on Linux, macOS, Windows and Steam, and the repository blender/blender is described as the official mirror. Those are the concrete claims a pipeline lead can check before downloading.",
+        "Licensing sits in a manual section titled 'About Free Software and the GPL'. The manual pages opened show no price, so the cost question is answered by the license text rather than a checkout page. Read that section before assuming how the GPL fits a commercial game build."
+      ]
+    },
+    {
+      "h2": "What SideFX says about Houdini",
+      "text": [
+        "SideFX describes Houdini as 3D procedural software for modeling, rigging, animation, VFX, look development, lighting and rendering in film, TV, advertising and game pipelines. The feature list includes Karma and Houdini Engine.",
+        "The product page invites visitors to try Houdini for free. Behind that trial sits a licensing menu with Commercial, Indie and Education options. The text captured for this page did not include readable prices, so a budget needs a direct quote or a second look at the licensing pages."
+      ]
+    },
+    {
+      "h2": "Where the two pages leave gaps",
+      "text": [
+        "Neither page opened states a headquarters or a support tier. Blender's manual is documentation, not a sales sheet, while Houdini's page is a product overview with a trial call to action. Comparing them on support response times or studio onboarding is not possible from these two sources alone.",
+        "That gap matters in a request for proposal. Ask each vendor for the terms the page does not cover: commercial support, training, and the exact license that applies to your team size and project budget."
+      ]
+    },
+    {
+      "h2": "A practical way to split the work",
+      "text": [
+        "A studio can split the work: Blender as the common modeling and layout base, Houdini for procedural and effects tasks that use Karma and Houdini Engine. That division keeps the seat count on the open-source tool low while putting the paid licenses where procedural work happens.",
+        "The split only works if the team agrees on export formats and naming. The pages opened do not describe interchange between the two applications, so test a real asset round trip before making the split a pipeline rule."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is Blender free for a commercial game?",
+      "a": "The GPL section governs that. The Blender manual has a section titled 'About Free Software and the GPL', and the pages opened show no price. The license text, not a pricing page, sets the terms. Read that section with legal counsel before shipping a commercial title."
+    },
+    {
+      "q": "Does Houdini have a free version?",
+      "a": "SideFX offers a free trial through a 'Try Houdini for FREE' call to action. Its licensing menu lists Commercial, Indie and Education licenses. The page opened did not show readable prices for any of them, so ask SideFX which option applies to your budget."
+    },
+    {
+      "q": "Which tool lists more platforms?",
+      "a": "Blender's manual documents installation on Linux, macOS, Windows and Steam. Houdini's product page opened for this comparison does not state supported platforms. Check SideFX's system requirements before planning a mixed Windows and Linux render farm, and confirm whether Linux rendering stations need a separate license."
+    },
+    {
+      "q": "What is Houdini Engine used for?",
+      "a": "The Houdini page lists Houdini Engine among its features, alongside Karma. The page opened does not explain how the engine plug-in works or which host applications it supports. A technical artist should confirm the integration with SideFX before relying on it in production."
+    },
+    {
+      "q": "Can a small team use both?",
+      "a": "Yes. Blender's open-source license gives a low-cost base for modeling and layout, while Houdini's procedural tools cover effects and look development. The pages opened do not document interchange between them, so test an asset round trip before committing to a shared pipeline."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "The official Blender Manual is titled Blender 5.3 Manual and documents installation on Linux, macOS, Windows and Steam.",
+      "url": "https://docs.blender.org/manual/en/latest/"
+    },
+    {
+      "fact": "The Blender Manual has a section titled 'About Free Software and the GPL'.",
+      "url": "https://docs.blender.org/manual/en/latest/getting_started/about/license.html"
+    },
+    {
+      "fact": "The GitHub repository blender/blender is described as the official mirror of Blender.",
+      "url": "https://github.com/blender/blender"
+    },
+    {
+      "fact": "SideFX's Houdini page describes Houdini as 3D procedural software for modelling, rigging, animation, VFX, look development, lighting and rendering in film, TV, advertising and video game pipelines.",
+      "url": "https://www.sidefx.com/products/houdini/"
+    },
+    {
+      "fact": "SideFX's Houdini page offers a free trial with the call to action 'Try Houdini for FREE'.",
+      "url": "https://www.sidefx.com/products/houdini/"
+    },
+    {
+      "fact": "SideFX's Houdini licensing menu lists Commercial, Indie and Education licences.",
+      "url": "https://www.sidefx.com/products/houdini/"
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "slug": "nakama",
+  "subject": "Nakama",
+  "subject_site": "https://heroiclabs.com/",
+  "title": "Nakama Alternatives in 2026",
+  "published": "2026-12-09",
+  "description": "Nine game backend services and platforms to weigh against Nakama: PlayFab, AccelByte, Beamable, Metaplay, LootLocker, Colyseus, Photon, Supabase and Firebase.",
+  "category": "best-game-backend-platforms",
+  "intro": "Nakama is described on its homepage as a popular scalable open source game backend for building social multiplayer games, and the same page offers a Download and Install Nakama OSS option without naming a license or a price. It lists Electronic Arts, Paradox Interactive, Remedy, Zynga, Halfbrick, Bandai Namco and Mattel as customers and claims 15m+ SDK downloads, $5b+ annual games revenue and 2m+ peak CCU. Studios move when they want published platform integrations, full server source, a managed service with a stated free tier, or a general-purpose database. The nine options below cover those cases from vendor pages only.",
+  "why_switch": [
+    "You want a free tier with named limits; PlayFab caps Development Mode at 1,000 lifetime player account creations per title and 10 titles per account.",
+    "You need console targets with named integrations; AccelByte lists Windows, PlayStation, Xbox, Android, Apple, Nintendo Switch and Linux.",
+    "You want server code you can read and change, shipped as full source in C#, which Metaplay states.",
+    "Your team works in Node.js and wants client SDKs for several engines; Colyseus lists TypeScript/JavaScript, Unity, Godot, GameMaker, Defold, Haxe, C and Construct 3.",
+    "You want a general Postgres backend with auth and storage rather than a game-specific stack, which Supabase provides.",
+    "You want Google-backed managed infrastructure with Unity and C++ SDKs, which Firebase lists."
+  ],
+  "picks": [
+    {
+      "slug": "playfab",
+      "name": "PlayFab",
+      "site": "https://playfab.com/",
+      "best_for": "Microsoft-backed backend with named platform deals",
+      "pricing": "A free-to-start tier at no additional cost, then pay-as-you-go as games scale, with no dollar figures on the page; Development Mode is limited to 1,000 lifetime player account creations and 10 titles per account.",
+      "free_plan": "Free plan",
+      "note": "PlayFab is the most direct managed alternative to running Nakama yourself. It sits inside Microsoft's gaming ecosystem, lists integrations with Xbox, Steam, PlayStation 4 and 5, Nintendo Switch, App Store and Google Play, and covers community, identity, multiplayer, player progression, game data streams, economy and live service management. The page names Minecraft, Forza Horizon 5, Sea of Thieves and Street Fighter 6 as games running on it. The trade is source access: PlayFab is a hosted Microsoft product, and its page shows no dollar figures, only a free-to-start tier.",
+      "sources": [
+        {
+          "fact": "PlayFab is described on the Microsoft product page as complete backend services for live games, connecting players wherever they want to play.",
+          "url": "https://developer.microsoft.com/en-us/games/products/playfab/"
+        },
+        {
+          "fact": "The page says PlayFab is part of Microsoft's Gaming ecosystem.",
+          "url": "https://developer.microsoft.com/en-us/games/products/playfab/"
+        },
+        {
+          "fact": "The page says PlayFab offers a free-to-start tier at no additional cost, with pay-as-you-go pricing as games scale and no dollar figures shown.",
+          "url": "https://developer.microsoft.com/en-us/games/products/playfab/"
+        }
+      ]
+    },
+    {
+      "slug": "accelbyte",
+      "name": "AccelByte",
+      "site": "https://accelbyte.io/",
+      "best_for": "Modular services with 15+ platform integrations",
+      "pricing": "Start building for free, with the first 30 CCU free during development, no monthly platform fee on Public Cloud after the trial, and usage-based pricing that the page estimates at about $350 per month for 50,000 monthly players.",
+      "free_plan": "Free trial",
+      "note": "AccelByte sells modular online services: player accounts, cloud save, achievements, leaderboards, matchmaking, game sessions, entitlements and multiplayer servers. The homepage lists Windows, PlayStation, Xbox, Android, Apple, Nintendo Switch and Linux with 15+ platform integrations, and claims 120+ studios and 250+ titles, with 2K, Krafton, SNK and Telltale Games named. The pricing page gives a real estimate, about $350 per month for 50,000 monthly players, labeled as an estimate. You trade source access for a vendor contract, and the estimate is not a quote.",
+      "sources": [
+        {
+          "fact": "AccelByte describes itself on the homepage as a multiplatform game backend that provides modular online services for game developers.",
+          "url": "https://accelbyte.io/"
+        },
+        {
+          "fact": "The homepage says the first 30 CCU are free during development and there is no monthly platform fee on Public Cloud after the trial.",
+          "url": "https://accelbyte.io/"
+        },
+        {
+          "fact": "The homepage says pricing is usage-based and scales with peak concurrent players, with an estimate of about $350 per month for 50,000 monthly players, labeled as an estimate.",
+          "url": "https://accelbyte.io/"
+        }
+      ]
+    },
+    {
+      "slug": "beamable",
+      "name": "Beamable",
+      "site": "https://beamable.com/",
+      "best_for": "Unity and Unreal studio with Web3 plans",
+      "pricing": "Start for Free, with no plan prices listed; trial usage runs to 1,000,000 free API calls and LaunchPad is a $2,500 credit program.",
+      "free_plan": "Free trial",
+      "note": "Beamable replaces custom backend work with hosted services for Web2 and Web3 games, and its native SDKs are Unity and Unreal. The service list includes serverless game APIs, private cloud, co-dev services, the Beamable Network and built-in AI automation, and the homepage claims scalability from 100 players to 10 million. LaunchPad adds a $2,500 credit program for backend setup. The weak point is pricing: the page offers Start for Free and lists no plan prices, while trial usage is capped at 1,000,000 free API calls.",
+      "sources": [
+        {
+          "fact": "Beamable describes itself on the homepage as a game server and LiveOps platform for Web2 and Web3 games that replaces custom backend work with hosted services.",
+          "url": "https://beamable.com/"
+        },
+        {
+          "fact": "The homepage offers Start for Free with a link to the pricing page, and no plan prices are listed.",
+          "url": "https://beamable.com/"
+        },
+        {
+          "fact": "The homepage describes Beamable LaunchPad as a $2,500 credit program to accelerate backend setup.",
+          "url": "https://beamable.com/"
+        }
+      ]
+    },
+    {
+      "slug": "metaplay",
+      "name": "Metaplay",
+      "site": "https://metaplay.io/",
+      "best_for": "C# backend shipped as full source",
+      "pricing": "A Free tier builds and runs a game locally, Pro deploys to the cloud with no price shown, and Enterprise is self-hosting by contact.",
+      "free_plan": "Free plan",
+      "note": "Metaplay is the closest philosophical match to Nakama's source-first pitch. It ships as full source code, runs server-authoritative C#, and includes built-in LiveOps for A/B testing, OTA configs, segments and offers, plus a dashboard, Metaplay AI and Agent, and a portal MCP. The vendor says Supercell, Metacore, Trailmix and Lessmore run it in production. What is missing is a client platform list: Metaplay's page links to an SDK without naming engines, and its Pro tier carries no price.",
+      "sources": [
+        {
+          "fact": "Metaplay describes itself on its homepage as a complete backend platform for building and operating live service games.",
+          "url": "https://metaplay.io/"
+        },
+        {
+          "fact": "The homepage lists a Free tier for building and running a game locally, a Pro tier for cloud deployment with no price shown, and an Enterprise tier for self-hosting.",
+          "url": "https://metaplay.io/"
+        },
+        {
+          "fact": "The homepage says the platform is production-proven by Supercell, Metacore, Trailmix and Lessmore.",
+          "url": "https://metaplay.io/"
+        }
+      ]
+    },
+    {
+      "slug": "lootlocker",
+      "name": "LootLocker",
+      "site": "https://lootlocker.com/",
+      "best_for": "Player CRM and live ops for publishers",
+      "pricing": "Free to start, with a linked pricing page that shows no figures or free-tier details.",
+      "free_plan": "Free plan",
+      "note": "LootLocker frames the backend around player relationships rather than servers. Its feature list includes player accounts, player CRM, playtesting, progression and content, live operations, community and feedback, and commerce and player economy, and the homepage claims 10,000+ live games from publishers including Team17, Astragon Entertainment and Fast Travel Games. That suits a studio that wants CRM and live systems without writing them. The gap is platform detail: the page names no engines or platforms, where Nakama lists Apple, Android, Steam, PlayStation, Xbox, Nintendo, HTML5, Windows, Vision Pro, HoloLens and Oculus.",
+      "sources": [
+        {
+          "fact": "LootLocker describes itself on the homepage as a player platform that helps publishers own their player relationships, content and live systems.",
+          "url": "https://lootlocker.com/"
+        },
+        {
+          "fact": "The homepage claims to power 10,000+ live games from publishers including Team17, Astragon Entertainment and Fast Travel Games.",
+          "url": "https://lootlocker.com/"
+        },
+        {
+          "fact": "The homepage positions the product across three areas: Connect, Engage and Reward.",
+          "url": "https://lootlocker.com/"
+        }
+      ]
+    },
+    {
+      "slug": "colyseus",
+      "name": "Colyseus",
+      "site": "https://colyseus.io/",
+      "best_for": "MIT-licensed Node.js multiplayer framework",
+      "pricing": "The framework is free and MIT licensed, and Colyseus Cloud starts at $15/mo.",
+      "free_plan": "Open source",
+      "note": "Colyseus is the smallest and most code-level option in this group. It is an MIT-licensed real-time framework for Node.js with matchmaking, state sync and an authoritative server, plus client SDKs for TypeScript/JavaScript, Unity, Godot, GameMaker, Defold, Haxe, C and Construct 3. You can deploy the server to AWS, Google Cloud, DigitalOcean, Fly.io, Railway or bare metal, or pay for Colyseus Cloud at $15/mo. You step down from the social layer Nakama lists, such as social gameplay and competitive communities, and you run more of the operations yourself.",
+      "sources": [
+        {
+          "fact": "Colyseus's homepage describes it as an open-source real-time multiplayer framework for Node.js with matchmaking, state sync and client SDKs.",
+          "url": "https://colyseus.io/"
+        },
+        {
+          "fact": "The homepage says the framework is MIT licensed and free forever, even for commercial games; Colyseus Cloud starts at $15/mo.",
+          "url": "https://colyseus.io/"
+        },
+        {
+          "fact": "The homepage says the server can be deployed to AWS, Google Cloud, DigitalOcean, Fly.io, Railway or bare metal.",
+          "url": "https://colyseus.io/"
+        }
+      ]
+    },
+    {
+      "slug": "photon",
+      "name": "Photon",
+      "site": "https://photonengine.com/",
+      "best_for": "Managed rooms, voice and deterministic netcode",
+      "pricing": "The homepage does not publish prices; it links to a Try Photon free sign-up and mentions cost-effective pricing plans without figures.",
+      "free_plan": "Unknown",
+      "note": "Photon bundles networking engines with voice and chat. The product list names Fusion and Quantum, realtime matchmaking and rooms, voice with 3D audio and noise reduction, chat, Photon Cloud hosting and cheat protection, and cross-play across its SDKs on mobile, PC, consoles and VR/AR. The vendor claims over 1.4 billion monthly players in its cloud. Price and source stay hidden: the homepage shows no figures and no license, where Nakama at least offers a named OSS download, though its page also names no license.",
+      "sources": [
+        {
+          "fact": "Photon's homepage describes it as a multiplayer development platform with networking engines, voice and chat services, and cloud hosting.",
+          "url": "https://photonengine.com/"
+        },
+        {
+          "fact": "The homepage does not publish prices; it links to a 'Try Photon free' sign-up and mentions cost-effective pricing plans without figures.",
+          "url": "https://photonengine.com/"
+        },
+        {
+          "fact": "The homepage claims over 1.4 billion monthly players in its global Photon Cloud.",
+          "url": "https://photonengine.com/"
+        }
+      ]
+    },
+    {
+      "slug": "supabase",
+      "name": "Supabase",
+      "site": "https://supabase.com/",
+      "best_for": "Postgres backend for web and mobile apps",
+      "pricing": "The homepage shows no exact prices, but a Free plan exists and free-plan projects pause after 7 days of low activity, while paid-plan projects do not.",
+      "free_plan": "Free plan",
+      "note": "Supabase is a general application backend rather than a game backend. It is built on Postgres and lists database, auth, storage, edge functions, realtime and vector, with Auth covering 20+ social sign-in providers and S3-compatible storage behind a CDN in 285+ cities. The homepage says all core tools are open source and self-hostable, though it names no license. The feature list is general: matchmaking, leaderboards and multiplayer servers are not among the listed services, and free-plan projects pause after 7 days of low activity.",
+      "sources": [
+        {
+          "fact": "Supabase describes itself on the homepage as an open source backend platform built on Postgres.",
+          "url": "https://supabase.com/"
+        },
+        {
+          "fact": "The homepage says a Free plan exists and that free-plan projects pause after 7 days of low activity, while projects on paid plans do not pause.",
+          "url": "https://supabase.com/"
+        },
+        {
+          "fact": "The homepage says Auth offers 20+ social sign-in providers and Storage is S3-compatible with a CDN in 285+ cities.",
+          "url": "https://supabase.com/"
+        }
+      ]
+    },
+    {
+      "slug": "firebase",
+      "name": "Firebase",
+      "site": "https://firebase.google.com/",
+      "best_for": "Google infrastructure with Unity and C++ SDKs",
+      "pricing": "The homepage offers $300 in credit when you create a Billing Account, with no Spark or Blaze plan or free-tier figures shown.",
+      "free_plan": "Free trial",
+      "note": "Firebase is the Google-backed option. The homepage lists SDK platforms including Apple, Android, Web, Flutter, Unity and C++, and the service list includes App Hosting, SQL Connect, Firebase AI Logic, App Distribution, Crashlytics, Remote Config, Genkit and Extensions. The vendor names NPR, Halfbrick, Duolingo and Venmo as users. The service list is not a game backend: the page offers $300 in credit when you create a Billing Account, shows no Spark or Blaze plan or free-tier figures, and lists no matchmaking or leaderboard product.",
+      "sources": [
+        {
+          "fact": "Firebase is described on the homepage as a platform of services for building and running intelligent apps.",
+          "url": "https://firebase.google.com/"
+        },
+        {
+          "fact": "The homepage says Firebase is backed by Google and its managed infrastructure is powered by Google Cloud.",
+          "url": "https://firebase.google.com/"
+        },
+        {
+          "fact": "The homepage offers $300 in credit when you create a Billing Account, with no Spark or Blaze plan figures shown.",
+          "url": "https://firebase.google.com/"
+        }
+      ]
+    }
+  ],
+  "how_to_pick": "Decide who operates the backend. If the answer is your own team and the license matters, compare Colyseus, Metaplay and Nakama's OSS download, then read each license line because only Colyseus names one. If the answer is the vendor, compare PlayFab, AccelByte and Beamable on platform integrations and free-tier limits. A studio that already ships on Unity or Unreal can weigh Beamable's native SDKs, while a studio that wants player CRM should look at LootLocker. For a web or mobile app rather than a game, Supabase and Firebase are the cheaper path to test. Get the paid tier in writing.",
+  "faqs": [
+    {
+      "q": "Does Nakama publish a price or license?",
+      "a": "Its homepage offers a Download and Install Nakama OSS option and has a Pricing link, but it names no license and no price. The same page claims 15m+ SDK downloads, $5b+ annual games revenue and 2m+ peak CCU, and lists Electronic Arts, Paradox Interactive, Remedy, Zynga, Halfbrick, Bandai Namco and Mattel as customers."
+    },
+    {
+      "q": "Which Nakama alternative has the clearest free tier?",
+      "a": "PlayFab caps its free Development Mode at 1,000 lifetime player account creations per title and 10 titles per account, which is a specific boundary. AccelByte gives the first 30 CCU free during development and no monthly platform fee on Public Cloud after the trial. Beamable offers up to 1,000,000 free API calls, and Supabase free projects pause after 7 days of low activity."
+    },
+    {
+      "q": "What changes if I need console support?",
+      "a": "Look at the page's platform list. AccelByte names Windows, PlayStation, Xbox, Android, Apple, Nintendo Switch and Linux with 15+ integrations. PlayFab lists Xbox, Steam, PlayStation 4 and 5, Nintendo Switch, App Store and Google Play. Nakama lists PlayStation, Xbox and Nintendo among its devices. Metaplay and LootLocker do not name client platforms on their pages."
+    },
+    {
+      "q": "Is there a self-hosted option in this group?",
+      "a": "Metaplay ships as full source code and offers an Enterprise tier for self-hosting. Supabase says all core tools are open source and self-hostable, though it names no license. Colyseus is MIT licensed and can run on AWS, Google Cloud, DigitalOcean, Fly.io, Railway or bare metal. Nakama offers its OSS download but names no license on the homepage."
+    },
+    {
+      "q": "Which option suits a Unity studio with a small team?",
+      "a": "Beamable has native Unity and Unreal SDKs and a Start for Free entry with up to 1,000,000 free API calls during trial. PlayFab supports Unity and Unreal plus custom engines and is free to start. Colyseus has a Unity client SDK and starts at $15/mo for managed cloud if you do not want to host the Node.js server yourself."
+    }
+  ]
+}

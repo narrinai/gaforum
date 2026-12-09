@@ -1,0 +1,163 @@
+{
+  "slug": "phrase-vs-lokalise",
+  "a": "phrase",
+  "b": "lokalise",
+  "a_name": "Phrase",
+  "b_name": "Lokalise",
+  "a_site": "https://phrase.com/",
+  "b_site": "https://lokalise.com/",
+  "category": "best-game-localization-platforms",
+  "title": "Phrase vs Lokalise: Plan Names and Price Transparency",
+  "description": "Phrase lists four plan types and a 14-day trial but no price on the page seen. Lokalise prints Explorer at USD 149, Growth at USD 379 and Advanced at USD 1,049.",
+  "published": "2026-12-09",
+  "intro": "Plan names do the selling on Phrase's page, where Business, Developer and designer, Freelancer and LSP, and a custom Premium Success Plan sit beside a 14-day trial. Lokalise instead prints three monthly tiers and keeps Enterprise behind a demo. Phrase says prices can be shown in EUR, USD, GBP and CZK, though the page opened carried no figure. Plan structure, not feature vocabulary, is the clearest difference between the two vendors, and both pages deserve a close read before a quote request.",
+  "verdict": "A freelancer or language service provider should read Phrase's Freelancer and LSP plan first, while a product team may fit the Business or Developer and designer plan. A buyer who wants a number before a call should start with Lokalise's Explorer, Growth and Advanced rates. Both vendors offer a 14-day trial, so the trial can carry the evaluation either way.",
+  "pick_a": "Pick Phrase if you want plan names that separate freelancers and language service providers from product teams, a 14-day trial, and pricing that can display in EUR, USD, GBP or CZK.",
+  "pick_b": "Pick Lokalise if a printed monthly rate matters, with Explorer at USD 149, Growth at USD 379 and Advanced at USD 1,049, plus a 14-day trial that needs no credit card.",
+  "rows": [
+    {
+      "label": "Company",
+      "a": "Phrase",
+      "b": "Lokalise"
+    },
+    {
+      "label": "Headquarters",
+      "a": "Not stated on the pages opened",
+      "b": "Not stated on the pages opened"
+    },
+    {
+      "label": "Pricing model and plans",
+      "a": "Business, Developer and designer, Freelancer and LSP; Premium Success Plan custom",
+      "b": "Explorer, Growth and Advanced; Enterprise quote only"
+    },
+    {
+      "label": "Entry price",
+      "a": "No figure printed for the named plans; Premium Success Plan custom",
+      "b": "Explorer USD 149 per month; Advanced USD 1,049 per month"
+    },
+    {
+      "label": "Free option",
+      "a": "14-day free trial of the Phrase Localization Platform",
+      "b": "14-day free trial, no credit card"
+    },
+    {
+      "label": "Platforms",
+      "a": "Not stated on the pages opened",
+      "b": "Not stated on the pages opened"
+    },
+    {
+      "label": "Currency display",
+      "a": "EUR, USD, GBP and CZK",
+      "b": "USD amounts on the pricing page"
+    },
+    {
+      "label": "Developer features",
+      "a": "MCP server, translation portal, GitHub, Figma and Contentful integrations",
+      "b": "MCP server, Translation API, automated workflows, Figma, GitHub, GitLab and Jira"
+    },
+    {
+      "label": "Main strength",
+      "a": "Role-based plans plus a TMS, machine translation and quality evaluation",
+      "b": "Published monthly rates with AI scoring and an MCP server"
+    },
+    {
+      "label": "Main limit",
+      "a": "The page opened prints no figure for the named plans",
+      "b": "Enterprise is quote only and the entry tier starts at USD 149 per month"
+    },
+    {
+      "label": "Best for",
+      "a": "Freelancers, LSPs and product teams that want named plan types",
+      "b": "Teams that want a visible monthly price and AI scoring"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Plan names carry the segmentation",
+      "text": [
+        "Phrase sorts buyers by role. The pricing page lists Business, Developer and designer, and Freelancer and LSP plans, then a Premium Success Plan with custom pricing. That structure lets a solo translator and a product organization land on different pages.",
+        "Lokalise sorts buyers by size instead. Explorer, Growth and Advanced are monthly plans, and Enterprise is quote only through a demo. The names say less about the buyer's job and more about the seat count and volume."
+      ]
+    },
+    {
+      "h2": "Where the numbers appear",
+      "text": [
+        "Phrase's pricing page offers a 14-day free trial and says prices can be shown in EUR, USD, GBP and CZK. The page opened did not print a figure for the named plans, and the Premium Success Plan is custom.",
+        "Lokalise prints Explorer at USD 149 per month, Growth at USD 379 per month and Advanced at USD 1,049 per month, all billed monthly. Enterprise is quote only. The page states that all plans come with a 14-day trial and no credit card."
+      ]
+    },
+    {
+      "h2": "Translation quality and AI",
+      "text": [
+        "Phrase lists machine translation and quality evaluation among its features, alongside a translation portal and software localization. Quality evaluation is the phrase to ask about in a demo, since it points to a review step before strings ship.",
+        "Lokalise lists an AI stack with custom AI profiles and AI scoring, plus an MCP server and a Translation API. A localization lead can test whether the scoring matches the studio's own style guide before trusting it on player-facing text."
+      ]
+    },
+    {
+      "h2": "Developer connections",
+      "text": [
+        "Phrase lists GitHub, Figma and Contentful among its integrations and an MCP server on its homepage. The page opened does not give an integration count, so map the named tools to your content pipeline.",
+        "Lokalise names Figma, GitHub, GitLab and Jira, and pairs them with automated workflows and a Translation API. A studio that keeps narrative strings in Git and design copy in Figma can check both paths in one trial."
+      ]
+    },
+    {
+      "h2": "A trial checklist for either platform",
+      "text": [
+        "Load the same 500 strings into both trials. Include one screen with variables, one with a character limit and one with a right-to-left locale. Then ask each vendor how quality scoring treats those strings.",
+        "Finish by pricing the plan you would actually buy, not the entry tier. Ask for the annual total, the overage rules and the notice period. The pages opened do not cover overage or cancellation terms."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Phrase publish prices?",
+      "a": "The pricing page opened lists plan names and says prices can be shown in EUR, USD, GBP and CZK, but it printed no figure for the named plans. The Premium Success Plan has custom pricing. Request a quote for the plan that matches your team."
+    },
+    {
+      "q": "How much does Lokalise cost per month?",
+      "a": "Lokalise lists Explorer at USD 149, Growth at USD 379 and Advanced at USD 1,049 per month when billed monthly. Enterprise is quote only via a demo. A 14-day trial with no credit card comes with every plan, so the rates can be checked against real string files."
+    },
+    {
+      "q": "Which plan suits a freelance translator?",
+      "a": "Phrase's pricing page includes a Freelancer and LSP plan, which suggests a route for individual translators and language service providers. Lokalise's plans are named by tier rather than by role. Compare the seat minimums on both pricing pages before choosing."
+    },
+    {
+      "q": "Do both offer a free trial?",
+      "a": "Yes. Phrase says all pricing plans come with a 14-day free trial of the Phrase Localization Platform. Lokalise says all plans come with a free 14-day trial and no credit card is required. The trial lengths match, so the value of each depends on what you can test in two weeks."
+    },
+    {
+      "q": "Which has an MCP server?",
+      "a": "Both homepages list an MCP server. Phrase also lists a translation portal and software localization, while Lokalise pairs its MCP server with a Translation API and automated workflows. Ask each vendor what the MCP server exposes before planning an integration."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Phrase describes itself as an AI-powered localization and translation software for global companies.",
+      "url": "https://phrase.com/"
+    },
+    {
+      "fact": "Phrase's pricing page says all pricing plans come with a 14-day free trial of the Phrase Localization Platform.",
+      "url": "https://phrase.com/pricing/"
+    },
+    {
+      "fact": "Phrase's pricing page lists Business, Developer and designer, and Freelancer and LSP plans, and shows the Premium Success Plan with custom pricing.",
+      "url": "https://phrase.com/pricing/"
+    },
+    {
+      "fact": "Phrase's homepage lists an MCP server and a Software Localization use case.",
+      "url": "https://phrase.com/"
+    },
+    {
+      "fact": "Lokalise lists Explorer at USD 149 per month, Growth at USD 379 per month and Advanced at USD 1,049 per month when billed monthly.",
+      "url": "https://lokalise.com/pricing/"
+    },
+    {
+      "fact": "Lokalise says all plans come with a free 14-day trial and no credit card is required.",
+      "url": "https://lokalise.com/pricing/"
+    },
+    {
+      "fact": "Lokalise's about page says it was launched in 2017 and is a language-tech B2B SaaS company.",
+      "url": "https://lokalise.com/about/"
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "slug": "nightbot-vs-moobot",
+  "a": "nightbot",
+  "b": "moobot",
+  "a_name": "Nightbot",
+  "b_name": "Moobot",
+  "a_site": "https://nightbot.tv",
+  "b_site": "https://moo.bot",
+  "category": "best-twitch-chat-bots",
+  "title": "Nightbot vs Moobot: One Bot for Three Platforms or Twitch Only in 2026",
+  "description": "Nightbot covers Twitch, YouTube and SOOP with commands, timers and Discord; Moobot is Twitch-only with subscriber tools and polls. Compare features and pricing.",
+  "published": "2026-12-09",
+  "intro": "Nightbot and Moobot both put commands and moderation into a Twitch chat, and neither vendor page shows a price. Nightbot also covers YouTube and SOOP, and its documentation includes variables, timers, spam protection and a Discord integration. Moobot connects through a Twitch account, needs no payment, registration or download to start, and lists subscriber-only features and polls. The decision is mostly about platform coverage and how much command logic the channel needs.",
+  "verdict": "Pick Nightbot if the channel streams to YouTube or SOOP as well as Twitch, or if variables and timers are part of the plan. Pick Moobot if the community lives on Twitch and subscriber-only tools and polls matter more than cross-platform support. Treat both as free until a vendor page says otherwise.",
+  "pick_a": "Pick Nightbot if you simulcast to YouTube or SOOP and want one bot with commands, timers, spam protection and a Discord bridge. A channel that stays on Twitch gives up nothing by choosing it.",
+  "pick_b": "Pick Moobot if the stream is Twitch-only and you want subscriber perks and polls from a bot that starts with a Twitch sign-in. Setup needs no download, registration or payment.",
+  "rows": [
+    {
+      "label": "Platforms",
+      "a": "Twitch, YouTube, SOOP",
+      "b": "Twitch"
+    },
+    {
+      "label": "Pricing",
+      "a": "No price shown on the pages opened",
+      "b": "No price shown; sign-up needs no payment"
+    },
+    {
+      "label": "Getting started",
+      "a": "Not described on the pages opened",
+      "b": "Twitch sign-in, no registration or download"
+    },
+    {
+      "label": "Commands",
+      "a": "Commands and variables",
+      "b": "Polls listed; command system not described on the page"
+    },
+    {
+      "label": "Timers",
+      "a": "Timers listed",
+      "b": "Not listed on the page"
+    },
+    {
+      "label": "Moderation",
+      "a": "Spam protection",
+      "b": "Auto moderation"
+    },
+    {
+      "label": "Integrations",
+      "a": "Discord integration",
+      "b": "Not listed on the page"
+    },
+    {
+      "label": "Subscriber tools",
+      "a": "Not listed on the page",
+      "b": "Subscriber-only features"
+    },
+    {
+      "label": "Best for",
+      "a": "Channels that stream to more than one platform",
+      "b": "Twitch channels that want subscriber perks"
+    },
+    {
+      "label": "Main limit",
+      "a": "No published price to compare",
+      "b": "Twitch only"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Where each bot works",
+      "text": [
+        "Nightbot's documentation describes a chat bot for Twitch, YouTube and SOOP. A channel that simulcasts or moves between platforms can keep one moderation and command setup across all three. That is the clearest functional difference between the two bots on the pages opened.",
+        "Moobot is a Twitch chat bot. Users connect it with their Twitch account, and the homepage describes engagement, moderation and subscriber-only features. A Twitch-only channel gives up nothing by choosing it, while a multi-platform channel would need a second bot."
+      ]
+    },
+    {
+      "h2": "Setup and day-to-day operation",
+      "text": [
+        "Moobot's homepage says no payment, registration or download is needed to connect, and sign-up happens through Twitch. That is about as short as onboarding gets. The bot lives in the browser and the channel owner authorizes it with the account they already use.",
+        "Nightbot's pages opened here do not describe the sign-up flow. The documentation covers commands, variables, spam protection and a Discord integration, which tells a channel owner what the bot does rather than how to install it. Expect a short setup guide in the docs."
+      ]
+    },
+    {
+      "h2": "Moderation and command depth",
+      "text": [
+        "Nightbot lists commands, variables, timers and spam protection. Variables let a command remember a value, which is how counters, quotes and simple games work. Timers post messages on a schedule, useful for rules and sponsor mentions. Discord integration extends the bot beyond the stream chat.",
+        "Moobot lists auto moderation, subscriber-only features and polls. Auto moderation covers the routine work of removing spam and links. Subscriber-only features tie chat tools to the channel's paid audience, and polls give the chat a way to vote. The page does not describe a custom command system."
+      ]
+    },
+    {
+      "h2": "The pricing question",
+      "text": [
+        "Nightbot's homepage does not show a price in the text extracted from the page. That is not a statement that the bot is free, only that the page opened here does not publish a figure. A channel owner should check the site directly before assuming a cost.",
+        "Moobot's homepage says connecting needs no payment, and the pricing page opened here does not show a price either. The safe reading is that basic use starts without paying, while any paid tier is not documented on the pages read. Neither bot can be compared on price from these sources."
+      ]
+    },
+    {
+      "h2": "Picking for a channel that may grow",
+      "text": [
+        "A channel that starts on Twitch and later adds YouTube has two options: run separate bots or pick one that covers both from the start. Nightbot's platform list makes the second option possible. Moving later means re-creating commands and moderation rules in a new tool.",
+        "A channel that stays on Twitch can choose on features instead. Moobot's subscriber tools and polls suit a channel with a paying audience. Nightbot's variables and timers suit a channel that wants custom chat responses. Both choices are reversible, which lowers the cost of trying one."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is Nightbot free?",
+      "a": "The homepage opened for this comparison does not show a price in its extracted text, so this page cannot confirm a price either way. Check the site directly. The documentation is public and covers commands, variables, spam protection and Discord integration without mentioning a paid tier."
+    },
+    {
+      "q": "Does Moobot work on YouTube?",
+      "a": "No. Moobot is described as a Twitch chat bot, and users connect it with a Twitch account. Nightbot lists Twitch, YouTube and SOOP. A channel that streams to YouTube needs a different bot, or Nightbot, for that platform. Running two bots means maintaining two command sets."
+    },
+    {
+      "q": "Which bot has custom commands?",
+      "a": "Nightbot's documentation covers commands and variables, which support custom responses and simple counters. Moobot's page lists polls, auto moderation and subscriber-only features but does not describe a command system. A channel that relies on custom commands should test Nightbot first."
+    },
+    {
+      "q": "Do I need to download anything?",
+      "a": "Moobot's homepage says no payment, registration or download is needed to connect, and sign-up uses a Twitch account. Nightbot's pages opened here do not describe installation. Both are chat bots that run as hosted services rather than desktop programs, so there is nothing to install on a streaming PC."
+    },
+    {
+      "q": "Which bot suits a channel with subscribers?",
+      "a": "Moobot lists subscriber-only features, which tie chat tools to the paying audience, plus polls. Nightbot's documentation does not list subscriber-only tools on the pages opened here. A channel that sells subscriptions may find Moobot's feature list closer to its needs."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Nightbot is a chat bot for Twitch, YouTube and SOOP that automates live stream chat with moderation.",
+      "url": "https://docs.nightbot.tv"
+    },
+    {
+      "fact": "Nightbot's documentation has sections for commands, variables, spam protection and a Discord integration.",
+      "url": "https://docs.nightbot.tv"
+    },
+    {
+      "fact": "The Nightbot homepage does not show a price in the text extracted from the page.",
+      "url": "https://nightbot.tv"
+    },
+    {
+      "fact": "Moobot is a Twitch chat bot that users connect with their Twitch account.",
+      "url": "https://moo.bot"
+    },
+    {
+      "fact": "The Moobot homepage says no payment, registration or download is needed to connect.",
+      "url": "https://moo.bot"
+    },
+    {
+      "fact": "The Moobot pricing page opened does not show a price in the text extracted from the page.",
+      "url": "https://moo.bot/pricing"
+    }
+  ]
+}

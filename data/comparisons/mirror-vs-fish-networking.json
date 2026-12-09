@@ -1,0 +1,147 @@
+{
+  "slug": "mirror-vs-fish-networking",
+  "a": "mirror",
+  "b": "fish-networking",
+  "a_name": "Mirror",
+  "b_name": "Fish-Networking",
+  "a_site": "https://mirror-networking.com/",
+  "b_site": "https://fish-networking.gitbook.io/",
+  "category": "best-multiplayer-networking-sdks",
+  "title": "Mirror vs Fish-Networking: Unity Networking Options in 2026",
+  "description": "Mirror and Fish-Networking are free Unity networking options. Mirror is open source with GitHub code; Fish-Networking adds server authority and no CCU caps.",
+  "published": "2026-12-09",
+  "intro": "Mirror is an open source networking library for Unity, with documentation on GitBook and source on GitHub. Fish-Networking, often called FishNet, is a free server-authoritative networking solution for Unity with no CCU caps or CCU paywalls, documentation on GitBook and source on GitHub. Both run only in Unity, so the decision comes down to server model, feature detail, licensing clarity and the documentation you will rely on. The two projects overlap heavily on platform and source access.",
+  "verdict": "Mirror fits Unity teams that want an open source library and are comfortable working from GitHub source and GitBook docs. Fish-Networking fits Unity teams that want a server-authoritative model, dedicated server or host mode, a transport layer and a stated no-CCU-cap position. Mirror's homepage gives fewer feature details than FishNet's documentation.",
+  "pick_a": "Pick Mirror if you want an open source Unity networking library with code on GitHub and documentation on GitBook, and you do not need a published feature list to start.",
+  "pick_b": "Pick Fish-Networking if you want a free server-authoritative Unity solution with dedicated server or host mode, a transport system, a high-level API for state sync and no CCU caps or paywalls according to the documentation.",
+  "rows": [
+    {
+      "label": "Company and base",
+      "a": "The opened homepage does not name a company or headquarters.",
+      "b": "The opened documentation page does not name a company or headquarters."
+    },
+    {
+      "label": "Pricing model",
+      "a": "Open source; no license name or price is stated on the homepage.",
+      "b": "Free; the page states no CCU caps and no CCU paywalls."
+    },
+    {
+      "label": "Entry price or terms",
+      "a": "No price is shown; the homepage links to a Unity Asset Store download.",
+      "b": "Free to use, with no CCU caps or paywalls stated."
+    },
+    {
+      "label": "Free option",
+      "a": "Open source download through the Unity Asset Store link.",
+      "b": "The full solution is described as free."
+    },
+    {
+      "label": "Platform support",
+      "a": "Unity only.",
+      "b": "Unity only."
+    },
+    {
+      "label": "Source and docs",
+      "a": "Docs at mirror-networking.gitbook.io/docs; source on GitHub.",
+      "b": "Documentation on GitBook; source on GitHub at FirstGearGames/FishNet."
+    },
+    {
+      "label": "Main strength",
+      "a": "Open source networking for Unity, with public source and GitBook documentation.",
+      "b": "Server-authoritative design, dedicated server or host mode, a transport system and a high-level API for state sync."
+    },
+    {
+      "label": "Main limit",
+      "a": "The homepage does not name a license, a price or a detailed feature set.",
+      "b": "The docs list beta feature toggles and separate Release and Development channels, so teams must track which build they run."
+    },
+    {
+      "label": "Server model",
+      "a": "Not described on the opened homepage.",
+      "b": "Server-authoritative, with dedicated server or host mode."
+    },
+    {
+      "label": "Best for",
+      "a": "Unity teams that want an open source library with GitHub source and GitBook docs.",
+      "b": "Unity teams that want server-authoritative networking with no CCU caps."
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Two Unity-only libraries",
+      "text": [
+        "Mirror and Fish-Networking both target Unity. Mirror's homepage says Unity and links to a Unity Asset Store download. Fish-Networking's documentation describes a networking solution for Unity. Neither page claims support for another engine, so the choice starts with the engine you already use.",
+        "That narrow scope is useful for comparison: the decision is not about engine coverage but about server model, feature detail and how much documentation and source code you need before you start."
+      ]
+    },
+    {
+      "h2": "Cost and licensing",
+      "text": [
+        "Mirror's homepage calls the library open source and links to the Unity Asset Store, but it does not name a license or a price. A team that needs redistribution terms should read the GitHub repository rather than assume a license from the homepage.",
+        "Fish-Networking states a simpler commercial position: it is free, with no CCU caps and no CCU paywalls. That removes player-count billing from the decision. The documentation does not publish a license name on the page opened here, so the repository remains the place to confirm terms."
+      ]
+    },
+    {
+      "h2": "Server model and transport",
+      "text": [
+        "Fish-Networking's feature list includes server-authoritative design, dedicated server or host mode, a transport system and a high-level API for state sync. Those are the details a team needs when planning authority, cheating risk and how clients connect.",
+        "Mirror's homepage does not describe a server model, a transport layer or a state sync API. The source and GitBook docs are linked, so the information exists, but it is not on the page a buyer sees first. That matters for a quick evaluation."
+      ]
+    },
+    {
+      "h2": "Documentation, source and build channels",
+      "text": [
+        "Both projects publish documentation on GitBook and source on GitHub. Mirror points to mirror-networking.gitbook.io/docs and a GitHub repository. Fish-Networking links FirstGearGames/FishNet and its own GitBook. Source access is therefore common to both.",
+        "Fish-Networking adds release and development channels plus beta feature toggles. A production team should pick a channel and track changes rather than mix builds. Mirror's homepage does not describe release channels, so ask in its repository if that process matters."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Are Mirror and Fish-Networking free?",
+      "a": "Fish-Networking says it is free, with no CCU caps and no CCU paywalls. Mirror calls itself open source and links to a Unity Asset Store download, but its homepage does not name a license or a price. Check Mirror's GitHub repository for the license before commercial use."
+    },
+    {
+      "q": "Which one is server-authoritative?",
+      "a": "Fish-Networking lists server-authoritative design, dedicated server or host mode, a transport system and a high-level API for state sync. Mirror's opened homepage does not describe a server model. If authority and cheat resistance are central, start with the Fish-Networking documentation."
+    },
+    {
+      "q": "Do either charge by CCU?",
+      "a": "Fish-Networking states no CCU caps and no CCU paywalls. Mirror's homepage does not mention CCU billing or any price. Since Mirror is described as open source, the repository and Asset Store listing are the places to confirm whether any cost applies."
+    },
+    {
+      "q": "Where is the source code?",
+      "a": "Mirror links to source on GitHub from its homepage, and Fish-Networking links FirstGearGames/FishNet. Both also publish documentation on GitBook. Source access makes a technical review possible before adoption, which is useful when the homepages give different levels of feature detail."
+    },
+    {
+      "q": "Which works outside Unity?",
+      "a": "Neither. Mirror's homepage names Unity as the engine, and Fish-Networking's documentation describes a Unity networking solution. Teams on Godot, Unreal or a custom engine need a different library. The pack does not contain cross-engine options for either project."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Mirror's homepage describes it as open source networking for Unity.",
+      "url": "https://mirror-networking.com/"
+    },
+    {
+      "fact": "The homepage calls Mirror open source and links to a Unity Asset Store download; no license name or price is stated on the page.",
+      "url": "https://mirror-networking.com/"
+    },
+    {
+      "fact": "The homepage links to documentation at mirror-networking.gitbook.io/docs and to the source on GitHub.",
+      "url": "https://mirror-networking.com/"
+    },
+    {
+      "fact": "The FishNet documentation describes it as an original free and versatile networking solution for Unity.",
+      "url": "https://fish-networking.gitbook.io/"
+    },
+    {
+      "fact": "The page states there are no CCU caps and no CCU paywalls.",
+      "url": "https://fish-networking.gitbook.io/"
+    },
+    {
+      "fact": "The page links the source code on GitHub at FirstGearGames/FishNet.",
+      "url": "https://fish-networking.gitbook.io/"
+    }
+  ]
+}

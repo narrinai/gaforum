@@ -1,0 +1,152 @@
+{
+  "slug": "nakama-vs-colyseus",
+  "a": "nakama",
+  "b": "colyseus",
+  "a_name": "Nakama",
+  "b_name": "Colyseus",
+  "a_site": "https://heroiclabs.com/",
+  "b_site": "https://colyseus.io/",
+  "category": "best-game-backend-platforms",
+  "title": "Nakama vs Colyseus: Two Open Source Backends Compared in 2026",
+  "description": "Nakama and Colyseus are open source backends. Nakama covers social and competitive features; Colyseus focuses on Node.js state sync and hosting from $15/mo.",
+  "published": "2026-12-09",
+  "intro": "Nakama is an open source game backend for social multiplayer games, distributed as an OSS download with a Pricing link and server customization in JavaScript, Go and Lua. Colyseus is an MIT-licensed real-time multiplayer framework for Node.js with built-in matchmaking, state sync, an authoritative server and client SDKs. Both can be self-hosted, but they aim at different parts of the backend and publish different levels of detail about cost and hosting.",
+  "verdict": "Nakama fits teams that need social and competitive backend features and want to write server logic in JavaScript, Go or Lua. Colyseus fits Node.js teams that want real-time state sync and matchmaking, with a managed cloud starting at $15/mo. Colyseus publishes its license; Nakama's homepage does not name one on the page.",
+  "pick_a": "Pick Nakama if your game needs social gameplay, competitive communities and server customization in JavaScript, Go or Lua, and you are ready to run the open source backend and its operations yourself.",
+  "pick_b": "Pick Colyseus if your team works in Node.js and wants real-time state sync, built-in matchmaking and an authoritative server, with the option of managed hosting from $15/mo across 32 global locations.",
+  "rows": [
+    {
+      "label": "Company and base",
+      "a": "The opened homepage does not name a company or headquarters.",
+      "b": "The opened homepage does not state a company or headquarters."
+    },
+    {
+      "label": "License",
+      "a": "No license name is given on the homepage, which links to a Download and Install Nakama OSS option.",
+      "b": "MIT licensed; the page says free forever, even for commercial games."
+    },
+    {
+      "label": "Pricing model",
+      "a": "Open source, with a Pricing link and an OSS download; no price shown.",
+      "b": "Open source framework, with Colyseus Cloud as the managed paid option."
+    },
+    {
+      "label": "Entry price or terms",
+      "a": "No price is shown on the opened page.",
+      "b": "Colyseus Cloud starts at $15/mo; the framework itself is free."
+    },
+    {
+      "label": "Free option",
+      "a": "Download and install Nakama OSS.",
+      "b": "The MIT framework is free, including for commercial games."
+    },
+    {
+      "label": "Server runtime",
+      "a": "Server customization in JavaScript, Go and Lua.",
+      "b": "The server runs on Node.js."
+    },
+    {
+      "label": "Platforms and client SDKs",
+      "a": "Apple, Android, Steam, PlayStation, Xbox, Nintendo, HTML5, Windows, Apple Vision Pro, Microsoft HoloLens and Oculus are listed as devices.",
+      "b": "TypeScript/JavaScript, Unity, Godot (Alpha), GameMaker (Alpha), Defold, Haxe, C (Alpha) and Construct 3; Cocos Creator is also mentioned."
+    },
+    {
+      "label": "Main strength",
+      "a": "Social gameplay, rich multiplayer experiences and competitive communities, with custom server logic.",
+      "b": "Real-time state sync, built-in matchmaking, an authoritative server and multi-platform SDKs."
+    },
+    {
+      "label": "Main limit",
+      "a": "The homepage names no license and no price, so legal and commercial terms need the repository or the vendor.",
+      "b": "Several client SDKs are labeled Alpha, including Godot, GameMaker and C."
+    },
+    {
+      "label": "Hosting and deployment",
+      "a": "The opened homepage does not detail hosting; it offers an OSS download and a Pricing link.",
+      "b": "Deploy to AWS, Google Cloud, DigitalOcean, Fly.io, Railway or bare metal; Colyseus Cloud runs across 32 global locations."
+    },
+    {
+      "label": "Best for",
+      "a": "Teams building social and competitive multiplayer features that need custom server logic.",
+      "b": "Node.js teams that want real-time state sync and a managed cloud option from $15/mo."
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Licensing detail and cost",
+      "text": [
+        "Colyseus states its license on the homepage: MIT, free forever, even for commercial games. The same page gives a managed entry price, with Colyseus Cloud starting at $15/mo. That makes the free and paid paths easy to separate before a build starts.",
+        "Nakama's homepage calls the product open source and offers a Download and Install Nakama OSS option, but it does not name a license or a price on the page opened here. A team that needs to know redistribution terms or support costs should check the repository and follow the Pricing link."
+      ]
+    },
+    {
+      "h2": "Server model and languages",
+      "text": [
+        "Nakama's listed language support is JavaScript, Go and Lua for server customization. That gives teams a choice of runtime and fits projects that already have code or skills in one of those languages.",
+        "Colyseus runs its server on Node.js. The framework supplies an authoritative server, state sync and matchmaking, so the team writes game logic in the Node.js ecosystem. The pack does not compare throughput or latency between the two."
+      ]
+    },
+    {
+      "h2": "Client SDK coverage",
+      "text": [
+        "Colyseus lists client SDKs for TypeScript/JavaScript, Unity, Godot (Alpha), GameMaker (Alpha), Defold, Haxe, C (Alpha) and Construct 3, with Cocos Creator also mentioned. The alpha labels matter for production planning, because an alpha SDK may change.",
+        "Nakama's homepage lists devices rather than SDK names: Apple, Android, Steam, PlayStation, Xbox, Nintendo, HTML5, Windows, Apple Vision Pro, Microsoft HoloLens and Oculus. The two lists are not directly comparable, so map each one to the platforms in your build."
+      ]
+    },
+    {
+      "h2": "Hosting and operations",
+      "text": [
+        "Colyseus gives a deployment list that includes AWS, Google Cloud, DigitalOcean, Fly.io, Railway and bare metal, plus Colyseus Cloud across 32 global locations. A small team can start on the managed service and move to its own infrastructure later.",
+        "Nakama's opened homepage does not describe hosting. It offers the OSS download and a Pricing link, which leaves the operating model to the pricing page or a conversation with the vendor. Teams without operations staff should price that gap before choosing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Are Nakama and Colyseus both open source?",
+      "a": "Colyseus says it is MIT licensed and free forever, even for commercial games. Nakama calls itself open source and offers an OSS download, but the homepage opened for this page does not name a license or a price. Confirm Nakama's license in its repository before you rely on it."
+    },
+    {
+      "q": "What does Colyseus Cloud cost?",
+      "a": "Colyseus Cloud starts at $15/mo according to the homepage. The framework itself is MIT licensed and free, including for commercial games. The page does not publish the full cloud plan ladder, so larger deployments need a check of the current pricing."
+    },
+    {
+      "q": "Which one runs on Node.js?",
+      "a": "Colyseus runs its server on Node.js. Nakama lists server customization in JavaScript, Go and Lua, so JavaScript is one option but the server is not described as a Node.js application. The pack does not state Nakama's underlying runtime."
+    },
+    {
+      "q": "Which has more client SDKs?",
+      "a": "Colyseus lists named SDKs for TypeScript/JavaScript, Unity, Godot (Alpha), GameMaker (Alpha), Defold, Haxe, C (Alpha) and Construct 3, with Cocos Creator mentioned. Nakama lists devices such as Apple, Android, Steam, PlayStation, Xbox, Nintendo, HTML5, Windows and VR headsets. Compare by target platform, not by count."
+    },
+    {
+      "q": "Can I self-host both?",
+      "a": "Nakama offers an OSS download, which points to self-hosting, though the homepage does not give deployment details. Colyseus lists AWS, Google Cloud, DigitalOcean, Fly.io, Railway and bare metal as deployment targets. Both also have a managed path, with Colyseus Cloud priced from $15/mo and Nakama's Pricing link left to check."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Nakama is described on its homepage as a popular scalable open source game backend for building social multiplayer games.",
+      "url": "https://heroiclabs.com/"
+    },
+    {
+      "fact": "The homepage offers 'Download and Install Nakama OSS'; it names no license and no price.",
+      "url": "https://heroiclabs.com/"
+    },
+    {
+      "fact": "The homepage lists Electronic Arts, Paradox Interactive, Remedy, Zynga, Halfbrick, Bandai Namco and Mattel as trusted by.",
+      "url": "https://heroiclabs.com/"
+    },
+    {
+      "fact": "Colyseus's homepage describes it as an open-source real-time multiplayer framework for Node.js with matchmaking, state sync and client SDKs.",
+      "url": "https://colyseus.io/"
+    },
+    {
+      "fact": "The homepage says the framework is MIT licensed and free forever, even for commercial games; Colyseus Cloud starts at $15/mo.",
+      "url": "https://colyseus.io/"
+    },
+    {
+      "fact": "The homepage says the server can be deployed to AWS, Google Cloud, DigitalOcean, Fly.io, Railway or bare metal.",
+      "url": "https://colyseus.io/"
+    }
+  ]
+}

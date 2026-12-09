@@ -1,0 +1,152 @@
+{
+  "slug": "colyseus-vs-photon",
+  "a": "colyseus",
+  "b": "photon",
+  "a_name": "Colyseus",
+  "b_name": "Photon",
+  "a_site": "https://colyseus.io/",
+  "b_site": "https://photonengine.com/",
+  "category": "best-multiplayer-networking-sdks",
+  "title": "Colyseus vs Photon: Framework or Full Platform in 2026",
+  "description": "Colyseus is an MIT-licensed Node.js framework with cloud hosting from $15/mo. Photon bundles networking, voice, chat and hosting but publishes no prices.",
+  "published": "2026-12-09",
+  "intro": "Colyseus is an open source real-time multiplayer framework for Node.js, MIT licensed, with state sync, matchmaking, an authoritative server and client SDKs, plus Colyseus Cloud from $15/mo. Photon is a multiplayer development platform that bundles networking engines, voice, chat and cloud hosting, and its homepage does not publish prices. One is a framework you can read and deploy; the other is a broader platform with several engines and services under one vendor.",
+  "verdict": "Colyseus fits Node.js teams that want an MIT framework, server code they control and a low entry price for managed hosting. Photon fits teams that want networking, voice, chat and cloud hosting from one vendor, with Fusion and Quantum as the engine choices, and that can start through a free sign-up before pricing talks.",
+  "pick_a": "Pick Colyseus if you want an MIT-licensed framework, an authoritative Node.js server, state sync and matchmaking, and a managed cloud that starts at $15/mo with a price you can see before signing up.",
+  "pick_b": "Pick Photon if you want one vendor for networking, voice, chat and cloud hosting, and you are willing to start on the free sign-up and discuss pricing later with the vendor.",
+  "rows": [
+    {
+      "label": "Company and base",
+      "a": "The opened homepage does not state a company or headquarters.",
+      "b": "The opened homepage does not name a company or headquarters."
+    },
+    {
+      "label": "Pricing model",
+      "a": "Open source (MIT), with Colyseus Cloud as the managed paid option.",
+      "b": "Not published on the homepage; the page mentions cost-effective pricing plans without figures."
+    },
+    {
+      "label": "Entry price or terms",
+      "a": "Colyseus Cloud starts at $15/mo; the framework is free.",
+      "b": "No price is shown; the page links to a 'Try Photon free' sign-up."
+    },
+    {
+      "label": "Free option",
+      "a": "MIT framework free forever, including for commercial games.",
+      "b": "A 'Try Photon free' sign-up is linked; the terms are not on the opened page."
+    },
+    {
+      "label": "Server runtime",
+      "a": "Server runs on Node.js.",
+      "b": "Networking engines, voice and chat services, and cloud hosting, per the homepage."
+    },
+    {
+      "label": "Platforms, clients and engines",
+      "a": "TypeScript/JavaScript, Unity, Godot (Alpha), GameMaker (Alpha), Defold, Haxe, C (Alpha) and Construct 3; Cocos Creator also mentioned.",
+      "b": "Mobile, PC, consoles and VR/AR, with cross-play across its multiplayer SDKs; Unity is named for Quantum."
+    },
+    {
+      "label": "Main strength",
+      "a": "Real-time state sync, built-in matchmaking, an authoritative server and multi-platform SDKs.",
+      "b": "Fusion networking engine, Quantum deterministic netcode, realtime matchmaking and rooms, voice with 3D audio and noise reduction, chat, Photon Cloud hosting and cheat protection."
+    },
+    {
+      "label": "Main limit",
+      "a": "Several client SDKs are labeled Alpha, including Godot, GameMaker and C.",
+      "b": "The homepage does not publish prices, so a budget needs the sign-up or a sales conversation."
+    },
+    {
+      "label": "Hosting and deployment",
+      "a": "Deploy to AWS, Google Cloud, DigitalOcean, Fly.io, Railway or bare metal; Colyseus Cloud runs across 32 global locations.",
+      "b": "Photon Cloud hosting is listed among the platform's services."
+    },
+    {
+      "label": "Voice and chat",
+      "a": "Not listed on the opened homepage.",
+      "b": "Voice with 3D audio and noise reduction, plus chat."
+    },
+    {
+      "label": "Best for",
+      "a": "Node.js teams that want an MIT framework and low-cost managed hosting.",
+      "b": "Teams that want one vendor for networking, voice, chat and cloud hosting."
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Framework or platform",
+      "text": [
+        "Colyseus describes itself as a framework: an open source real-time multiplayer layer for Node.js, with matchmaking, state sync and client SDKs. The team writes the server logic and chooses where it runs. Colyseus Cloud is the paid managed path, starting at $15/mo.",
+        "Photon describes a wider platform: networking engines, voice and chat services, and cloud hosting. Its engines include Fusion for networking and Quantum for deterministic netcode. A team can buy several services from one vendor rather than assemble them."
+      ]
+    },
+    {
+      "h2": "Pricing and hosting",
+      "text": [
+        "Colyseus publishes both ends of its commercial model: the framework is MIT licensed and free forever, even for commercial games, and Colyseus Cloud starts at $15/mo. Deployment targets include AWS, Google Cloud, DigitalOcean, Fly.io, Railway and bare metal, and the cloud runs across 32 global locations.",
+        "Photon's homepage does not publish prices. It links to a 'Try Photon free' sign-up and mentions cost-effective pricing plans without figures. A team that needs a budget forecast must start the sign-up or contact the vendor, and the pack does not contain plan details."
+      ]
+    },
+    {
+      "h2": "Client and engine coverage",
+      "text": [
+        "Colyseus lists client SDKs for TypeScript/JavaScript, Unity, Godot (Alpha), GameMaker (Alpha), Defold, Haxe, C (Alpha) and Construct 3, with Cocos Creator also mentioned. The alpha labels are worth noting because they signal SDKs that may still change.",
+        "Photon says it covers mobile, PC, consoles and VR/AR with cross-play across its multiplayer SDKs, and it names Unity for Quantum. The homepage describes platform categories rather than a full SDK list, so verify your exact engine and store targets with the vendor."
+      ]
+    },
+    {
+      "h2": "Voice, chat and netcode features",
+      "text": [
+        "Photon's feature list goes beyond transport. It includes voice with 3D audio and noise reduction, chat, realtime matchmaking and rooms, cheat protection and Photon Cloud hosting. Fusion and Quantum cover two different netcode approaches.",
+        "Colyseus focuses on state sync, matchmaking and an authoritative server. Voice and chat are not listed on the opened homepage, so a team that needs them would add another service. The pack does not compare latency or CPU cost between the two."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is Colyseus free?",
+      "a": "The framework is MIT licensed and free forever, even for commercial games, according to the homepage. Colyseus Cloud is the managed option and starts at $15/mo. The page does not list every cloud tier, so larger deployments should check current pricing."
+    },
+    {
+      "q": "Does Photon publish its prices?",
+      "a": "The homepage opened for this comparison does not publish prices. It links to a 'Try Photon free' sign-up and mentions cost-effective pricing plans without figures. A budget therefore needs the sign-up flow or a conversation with the vendor."
+    },
+    {
+      "q": "Which one includes voice and chat?",
+      "a": "Photon lists voice with 3D audio and noise reduction, plus chat, among its services. Colyseus's opened homepage does not list voice or chat. A Colyseus team that needs either would integrate a separate provider, which adds another vendor and another bill."
+    },
+    {
+      "q": "What engines and platforms does each support?",
+      "a": "Colyseus names TypeScript/JavaScript, Unity, Godot (Alpha), GameMaker (Alpha), Defold, Haxe, C (Alpha) and Construct 3, with Cocos Creator mentioned. Photon describes mobile, PC, consoles and VR/AR with cross-play, and names Unity for Quantum. Check exact versions before you commit."
+    },
+    {
+      "q": "Which is easier to self-host?",
+      "a": "Colyseus runs on Node.js and lists AWS, Google Cloud, DigitalOcean, Fly.io, Railway and bare metal as deployment targets, so self-hosting is a documented path. Photon's homepage presents Photon Cloud hosting as part of the platform and does not describe a self-host option. The pack does not cover either vendor's support terms."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Colyseus's homepage describes it as an open-source real-time multiplayer framework for Node.js with matchmaking, state sync and client SDKs.",
+      "url": "https://colyseus.io/"
+    },
+    {
+      "fact": "The homepage says the framework is MIT licensed and free forever, even for commercial games; Colyseus Cloud starts at $15/mo.",
+      "url": "https://colyseus.io/"
+    },
+    {
+      "fact": "The homepage says the server can be deployed to AWS, Google Cloud, DigitalOcean, Fly.io, Railway or bare metal.",
+      "url": "https://colyseus.io/"
+    },
+    {
+      "fact": "Photon's homepage describes it as a multiplayer development platform with networking engines, voice and chat services, and cloud hosting.",
+      "url": "https://photonengine.com/"
+    },
+    {
+      "fact": "The homepage does not publish prices; it links to a 'Try Photon free' sign-up and mentions cost-effective pricing plans without figures.",
+      "url": "https://photonengine.com/"
+    },
+    {
+      "fact": "The homepage claims over 1.4 billion monthly players in its global Photon Cloud.",
+      "url": "https://photonengine.com/"
+    }
+  ]
+}

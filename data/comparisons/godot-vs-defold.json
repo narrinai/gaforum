@@ -1,0 +1,158 @@
+{
+  "slug": "godot-vs-defold",
+  "a": "godot",
+  "b": "defold",
+  "a_name": "Godot",
+  "b_name": "Defold",
+  "a_site": "https://godotengine.org/",
+  "b_site": "https://defold.com/",
+  "category": "best-2d-game-engines",
+  "title": "Godot vs Defold: Two Free 2D Engines and Their Fine Print in 2026",
+  "description": "Godot is a foundation-hosted open source engine with several languages; Defold is source available with no royalties. Compare console, web and 2D terms.",
+  "published": "2026-12-09",
+  "intro": "Godot and Defold both cost nothing to download and both export 2D games to phones, desktop and the web. The difference sits around the engine. Godot is a community project hosted by a foundation, with a scripting stack that spans GDScript, C# and C++, while Defold is a source-available engine with no royalties and a list of console targets that includes Xbox, PlayStation and Switch. This page compares the terms each homepage publishes, including the small print around console access and web export.",
+  "verdict": "Pick Godot if you want an engine you can inspect and extend, with several language options and a route from 2D into 3D. Pick Defold if console publishing is on the roadmap and a single free license with no royalty clause suits the studio. Neither vendor publishes a price because neither charges one.",
+  "pick_a": "Pick Godot if your team writes C#, C++ or GDScript, wants to read the engine source, and can arrange console ports through a third-party publisher. The homepage names no license, so read the repository before a commercial release.",
+  "pick_b": "Pick Defold if an Xbox, PlayStation or Switch release is planned and you want the console route documented by the engine vendor rather than a separate deal. The free license removes royalties from the revenue model.",
+  "rows": [
+    {
+      "label": "Cost to start",
+      "a": "Free, with no paid tier listed on the homepage",
+      "b": "Free forever, with no up-front cost or licensing cost"
+    },
+    {
+      "label": "License wording",
+      "a": "Open source; the homepage does not name the license",
+      "b": "Source available under a developer-friendly license; no royalties, no runtime fee"
+    },
+    {
+      "label": "Who maintains it",
+      "a": "Created by Juan Linietsky and Ariel Manzur; hosted by the Godot Foundation",
+      "b": "The homepage does not name a company or foundation"
+    },
+    {
+      "label": "Scripting",
+      "a": "GDScript, C#, C++ or GDExtension",
+      "b": "Not named on the homepage"
+    },
+    {
+      "label": "Export targets",
+      "a": "Desktop, mobile and the web",
+      "b": "Xbox, PS5, PS4, Switch, Steam, Linux, Windows, macOS, iOS, Android, HTML5, Poki and Facebook"
+    },
+    {
+      "label": "Console route",
+      "a": "Supported through third-party publishers",
+      "b": "Listed as targets; Xbox from 1.14.0 free for approved developers"
+    },
+    {
+      "label": "Web export caveat",
+      "a": "C# on the web needs Godot 3",
+      "b": "HTML5 listed with no caveat on the page"
+    },
+    {
+      "label": "Current release",
+      "a": "Godot 4.7.2 on the homepage",
+      "b": "Not stated on the homepage"
+    },
+    {
+      "label": "Best for",
+      "a": "Teams that want to inspect and extend the engine",
+      "b": "Teams planning console releases on a free license"
+    },
+    {
+      "label": "Main limit",
+      "a": "The only editor download link on the homepage is for Windows",
+      "b": "Scripting language and engine internals are not described on the homepage"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Zero cost, different terms",
+      "text": [
+        "Godot's homepage calls it a free, open-source 2D and 3D game engine and makes no other pricing statement. The project is hosted by the Godot Foundation and credited to Juan Linietsky and Ariel Manzur. Because the homepage does not name the license, a studio that needs the exact terms should read the repository rather than rely on the marketing line.",
+        "Defold's homepage is more explicit about money. It says the engine is free forever, source available under a developer-friendly license, with no up-front cost, no licensing cost, no royalties and no runtime fee. That wording answers the question a publisher usually asks first: what share of revenue does the engine take."
+      ]
+    },
+    {
+      "h2": "Consoles: direct targets or a publishing partner",
+      "text": [
+        "Defold lists Xbox, PlayStation 5, PlayStation 4 and Nintendo Switch among its targets. The homepage adds that Xbox support arrives from Defold 1.14.0 and is free of charge for approved Xbox developers. Approval is the operative word: the console maker still decides who may publish.",
+        "Godot's homepage says consoles are supported through third-party publishers. The engine does not present a first-party console export on the page. For a studio, that means a separate partner and a separate commercial conversation, whichever engine the project starts on."
+      ]
+    },
+    {
+      "h2": "Scripting and editor workflow",
+      "text": [
+        "Godot names four ways to write game logic: GDScript, C#, C++ or GDExtension. It also lists a node and scene system, which is the organizing idea of the editor. A programmer coming from another engine can pick a language with a similar syntax and keep the same scene structure.",
+        "Defold's homepage lists a visual editor, a code editor and a scene editor, plus ParticleFX and tilemap editors, live update, hot reload, a profiler and a debugger. It does not name a scripting language in the text opened here. A team that cares about language should open the documentation before committing."
+      ]
+    },
+    {
+      "h2": "2D now, 3D later",
+      "text": [
+        "Both engines describe 2D and 3D work. Godot calls out a dedicated 2D engine and separate 3D support, while Defold describes itself as an all-in-one engine for cross-platform 2D and 3D games. A studio that expects to stay in 2D will not notice much difference in the wording.",
+        "The distinction matters when a prototype grows. Godot's node and scene model carries from a 2D project into a 3D one without changing tools. Defold's feature list is written around 2D workflow, so a 3D prototype deserves a test before the team assumes parity."
+      ]
+    },
+    {
+      "h2": "What a buyer still has to verify",
+      "text": [
+        "The homepages leave several practical questions open. Godot's page does not name its license, does not list editor platforms beyond a Windows download link and does not give a price for anything because there is no paid tier. Defold's page does not name a scripting language, an editor platform list or a company behind the project.",
+        "None of those gaps is a red flag on its own. They are simply the points where a homepage stops and documentation begins. Write them into a short checklist, open the docs for each engine, and test the export path you actually need before a team standardizes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Are Godot and Defold free for commercial games?",
+      "a": "Both homepages say the engines are free. Godot calls itself free and open source with no other pricing statement. Defold says free forever, source available, with no up-front cost, licensing cost, royalties or runtime fee. Check the license text for attribution duties."
+    },
+    {
+      "q": "Which engine can build for Xbox?",
+      "a": "Defold lists Xbox among its targets and says Xbox support is available from Defold 1.14.0, free of charge for approved Xbox developers. Godot says consoles are supported through third-party publishers, so an Xbox release goes through a partner rather than a first-party export."
+    },
+    {
+      "q": "Does Godot support C# in the browser?",
+      "a": "Not with the current release, according to the homepage. It says C# on the Web needs Godot 3. A team that wants C# and a browser build should plan around that note or test the export path before committing to the language."
+    },
+    {
+      "q": "What scripting language does Defold use?",
+      "a": "The Defold homepage opened here does not name one. It lists a code editor, a visual editor and a scene editor, but the language is left to the documentation. Open the docs and write a small prototype before you assume a language."
+    },
+    {
+      "q": "Which engine leaves room for a 3D project later?",
+      "a": "Godot describes a dedicated 2D engine plus 3D support built on the same node and scene system. Defold describes itself as an all-in-one 2D and 3D engine. Both claim 3D, so the honest test is a small 3D scene in each editor rather than a comparison of slogans."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Godot is described on the vendor homepage as a free, open-source 2D and 3D game engine.",
+      "url": "https://godotengine.org/"
+    },
+    {
+      "fact": "The homepage makes no pricing statement beyond calling Godot a free, open-source game engine.",
+      "url": "https://godotengine.org/"
+    },
+    {
+      "fact": "The latest download listed on the homepage is Godot 4.7.2.",
+      "url": "https://godotengine.org/"
+    },
+    {
+      "fact": "The homepage names Juan Linietsky and Ariel Manzur as creators and says the project is hosted by the Godot Foundation.",
+      "url": "https://godotengine.org/"
+    },
+    {
+      "fact": "The homepage states Defold is free forever, source available under a developer-friendly license, with no royalties and no runtime fee.",
+      "url": "https://defold.com/"
+    },
+    {
+      "fact": "The homepage lists targets including Xbox, PlayStation 5, PlayStation 4, Nintendo Switch, Steam, iOS, Android and HTML5.",
+      "url": "https://defold.com/"
+    },
+    {
+      "fact": "The homepage says Xbox support is available from Defold 1.14.0, free of charge for approved Xbox developers.",
+      "url": "https://defold.com/"
+    }
+  ]
+}

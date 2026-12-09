@@ -1,0 +1,161 @@
+{
+  "slug": "how-to-choose-a-game-audio-middleware",
+  "title": "How to Choose a Game Audio Middleware",
+  "description": "Audio middleware guide: how game sound is authored, which platforms the runtime reaches, licensing by production budget and the questions to ask vendors.",
+  "kind": "Field guide",
+  "topic": "Game development",
+  "published": "2026-12-09",
+  "intro": "A game audio middleware decision rests on four checks: how your sound team authors events and music, which platforms the runtime supports, what the license costs at your production budget, and whether the workflow fits the engine you already use. Wwise, FMOD, CRI ADX and Elias answer those checks differently, and their vendor pages state the terms in enough detail to compare them before a line of integration code is written. This guide turns those pages into a sequence you can work through, with a test plan and a vendor question list at the end.",
+  "key_takeaways": [
+    "Start with the platforms and consoles the game must ship on, because a missing runtime ends the comparison faster than any missing feature.",
+    "Compare licenses at your own production budget, since Wwise, FMOD and Elias all set price by budget bands rather than seats.",
+    "Match the authoring model to the people who will use it daily, because an end-to-end event tool, an adaptive audio tool and a real-time visual tool ask for different habits.",
+    "Read console terms line by line; Elias sells consoles per platform and excludes them from its lowest tier.",
+    "Prove the integration on one level with real assets before you sign, then keep that test project for future upgrades."
+  ],
+  "sections": [
+    {
+      "h2": "List the platforms before you list features",
+      "paras": [
+        "Platform coverage is the one requirement that can remove a tool from the shortlist on day one. Write down every storefront, console, mobile family and embedded target the game will reach in the next two years, then check each vendor page against that list. Wwise's platform notes say a license is required for each platform used. FMOD's licensing page lists all platforms for each tier. CRI ADX covers consoles, PCs, mobile devices and embedded systems according to its about page. Elias includes PC, Mac and mobile and licenses consoles per platform.",
+        "Two details deserve a separate line. The first is that the free platform and the shipping platform may differ. Wwise's Indie plan includes the first platform free; the Pro, Premium and Platinum prices list a first-platform fee and a fee for each extra platform. The second is that engine support is not the same as platform support. Elias names Unity, Godot, Unreal and custom engines on its site, while FMOD ships a Unity integration as one of its four products. Check both columns before you rank anything."
+      ]
+    },
+    {
+      "h2": "Match the authoring model to your sound team",
+      "paras": [
+        "Middleware is a workflow before it is a runtime. Ask who will build the events, who will mix, and how often the audio team needs to change something without a programmer. Wwise is presented by Audiokinetic as an end-to-end interactive audio solution, with the same engine features across its plans and continuous updates. FMOD's homepage calls it the solution for adaptive audio and lists FMOD Studio, FMOD for Unity, FMOD Core and FMOD.io. CRI ADX emphasizes streaming playback and precise runtime control, and bundles Sound xR Core by Yamaha plus the CRIWARE suite with Sofdec video middleware and LipSync. Elias takes a different route: visual scripting, no sound banks and real-time design, with adaptive music built from segments, transitions and stingers."
+      ]
+    },
+    {
+      "h2": "Put a number on the license at your budget",
+      "paras": [
+        "All three of the budget-priced vendors publish bands, and the bands are the fastest way to compare. Audiokinetic's Indie plan is free for projects with a production budget up to $250K, with unlimited sound files and the first platform free. Pro covers budgets up to $2M at $8,000 for the first platform and $4,000 for each extra. Premium has no budget cap and starts at $25,000 for the first platform and $17,000 for each extra; Platinum starts at $45,000 and $23,000. Audiokinetic also offers a royalty-based license, a GaaS license and a royalty-free (0%) option.",
+        "FMOD's free Indie License applies to developers with under $200k revenue per year and a development budget under $600k. Basic is $6,000 per game for budgets between $600k and $1.8M; Premium is $18,000 above $1.8M, all in USD. Elias uses EUR: Scout runs from EUR 0 to EUR 1,500 per game below EUR 300k and excludes consoles; Explorer is EUR 5,850 between EUR 300k and EUR 1.5M with consoles at EUR 5,000 per platform; Colonizer is EUR 15,000 above EUR 1.5M with consoles at EUR 15,000 per platform. Premium support starts at EUR 9,000. CRI ADX does not show pricing on the vendor pages reviewed for this guide, so a quote request is the only route to a number."
+      ]
+    },
+    {
+      "h2": "Separate the runtime cost from the console cost",
+      "paras": [
+        "Console access is where a cheap plan becomes an expensive one. Elias is explicit: Scout has no console support, and Explorer and Colonizer price consoles per platform on top of the per-game fee. Wwise licenses are priced per title and per platform, and Audiokinetic states that the cost is set by total production budget. FMOD's licensing table lists every tier as covering all platforms, which makes the platform question a contract question rather than a line item. For CRI ADX, the about page lists consoles among supported targets, but the commercial terms need to come from the vendor."
+      ]
+    },
+    {
+      "h2": "Read what support and source access include",
+      "paras": [
+        "Long projects outlive the first integration. Check what happens when a middleware bug blocks a build at midnight. Audiokinetic sells support plans and offers source code access for the Sound Engine with a support package. Elias offers standard and premium support tiers, with premium support starting at EUR 9,000, and source code under a separate agreement. FMOD's licensing table gives one year of Level 1 email support with Basic and two years with Premium. Elias also charges EUR 3,000 on Explorer or EUR 4,000 on Colonizer to waive the Powered by Elias logo.",
+        "Those items belong in the same spreadsheet as the license fee, because they change the total for a three-year project. A support tier that looks expensive on day one can be cheaper than a week of lost build time in year three."
+      ]
+    },
+    {
+      "h2": "Test the integration on one real level",
+      "paras": [
+        "A demo from a sales engineer shows the tool at its best. A test on your own content shows the friction. Build the same short scene in every finalist: one ambient bed, one looping piece of music with a transition, one randomized footstep set, one voice line and one mix snapshot for a menu. Use the engine and the console devkit you will actually ship with."
+      ],
+      "list": [
+        "Export a scene with the real asset formats and sample rates your project uses.",
+        "Build an event that responds to a gameplay parameter, such as speed or health.",
+        "Add one adaptive music transition and trigger it ten times in a row.",
+        "Profile memory and CPU on the lowest-spec target device you support.",
+        "Hand the project to a sound designer for an hour and watch where they hesitate.",
+        "Ask the vendor how a shipping game updates audio content after release.",
+        "Record the integration time and the number of programmer interventions."
+      ],
+      "ordered": true,
+      "after": [
+        "Score each finalist on the same sheet: integration hours, runtime cost on target hardware, and how much the sound team could change without a programmer. The lowest license is not the cheapest option if every change needs engineering time."
+      ]
+    },
+    {
+      "h2": "Put these questions to every vendor",
+      "paras": [
+        "A structured call covers more ground than a feature tour. Send the questions before the meeting so the answers arrive with numbers attached."
+      ],
+      "list": [
+        "Which platforms and consoles are covered by this quote, and what does an extra platform add?",
+        "Is the price tied to production budget, revenue, title count or seats, and what happens if the budget grows?",
+        "Does the free or lowest tier include console export, and if not, what is the console fee?",
+        "What support is included in year one and year three, and what does source access cost?",
+        "How are updates to the audio runtime handled after the game ships?",
+        "Can the vendor provide a reference from a team of our size on our platforms?"
+      ]
+    },
+    {
+      "h2": "Plan for post-launch audio work",
+      "paras": [
+        "Live games add content after release, and the middleware decision follows the game into that phase. Audiokinetic's license options include a GaaS license alongside the core and royalty-based licenses, which matters if the game will run as a service. FMOD's product line includes FMOD.io, and its licensing page covers game use with non-game pricing by quote. Elias sells adaptive music features and a logo waiver separately, so budget those lines if the game will add seasonal music. Keep the integration project in version control and tag it to the middleware version, so a runtime upgrade can be tested against a known scene."
+      ]
+    },
+    {
+      "h2": "A short decision order",
+      "paras": [
+        "When the comparison stalls, return to this order and work down it. Each line can be answered from the vendor pages and your own project plan, without another meeting."
+      ],
+      "list": [
+        "Remove any tool that cannot reach a required platform or console.",
+        "Estimate the license at the high end of your likely production budget, not the low end.",
+        "Add console, support and logo fees to the license figure.",
+        "Test two finalists on the same scene with real assets.",
+        "Choose the tool your sound team can operate without daily programmer help."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What does game audio middleware cost in 2026?",
+      "a": "Cost follows production budget. Wwise's Indie plan is free up to a $250K budget; Pro starts at $8,000 for the first platform up to a $2M budget; Premium starts at $25,000 with no cap. FMOD's free Indie License covers budgets under $600k, Basic is $6,000 and Premium $18,000 per game. Elias runs from EUR 0 to EUR 15,000 per game by budget. CRI ADX does not publish prices on the pages reviewed for this guide."
+    },
+    {
+      "q": "Can a small studio use Wwise for free?",
+      "a": "Yes, within limits. Audiokinetic's Indie plan is free for projects with a production budget up to $250K, includes unlimited sound files and gives the first platform free. Once the budget passes that line, the Pro plan applies at $8,000 for the first platform and $4,000 for each extra, up to a $2M budget. Console and extra-platform terms should be confirmed in the quote."
+    },
+    {
+      "q": "Does Elias work with Godot?",
+      "a": "Elias lists Unity, Godot, Unreal and custom engines as supported engines. It includes PC, Mac and mobile in its platform coverage, with consoles licensed per platform. The lowest Scout tier excludes console support, so a Godot game on PC can start at EUR 0 to EUR 1,500 per game, while a console release moves to Explorer or Colonizer terms."
+    },
+    {
+      "q": "How do console licenses change the price?",
+      "a": "Wwise licenses are priced per title and per platform, and Audiokinetic says cost is set by total production budget. Elias charges consoles per platform: EUR 5,000 each on Explorer and EUR 15,000 each on Colonizer, and Scout has no console support at all. FMOD's licensing table lists all platforms for each tier. CRI ADX lists consoles as supported but does not show pricing on the pages reviewed here."
+    },
+    {
+      "q": "What should an audio middleware pilot include?",
+      "a": "Build one small scene with the asset types the game uses: an ambient bed, a music transition, randomized effects and a voice line. Trigger the transition repeatedly, profile memory and CPU on the weakest target device, and let a sound designer work in the tool for an hour. Record integration hours and programmer interventions, then compare finalists on the same sheet."
+    }
+  ],
+  "related_categories": [
+    "best-game-audio-middleware",
+    "best-audio-editing-and-sound-design-software-for-games"
+  ],
+  "related_guides": [
+    "how-to-choose-a-game-engine",
+    "how-to-build-a-multiplayer-game-backend",
+    "how-to-plan-a-game-liveops-calendar"
+  ],
+  "sources": [
+    {
+      "title": "Wwise for Games pricing",
+      "url": "https://www.audiokinetic.com/en/wwise/pricing/for-games/",
+      "publisher": "Audiokinetic"
+    },
+    {
+      "title": "FMOD licensing",
+      "url": "https://fmod.com/licensing",
+      "publisher": "Firelight Technologies"
+    },
+    {
+      "title": "Elias pricing",
+      "url": "https://elias.audio/pricing/",
+      "publisher": "Elias"
+    },
+    {
+      "title": "About CRI",
+      "url": "https://game.criware.com/about-cri",
+      "publisher": "CRI Middleware"
+    },
+    {
+      "title": "CRIWARE",
+      "url": "https://game.criware.com/",
+      "publisher": "CRI Middleware"
+    }
+  ]
+}

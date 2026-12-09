@@ -1,0 +1,497 @@
+{
+  "slug": "best-community-platforms-for-game-studios",
+  "name": "community platforms for game studios",
+  "title": "Best Community Platforms for Game Studios in 2026",
+  "group": "Game development",
+  "hub": "games",
+  "published": "2026-12-09",
+  "reviewed": "2026-12-09",
+  "summary_line": "Community platforms for game studios give players a place to report bugs, trade guides and talk between patches, on hosted or self-run software.",
+  "definition": "A community platform for a game studio is the software that hosts the conversation around a game: discussion threads, real-time chat, questions and answers, feature requests and patch notes. It can be a hosted service the vendor runs, an open source package the studio installs itself, or a private messaging system for staff and moderators. It is separate from the game backend, which handles accounts and saves, and from social media, which the studio does not control.",
+  "intro": "A game studio's community does not live in one place. Patch-day complaints arrive in a chat server, bug reports land in a forum thread, and a roadmap vote sits in a third tool. This ranking looks at ten products a studio could use as its main home for players or as the private channel behind it, from the chat app most players already have to open source forums a team can host itself. We read each vendor's homepage, about page and pricing or plans page, compared the published feature lists, and noted where a price, a platform list or a license is missing. Nothing here was installed, and no feature was tried with live players. Order reflects fit for a community lead or producer at an indie or mid-size studio that must keep a game's players talking between releases. Vendor claims are marked as claims, and every number comes from a page we read.",
+  "criteria": [
+    {
+      "heading": "A home that matches how players arrive",
+      "text": "Players reach a game's community from a console, a phone or a browser link in the launcher, and the first click decides whether they stay. Discord lists Windows, Mac, browser, phone and console access, while Circle offers only a branded iOS and Android app and Stoat ships desktop downloads plus an open web app. A studio whose players are on console should check that the join path works without a PC. A forum that demands an account before anyone can read a patch note adds friction at the worst possible moment."
+    },
+    {
+      "heading": "Threads, questions and a public roadmap",
+      "text": "Some studios need a searchable archive more than a live room. Discourse pairs discussion threads with themes, plugins and built-in real-time chat; Vanilla lists Q&A, discussions, federated search and a drag-and-drop layout editor; Bettermode puts a wishlist, changelog, roadmap and knowledge base inside the community. Khoros adds AI assistance through Aurora. Decide whether players will vote on features, ask support questions or just swap tips, because a chat-first product buries the answers that a forum keeps findable for the next patch."
+    },
+    {
+      "heading": "Who keeps the code, the posts and the player data",
+      "text": "The ownership question separates this list more cleanly than any feature. Discourse publishes its codebase on GitHub and can be managed or self-hosted; Stoat is open source; Zulip's self-hosted edition is described as 100 percent open source; Mattermost runs in private cloud, self-hosted and air-gapped setups; Element makes its self-hosted frontend and backend free of charge. Hosted services such as Circle and Bettermode take the server work away. Ask what export looks like before a forum holds three years of patch threads, and check the license terms yourself, since several pages do not name one."
+    },
+    {
+      "heading": "Moderation, roles and the room behind the room",
+      "text": "Launch week tests a community team's tools. Look for role-based permissions, moderation tools and automated help: Stoat lists role-based permissions and moderation tools, Discourse lists AI-assisted community management, Khoros sells Community Guard and listening across 187 languages, and Bettermode states SOC 2 Type II compliance. Volunteer moderators also need somewhere private to coordinate, which is where a self-hosted messaging product such as Mattermost, Zulip or Element earns a place beside the public home rather than instead of it. A missing audit trail becomes a problem once a community passes a few thousand members."
+    }
+  ],
+  "market_notes": [
+    "Only one of the ten products states dollar amounts on a page we read: Zulip lists Zulip Cloud at $6.67 per user per month billed annually, or $8 billed monthly, and a higher tier at $10 or $12. Stoat says it is free and open source, now and forever. The other eight either link to a pricing page with no figures, ask for a demo or route buyers to sales. Three describe themselves as open source (Discourse, Stoat and Zulip's self-hosted edition), and five offer a free route of some kind. Budget talks should start with a written quote.",
+    "The list splits into public community homes and private messaging. Discord, Discourse, Vanilla, Khoros, Bettermode, Circle and Stoat are built for players to see; Mattermost, Zulip and Element are collaboration products a studio can run for staff, moderators or a closed beta group. Only Vanilla names a headquarters country in its record, the United States through Higher Logic, so a European studio checking data residency will need to ask each vendor directly. The practical stack for many studios is one public home plus one private room, not a single product that does both well."
+  ],
+  "how_to_choose": [
+    {
+      "title": "Draw the first month of the game's life",
+      "text": "Sketch what players will need from day one: a place to report a broken build, a thread for patch notes, a voice room for matches, a way to vote on the next feature. That list tells you whether the home should be a forum, a chat server or both. A studio shipping a single-player game needs an archive and a support board; a live multiplayer game needs a room where players can talk during play. Keep the list to five items so vendor demos stay comparable."
+    },
+    {
+      "title": "Choose the owner of the archive before launch",
+      "text": "Decide whether the studio or a vendor holds the posts, the member list and the email addresses. Self-hosting Discourse, Zulip, Mattermost or Element gives control and shifts patching, backups and uptime to your team. A hosted product such as Circle or Bettermode removes that work but ties the archive to a subscription. Ask each vendor what an export contains and test the answer on a trial account, because moving a forum after two years of patch threads is far harder than choosing well at the start."
+    },
+    {
+      "title": "Compare a per-user bill with a quote and with staff time",
+      "text": "Zulip is the only product here with published per-user prices, which makes it easy to model a moderator team of five or twenty. Vanilla, Khoros and Mattermost sell on quote, so ask for a written figure that covers the first year and a realistic member count. Free self-hosting is not free once an engineer spends a day a month on updates. Put the three numbers, subscription, quote and staff time, in one row per vendor before you decide."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the best community platform for game studios in 2026?",
+      "a": "Discourse takes first place for a studio that wants one owned, searchable home, because its codebase is on GitHub, it can be self-hosted or bought as a managed service, and it combines threads with built-in real-time chat. Discord is the better first pick when reach and live voice matter more than archives, and Bettermode wins when a public roadmap and changelog drive the community."
+    },
+    {
+      "q": "Does a studio need both a forum and a chat server?",
+      "a": "Usually yes, and they do different jobs. A chat server such as Discord or Stoat carries launch-day chatter, voice and quick questions, while a forum keeps patch notes, guides and bug reports where search can find them. Discourse includes real-time chat beside its threads, so one product can cover both roles, but players who already live in Discord will still expect a server there."
+    },
+    {
+      "q": "Which community platforms can a studio host itself?",
+      "a": "Discourse can be self-hosted or run as a managed service. Zulip describes its self-hosted edition as 100 percent open source, Mattermost lists self-hosted, private cloud and air-gapped deployment, and Element makes its self-hosted frontend and backend free of charge, with the server suite priced per seat per month. Stoat is open source, but its page describes desktop and web downloads, not a server you install."
+    },
+    {
+      "q": "What does a community platform cost?",
+      "a": "Zulip is the only vendor in this list that shows amounts on a pricing page we read: $6.67 per user per month billed annually or $8 monthly, and $10 or $12 for the larger plan. Element prices its server suite per seat without a figure, and Vanilla, Khoros and Mattermost sell on quote. Stoat says it is free and open source. For the rest, request a written quote based on your moderator count."
+    },
+    {
+      "q": "Can Discord be a studio's only community home?",
+      "a": "It can carry a small community, and its reach is hard to match: Windows, Mac, browser, phone and console access, voice, streaming and a Developer Portal. The gaps are archives and ownership. The homepage shows no prices beyond a Nitro link, the service is hosted by Discord, and long patch threads disappear into the scroll. Most studios pair it with a forum such as Discourse or a feedback board such as Bettermode."
+    },
+    {
+      "q": "How should a studio moderate a community at launch?",
+      "a": "Set roles before the first wave arrives. Stoat lists role-based permissions and moderation tools, Discourse lists AI-assisted community management, and Khoros sells Community Guard alongside listening that covers 187 languages. Give volunteer moderators a private room, which is where Mattermost, Zulip or Element fit, and write down who can ban, who can post announcements and how a player appeals. A public code of conduct and a logged escalation path matter more than any single feature."
+    },
+    {
+      "q": "Which platform fits a publisher running several games?",
+      "a": "Khoros is built for that scale: the vendor says 300+ enterprise communities run on Aurora AI, with Iris AI listening across 187 languages and social care in the same suite. Vanilla, now Higher Logic Vanilla, is the other quote-only option, with Q&A, federated search and moderation tools. Both sell through demos rather than published prices, so a publisher should compare them on governance and integration work, not on a feature checklist alone."
+    }
+  ],
+  "related": [
+    "best-community-chat-platforms-for-gaming-communities",
+    "best-community-management-tools-for-game-studios",
+    "best-discord-moderation-and-community-bots",
+    "best-player-support-software-for-games",
+    "best-trust-and-safety-moderation-software-for-games",
+    "best-ugc-and-modding-platforms",
+    "best-game-launchers-and-library-managers"
+  ],
+  "tools": [
+    {
+      "slug": "discourse",
+      "name": "Discourse",
+      "site": "https://discourse.org/",
+      "company": "Civilized Discourse Construction Kit, Inc.",
+      "country": "",
+      "tagline": "Open source forum with threads and live chat",
+      "best_for": "Studios that want to own the archive",
+      "pricing": "The codebase is described as freely available on GitHub; the homepage links to /pricing for hosting plans, with no amounts shown.",
+      "pricing_model": "Open source",
+      "free_plan": "Open source",
+      "platforms": "Not stated on the vendor page",
+      "features": [
+        "Themes and plugins",
+        "Built-in real-time chat",
+        "Gamification features",
+        "AI-assisted community management",
+        "Single sign-on on enterprise plans"
+      ],
+      "summary": "An open source forum a studio can host or buy managed, with threads, live chat and gamification in one place.",
+      "verdict": "Discourse is the closest thing here to a community home a studio controls. Its codebase sits on GitHub and is freely available, and the same product can be run as a managed service or installed on the studio's own servers. The feature list covers themes, plugins, threaded discussion, real-time chat, gamification and AI-assisted moderation, with single sign-on reserved for enterprise plans. The vendor says more than 22,000 communities use it. For a team that wants patch notes, bug threads and a roadmap to stay findable years later, it is the most complete fit.",
+      "weaknesses": "Hosting plans link to a pricing page that shows no amounts, so the managed route needs a quote. Self-hosting means an engineer owns updates, backups and uptime. The page names no supported languages or regions for data storage, which a studio with residency rules must confirm.",
+      "wrong_for": "A studio whose players expect voice rooms on console should start with Discord and treat Discourse as the archive beside it.",
+      "sources": [
+        {
+          "fact": "Discourse describes itself as a customizable, open-source community platform that can be managed or self-hosted.",
+          "url": "https://discourse.org"
+        },
+        {
+          "fact": "The homepage copyright notice names Civilized Discourse Construction Kit, Inc.",
+          "url": "https://discourse.org"
+        },
+        {
+          "fact": "The homepage says the codebase is on GitHub and freely available.",
+          "url": "https://discourse.org"
+        },
+        {
+          "fact": "The homepage says the platform powers more than 22,000 communities.",
+          "url": "https://discourse.org"
+        }
+      ]
+    },
+    {
+      "slug": "discord",
+      "name": "Discord",
+      "site": "https://discord.com/",
+      "company": "Discord",
+      "country": "",
+      "tagline": "The chat app most players already have",
+      "best_for": "Live voice and text for players",
+      "pricing": "No prices on the homepage; it links to a Nitro page (discord.com/nitro).",
+      "pricing_model": "",
+      "free_plan": "Unknown",
+      "platforms": "Windows, Mac, browser, phone, console",
+      "features": [
+        "Voice and text chat",
+        "Low-latency streaming",
+        "Custom emoji, stickers and soundboard",
+        "Activities and built-in games",
+        "Developer Portal",
+        "Multiple group chats"
+      ],
+      "summary": "Where a studio meets players on the devices they own, with voice, streaming and a Developer Portal, but no archive.",
+      "verdict": "Discord earns second place because the audience is already there. The app runs on Windows, Mac, a browser, phones and consoles, and lists voice and text chat, low-latency streaming, custom emoji and a soundboard, activities with built-in games, a Developer Portal and multiple group chats. The homepage also points to Safety, Parent, Policy, Privacy and Wellbeing hubs, which helps a studio answer parents and trust-and-safety questions. For launch week it is the fastest way to gather players. It falls behind Discourse because conversation scrolls away and the studio owns none of the servers.",
+      "weaknesses": "No price is shown on the homepage, only a link to Nitro, so the paid tier has to be priced elsewhere. The service is hosted and closed, with no self-hosting route. Threads and old answers are hard to find, and nothing on the page describes export of member data.",
+      "wrong_for": "Wrong for a studio that must keep community data on its own hardware; Mattermost, Zulip or Element are the self-hosted choices here.",
+      "sources": [
+        {
+          "fact": "Discord describes itself as a group chat app for gaming and for hanging out with friends or building communities.",
+          "url": "https://discord.com"
+        },
+        {
+          "fact": "The homepage says Discord is available on PC, phone and console, with Windows and Mac downloads and browser access.",
+          "url": "https://discord.com"
+        },
+        {
+          "fact": "The homepage links to Nitro (discord.com/nitro) and shows no prices.",
+          "url": "https://discord.com"
+        }
+      ]
+    },
+    {
+      "slug": "bettermode",
+      "name": "Bettermode",
+      "site": "https://bettermode.com/",
+      "company": "Bettermode Inc.",
+      "country": "",
+      "tagline": "Customer community with roadmap, changelog and wishlist",
+      "best_for": "Early access feedback and feature voting",
+      "pricing": "The homepage links to a pricing page (/pricing); no amounts shown on the homepage.",
+      "pricing_model": "",
+      "free_plan": "Unknown",
+      "platforms": "Not stated on the vendor page",
+      "features": [
+        "Wishlist",
+        "Events",
+        "Changelog",
+        "Roadmap",
+        "Knowledge base",
+        "Ask AI"
+      ],
+      "summary": "A hosted community built around a wishlist, changelog and roadmap, which suits early access games that collect feedback in public.",
+      "verdict": "Bettermode takes third for studios that want players to see what is being built. It is described as an all-in-one customer community platform, with modules for a wishlist, a changelog, a roadmap, a knowledge base, a help center and Ask AI. The vendor states SOC 2 Type II compliance and names HiBob, IBM, Lenovo, Webflow and HubSpot as customers, all software companies rather than game studios. For an early access title that needs a feedback loop beside patch notes, the module list is a close match. It lacks the live voice and console reach above.",
+      "weaknesses": "The homepage shows no prices and sends buyers to a /pricing page without figures. Customers named are software firms, so there is no published game reference. Nothing on the page describes voice chat or a console client, and the vendor's compliance claims are its own.",
+      "wrong_for": "Skip it if your players want to talk during matches; Discord or Stoat handle voice, and a forum such as Discourse keeps the long threads.",
+      "sources": [
+        {
+          "fact": "Bettermode describes itself as an all-in-one customer community platform for building, running and measuring community engagement.",
+          "url": "https://bettermode.com"
+        },
+        {
+          "fact": "The homepage copyright notice names Bettermode Inc.",
+          "url": "https://bettermode.com"
+        },
+        {
+          "fact": "The homepage links to a pricing page (/pricing) and shows no prices.",
+          "url": "https://bettermode.com"
+        },
+        {
+          "fact": "The homepage says Bettermode is SOC 2 Type II compliant.",
+          "url": "https://bettermode.com"
+        }
+      ]
+    },
+    {
+      "slug": "vanilla",
+      "name": "Vanilla",
+      "site": "https://www.higherlogic.com/vanilla/",
+      "company": "Higher Logic, LLC",
+      "country": "United States",
+      "tagline": "Support-led community with Q&A and federated search",
+      "best_for": "Help desks that double as player forums",
+      "pricing": "No prices shown on the Vanilla page; it offers a Book a Demo button and a Packages link.",
+      "pricing_model": "Quote only",
+      "free_plan": "Unknown",
+      "platforms": "Not stated on the vendor page",
+      "features": [
+        "Self-service and collaborative support",
+        "Q&A and discussions",
+        "Federated search",
+        "Drag-and-drop layout editor",
+        "Content and moderation tools",
+        "Networking and virtual events"
+      ],
+      "summary": "Higher Logic's community product pairs Q&A and self-service support with moderation and search, and sells through a demo rather than a price list.",
+      "verdict": "Higher Logic Vanilla came from Vanilla Forums, founded in Montreal in 2009 and acquired by Higher Logic in 2021. The page pitches self-service and collaborative support, Q&A and discussions, federated search, a drag-and-drop layout editor, content and moderation tools, and virtual events. That mix fits a studio whose community is really a help desk: players arrive with a broken quest, find an answer and leave. It ranks fourth because the marketing speaks to B2B and B2C brands, not games, and every route to a price runs through a demo.",
+      "weaknesses": "No prices appear, only a Book a Demo button and a Packages link. The company also sells Thrive, an association product, so Vanilla shares attention inside Higher Logic. Nothing on the page mentions game studios, voice or console players, and the customer names skew corporate.",
+      "wrong_for": "A small indie team that wants to open a community tonight should choose Discord, or Bettermode if feedback boards matter more than chat.",
+      "sources": [
+        {
+          "fact": "Higher Logic Vanilla is customer community software for B2B and B2C companies, with features for self-service support, Q&A, a drag-and-drop layout editor and moderation tools.",
+          "url": "https://www.higherlogic.com/vanilla/"
+        },
+        {
+          "fact": "The Vanilla page states that Vanilla Forums was founded in 2009 in Montreal, Quebec, Canada, was acquired by Higher Logic in 2021 and was rebranded as Higher Logic Vanilla.",
+          "url": "https://www.higherlogic.com/vanilla/"
+        },
+        {
+          "fact": "The Vanilla page shows no prices and directs visitors to a Book a Demo button and a Packages page.",
+          "url": "https://www.higherlogic.com/vanilla/"
+        }
+      ]
+    },
+    {
+      "slug": "circle",
+      "name": "Circle",
+      "site": "https://circle.so/",
+      "company": "Circle",
+      "country": "",
+      "tagline": "Branded community app with courses and payments",
+      "best_for": "Paid supporter clubs and creator courses",
+      "pricing": "The homepage has no pricing page link; the only pricing-related button is Start free trial.",
+      "pricing_model": "",
+      "free_plan": "Free trial",
+      "platforms": "iOS, Android (branded app)",
+      "features": [
+        "Community",
+        "Circle AI",
+        "Payments",
+        "Email Marketing",
+        "Courses",
+        "Branded App"
+      ],
+      "summary": "A branded home for members, events and courses, with payments built in, which suits paid supporter tiers more than open player hubs.",
+      "verdict": "Circle is the odd entry on this list, and that is why it sits mid-table. It describes a branded home for communities, events and courses, with Circle AI, payments, email marketing, a website builder and a branded app for iOS and Android. The homepage cites 70k+ reviews and testimonials from Jay Shetty, Tim Ferriss and Pat Flynn, a creator audience rather than a games one. A studio selling a supporter membership, a course for modders or paid event tickets could use those pieces together. A free player community would be paying for tools it never opens.",
+      "weaknesses": "There is no pricing page link on the homepage, only a Start free trial button, so plan costs are unknown until sign-up. The audience is creators and coaches, and the page says nothing about game voice, console players or moderation at scale.",
+      "wrong_for": "An open, free player hub belongs on Discord or Discourse; Circle charges for a membership business model those communities do not need.",
+      "sources": [
+        {
+          "fact": "Circle describes itself as a community platform for building a branded home for communities, events and courses.",
+          "url": "https://circle.so"
+        },
+        {
+          "fact": "The homepage offers a Start free trial button that points to app.circle.so, and shows no prices.",
+          "url": "https://circle.so"
+        },
+        {
+          "fact": "The homepage says Circle offers a branded app for iOS and Android.",
+          "url": "https://circle.so"
+        }
+      ]
+    },
+    {
+      "slug": "khoros",
+      "name": "Khoros",
+      "site": "https://khoros.ai/",
+      "company": "Khoros",
+      "country": "",
+      "tagline": "Enterprise community suite with AI listening and care",
+      "best_for": "Publishers with several large communities",
+      "pricing": "No prices published; the vendor asks visitors to request a demo.",
+      "pricing_model": "Quote only",
+      "free_plan": "Unknown",
+      "platforms": "Not stated on the vendor page",
+      "features": [
+        "Aurora AI community platform",
+        "Iris AI social publishing",
+        "Iris AI listening",
+        "Social care and messaging",
+        "Shared customer insights",
+        "Community Guard"
+      ],
+      "summary": "Aurora AI runs the community and Iris AI watches social channels, a combination aimed at publishers with governance needs and a sales process.",
+      "verdict": "Khoros is the enterprise option: AI-native customer engagement software with Aurora AI for communities and Iris AI for publishing, listening, social care and messaging, plus Community Guard. The vendor says more than 300 enterprise communities run on the platform and that listening covers 187 languages. Its about page traces the business to Lithium, which started brand communities in 2001, and places the brand inside IgniteTech. A publisher running several games and a social team could consolidate under one contract. A mid-size studio will find the scope and the demo-only sales process heavy for a single launch.",
+      "weaknesses": "Every price question ends at a demo request. The page never mentions game studios, voice chat or console players, and the suite bundles social publishing and care that a small community team may not need. Setup and contract size suit enterprises.",
+      "wrong_for": "A studio with one game and a two-person community team should use Discourse or Bettermode and revisit Khoros only at publisher scale.",
+      "sources": [
+        {
+          "fact": "Khoros describes itself as AI-native customer engagement software, with Aurora AI for customer communities and Iris AI for social and messaging.",
+          "url": "https://khoros.ai/"
+        },
+        {
+          "fact": "The Khoros about page says the company is powered by IgniteTech and traces its roots to Lithium Technologies, which started online brand communities in 2001 before merging with Spredfast.",
+          "url": "https://khoros.ai/about/"
+        },
+        {
+          "fact": "Khoros says 300+ enterprise communities run on its platform and that Iris AI listening covers 187 languages.",
+          "url": "https://khoros.ai/"
+        }
+      ]
+    },
+    {
+      "slug": "stoat",
+      "name": "Stoat",
+      "site": "https://stoat.chat",
+      "company": "",
+      "country": "",
+      "tagline": "Open source chat with servers, voice and no ads",
+      "best_for": "A Discord-style server without data mining",
+      "pricing": "Free and open source, now and forever, per the vendor site; no subscription is needed for the extras it lists.",
+      "pricing_model": "Open source",
+      "free_plan": "Open source",
+      "platforms": "Desktop downloads (including Apple Silicon) and an open web app",
+      "features": [
+        "Servers and channels",
+        "Voice chat",
+        "File sharing",
+        "Markdown support",
+        "Role-based permissions",
+        "Moderation tools"
+      ],
+      "summary": "An open source chat app with servers, channels and voice, free by the vendor's promise, and small enough that recruiting members takes work.",
+      "verdict": "Stoat offers the Discord shape without the corporate owner. The vendor calls it an open-source group chat app for friends and communities, with servers, channels, voice chat, file sharing, Markdown, role-based permissions and moderation tools. It says the service is free and open source now and forever, with no ads and no data mining, and that custom emojis, a 20MB upload limit and server-specific profile pictures need no subscription. A studio that wants to experiment away from Discord can do so at no cost. The catch is reach: fewer players have the app installed.",
+      "weaknesses": "The 20MB upload cap is small for build files or capture clips. The page describes desktop downloads and an open web app, not a server a studio installs itself. With a smaller user base than Discord, a studio must persuade players to add another app.",
+      "wrong_for": "Wrong for a studio that needs to meet players where they already are; Discord wins on reach, and Discourse wins on searchable threads.",
+      "sources": [
+        {
+          "fact": "Stoat is an open-source group chat app for friends and communities, with servers, channels, voice chat and file sharing.",
+          "url": "https://stoat.chat"
+        },
+        {
+          "fact": "Stoat says it is free and open source, now and forever.",
+          "url": "https://stoat.chat"
+        },
+        {
+          "fact": "Stoat says it has no ads and no data mining.",
+          "url": "https://stoat.chat"
+        },
+        {
+          "fact": "Stoat lists custom emojis, a 20MB file upload limit and server-specific profile pictures with no subscription required.",
+          "url": "https://stoat.chat"
+        }
+      ]
+    },
+    {
+      "slug": "zulip",
+      "name": "Zulip",
+      "site": "https://zulip.com",
+      "company": "Kandra Labs, Inc.",
+      "country": "",
+      "tagline": "Threaded team chat with a free plan and published prices",
+      "best_for": "Moderator and staff back channels",
+      "pricing": "A free plan (free for many organizations and eligible open-source projects); paid Zulip Cloud plans at $6.67 per user per month billed annually or $8 billed monthly, and $10 per user per month billed annually or $12 billed monthly.",
+      "pricing_model": "Per user / month",
+      "free_plan": "Free",
+      "platforms": "Web, desktop and mobile apps; Zulip Cloud or self-hosting",
+      "features": [
+        "Desktop and mobile apps",
+        "Integrations",
+        "API",
+        "Self-hosting",
+        "Security",
+        "Feature matrix"
+      ],
+      "summary": "Organized team chat with topics inside streams, a free plan, two published price tiers and a self-hosted open source edition.",
+      "verdict": "Zulip earns a place as the private room behind a public community. It describes itself as an organized team chat app for distributed teams, with web, desktop and mobile apps, integrations, an API and a self-hosted edition the plans page calls 100 percent open source. It is the only product here with published numbers: $6.67 per user per month billed annually or $8 monthly, and $10 or $12 for the next tier, with a free plan for many organizations and eligible open source projects. A moderation team of a dozen people can be budgeted exactly.",
+      "weaknesses": "It is a team chat tool, not a player-facing community: no public forum, no branded member app, no voice rooms in the facts. Per-user pricing grows with the moderator roster, and a studio must still run a separate public home.",
+      "wrong_for": "Not a replacement for a player hub; pair it with Discourse or Discord, and look at Mattermost if air-gapped deployment is the requirement.",
+      "sources": [
+        {
+          "fact": "Zulip describes itself as an organized team chat app for distributed teams of all sizes.",
+          "url": "https://zulip.com"
+        },
+        {
+          "fact": "The Zulip plans page says customers can sign up for a managed cloud solution or self-host its 100% open-source software.",
+          "url": "https://zulip.com/plans/"
+        },
+        {
+          "fact": "The Zulip plans page lists paid Zulip Cloud plans at $6.67 per user per month billed annually or $8 billed monthly, and $10 per user per month billed annually or $12 billed monthly.",
+          "url": "https://zulip.com/plans/"
+        },
+        {
+          "fact": "The Zulip homepage footer names Kandra Labs, Inc. as the owner of the Zulip name.",
+          "url": "https://zulip.com"
+        }
+      ]
+    },
+    {
+      "slug": "element",
+      "name": "Element",
+      "site": "https://element.io/en",
+      "company": "",
+      "country": "",
+      "tagline": "Matrix-based messaging with free self-hosted software",
+      "best_for": "Studios that must control every message",
+      "pricing": "The self-hosted frontend and backend are free of charge; the Element Server Suite is priced per seat per month, and enterprise plans are on the pricing page.",
+      "pricing_model": "Freemium",
+      "free_plan": "Free",
+      "platforms": "Self-hosted and air-gapped deployments (as stated on the site)",
+      "features": [
+        "Self-hosted deployment",
+        "Element Server Suite",
+        "Air-gapped option",
+        "LTS releases every 6 months",
+        "The Matrix Standard"
+      ],
+      "summary": "A secure messenger built on Matrix, with free self-hosted software and a paid server suite priced per seat for studios with strict data rules.",
+      "verdict": "Element is the option for a studio whose lawyers care where messages live. The product is built on the Matrix standard, with self-hosted and air-gapped deployments, and the plans page makes the self-hosted frontend and backend free of charge. The Element Server Suite is priced per seat per month, enterprise plans sit on the pricing page, and LTS versions arrive every six months with security backports. That suits a closed beta group, a creator program under NDA or an internal moderator room. It is not a player community product, and the page lists no game-specific features.",
+      "weaknesses": "No seat price appears in the facts, so the paid suite needs a quote. The page is written for secure enterprise collaboration, not players. There is no public forum, no branded member app and no voice feature for matches in what we read.",
+      "wrong_for": "A public hub for players belongs on Discord or Discourse; Element fits the private room, next to Mattermost or Zulip.",
+      "sources": [
+        {
+          "fact": "Element describes itself as secure collaboration and messaging, with Element, Element Server Suite and self-hosted options.",
+          "url": "https://element.io/en"
+        },
+        {
+          "fact": "The Element plans page lists the self-hosted frontend and backend as free of charge.",
+          "url": "https://element.io/en/pricing"
+        },
+        {
+          "fact": "The Element plans page says the Element Server Suite is priced per seat per month.",
+          "url": "https://element.io/en/pricing"
+        },
+        {
+          "fact": "The Element plans page says LTS versions are released every 6 months, with backports of critical security fixes.",
+          "url": "https://element.io/en/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "mattermost",
+      "name": "Mattermost",
+      "site": "https://mattermost.com",
+      "company": "",
+      "country": "",
+      "tagline": "Self-hosted collaboration for regulated, air-gapped teams",
+      "best_for": "Air-gapped and regulated studio environments",
+      "pricing": "All plans are quote-based; the pricing page directs buyers to contact sales.",
+      "pricing_model": "Quote only",
+      "free_plan": "Unknown",
+      "platforms": "Self-hosted, private cloud, air-gapped environments, Mattermost Cloud Enterprise",
+      "features": [
+        "Self-hosted deployment",
+        "Air-gapped deployment",
+        "Private cloud",
+        "Zero-trust collaboration",
+        "AI features",
+        "Enterprise risk and compliance"
+      ],
+      "summary": "Zero-trust team collaboration that runs self-hosted, in private cloud or air-gapped, aimed at defense and regulated buyers rather than players.",
+      "verdict": "Mattermost closes the list because its audience is the furthest from a player community. The vendor describes zero-trust collaboration, automation and AI in private cloud, self-hosted and air-gapped environments, and the pricing page says all plans are quote-based and names national security, defense, critical infrastructure and regulated enterprises as the target. A studio under a publisher's security review, or one that cannot put moderator chat in a US cloud, may still need exactly this. For everyone else the sales cycle and feature set are more than a game community requires.",
+      "weaknesses": "No price is published, so the only route is contact sales. The feature list is aimed at compliance and air-gapped operations, not community growth. Nothing on the page mentions players, forums, events or game integrations.",
+      "wrong_for": "An indie studio opening a player server should use Discord; a studio that wants cheap self-hosting should start with Zulip or Discourse.",
+      "sources": [
+        {
+          "fact": "Mattermost describes itself as zero-trust collaboration, automation and AI in private cloud, self-hosted and air-gapped environments.",
+          "url": "https://mattermost.com"
+        },
+        {
+          "fact": "The Mattermost pricing page says all plans are quote-based.",
+          "url": "https://mattermost.com/pricing/"
+        },
+        {
+          "fact": "The Mattermost pricing page describes its offering as self-hosted and air-gap ready for national security, defense, critical infrastructure and regulated enterprises.",
+          "url": "https://mattermost.com/pricing/"
+        }
+      ]
+    }
+  ]
+}

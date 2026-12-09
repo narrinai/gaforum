@@ -1,0 +1,151 @@
+{
+  "slug": "how-to-choose-a-mobile-attribution-partner",
+  "title": "How to Choose a Mobile Attribution Partner",
+  "description": "Mobile game attribution: measurement coverage, pricing units, iOS SKAN, fraud controls, cost data export and a parallel test before you switch vendors.",
+  "kind": "Playbook",
+  "topic": "Game development",
+  "published": "2026-12-09",
+  "intro": "A mobile attribution partner answers one question the ad networks cannot answer alone: which marketing touch produced an install, a purchase or a returning player. The answer depends on install tracking, deep links, cost aggregation and a privacy framework that has changed how iOS data arrives. Adjust, AppsFlyer, Branch and Kochava each publish their product scope and pricing model on their own sites. The sections below compare them on coverage, pricing unit, iOS measurement, fraud controls and the parallel test that shows whether the numbers reconcile.",
+  "key_takeaways": [
+    "Write down the decisions the data must support, then check that each vendor measures the platforms and channels behind them.",
+    "Compare pricing in the vendor's own unit: annual conversions, free conversions, per-conversion fees or a custom quote.",
+    "Treat iOS measurement as its own workstream, because SKAdNetwork and Apple's rules change what can be attributed.",
+    "Keep cost data and in-app event data in one place, or ROAS reports will disagree with finance.",
+    "Run the incumbent and the candidate in parallel for one billing cycle before switching."
+  ],
+  "sections": [
+    {
+      "h2": "Start from the decisions, not the dashboard",
+      "paras": [
+        "Attribution data feeds several decisions: which campaign to scale, which creative to cut, which market to enter and how much a player is worth. List the decisions your team actually makes each week, then list the metric behind each one. An install count answers a different question from a payer cohort or a retention curve. Adjust lists measurement, attribution, deep linking, fraud prevention, Datascape visualizations, Engage and AI solutions among its products. AppsFlyer describes a Modern Marketing Cloud for measurement, deep linking and marketing analytics. Branch says it connects customer journeys across ads, email, SMS, social, web, app and chat. Kochava describes omnichannel measurement and attribution for advertisers and publishers. Use those descriptions as a first filter, not a verdict."
+      ]
+    },
+    {
+      "h2": "Check platform and channel coverage",
+      "paras": [
+        "Mobile is no longer one channel. AppsFlyer lists mobile, web, CTV, PC and console. Branch lists mobile, web, CTV and iOS SKAN measurement on its home page, and does not explicitly name Android there. Kochava says its attribution covers iOS, Android and Huawei apps, plus connected TV, web and other platforms, with Roku, Fire TV and Apple TV named for CTV. Adjust's pages describe app measurement and growth, with Datascape, deep linking, fraud prevention and measurement in its product list. If your growth plan includes a PC build beside the mobile game, that row belongs in the comparison."
+      ]
+    },
+    {
+      "h2": "Learn how each vendor charges",
+      "paras": [
+        "Pricing units differ enough to make headline comparisons misleading. Adjust presents Base, Core and Enterprise tiers by annual conversions: Base covers up to 18,000 annual conversions and offers a free sign-up with up to 1,500 monthly conversions in the first year; Core covers up to 250,000 annual conversions with volume discounts and a contact form; Enterprise covers over 2,500,000 annual conversions. AppsFlyer's free Zero plan includes a Welcome Package with 12K free conversions for the first year, after which Growth plan conversions cost $0.07 each. Branch shows no prices on its home page and links to a pricing section; its model is quote only. Kochava offers a free tier called Free App Analytics with a Start Free button, and says Marketing Mix Modeling pricing is based on ad spend volume and the number of unique models.",
+        "Convert each model to the same scenario: your monthly installs, your event volume and your expected growth. A per-conversion fee and an annual-conversion band can cross over at different points, so ask each vendor for the total at your low, expected and high forecasts."
+      ]
+    },
+    {
+      "h2": "Treat iOS measurement as a separate checklist",
+      "paras": [
+        "Apple's SKAdNetwork changes what an attribution partner can see on iOS, and the vendors handle it differently. Branch lists SKAN and iOS measurement among its platforms. Kochava lists SKAN and AAK for iOS among its features, alongside consent management. Adjust lists fraud prevention and measurement, and AppsFlyer lists fraud protection and cross-platform measurement. The practical test is a campaign on iOS with a limited set of events: ask each vendor which post-install events can be attributed, how long the data takes to arrive, and how the dashboard displays modeled or incomplete data. Do not accept a demo that only shows Android."
+      ]
+    },
+    {
+      "h2": "Check cost aggregation and reporting",
+      "paras": [
+        "Attribution without ad cost is only half a picture. Ask which ad networks the vendor connects to, how spend is ingested, and whether cost data can be joined to revenue in the same report. Adjust lists Datascape visualizations. AppsFlyer lists marketing analytics and ROI measurement. Kochava lists real-time analytics and reporting plus marketing mix modeling. Branch lists multitouch analytics and data exports. The integration list matters here: a partner that already connects to your networks saves weeks of manual spreadsheet work, and a data export that finance can read saves arguments later."
+      ]
+    },
+    {
+      "h2": "Put fraud and consent on the agenda",
+      "paras": [
+        "Install fraud and consent rules affect the numbers before any analysis starts. Adjust lists fraud prevention. AppsFlyer lists fraud protection. Kochava lists AI-powered fraud prevention and consent management. Branch lists fraud protection. Ask each vendor what happens when a fraudulent install is detected: is it removed from reports, flagged, or billed? Ask how consent signals travel from your consent management platform to the attribution partner, and what the partner does with devices that have not consented. The answers belong in the contract, not just the sales deck."
+      ]
+    },
+    {
+      "h2": "Run a parallel test",
+      "paras": [
+        "Pick one campaign and one billing cycle. Run the candidate beside the current partner with the same links and the same events, then reconcile the two exports."
+      ],
+      "list": [
+        "Define the success metric before the test: installs, first purchase or day-seven retention.",
+        "Create matching links for the same networks in both systems.",
+        "Tag every event with the same names and parameters in both SDKs.",
+        "Export daily install and event counts and compare them by network and country.",
+        "Reconcile differences over 2 percent with the vendor before the cycle ends.",
+        "Compare the invoice with the volume you actually measured."
+      ],
+      "ordered": true,
+      "after": [
+        "Record where the systems disagree. A gap that appears in one country or one network points to an integration problem, not a general accuracy problem."
+      ]
+    },
+    {
+      "h2": "Questions to put to each vendor",
+      "paras": [
+        "Send these before the second call, when the sales deck has been replaced by a real quote. The written answers are the part of the evaluation you can share with finance."
+      ],
+      "list": [
+        "Which platforms and ad networks are covered on the plan we are quoting?",
+        "How are conversions counted, and what happens when we exceed the band?",
+        "Which iOS events can be attributed, and how are modeled values labeled?",
+        "What fraud controls are included, and are fraudulent installs billed?",
+        "Can we export raw install, event and cost data, and in what format?",
+        "Who owns the data if we leave, and how long is it retained?"
+      ]
+    },
+    {
+      "h2": "Plan the switch, not just the trial",
+      "paras": [
+        "Switching partners means changing SDKs, links and reporting habits at once. Sequence it: freeze campaign changes for a week, run the parallel test, update the SDK in a branch build, then move networks one at a time. Keep the old partner live until the new dashboard matches the numbers finance already trusts. Branch's home page says it has been trusted by more than 100,000 brands since 2014; Kochava says it was founded in 2011; AppsFlyer and Adjust publish their own plan structures. Longevity is context, not proof. The switch plan and the data export are what protect you."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does a mobile attribution partner cost?",
+      "a": "Models vary. Adjust prices Base, Core and Enterprise tiers by annual conversions, with a free sign-up and up to 1,500 monthly conversions in the first year on Base. AppsFlyer's free Zero plan includes 12K free conversions in the first year, then Growth conversions cost $0.07 each. Branch shows no prices on its home page. Kochava offers a free tier and prices marketing mix modeling by ad spend volume and model count. Ask for a quote at your own volume."
+    },
+    {
+      "q": "Do Adjust and AppsFlyer have free plans?",
+      "a": "Both have a free entry point, with different limits. Adjust's Base tier allows a free sign-up with up to 1,500 monthly conversions for the first year and covers up to 18,000 annual conversions. AppsFlyer's Zero plan includes a Welcome Package with 12K free conversions for the first year, and its pricing page says no credit card is required. Above those limits, both move to paid terms."
+    },
+    {
+      "q": "Does Branch publish its prices?",
+      "a": "Branch's home page shows no prices and no free plan; it links to a Pricing section that was not opened for this guide, and its pricing model is listed as quote only. That makes a sales conversation necessary before you can compare it on cost. Ask for a written quote at your install and event volume, and ask which platforms and channels the quote covers."
+    },
+    {
+      "q": "What is SKAdNetwork and why does it matter?",
+      "a": "SKAdNetwork is Apple's framework for measuring ad-driven installs while limiting device-level data. Attribution partners must work within it on iOS, which changes which events can be tied to a campaign and how quickly data arrives. Branch lists SKAN and iOS measurement, Kochava lists SKAN and AAK for iOS, and AppsFlyer lists cross-platform measurement. Test an iOS campaign specifically rather than assuming Android behavior carries over."
+    },
+    {
+      "q": "How do I run two attribution partners in parallel?",
+      "a": "Use the same campaign, networks and event names in both systems for one billing cycle. Export daily install and event counts and compare them by network and country, then reconcile any gap over 2 percent with the vendor before the cycle ends. Compare each invoice with the volume you measured. The exercise shows integration gaps and billing surprises before you commit to a switch."
+    },
+    {
+      "q": "What should I ask about data ownership?",
+      "a": "Ask whether you can export raw install, event and cost data, in what format, and how often. Ask who owns the data after the contract ends and how long it is retained. A partner that locks reporting inside its dashboard makes a future switch expensive. Get the export terms in writing and test a full export during the trial, not after the contract is signed."
+    }
+  ],
+  "related_categories": [
+    "best-mobile-attribution-tools-for-games",
+    "best-user-acquisition-platforms-for-mobile-games",
+    "best-game-analytics-software"
+  ],
+  "related_guides": [
+    "game-analytics-kpis-explained",
+    "how-to-pick-a-game-monetization-stack",
+    "how-to-plan-a-game-liveops-calendar"
+  ],
+  "sources": [
+    {
+      "title": "Adjust pricing",
+      "url": "https://adjust.com/pricing",
+      "publisher": "Adjust"
+    },
+    {
+      "title": "AppsFlyer pricing",
+      "url": "https://www.appsflyer.com/pricing/",
+      "publisher": "AppsFlyer"
+    },
+    {
+      "title": "Branch homepage",
+      "url": "https://branch.io/",
+      "publisher": "Branch"
+    },
+    {
+      "title": "Kochava homepage",
+      "url": "https://kochava.com/",
+      "publisher": "Kochava"
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "slug": "mixpanel",
+  "subject": "Mixpanel",
+  "subject_site": "https://mixpanel.com",
+  "title": "Mixpanel Alternatives in 2026",
+  "published": "2026-12-09",
+  "description": "Six analytics tools to compare with Mixpanel: Amplitude, PostHog, Hotjar, GameAnalytics, Appfigures and Adjust, with free-tier limits and pricing notes.",
+  "category": "best-game-analytics-software",
+  "intro": "Mixpanel describes itself as a product intelligence platform for the AI era, combining analytics, session replay, experiments, feature flags and AI insights. Its free plan is free forever with up to 1M events per month and 10K session replays per month, and the Growth plan starts at $0 with volume discounts; the pricing page says 29,000+ companies use it. Teams look past Mixpanel when they need game-specific event models, a second free product such as error tracking, app store data, or a mobile attribution layer. The six tools below cover those cases, with pricing and limits taken from each vendor's own pages.",
+  "why_switch": [
+    "Your studio wants an analytics vendor that names mobile, Roblox, VR/AR and PC/console games as targets, as GameAnalytics does.",
+    "You want error tracking, no-code A/B testing and data pipelines inside the same tool that holds product analytics, which PostHog lists.",
+    "You need app store downloads, revenue, rankings and keyword data next to product metrics; Appfigures tracks those.",
+    "You want a mobile measurement partner with a free Base tier of up to 1,500 monthly conversions in the first year, as Adjust offers.",
+    "You want session replay and heatmaps from a vendor aimed at the midsize and SMB market, which is how Hotjar is described on its page.",
+    "A startup with under $10M in funding and fewer than 20 employees wants a free year on a paid analytics tier, which Amplitude offers."
+  ],
+  "picks": [
+    {
+      "slug": "amplitude",
+      "name": "Amplitude",
+      "site": "https://amplitude.com",
+      "best_for": "General product analytics with a larger free tier",
+      "pricing": "The free plan includes 2M events per month forever and 10K monthly session replays, Growth starts at $0, and Enterprise is by sales.",
+      "free_plan": "Free plan",
+      "note": "Amplitude is the closest general-purpose swap for a product team that has outgrown Mixpanel's event allowance. Its free plan carries 2M events per month forever plus 10K monthly session replays, and the vendor page also offers startups with under $10M in funding and fewer than 20 employees one free year on Growth. The trade sits in the free-plan detail: Mixpanel also names unlimited seats, experiment volume and 10 active feature flags, and Amplitude's pricing page does not list those extras.",
+      "sources": [
+        {
+          "fact": "Amplitude describes itself as a platform that brings AI into product analytics, feedback and code.",
+          "url": "https://amplitude.com"
+        },
+        {
+          "fact": "Amplitude's free plan includes 2M events per month forever.",
+          "url": "https://amplitude.com/pricing"
+        },
+        {
+          "fact": "Startups with under $10M in funding and fewer than 20 employees receive one free year on Amplitude's Growth plan.",
+          "url": "https://amplitude.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "posthog",
+      "name": "PostHog",
+      "site": "https://posthog.com",
+      "best_for": "Analytics, replay and errors on one bill",
+      "pricing": "Free monthly allowances on every product, then usage-based pricing; the free tier includes 1M rows of sources with free historical data and resets monthly.",
+      "free_plan": "Free plan",
+      "note": "PostHog bundles product analytics with session replay, error tracking, no-code A/B testing and data pipelines that list 1000+ sources, so a studio can replace two or three separate tools with one contract. The pricing page says 97% of companies use it for free, which makes the entry point low risk. The catch is metering: Mixpanel counts one event allowance, while PostHog meters each product separately, so replay and error volume sit on their own free tiers before usage pricing starts.",
+      "sources": [
+        {
+          "fact": "PostHog describes itself as a product context layer that ingests analytics, errors, replays and business data for teams and agents.",
+          "url": "https://posthog.com"
+        },
+        {
+          "fact": "PostHog's pricing page says it has generous monthly free tiers on every product, with usage-based pricing after that.",
+          "url": "https://posthog.com/pricing"
+        },
+        {
+          "fact": "The PostHog homepage says more than 500,000 teams are shipping with PostHog.",
+          "url": "https://posthog.com"
+        }
+      ]
+    },
+    {
+      "slug": "hotjar",
+      "name": "Hotjar",
+      "site": "https://www.hotjar.com/",
+      "best_for": "Replay, heatmaps and surveys for smaller teams",
+      "pricing": "The Hotjar page invites sign-up for free and links to Contentsquare pricing, which runs from a Free plan to Enterprise; no Hotjar-specific prices appear on the opened pages.",
+      "free_plan": "Free plan",
+      "note": "Hotjar is the narrowest option here: session replay, heatmaps, surveys, funnels and conversation intelligence, now under Contentsquare. It suits teams where replay and on-page feedback are the whole job and a full product analytics model would go unused. The limitation is scope: the event analysis, experiments and feature flags that Mixpanel lists have no equivalent on Hotjar's feature page. Price transparency is thinner too, because the Hotjar page hands pricing to Contentsquare and shows no Hotjar figures.",
+      "sources": [
+        {
+          "fact": "Contentsquare has joined forces with Hotjar, which the page describes as the leading behavior insights platform in the midsize and SMB market.",
+          "url": "https://contentsquare.com/hotjar/?utm_campaign=exp__hj_hp_redirection"
+        },
+        {
+          "fact": "The Hotjar page is titled Official Hotjar Site and invites visitors to sign up for free.",
+          "url": "https://contentsquare.com/hotjar/?utm_campaign=exp__hj_hp_redirection"
+        },
+        {
+          "fact": "The Contentsquare pricing page describes plans from Free or Growth with Experience Analytics up to Pro or Enterprise.",
+          "url": "https://contentsquare.com/pricing/"
+        }
+      ]
+    },
+    {
+      "slug": "gameanalytics",
+      "name": "GameAnalytics",
+      "site": "https://www.gameanalytics.com",
+      "best_for": "Game events across mobile, Roblox and console",
+      "pricing": "The pricing page offers an Overview plan and a Startup program for VC-backed studios, and no prices were readable in the opened text.",
+      "free_plan": "Unknown",
+      "note": "GameAnalytics is built around game telemetry rather than product funnels, with AnalyticsIQ, PipelineIQ and MarketIQ, plus A/B testing and remote configs, data export and a data warehouse. Its solutions menu names mobile, Roblox, VR/AR and PC/console, which is a better map for a studio than Mixpanel's general product framing. The open question is price: the page shows an Overview plan and a Startup program for VC-backed studios, and no prices were readable. Session replay and heatmaps, which Mixpanel lists, do not appear in its feature list.",
+      "sources": [
+        {
+          "fact": "GameAnalytics offers analytics for mobile, Roblox, VR/AR and PC/console games, according to its solutions menu.",
+          "url": "https://www.gameanalytics.com/"
+        },
+        {
+          "fact": "GameAnalytics' product set includes AnalyticsIQ, PipelineIQ and MarketIQ, along with SDKs and integrations.",
+          "url": "https://www.gameanalytics.com/"
+        },
+        {
+          "fact": "Prices were not readable on the opened GameAnalytics pricing page.",
+          "url": "https://www.gameanalytics.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "appfigures",
+      "name": "Appfigures",
+      "site": "https://appfigures.com/",
+      "best_for": "App store rankings, revenue and keywords",
+      "pricing": "The home page shows no pricing tiers, just a Get Started Free button and a no credit card required note; plan limits are not described.",
+      "free_plan": "Unknown",
+      "note": "Appfigures answers a different question from Mixpanel: how an app is performing in the stores. Its page describes tracking downloads, revenue, rankings, reviews and keywords, with Apple Ads intelligence and ASO tools, and it shows live App Store and Google Play data. A studio that already has in-app analytics can use it to watch competitors and store visibility. The gap is in-app event analytics, because the product is store intelligence rather than product analytics, and the page lists no pricing tiers.",
+      "sources": [
+        {
+          "fact": "Appfigures describes itself as a platform for tracking app downloads, revenue and market trends, researching competitors and finding keywords.",
+          "url": "https://appfigures.com/"
+        },
+        {
+          "fact": "Appfigures' home page says it works with every major store and shows live App Store and Google Play data.",
+          "url": "https://appfigures.com/"
+        },
+        {
+          "fact": "Appfigures' home page shows a 'Get Started Free' button and says 'No credit card required'; it does not list pricing tiers.",
+          "url": "https://appfigures.com/"
+        }
+      ]
+    },
+    {
+      "slug": "adjust",
+      "name": "Adjust",
+      "site": "https://adjust.com/",
+      "best_for": "Mobile measurement and attribution for app growth",
+      "pricing": "Plans run by annual conversions: a Base tier signs up free with up to 1,500 monthly conversions for the first year, and Core and Enterprise say Contact us.",
+      "free_plan": "Free",
+      "note": "Adjust covers the acquisition side that Mixpanel does not: measurement, attribution, deep linking, fraud prevention, Datascape visualizations, Engage and Adjust AI Solutions. Studios add it when they need to know which campaign produced an install, not just what happened inside the app. The missing half is product analytics: Mixpanel's list centers on analytics, replay, experiments and feature flags, while Adjust's centers on measurement and attribution. Adjust's Core and Enterprise tiers are quote-only, so the cost at scale is not on the page.",
+      "sources": [
+        {
+          "fact": "The pricing page is titled 'Choose your plan' and presents Base, Core and Enterprise tiers by annual conversions.",
+          "url": "https://adjust.com/pricing"
+        },
+        {
+          "fact": "The pricing page says the Base tier is for small independent developers and offers a free sign-up with up to 1,500 monthly conversions for the first year.",
+          "url": "https://adjust.com/pricing"
+        },
+        {
+          "fact": "The pricing page says the Core tier is for medium-size developers and the Enterprise tier for large developers, with 'Contact us' on both.",
+          "url": "https://adjust.com/pricing"
+        }
+      ]
+    }
+  ],
+  "how_to_pick": "Fix the job before comparing prices. If the team needs product analytics and nothing else, compare free allowances first: Amplitude lists 2M events per month, Mixpanel lists 1M, and PostHog meters each product separately. If the project is a game, start with GameAnalytics and check whether its unnamed pricing is workable. If the gap is store visibility, Appfigures covers downloads, revenue and keywords. If the gap is paid acquisition, Adjust handles measurement and attribution. Replay-only teams can stop at Hotjar. Ask each vendor for a written quote at your event volume.",
+  "faqs": [
+    {
+      "q": "How do the free plans of Mixpanel and Amplitude differ?",
+      "a": "Mixpanel's free plan is free forever with up to 1M events per month and 10K session replays per month. Amplitude's free plan includes 2M events per month forever and 10K monthly session replays. Mixpanel also lists unlimited seats, experiment volume up to 1k MEU per month and up to 10 active feature flags on its free tier, according to its pricing page."
+    },
+    {
+      "q": "Which alternative should a mobile game studio check first?",
+      "a": "GameAnalytics is the one tool on this page whose solutions menu names mobile, Roblox, VR/AR and PC/console games. It offers AnalyticsIQ, PipelineIQ and MarketIQ plus a Startup program for VC-backed studios, though the pricing page showed no readable prices. A studio that also buys paid installs should pair it with a measurement partner such as Adjust."
+    },
+    {
+      "q": "Can I keep session replay if I leave Mixpanel?",
+      "a": "Amplitude and PostHog both list session replay, and Hotjar lists session replay, heatmaps and surveys. Amplitude's free plan includes 10K monthly session replays, the same figure Mixpanel publishes. Hotjar's replay sits inside a Contentsquare plan structure, and its page shows no Hotjar-specific prices."
+    },
+    {
+      "q": "Do any of these tools let me start without talking to sales?",
+      "a": "Amplitude, PostHog, Hotjar, Appfigures and Adjust all offer a self-serve entry point. Amplitude and PostHog have free plans with stated allowances, Hotjar invites sign-up for free, Appfigures shows a Get Started Free button, and Adjust's Base tier signs up free with up to 1,500 monthly conversions for the first year. GameAnalytics offers a Startup program, but its pricing page showed no figures."
+    },
+    {
+      "q": "What do I lose by moving from Mixpanel to a game analytics tool?",
+      "a": "The main loss is general product analytics depth. Mixpanel lists analytics, session replay, heatmaps, experiments, feature flags and AI insights, while GameAnalytics lists AnalyticsIQ, PipelineIQ, MarketIQ, A/B testing and remote configs, data export and a data warehouse. GameAnalytics' published feature list does not mention session replay, so plan a separate replay tool if you rely on it."
+    }
+  ]
+}

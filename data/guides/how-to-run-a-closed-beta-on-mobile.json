@@ -1,0 +1,175 @@
+{
+  "slug": "how-to-run-a-closed-beta-on-mobile",
+  "title": "How to Run a Closed Beta for a Mobile Game",
+  "description": "Closed mobile beta for an iOS and Android game: build distribution, device coverage, crash reports, tester feedback, release gates and a clean shutdown.",
+  "kind": "Field guide",
+  "topic": "Game development",
+  "published": "2026-12-09",
+  "reviewed": "2026-12-09",
+  "intro": "A closed beta puts a pre-release mobile build in the hands of a named group of testers before the public launch. It exists to answer specific questions about crashes, device coverage and fun, with enough structure that the answers arrive before the store review does. Running one well means choosing the right distribution rail for each platform, recruiting testers in cohorts, watching crash and performance data, and setting release gates before the first build goes out.",
+  "key_takeaways": [
+    "Write the questions the beta must answer before you recruit a single tester.",
+    "TestFlight covers Apple platforms; Firebase App Distribution covers iOS and Android at no cost, per its page.",
+    "Internal testers first, then a named external cohort, then a wider group.",
+    "Real devices catch problems that emulators miss, so budget for a device cloud.",
+    "Release gates agreed in advance stop a beta from ending in an argument."
+  ],
+  "sections": [
+    {
+      "h2": "Writing the beta's questions first",
+      "paras": [
+        "A beta without written questions becomes a demo with a feedback box. Name the few things the team needs to learn: whether the tutorial completes, whether a mid-range device holds frame rate, whether a specific progression gate confuses players, whether crash reports cluster on one OS version. Each question needs a signal that answers it.",
+        "Write the exit criteria next to the questions. A gate such as tutorial completion above the agreed threshold on the test cohort can be checked; 'players seem happy' cannot. The threshold comes from the team's own target and the genre, and it should be agreed before the first build reaches a tester.",
+        "Share the questions with testers in plain language. A tester who knows the beta is watching the opening minutes will play differently from one who is told to try everything."
+      ]
+    },
+    {
+      "h2": "Choosing the distribution rail for each platform",
+      "paras": [
+        "Apple's TestFlight is the route for iOS and other Apple platforms. Its page describes beta testing for apps, games and App Clips across Apple platforms, with feedback that can include annotated screenshots, tester metrics, and up to 100 builds, 100 internal testers from the development team, and 10,000 external testers. The first build must be approved by App Review before external testing.",
+        "Firebase App Distribution covers iOS and Android. Its page calls it a no cost tool within the Firebase platform, describes distribution through the Firebase console or continuous integration servers, and says builds can be managed through the web console, command-line tools or a public API. It supports tester groups, in-app updates and a centralized insights dashboard, and pairs with Crashlytics for real-time crash reporting.",
+        "For a cross-platform beta, the common shape is TestFlight on Apple and Firebase App Distribution on Android, with one build pipeline feeding both. Plan the roster as a single master list, then enter it into each tool's tester groups so the same person is not invited twice under two spellings."
+      ]
+    },
+    {
+      "h2": "Recruiting in cohorts, not a crowd",
+      "paras": [
+        "Start with the development team. TestFlight allows up to 100 internal testers from the development team, and those people can install builds without waiting for an external review of every build. Use them to catch the build that will not install, the login that fails on a fresh device, and the crash that happens before the menu loads.",
+        "Then open a named external cohort. Recruit for device variety and play style, not for enthusiasm alone. Record each tester's device model, OS version and region, because a bug report without those details is hard to reproduce. Give the cohort a start date, a known list of what to test, and a route to report a problem.",
+        "Resist the urge to invite everyone at once. A large cohort on a broken build burns testers who will not return for the next round. Widen the group after the first build survives its first round of fixes."
+      ]
+    },
+    {
+      "h2": "Building a device matrix you can defend",
+      "paras": [
+        "A device matrix is a written list of the devices the beta must cover, chosen from the studio's analytics and from the market the game targets. Include at least one low-memory device, one current mid-range phone and one high-end phone per platform. Add tablets if the game supports them.",
+        "BrowserStack's homepage claims instant access to 3500+ browsers and real iOS and Android devices, and its pricing page title says plans start at $12.50 a month with a free trial. Kobiton is a mobile device testing platform for real devices, with a device cloud and device lab management; its pricing page lists self-serve plans starting at $83 per month and a higher plan starting at $399 per month, with a contact page for larger needs. Both are ways to cover devices the team does not own.",
+        "Emulators are useful for scripted checks and poor for judging heat, battery and real frame pacing. Put a real-device pass in the schedule for every release candidate."
+      ],
+      "list": [
+        "One low-memory Android device at the bottom of the supported range.",
+        "One current mid-range Android phone.",
+        "One high-end Android phone.",
+        "One older iPhone that still runs the minimum OS.",
+        "One current iPhone.",
+        "A tablet if the game ships on tablets.",
+        "One device per region if the game has region-specific store builds.",
+        "A cloud device session booked for each release candidate."
+      ]
+    },
+    {
+      "h2": "Instrumenting crashes and frame time from build one",
+      "paras": [
+        "Crashes are the beta's most objective signal. Pair Firebase App Distribution with Crashlytics, which its page describes as giving real-time crash reporting. TestFlight supplies tester metrics and feedback with screenshot annotation, which helps turn a report into a reproduction.",
+        "Add frame time and memory logging to the build, and label sessions with the tester and device. When a report says the game stutters, the log should say where. Keep the logging lightweight enough that it does not change the performance being measured.",
+        "Review crash data on a fixed cadence, not when someone remembers. A short daily review early in the beta catches a bad build before it reaches the whole cohort. Group crashes by stack trace and device, and fix the top cluster before adding testers."
+      ]
+    },
+    {
+      "h2": "Collecting feedback where the tester is",
+      "paras": [
+        "Feedback arrives in several places: the TestFlight feedback screen, a Firebase distribution channel, a form, a chat group. Pick one primary route and tell testers where it is. Duplicating the same question across four channels produces four partial answers.",
+        "Ask for the same fields every time: what the tester did, what they expected, what happened, the device and the build number. A screenshot or screen recording shortens the triage. TestFlight's annotated screenshots are useful here because the tester can mark the exact spot.",
+        "Close the loop with testers. Tell them which reports were fixed and which are known issues. A cohort that sees its reports acted on will file better reports next round."
+      ]
+    },
+    {
+      "h2": "Setting the release gates before launch",
+      "paras": [
+        "Release gates are the conditions the beta must meet before the build goes to the public store. Write them before the beta starts and review them with the whole team. Typical gates cover crash-free sessions, tutorial completion, purchase flow, device coverage and the store listing itself."
+      ],
+      "ordered": true,
+      "list": [
+        "Crash-free sessions on the test cohort meet the team's agreed threshold for consecutive builds.",
+        "The tutorial and first session complete on every device in the matrix.",
+        "No open blocker or critical bug remains in the tracker.",
+        "The store listing, screenshots and privacy disclosures are ready for review.",
+        "The support and community channels are staffed for launch week.",
+        "The analytics events needed for launch are verified in a production build.",
+        "A rollback or hotfix path is agreed with the store account owner."
+      ],
+      "after": [
+        "A gate that can be waived without a written decision is not a gate. Record the waiver and the person who signed it."
+      ]
+    },
+    {
+      "h2": "Watching the store review rules",
+      "paras": [
+        "TestFlight's external route has a review step: the first build must be approved by App Review before external testing. Build that lead time into the schedule, and do not plan the beta's start around the day the build is finished.",
+        "Keep the beta build separate from the production listing. Use the distribution tool's own tester groups rather than a public link where the build is not ready for strangers. Check the age rating, the privacy policy and the data collection disclosures before external testers see the build.",
+        "If the game collects account data, say in the tester instructions what happens to it at the end of the beta. A deletion plan written at the start is easier to honor than one written after the test."
+      ]
+    },
+    {
+      "h2": "Closing the beta and keeping the evidence",
+      "paras": [
+        "End the beta on a date you published, not when the team runs out of energy. Export the crash reports, the feedback, the device list and the build history, and store them with the release notes. Write a short report that answers each of the questions from the first section.",
+        "Thank the testers with the specific fixes their reports produced. Keep the cohort list for the next beta; a named group that has already tested one build is cheaper to reactivate than a new recruit.",
+        "Retire the test builds from the store accounts when the production build is live, and revoke tester access that no longer applies."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many testers does a closed mobile beta need?",
+      "a": "Enough to cover the device matrix and produce repeated reports, not a round number. TestFlight allows up to 10,000 external testers and 100 internal testers, but a small named cohort usually produces better feedback than a large anonymous one. Start with the team, add a device-diverse external group, and widen only after the build is stable."
+    },
+    {
+      "q": "Can one tool run a closed beta on iOS and Android?",
+      "a": "Firebase App Distribution handles pre-release builds for iOS and Android and is described as a no cost tool within Firebase. TestFlight covers Apple platforms. A cross-platform beta usually pairs the two, with one build pipeline and one master tester roster that is entered into each tool. Check each tool's rules for external testers before you plan the schedule."
+    },
+    {
+      "q": "Are emulators enough for mobile beta testing?",
+      "a": "No, for anything that depends on real hardware. Emulators are fine for scripted checks, but heat, battery drain, frame pacing and device-specific crashes need real phones. BrowserStack and Kobiton both rent real iOS and Android devices, which is how a small team covers hardware it does not own. Plan one real-device pass for every release candidate."
+    },
+    {
+      "q": "How do I collect crash reports during a closed beta?",
+      "a": "Use the distribution tool's crash pairing and read it on a schedule. Firebase App Distribution can be paired with Crashlytics for real-time crash reporting, and TestFlight provides tester metrics and feedback with annotated screenshots. Add build and device labels to every session so a report can be traced to a specific phone."
+    },
+    {
+      "q": "When should the closed beta end?",
+      "a": "When the release gates are met or the date you published arrives, whichever comes first. Ending on a fixed date keeps the team from stretching the beta indefinitely, while the gates stop a launch on a build that has not passed. Publish both the date and the gates to testers at the start."
+    }
+  ],
+  "related_categories": [
+    "best-game-qa-and-test-automation-tools",
+    "best-game-testing-and-qa-services",
+    "best-playtesting-platforms"
+  ],
+  "related_guides": [
+    "how-to-run-a-game-playtest",
+    "game-analytics-kpis-explained"
+  ],
+  "sources": [
+    {
+      "title": "TestFlight",
+      "url": "https://developer.apple.com/testflight/",
+      "publisher": "Apple Inc"
+    },
+    {
+      "title": "Firebase App Distribution",
+      "url": "https://firebase.google.com/products/app-distribution",
+      "publisher": "Firebase"
+    },
+    {
+      "title": "BrowserStack",
+      "url": "https://www.browserstack.com/",
+      "publisher": "BrowserStack"
+    },
+    {
+      "title": "BrowserStack pricing",
+      "url": "https://www.browserstack.com/pricing",
+      "publisher": "BrowserStack"
+    },
+    {
+      "title": "Kobiton",
+      "url": "https://kobiton.com/",
+      "publisher": "Kobiton"
+    },
+    {
+      "title": "Kobiton pricing",
+      "url": "https://kobiton.com/pricing/",
+      "publisher": "Kobiton"
+    }
+  ]
+}

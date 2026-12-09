@@ -1,0 +1,155 @@
+{
+  "slug": "how-to-choose-a-game-localization-platform",
+  "title": "How to Choose a Game Localization Platform",
+  "description": "Picking localization software for a game: the string pipeline, translator context, QA checks, pricing units and the one-language pilot to run before you buy.",
+  "kind": "Playbook",
+  "topic": "Game development",
+  "published": "2026-12-09",
+  "intro": "Choosing a game localization platform is a workflow decision before it is a pricing decision: the tool has to move strings from your repository to translators, return them with context intact, and let a build pick them up without manual steps. Crowdin, Lokalise, Phrase and Transifex each publish enough on their own sites to compare integration routes, QA features and pricing models. This playbook sets out the order to evaluate them, from the string pipeline to a one-language pilot, and lists the questions that separate a demo from a working setup.",
+  "key_takeaways": [
+    "Start with how strings enter and leave the platform; the repository integration matters more than the editor's feature list.",
+    "Decide early whether you pay by subscription or by translated volume, because the two models reward different release habits.",
+    "Check that QA catches placeholders, length limits and glossary drift before translators spend time on a batch.",
+    "Run one language through the full loop before buying seats for ten.",
+    "Keep an export path open so a change of platform does not strand your translation memory."
+  ],
+  "sections": [
+    {
+      "h2": "Begin with the string pipeline",
+      "paras": [
+        "Every localization platform sits between a source of strings and a build that consumes them. Map that path on one page: where the English text lives, who edits it, how a batch is frozen, how translated files return, and which build step ingests them. Crowdin lists Git integrations for automated content sync, branch-based translation management and over-the-air updates for mobile apps. Lokalise lists a translation API and integrations with Figma, GitHub, GitLab and Jira. Phrase lists a TMS, a translation portal and integrations with GitHub, Figma and Contentful. Transifex lists a developer CLI, SDKs, webhooks and 46+ integrations.",
+        "A platform that fits the path needs fewer manual steps. Count them: every export, upload and download is a place where a batch can go stale. The tool with the longest feature list can still lose to the one that reads your repository directly."
+      ]
+    },
+    {
+      "h2": "Judge the translator's view, not just yours",
+      "paras": [
+        "Translators work better when they can see the screen the string appears on. Crowdin lists in-context preview of translated UI. Lokalise lists a Figma integration and custom AI profiles, which help when design and copy change together. Phrase lists a translation portal and quality evaluation. Transifex lists continuous localization and Transifex AI, with product, localization, developer and translator teams named as users.",
+        "Ask for a live walkthrough of one ambiguous string, such as a button label that could be a verb or a noun. The answer shows whether context notes, screenshots and character limits reach the person translating, or stop at the project manager. A platform that hides context behind a second tool adds a step to every batch."
+      ]
+    },
+    {
+      "h2": "Agree on QA rules before the first batch",
+      "paras": [
+        "Automated checks catch the errors that cost the most rework: a missing placeholder, a string that outgrows its button, a term that drifts from the glossary. Crowdin lists built-in QA checks. Lokalise lists AI scoring. Phrase lists quality evaluation. Transifex lists translation QA. The feature names differ, so test the same three failures in each demo: delete a placeholder, double the length of a button label, and replace an approved term with a synonym. See which tool flags each one and how clearly it explains the fix.",
+        "Write the rules down as a short style guide per language. A checker can only enforce what the project defines, and a glossary that nobody maintains produces confident but wrong suggestions."
+      ]
+    },
+    {
+      "h2": "Compare the pricing model with your release rhythm",
+      "paras": [
+        "Two models appear in this group. Crowdin offers a free plan and paid Team and Enterprise plans, with organization plans billed annually only. Lokalise prices Explorer at USD 149 per month, Growth at USD 379 and Advanced at USD 1,049 when billed monthly, with Enterprise by demo and a 14-day free trial without a credit card. Phrase lists Business, Developer and designer, and Freelancer and LSP plans, a 14-day free trial, custom pricing for its Premium Success Plan, and prices in EUR, USD, GBP and CZK. Transifex puts every capability in one plan and charges for AI-translated words, with human review and post-editing not counted toward usage.",
+        "The practical question is which costs grow when you add a language, a seat or a release. A subscription favors a team that ships often; a usage model favors a team that translates in bursts. Ask each vendor to price the same twelve-month scenario with your own string counts."
+      ]
+    },
+    {
+      "h2": "Check what the free tier really covers",
+      "paras": [
+        "Crowdin's free plan is the clearest no-cost entry in this group, and its pricing page says organization plans are billed annually only. Lokalise and Phrase both offer a 14-day free trial rather than a permanent free tier. Transifex's pricing page describes one plan with usage-based charges and does not state a free plan on the page reviewed. A trial is enough to run the pilot described below, but it is not a permanent home for a small project.",
+        "Read the limits inside the free offer as carefully as the price. A free plan that caps projects or languages can still work for a prototype, but it will not carry a launch across ten storefronts."
+      ]
+    },
+    {
+      "h2": "Fit mobile, web and store text into one workflow",
+      "paras": [
+        "Game projects rarely localize one surface. There are in-game strings, store descriptions, support macros and patch notes. Crowdin's over-the-air updates for mobile apps let a build receive updated translations without a store release, according to its feature list. Phrase's software localization use case and Transifex's game localization use case both point at product text as the core job. Put store copy in the same project or a linked one, so a language code list is maintained once. The [localization workflow guide](/guides/game-localization-workflow-guide) covers the string and store handoffs in more detail."
+      ]
+    },
+    {
+      "h2": "Run a one-language pilot",
+      "paras": [
+        "Pick the language that will stress the pipeline: one with long words, a different script, or a reviewer who sits outside the company. Give the pilot a fixed string set and a deadline, and run it on the plan you could actually buy."
+      ],
+      "list": [
+        "Connect the repository and import the current string table with keys, contexts and character limits.",
+        "Invite one translator and one reviewer, with the glossary attached.",
+        "Translate about 300 strings, including every placeholder type in the project.",
+        "Run the QA checks and fix what they flag before review.",
+        "Export into a branch build and test the screens in the running game.",
+        "Record the manual steps, the time per step and the errors that reached the build."
+      ],
+      "ordered": true,
+      "after": [
+        "A pilot that needs a spreadsheet in the middle is telling you something. Either the integration is incomplete or the team has not agreed on the source format."
+      ]
+    },
+    {
+      "h2": "Questions to ask before signing",
+      "paras": [
+        "Put these to every vendor on the shortlist and ask for written answers. The replies make a better comparison than another feature matrix."
+      ],
+      "list": [
+        "Which repository hosts the source strings, and does the integration support branches and pull requests?",
+        "How are screenshots, context notes and character limits delivered to translators?",
+        "Which QA checks are included on the plan we are buying, and which are add-ons?",
+        "How is usage counted: seats, words, AI-translated words or projects?",
+        "Can we export translation memory and glossary data in a standard format?",
+        "What happens to open batches if we pause or cancel the subscription?"
+      ]
+    },
+    {
+      "h2": "Keep the door open on data",
+      "paras": [
+        "Translation memory and glossaries are assets built over years. Confirm the export formats before the first import, and keep a copy outside the platform. Crowdin's about page says the company was founded in 2009 and remains solely owned by its founder, a detail worth noting when judging long-term continuity. Lokalise's about page says it launched in 2017 and its homepage says 3,000+ companies use it; Phrase describes itself as an enterprise localization platform; Transifex lists 46+ integrations. Vendor size is not a verdict, but it belongs in the risk column next to the feature matrix."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which localization platform suits a small game team?",
+      "a": "For a small team, start with the free plan and the integration that matches your repository. Crowdin offers a free plan, while Lokalise and Phrase offer 14-day trials and Transifex describes one usage-based plan. Run a one-language pilot on the plan you can afford, and check that the export path is open before you commit to an annual contract."
+    },
+    {
+      "q": "How does Transifex pricing work?",
+      "a": "Transifex puts every capability in one plan and charges for AI-translated words, with a rate that improves with volume according to its pricing page. Human review and post-editing do not count toward usage. The page does not state a free plan. Ask sales to price your monthly word volume rather than comparing the headline with a seat-based plan."
+    },
+    {
+      "q": "Do I need a localization platform for one language?",
+      "a": "A spreadsheet can carry one language if the string count is small and changes are rare. The case for a platform appears when strings change every sprint, when an outside translator needs context, or when QA must run on every batch. A free plan or a trial is a low-cost way to test that case before committing to an annual contract."
+    },
+    {
+      "q": "What should I test in a localization platform demo?",
+      "a": "Bring one ambiguous string, one long button label and one string with two placeholders. Ask the vendor to show the translator's view, run QA on your examples and export the result into a file your build can read. Then ask how a source change flows back to the translator. The demo should follow your pipeline, not the vendor's sample project."
+    },
+    {
+      "q": "Which integrations matter most for game projects?",
+      "a": "Repository sync comes first, because it decides how often strings move without manual work. Crowdin lists Git integrations, Lokalise lists GitHub, GitLab and Figma, Phrase lists GitHub, Figma and Contentful, and Transifex lists a CLI, SDKs and 46+ integrations. After that, look for screenshot or in-context preview, glossary support and an export format your build already reads."
+    }
+  ],
+  "related_categories": [
+    "best-game-localization-platforms",
+    "best-app-store-optimization-tools-for-games",
+    "best-version-control-for-game-development"
+  ],
+  "related_guides": [
+    "game-localization-workflow-guide",
+    "how-to-choose-a-game-engine"
+  ],
+  "sources": [
+    {
+      "title": "Crowdin pricing",
+      "url": "https://crowdin.com/pricing",
+      "publisher": "Crowdin"
+    },
+    {
+      "title": "Lokalise pricing",
+      "url": "https://lokalise.com/pricing/",
+      "publisher": "Lokalise"
+    },
+    {
+      "title": "Phrase pricing",
+      "url": "https://phrase.com/pricing/",
+      "publisher": "Phrase"
+    },
+    {
+      "title": "Transifex pricing",
+      "url": "https://www.transifex.com/pricing",
+      "publisher": "Transifex"
+    },
+    {
+      "title": "About Crowdin",
+      "url": "https://crowdin.com/about",
+      "publisher": "Crowdin"
+    }
+  ]
+}

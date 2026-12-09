@@ -1,0 +1,185 @@
+{
+  "slug": "mirror",
+  "subject": "Mirror",
+  "subject_site": "https://mirror-networking.com/",
+  "title": "Mirror Alternatives in 2026",
+  "published": "2026-12-09",
+  "description": "Six Unity multiplayer options to weigh against Mirror: Photon, Fish-Networking, Netcode for GameObjects, Colyseus, coherence and Normcore, with license notes.",
+  "category": "best-multiplayer-networking-sdks",
+  "intro": "An open source networking library for Unity, Mirror ships through the Unity Asset Store, with documentation on GitBook and source code on GitHub, according to its homepage. Because it is free and community-run, teams often start there and later ask what else exists when a project needs managed hosting, a vendor support contract, deterministic simulation or cross-engine clients. The six options below all overlap with Mirror on Unity multiplayer networking in some way. None is a drop-in replacement: each changes either the hosting model, the transport, the license terms or the editor workflow. The notes say what you gain and what you give up, using only what each vendor publishes.",
+  "why_switch": [
+    "The Mirror homepage names no license and shows no price, so a team that needs a written support contract or a rate card has nothing to sign on that page.",
+    "The homepage points to an Asset Store download and GitHub source rather than to a managed hosting plan, which matters once a game has players to keep online.",
+    "Teams that want deterministic simulation or matchmaking as a product turn to Photon, whose homepage lists Quantum deterministic netcode and realtime matchmaking and rooms.",
+    "A studio that would rather buy hosting than run servers can weigh coherence and Normcore, which list cloud and on-premises options on their pages.",
+    "Projects that outgrow Unity look at Colyseus, whose server runs on Node.js and ships client SDKs for Godot, GameMaker, Defold, Haxe and Construct 3, several in Alpha.",
+    "A team that wants netcode maintained by the engine vendor can use Netcode for GameObjects, published by Unity Technologies and bundled with its multiplayer services."
+  ],
+  "picks": [
+    {
+      "slug": "photon",
+      "name": "Photon",
+      "site": "https://photonengine.com/",
+      "best_for": "Managed multiplayer cloud and matchmaking",
+      "pricing": "The homepage does not publish prices; it links to a 'Try Photon free' sign-up and mentions cost-effective pricing plans without figures.",
+      "free_plan": "Unknown",
+      "note": "Photon replaces Mirror's library-and-your-own-server model with a platform: networking engines, voice and chat services, and cloud hosting, all named on its homepage. The gain is matchmaking, voice with 3D audio and noise reduction, and Photon Cloud hosting without running servers yourself. The cost is control: Mirror's source sits on GitHub, while Photon's homepage offers a free sign-up rather than a repository, and no prices appear on the page. Confirm the plan and the region before you move live traffic.",
+      "sources": [
+        {
+          "fact": "Photon's homepage describes it as a multiplayer development platform with networking engines, voice and chat services, and cloud hosting.",
+          "url": "https://photonengine.com/"
+        },
+        {
+          "fact": "The homepage does not publish prices; it links to a 'Try Photon free' sign-up and mentions cost-effective pricing plans without figures.",
+          "url": "https://photonengine.com/"
+        },
+        {
+          "fact": "The homepage claims over 1.4 billion monthly players in its global Photon Cloud.",
+          "url": "https://photonengine.com/"
+        }
+      ]
+    },
+    {
+      "slug": "fish-networking",
+      "name": "Fish-Networking",
+      "site": "https://fish-networking.gitbook.io/",
+      "best_for": "Free Unity netcode, no CCU caps",
+      "pricing": "Free. The page describes it as a free networking solution with no CCU caps or CCU paywalls.",
+      "free_plan": "Free",
+      "note": "Fish-Networking, or FishNet, is the closest match on cost: its documentation calls it a free networking solution for Unity and states there are no CCU caps and no CCU paywalls, with source on GitHub. You keep the self-hosted, server-authoritative model Mirror uses, so the architecture does not change. What you give up is harder to pin down from the page: FishNet's documentation is a GitBook, and Mirror's homepage states no license name, so read both repositories before a live game depends on either.",
+      "sources": [
+        {
+          "fact": "The FishNet documentation describes it as an original free and versatile networking solution for Unity.",
+          "url": "https://fish-networking.gitbook.io/"
+        },
+        {
+          "fact": "The page states there are no CCU caps and no CCU paywalls.",
+          "url": "https://fish-networking.gitbook.io/"
+        },
+        {
+          "fact": "The page links the source code on GitHub at FirstGearGames/FishNet.",
+          "url": "https://fish-networking.gitbook.io/"
+        }
+      ]
+    },
+    {
+      "slug": "netcode-for-gameobjects",
+      "name": "Netcode for GameObjects",
+      "site": "https://unity.com/products/netcode",
+      "best_for": "Unity-native netcode with vendor services",
+      "pricing": "The page does not state prices for Netcode for GameObjects; it links to a 'View pricing' page for Unity gaming services.",
+      "free_plan": "Unknown",
+      "note": "Netcode for GameObjects comes from Unity Technologies itself, and its page positions the library for casual co-op games, with a Distributed Authority mode and services such as Matchmaker, Multiplayer Sessions, Vivox voice and text chat, and Leaderboards. The appeal next to Mirror is vendor ownership: netcode and engine ship from one company. The trade-off is cost visibility, because prices for the surrounding gaming services are not stated on this page. Mirror's single GitHub download is easier to audit before you commit.",
+      "sources": [
+        {
+          "fact": "Unity's multiplayer page describes Netcode for GameObjects as aimed at casual co-op games and includes a Distributed Authority mode.",
+          "url": "https://unity.com/products/netcode"
+        },
+        {
+          "fact": "The page does not state prices for Netcode for GameObjects; it links to a 'View pricing' page for Unity gaming services.",
+          "url": "https://unity.com/products/netcode"
+        },
+        {
+          "fact": "The page is published by Unity Technologies, per its copyright line.",
+          "url": "https://unity.com/products/netcode"
+        }
+      ]
+    },
+    {
+      "slug": "colyseus",
+      "name": "Colyseus",
+      "site": "https://colyseus.io/",
+      "best_for": "Node.js multiplayer with multi-engine clients",
+      "pricing": "The homepage says the framework is MIT licensed and free forever, even for commercial games; Colyseus Cloud starts at $15/mo.",
+      "free_plan": "Open source",
+      "note": "Colyseus moves the server out of Unity: it is a Node.js framework with authoritative state sync, built-in matchmaking and client SDKs for TypeScript, JavaScript, Unity, Godot, GameMaker, Defold, Haxe, C and Construct 3, several marked Alpha. You gain a stack you can deploy to AWS, Google Cloud, DigitalOcean, Fly.io, Railway or bare metal, plus a managed cloud from $15/mo. The trade-off is a second runtime to operate and a server model that differs from Mirror's Unity-side authority. The framework is MIT licensed and free forever, even for commercial games.",
+      "sources": [
+        {
+          "fact": "Colyseus's homepage describes it as an open-source real-time multiplayer framework for Node.js with matchmaking, state sync and client SDKs.",
+          "url": "https://colyseus.io/"
+        },
+        {
+          "fact": "The homepage says the framework is MIT licensed and free forever, even for commercial games; Colyseus Cloud starts at $15/mo.",
+          "url": "https://colyseus.io/"
+        },
+        {
+          "fact": "The homepage says the server can be deployed to AWS, Google Cloud, DigitalOcean, Fly.io, Railway or bare metal.",
+          "url": "https://colyseus.io/"
+        }
+      ]
+    },
+    {
+      "slug": "coherence",
+      "name": "coherence",
+      "site": "https://coherence.io/",
+      "best_for": "Unity multiplayer with hosting choice",
+      "pricing": "The homepage has a 'Start for free' button, but no plan prices are shown; the 'What does coherence cost?' FAQ answer is not visible.",
+      "free_plan": "Free plan",
+      "note": "coherence describes itself as the simplest way to build and host multiplayer games with Unity, and its difference is hosting choice: cloud, peer-to-peer, self-managed or hybrid. That flexibility is the reason to move off Mirror's bring-your-own-server setup, and the customer logos on the page include Devolver Digital and LEGO, with case studies on Vampire Survivors and Lost Skies. A Start for free button sits on the page, but no plan prices do, and the answer to its own pricing FAQ is not visible. Ask for a quote first.",
+      "sources": [
+        {
+          "fact": "coherence describes itself on its homepage as the simplest way to build and host multiplayer games with Unity.",
+          "url": "https://coherence.io/"
+        },
+        {
+          "fact": "The homepage has a 'Start for free' button, but no plan prices are shown; the 'What does coherence cost?' FAQ answer is not visible.",
+          "url": "https://coherence.io/"
+        },
+        {
+          "fact": "The homepage names Devolver Digital and LEGO among its customer logos.",
+          "url": "https://coherence.io/"
+        }
+      ]
+    },
+    {
+      "slug": "normcore",
+      "name": "Normcore",
+      "site": "https://normcore.io/",
+      "best_for": "Usage-based Unity multiplayer with on-prem",
+      "pricing": "The page says developers can start for free and pay only for what they use, with no hidden fees or CCU caps; plan prices are not stated.",
+      "free_plan": "Free plan",
+      "note": "Normcore is a Unity networking solution from Normal VR LLC in Brooklyn, with Automatic Sync, networked physics and voice chat, and clients covering desktop, console, mobile, VR, AR and WebGL. The reason to pick it over Mirror is the commercial wrapper: pay only for what you use, no CCU caps, plus Private Cloud, On-Premises Hosting and Enterprise Support. What you give up is the open repository, since Mirror's source is on GitHub while Normcore's homepage lists product lines and a sales contact. Plan prices are not stated, so model usage before you build.",
+      "sources": [
+        {
+          "fact": "Normcore is a multiplayer networking solution for Unity, published by Normal VR LLC in Brooklyn, NY, per the copyright line.",
+          "url": "https://normcore.io/"
+        },
+        {
+          "fact": "The page says developers can start for free and pay only for what they use, with no hidden fees or CCU caps; plan prices are not stated.",
+          "url": "https://normcore.io/"
+        },
+        {
+          "fact": "The page offers Private Cloud and On-Premises Hosting options and Enterprise Support.",
+          "url": "https://normcore.io/"
+        }
+      ]
+    }
+  ],
+  "how_to_pick": "Decide who owns the server first. If you want to run it and read the code, Fish-Networking is the closest swap on cost, and Colyseus is the option when the server should be Node.js rather than Unity. If you would rather buy hosting, weigh Photon for matchmaking and voice, coherence for hybrid hosting, and Normcore for usage-based billing with an on-premises path. Stay with Netcode for GameObjects when one vendor for engine and netcode matters more than a lower bill. Then check two things on every page: whether a license is named, and whether any price is shown. Most of these vendors keep the figures off the homepage.",
+  "faqs": [
+    {
+      "q": "How close is Fish-Networking to Mirror on cost?",
+      "a": "Both are free Unity networking libraries with source on GitHub, so the money question has the same answer. FishNet's documentation states there are no CCU caps and no CCU paywalls. It is still a different codebase, so treat the move as a migration rather than a swap. Mirror's homepage states no license name, and FishNet's page does not spell out a support contract, so read both repositories before a live game depends on either."
+    },
+    {
+      "q": "Which of these can host the game for me?",
+      "a": "Photon, coherence, Normcore and Colyseus Cloud all sell hosting alongside the networking code. Photon's homepage lists Photon Cloud hosting and a free sign-up. coherence lists cloud, peer-to-peer, self-managed and hybrid hosting but shows no plan prices. Normcore offers Private Cloud and On-Premises Hosting. Colyseus Cloud starts at $15/mo. Fish-Networking, Netcode for GameObjects and Mirror leave the server to you."
+    },
+    {
+      "q": "Do any of them work outside Unity?",
+      "a": "Colyseus is the clearest case: its server runs on Node.js, and its client SDKs cover TypeScript and JavaScript, Unity, Godot (Alpha), GameMaker (Alpha), Defold, Haxe, C (Alpha) and Construct 3. Photon says its multiplayer SDKs support cross-play across mobile, PC, consoles and VR/AR. The rest are Unity products: Mirror, Fish-Networking, Netcode for GameObjects, coherence and Normcore all describe Unity integration."
+    },
+    {
+      "q": "What does Mirror itself cost?",
+      "a": "Mirror's homepage calls it open source, links to a Unity Asset Store download and states no price or license name. That puts it in the same bracket as Fish-Networking, which is free with no CCU caps. Photon does not publish prices and points to a free sign-up. Netcode for GameObjects links to a Unity gaming services pricing page. Colyseus is MIT licensed with Cloud from $15/mo. Normcore bills by usage with no CCU caps."
+    },
+    {
+      "q": "Which option has deterministic netcode?",
+      "a": "Photon's homepage lists Quantum deterministic netcode as one of its engines, and none of the other picks on this page advertises that property. Determinism matters for lockstep-style games where every client must compute the same result from the same inputs. Photon does not publish prices on the homepage, so confirm the cost of the relevant engine and the tick rate it supports before building around it."
+    },
+    {
+      "q": "Is there a pick for a team that wants a contract?",
+      "a": "Netcode for GameObjects links to Unity gaming services pricing, coherence sells hosting with case studies from shipped games, and Normcore lists Enterprise Support and an on-premises option. Those three read as commercial relationships rather than downloads. Mirror, Fish-Networking and Colyseus lead with an open repository or a free framework, which suits teams that would rather avoid a vendor contract at the start."
+    }
+  ]
+}

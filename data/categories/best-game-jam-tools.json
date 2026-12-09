@@ -1,0 +1,579 @@
+{
+  "slug": "best-game-jam-tools",
+  "name": "game jam tools",
+  "title": "Best Game Jam Tools in 2026",
+  "group": "Game development",
+  "hub": "games",
+  "published": "2026-12-09",
+  "reviewed": "2026-12-09",
+  "summary_line": "Game jam tools are the free engines, frameworks and publishing platforms that let a team build and submit a playable game in a weekend.",
+  "definition": "Game jam tools cover two jobs: the software used to build a small game under a fixed deadline, and the platform used to publish it and collect votes. The build side means a free or cheap engine, framework or no-code editor with fast preview and simple export. The publish side means a jam host with a submission form, devlogs and a community that plays the entries.",
+  "intro": "A game jam compresses a full production into a weekend. The team has two or three people, a theme announced on Friday, and a hard submission deadline on Sunday night. The tools that help are the ones that start fast, preview instantly and export without a pipeline: a lightweight engine or framework for the build, plus a platform that hosts the jam page and takes the upload.\n\nThis ranking covers twelve of them, from itch.io, where many jams are listed and judged, to engines and code frameworks such as Godot, GameMaker, GDevelop, Construct, Defold, Phaser, LOVE, KAPLAY, Solar2D, Stencyl and Buildbox. We read the vendor homepages, buy pages and repository pages, compared what each one says about price, license, platforms and export targets, and weighted speed to a playable build first. Every claim below comes from those pages. We did not build a game in each tool, so the notes describe published terms rather than measured build times.",
+  "criteria": [
+    {
+      "heading": "Minutes from download to a playable scene",
+      "text": "Jam time is the scarcest resource, so the setup cost matters more than the long-run feature list. A browser editor such as Construct removes installation entirely. Solar2D lists a Build Fast simulator and live builds, Defold lists hot reload, a profiler and a debugger, and Godot builds around a node and scene system that lets one person block out a level quickly. Ask how long it takes to go from an empty project to a controllable character on screen, and whether the editor runs on the machine you own."
+    },
+    {
+      "heading": "An export the jam can actually accept",
+      "text": "Most jams ask for a downloadable build or a browser link, and some ask for both. Check the export list before choosing. Phaser and KAPLAY target the web, GameMaker lists HTML5 plus Windows, Mac, Linux, Android, iOS, Xbox Series X|S, PlayStation 5 and Nintendo Switch, and Godot, Defold, Construct and Solar2D all list web or HTML5 alongside desktop and mobile. LOVE lists Windows, macOS, Linux, Android and iOS but no HTML5 target. Test the exact upload format on Friday, not Sunday."
+    },
+    {
+      "heading": "License terms you can live with after the jam",
+      "text": "Plenty of jam games stay on the jam page, but some grow into demos or commercial releases. The free engines split into permissive open source and freeware with conditions. LOVE uses the zlib/libpng license, Phaser and Solar2D use MIT, and KAPLAY says it is open source and free always, though it names no license. GameMaker's free tier uploads to GX.games while commercial release needs Professional, and Construct's Personal license is not offered to registered businesses. Read that line before the weekend."
+    },
+    {
+      "heading": "Who on the team will write the logic",
+      "text": "Jam teams often mix an artist, a designer and one person who codes. Match the tool to that mix. Godot accepts GDScript, C#, C++ or GDExtension, GameMaker uses GML, Phaser takes JavaScript or TypeScript, LOVE and Solar2D use Lua, and KAPLAY is JavaScript and TypeScript. Construct and GDevelop use no-code events and drag and drop without programming, Stencyl uses Scratch-inspired blocks, and Buildbox says it needs no scripting at all. Picking a code-first framework for a non-coder wastes the first day."
+    }
+  ],
+  "market_notes": [
+    "Price disclosure is thin across the set. None of the twelve vendor pages shows a plan price in its page text: GameMaker leaves Professional and Enterprise unpriced, Construct's buy page does not show the Personal price, GDevelop names Silver and Gold without figures, and Stencyl and Buildbox state no prices at all. Ten of the twelve still offer a no-cost route, whether a free plan, an open source download or a free edition. Only Stencyl and Buildbox leave the free option unstated, which makes them hard to judge before a jam weekend.",
+    "The set splits between code frameworks and no-code builders, and that split follows the team more than the budget. Seven entries ship as open source or source-available software: Godot, GDevelop, Defold, Phaser, LOVE, KAPLAY and Solar2D. Five are not described as open source: itch.io, GameMaker, Construct, Stencyl and Buildbox. Two of the free engines use Lua (LOVE and Solar2D) and two use JavaScript or TypeScript (Phaser and KAPLAY). Of the pages we read, only Solar2D gives a company address, in Sheridan, Wyoming. The trade-off is speed against control: no-code tools shorten the first day, while code frameworks make late changes cheaper for a programmer."
+  ],
+  "how_to_choose": [
+    {
+      "title": "Decide the engine before the theme is announced",
+      "text": "Pick the tool on Thursday, not Friday night. A team that already knows one editor will beat a team that spends the first six hours installing three. If nobody codes, install or open GDevelop, Construct or Stencyl and build a moving character before the jam starts. If one person codes, Godot, GameMaker, Phaser, LOVE or Defold can all produce a small game in a weekend. Write the choice down and stop comparing."
+    },
+    {
+      "title": "Test the upload path on day one",
+      "text": "Read the jam rules for the required build format, then export an empty or trivial project through that exact path before writing gameplay. A browser build from Phaser, KAPLAY, Godot, GameMaker, Construct, GDevelop or Solar2D should open on a second machine. A desktop build should launch on a clean install. Keep the build script or export preset in the project folder, and upload once early so account or file-size problems surface while there is still time to fix them."
+    },
+    {
+      "title": "Separate the jam license from the release license",
+      "text": "A free tier can cover the jam and still block the release. GameMaker's free tier allows upload to GX.games, while commercial release needs Professional, whose price is not on the homepage. Construct's Personal license is not sold to registered businesses, and its free edition caps events, layers and effects. Godot, Defold, Phaser, LOVE, KAPLAY and Solar2D describe themselves as free or open source, with MIT, zlib/libpng or an unnamed license. Decide before the weekend whether the entry might be sold later."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the best game jam tool in 2026?",
+      "a": "itch.io is the best starting point because its navigation puts Game jams, Developer Logs and Community beside the store, and its homepage describes sharing indie games for free. Godot is the better pick when the team needs an open-source engine to build the game, and GameMaker is better when a 2D engine with GML, tutorials and a free tier fits the team's skills."
+    },
+    {
+      "q": "Do I need a game engine to enter a jam?",
+      "a": "No. A framework is enough, and some teams finish with a no-code tool. Phaser and KAPLAY are JavaScript libraries for web games, LOVE and Solar2D are Lua frameworks, and Construct, GDevelop, Stencyl and Buildbox build games through visual events or blocks. What matters is that the tool can produce the format the jam accepts and that someone on the team can drive it under time pressure."
+    },
+    {
+      "q": "Which game jam tools are free?",
+      "a": "itch.io, Godot, Defold, Phaser, LOVE, KAPLAY and Solar2D are free or open source, and GameMaker and Construct have free tiers. Construct's free edition is limited to 50 events, 2 layers and 2 effects. GDevelop is open source with Silver and Gold paid plans, but its page text shows no prices. Stencyl and Buildbox do not state a price or a free option on the pages we read."
+    },
+    {
+      "q": "Can I build a browser game for a jam?",
+      "a": "Yes, several tools target the browser. Phaser and KAPLAY are built for web games, Godot and Defold list web or HTML5 among their export targets, and GameMaker, Construct, GDevelop, Solar2D and Stencyl list HTML5 or web publishing. LOVE's build list covers Windows, macOS, Linux, Android and iOS but no HTML5. If the jam requires a playable link, confirm the export before the weekend."
+    },
+    {
+      "q": "Is GameMaker free for a jam entry?",
+      "a": "The free tier is completely free with no credit card and includes upload to GX.games, which is enough for a jam that accepts a GX.games link. Commercial release needs the Professional tier, and console release needs Enterprise. The homepage shows no prices for either, so a team that plans to sell the game after the jam should ask for a quote before relying on the free tier."
+    },
+    {
+      "q": "How does a team host its own game jam?",
+      "a": "Use a platform with a jam page. itch.io's homepage navigation lists Game jams alongside Developer Logs and Community, and the site describes finding and sharing indie games for free. The vendor page we read gives no detail on scheduling, voting or submission rules, so read the jam documentation on the site before announcing dates. For the games themselves, point entrants to free engines such as Godot or GDevelop."
+    },
+    {
+      "q": "What should a first-time team prepare before the weekend?",
+      "a": "Choose one tool and one export target, install or bookmark it, and make a tiny project that reaches the upload page. Godot's homepage offers a Windows editor download, Construct runs in a browser, and Solar2D and Defold list live builds or hot reload for quick iteration. Keep the scope to one screen and one mechanic, and leave the last three hours for exporting and submitting rather than adding features."
+    }
+  ],
+  "related": [
+    "best-2d-game-engines",
+    "best-open-source-game-engines",
+    "best-game-engines-for-mobile-games",
+    "best-version-control-for-game-development",
+    "best-game-art-and-animation-software",
+    "best-game-audio-middleware"
+  ],
+  "tools": [
+    {
+      "slug": "itch-io",
+      "name": "itch.io",
+      "site": "https://itch.io/",
+      "company": "",
+      "country": "",
+      "tagline": "Jam host, store and devlog platform",
+      "best_for": "Hosting a jam and publishing entries",
+      "pricing": "The homepage describes finding and sharing indie games online for free, and no paid plan for players is listed.",
+      "pricing_model": "Free",
+      "free_plan": "Free",
+      "platforms": "Browser storefront; macOS and Linux games browsable by tag; desktop app for installing and managing games",
+      "features": [
+        "Game jams",
+        "Developer logs",
+        "Community",
+        "Free games",
+        "Sales and bundles",
+        "Desktop app"
+      ],
+      "summary": "The place many jams are announced, entered and judged, with devlogs and a free storefront, so the build only needs to reach an upload page.",
+      "verdict": "itch.io is the hub rather than the workshop. Its homepage navigation puts Game jams next to Developer Logs, Community, Sales and Bundles, and the browse list includes Free games, On Sale and With demo. So it is the natural place to find a jam, publish a build and keep a devlog during the weekend. The page describes finding and sharing indie games for free and offers a desktop app for installing and managing games. First place goes to the submission layer, because a jam needs a page before it needs an engine.",
+      "weaknesses": "The site describes itself as a marketplace and community, not an engine, so it contributes no editor, no build pipeline and no code. Its homepage gives no detail on jam scheduling, voting or submission rules, and the vendor page we read names no creator fees or limits.",
+      "wrong_for": "Teams that still need an editor to make the game should choose Godot or GameMaker and treat itch.io as the submission step.",
+      "sources": [
+        {
+          "fact": "itch.io describes itself as a simple way to find and share indie games online for free.",
+          "url": "https://itch.io/"
+        },
+        {
+          "fact": "The homepage navigation lists Game jams, Developer Logs, Community, Sales and Bundles.",
+          "url": "https://itch.io/"
+        },
+        {
+          "fact": "The homepage offers a desktop app to install and manage games.",
+          "url": "https://itch.io/"
+        }
+      ]
+    },
+    {
+      "slug": "godot",
+      "name": "Godot",
+      "site": "https://godotengine.org/",
+      "company": "",
+      "country": "",
+      "tagline": "Free open-source 2D and 3D engine",
+      "best_for": "Free engine for a weekend build",
+      "pricing": "Free and open source, described on the homepage as 'Your free, open-source game engine', with no other pricing statement.",
+      "pricing_model": "Open source",
+      "free_plan": "Open source",
+      "platforms": "Editor download link on the homepage is for Windows; exports to desktop, mobile and the web, with consoles through third-party publishers",
+      "features": [
+        "Node and Scene system",
+        "GDScript, C#, C++ or GDExtension",
+        "Dedicated 2D engine",
+        "Export to desktop, mobile and web",
+        "OpenXR and WebXR support"
+      ],
+      "summary": "A free engine with a dedicated 2D path, several coding options and web export, which covers the whole jam build without a license decision.",
+      "verdict": "Godot is the strongest free option for the build itself. The homepage calls it a free, open-source 2D and 3D engine and lists Godot 4.7.2 as the current download. A node and scene system, a dedicated 2D engine, GDScript, C#, C++ or GDExtension, and exports to desktop, mobile and the web cover a jam project from prototype to upload. Juan Linietsky and Ariel Manzur are named as creators, with the project hosted by the Godot Foundation. Second place is a compromise: itch.io remains the submission layer.",
+      "weaknesses": "The only editor download link on the homepage is for Windows, so the page gives no direct Mac or Linux download. C# on the web needs Godot 3 according to the homepage. The license name is not given in the page text, which matters for a studio that needs to clear terms.",
+      "wrong_for": "A team that wants a no-code editor with drag and drop events should open Construct or GDevelop instead on day one.",
+      "sources": [
+        {
+          "fact": "Godot is described on the vendor homepage as a free, open-source 2D and 3D game engine.",
+          "url": "https://godotengine.org/"
+        },
+        {
+          "fact": "The homepage makes no pricing statement beyond calling Godot a free, open-source game engine.",
+          "url": "https://godotengine.org/"
+        },
+        {
+          "fact": "The latest download listed on the homepage is Godot 4.7.2.",
+          "url": "https://godotengine.org/"
+        },
+        {
+          "fact": "The homepage names Juan Linietsky and Ariel Manzur as creators and says the project is hosted by the Godot Foundation.",
+          "url": "https://godotengine.org/"
+        }
+      ]
+    },
+    {
+      "slug": "gamemaker",
+      "name": "GameMaker",
+      "site": "https://gamemaker.io/",
+      "company": "",
+      "country": "",
+      "tagline": "2D engine with GML and a free tier",
+      "best_for": "Fast 2D games with GML",
+      "pricing": "A free tier that needs no credit card, then Professional for commercial release and Enterprise for consoles, neither with a published price.",
+      "pricing_model": "Freemium",
+      "free_plan": "Free plan",
+      "platforms": "Game targets: Windows, Mac, Linux, Android, iOS, HTML5, Xbox Series X|S, PlayStation 5 and Nintendo Switch; editor platforms not stated",
+      "features": [
+        "GML programming language",
+        "Tutorials",
+        "Asset Bundles",
+        "Marketplace",
+        "Upload to GX.games",
+        "Education licenses"
+      ],
+      "summary": "A 2D engine built for quick results, with GML, tutorials and a free tier that covers a jam upload to GX.games.",
+      "verdict": "GameMaker markets itself as the friendly indie game engine, and for a 2D jam that reputation has a concrete basis: a free tier, GML, tutorials, asset bundles and a marketplace in one download. The free tier needs no credit card and can upload to GX.games, which suits a weekend build. The showcase names UNDERTALE, Hyper Light Drifter and Chicory: A Colorful Tale. Export targets run from Windows and HTML5 to PlayStation 5 and Switch. The free tier stopping short of commercial release keeps it in third.",
+      "weaknesses": "The free tier cannot release a commercial game, and the Professional and Enterprise prices are absent from the homepage. The page also does not say which platforms the editor runs on, so a Mac-only team has to check elsewhere before the weekend.",
+      "wrong_for": "Studios that need a named open-source license or a browser-based editor should compare Godot or Construct before committing.",
+      "sources": [
+        {
+          "fact": "GameMaker is described on the vendor homepage as a free 2D game engine, 'The Friendly Indie Game Engine'.",
+          "url": "https://gamemaker.io/"
+        },
+        {
+          "fact": "The free tier is described as completely free with no credit card required; no trial is mentioned on the homepage.",
+          "url": "https://gamemaker.io/"
+        },
+        {
+          "fact": "Professional allows commercial release and Enterprise adds release on major console platforms; the homepage gives no prices for either.",
+          "url": "https://gamemaker.io/"
+        },
+        {
+          "fact": "The homepage lists Windows, Mac, Linux, Android, iOS, HTML5, Xbox Series X|S, PlayStation 5 and Nintendo Switch as game targets.",
+          "url": "https://gamemaker.io/"
+        }
+      ]
+    },
+    {
+      "slug": "gdevelop",
+      "name": "GDevelop",
+      "site": "https://gdevelop.io/",
+      "company": "",
+      "country": "",
+      "tagline": "Free no-code engine with one-click export",
+      "best_for": "Non-programmers shipping a jam game",
+      "pricing": "The engine is free and open source, with Silver and Gold paid plans whose prices are not shown in the page text.",
+      "pricing_model": "Subscription",
+      "free_plan": "Open source",
+      "platforms": "Desktop, web and mobile export; web, Android, Steam and iOS publishing, with iOS on the higher-tier plan",
+      "features": [
+        "Drag and drop interface",
+        "No-code event system",
+        "Ready-made behaviors",
+        "One-click exporting",
+        "Multiplayer and player services",
+        "AI-assisted building and AI tutor"
+      ],
+      "summary": "A no-code editor that runs on events and exports in one click, which suits a jam team with no programmer and no budget.",
+      "verdict": "A team with no programmer can start GDevelop on Friday and have a playable scene by Saturday. The homepage describes a free, open-source, no-code engine for 2D and 3D, with a drag and drop interface, a no-code event system, ready-made behaviors and one-click exporting to web, Android, Steam and iOS. Silver and Gold plans exist for extras, but the engine itself is free. The page cites SPECTRUM at over 5,000,000 web plays. Uncertainty in the paid tiers and iOS support puts it fourth.",
+      "weaknesses": "The Silver and Gold prices are not shown in the page text, iOS is listed on the higher-tier plan, and the license is not named. The no-code event system also asks a programmer to work through the editor rather than in code.",
+      "wrong_for": "Programmers who want direct control of code and a named license should use Godot or Phaser for the build instead.",
+      "sources": [
+        {
+          "fact": "GDevelop is described on the vendor homepage as a free, open-source, no-code game engine for 2D and 3D games.",
+          "url": "https://gdevelop.io/"
+        },
+        {
+          "fact": "The homepage lists Silver and Gold paid plans, but the prices are not shown in the page text.",
+          "url": "https://gdevelop.io/"
+        },
+        {
+          "fact": "The homepage says games can be published to web, Android, Steam and iOS, with one-click exporting.",
+          "url": "https://gdevelop.io/"
+        }
+      ]
+    },
+    {
+      "slug": "construct",
+      "name": "Construct",
+      "site": "https://www.construct.net/",
+      "company": "Scirra",
+      "country": "",
+      "tagline": "Browser-based 2D engine with no programming",
+      "best_for": "Teams that cannot install software",
+      "pricing": "Personal, Startup, Business and Educational plans by subscription, with a free edition limited to 50 events, 2 layers and 2 effects.",
+      "pricing_model": "Subscription",
+      "free_plan": "Free plan",
+      "platforms": "Browser-based editor; games for mobiles, desktops, consoles and web",
+      "features": [
+        "No programming required",
+        "Unlimited events, layers and effects on paid plans",
+        "Bundled royalty-free asset packs",
+        "Free Construct Game Services plan on non-education paid plans"
+      ],
+      "summary": "The editor opens in a browser and needs no install, a real advantage on jam weekend, though the free edition caps events and layers.",
+      "verdict": "Construct 3 runs in a browser, which removes the install step that eats the first hour of many jams. The buy page describes a video game maker for mobiles, desktops, consoles and web, sold on Personal, Startup, Business and Educational plans with zero royalties. A free edition lets a solo entrant test the workflow, but it stops at 50 events, 2 layers and 2 effects. Registered businesses cannot buy the Personal license. The free edition and licensing rules keep it in fifth.",
+      "weaknesses": "The free edition stops at 50 events, 2 layers and 2 effects, which is tight for anything beyond a prototype. The Personal license is not available to registered businesses, and the buy page does not show the Personal price in its page text.",
+      "wrong_for": "A solo entrant with no registered company who needs unlimited events without paying should compare GDevelop or Godot before subscribing.",
+      "sources": [
+        {
+          "fact": "The Construct buy page describes Construct 3 as a video game maker for building games for mobiles, desktops, consoles and web.",
+          "url": "https://www.construct.net/en/make-games/buy-construct"
+        },
+        {
+          "fact": "The free edition is limited to 50 events, 2 layers and 2 effects; paid versions are unlimited.",
+          "url": "https://www.construct.net/en/make-games/buy-construct"
+        },
+        {
+          "fact": "The page lists Personal, Startup, Business and Educational plans, with zero royalties on anything created.",
+          "url": "https://www.construct.net/en/make-games/buy-construct"
+        },
+        {
+          "fact": "The Startup Plan is for registered businesses with up to $50,000 USD annual revenue, up to $100,000 USD assets and no more than 3 employees; the Business Plan is required for other registered businesses.",
+          "url": "https://www.construct.net/en/make-games/buy-construct"
+        }
+      ]
+    },
+    {
+      "slug": "defold",
+      "name": "Defold",
+      "site": "https://defold.com/",
+      "company": "",
+      "country": "",
+      "tagline": "Free all-in-one engine with no royalties",
+      "best_for": "Small cross-platform 2D and 3D games",
+      "pricing": "Free forever, source available under a developer-friendly license, with no up-front cost, licensing cost, royalties or runtime fee.",
+      "pricing_model": "Free",
+      "free_plan": "Free",
+      "platforms": "Xbox, PlayStation 5, PlayStation 4, Nintendo Switch, Steam, Linux, Windows, macOS, iOS, Android, HTML5, Poki and Facebook",
+      "features": [
+        "Visual Editor",
+        "Code Editor",
+        "Scene Editor",
+        "ParticleFX and Tilemap editors",
+        "Live Update",
+        "Native extensions"
+      ],
+      "summary": "A free engine with editors, hot reload and a long export list, suited to a jam team that wants a small runtime and no royalties.",
+      "verdict": "Defold gives a jam team editors, a code editor, particle and tilemap tools, Live Update, hot reload, a profiler and a debugger without a license fee. The homepage says it is free forever, source available under a developer-friendly license, with no royalties and no runtime fee. Export targets include Xbox, PlayStation 5, PlayStation 4, Nintendo Switch, Steam, HTML5, iOS and Android, and Xbox support arrived in 1.14.0 free for approved developers. An unnamed license and approval-gated console access put it sixth.",
+      "weaknesses": "The page names no license, only a developer-friendly source-available term. Xbox support arrives free but only for approved Xbox developers, and a first-time team gets no tutorial path from the homepage.",
+      "wrong_for": "A jam team with no one to write code should pick a no-code tool such as Construct or GDevelop instead.",
+      "sources": [
+        {
+          "fact": "The homepage states Defold is free forever, source available under a developer-friendly license, with no royalties and no runtime fee.",
+          "url": "https://defold.com/"
+        },
+        {
+          "fact": "The homepage lists targets including Xbox, PlayStation 5, PlayStation 4, Nintendo Switch, Steam, iOS, Android and HTML5.",
+          "url": "https://defold.com/"
+        },
+        {
+          "fact": "The homepage says Xbox support is available from Defold 1.14.0, free of charge for approved Xbox developers.",
+          "url": "https://defold.com/"
+        }
+      ]
+    },
+    {
+      "slug": "phaser",
+      "name": "Phaser",
+      "site": "https://github.com/phaserjs/phaser",
+      "company": "Phaser Studio Inc",
+      "country": "",
+      "tagline": "Free HTML5 framework for JavaScript games",
+      "best_for": "Web-first jams judged in a browser",
+      "pricing": "Free under the MIT license, according to the official repository page.",
+      "pricing_model": "Open source",
+      "free_plan": "Open source",
+      "platforms": "Browsers on desktop and mobile; YouTube Playables, Discord Activities, Reddit games, Twitch overlays; iOS, Android, Steam and native apps through third-party tools",
+      "features": [
+        "Canvas and WebGL rendering",
+        "Node-based render architecture",
+        "Unified Filter system",
+        "SpriteGPULayer",
+        "TilemapGPULayer",
+        "Overhauled tint system"
+      ],
+      "summary": "A code-first HTML5 framework with a fast browser build, the natural pick when the jam entry must run from a URL.",
+      "verdict": "Phaser is the safe choice when the jam entry has to run from a link. The repository describes a free, fast 2D framework for HTML5 games, licensed under MIT and currently at v4.2.1, with Phaser 4 on a new WebGL renderer. It lists targets beyond the browser, including YouTube Playables, Discord Activities, Reddit games and Twitch overlays, with iOS, Android, Steam and native apps through third-party tools. Assuming someone writes JavaScript or TypeScript leaves it seventh.",
+      "weaknesses": "The framework assumes JavaScript or TypeScript and ships no editor, so an artist cannot contribute without a programmer. Console and native apps depend on third-party tools, and the repository page lists no pricing or support terms beyond the MIT license.",
+      "wrong_for": "Teams without a JavaScript or TypeScript programmer on their team should take Godot or GDevelop instead of forcing a code framework.",
+      "sources": [
+        {
+          "fact": "Phaser is described on its official GitHub repository as a fun, free and fast 2D game framework for HTML5 games.",
+          "url": "https://github.com/phaserjs/phaser"
+        },
+        {
+          "fact": "The repository page states the project is licensed under the MIT license.",
+          "url": "https://github.com/phaserjs/phaser"
+        },
+        {
+          "fact": "The repository page references v4.2.1 as the current release, with Phaser 4 built on a new WebGL renderer.",
+          "url": "https://github.com/phaserjs/phaser"
+        },
+        {
+          "fact": "The repository page says Phaser Studio Inc develops the framework commercially together with an open source community.",
+          "url": "https://github.com/phaserjs/phaser"
+        }
+      ]
+    },
+    {
+      "slug": "love",
+      "name": "LOVE",
+      "site": "https://love2d.org/",
+      "company": "",
+      "country": "",
+      "tagline": "Tiny Lua framework for 2D games",
+      "best_for": "Programmers who like Lua",
+      "pricing": "Free under the zlib/libpng license, with commercial use allowed without limitations.",
+      "pricing_model": "Open source",
+      "free_plan": "Open source",
+      "platforms": "Windows, macOS, Linux, Android and iOS; Windows installers and zip builds, macOS 64-bit zip, Ubuntu PPA and AppImage, Android APK, iOS source and libraries",
+      "features": [
+        "Graphics",
+        "Audio",
+        "Physics",
+        "Input including touch",
+        "Filesystem",
+        "Thread"
+      ],
+      "summary": "A small framework that hands you graphics, audio and physics in Lua, with no editor and no HTML5 target in its build list.",
+      "verdict": "LOVE hands a programmer graphics, audio, physics, input, filesystem, thread and video modules in a small Lua framework, with version 11.5 current on the homepage. It is free under the zlib/libpng license, and the page says commercial use is allowed without limitations. Balatro, Arco and Moonring appear as examples. Builds cover Windows, macOS, Linux, Android and iOS. A build list without HTML5 and a Lua-only workflow leave it eighth.",
+      "weaknesses": "There is no editor and no HTML5 build on the list, so browser-only jams are out. iOS ships as source and libraries rather than a ready package, which adds setup work, and every tool in the framework expects Lua code from the team.",
+      "wrong_for": "Teams that need a browser build or a visual editor should compare Phaser or Construct before starting the jam on Friday.",
+      "sources": [
+        {
+          "fact": "LÖVE is described on the homepage as a free, open-source framework for making 2D games in Lua.",
+          "url": "https://love2d.org/"
+        },
+        {
+          "fact": "The homepage says LÖVE is licensed under the liberal zlib/libpng license and costs nothing, with commercial use without limitations.",
+          "url": "https://love2d.org/"
+        },
+        {
+          "fact": "The homepage lists the current version as 11.5.",
+          "url": "https://love2d.org/"
+        },
+        {
+          "fact": "The homepage lists builds for Windows, macOS, Linux, Android (APK) and iOS (source and libraries).",
+          "url": "https://love2d.org/"
+        }
+      ]
+    },
+    {
+      "slug": "kaplay",
+      "name": "KAPLAY",
+      "site": "https://kaplayjs.com/",
+      "company": "",
+      "country": "",
+      "tagline": "JavaScript library for small web games",
+      "best_for": "Beginner coders making web games",
+      "pricing": "Open source and free, with optional donations through Open Collective and Cafecito.",
+      "pricing_model": "Open source",
+      "free_plan": "Open source",
+      "platforms": "HTML5 games and the web",
+      "features": [
+        "Friendly, easy-to-learn API",
+        "Strong TypeScript support",
+        "Built-in physics and collision helpers",
+        "Effects such as shake() and flash()",
+        "KAPLAYGROUND online playground",
+        "Examples and assets"
+      ],
+      "summary": "A small JS and TypeScript library with a playground and built-in helpers, aimed at web jams and first projects.",
+      "verdict": "KAPLAY targets small web games with a friendly API, strong TypeScript support, built-in physics and collision helpers, and effects such as shake() and flash(). A KAPLAYGROUND playground, examples and assets shorten the first hour. The homepage says it is open source, free and always will be, with optional donations through Open Collective and Cafecito. A web-only platform list and an unnamed license leave it ninth.",
+      "weaknesses": "The platform list stops at HTML5 and the web, the page names no license, and there is no editor for artists or designers. A jam that requires a desktop or console build cannot use it without extra work.",
+      "wrong_for": "A team that needs desktop or console exports should look at Godot or Defold rather than a web-only library.",
+      "sources": [
+        {
+          "fact": "KAPLAY is described on its homepage as a JavaScript and TypeScript game library for creating games for the web.",
+          "url": "https://kaplayjs.com/"
+        },
+        {
+          "fact": "The homepage says KAPLAY is open source, free and always will be, with optional donations through Open Collective and Cafecito.",
+          "url": "https://kaplayjs.com/"
+        },
+        {
+          "fact": "The homepage lists Colyseus, Wavedash and RD Consultance as sponsors.",
+          "url": "https://kaplayjs.com/"
+        },
+        {
+          "fact": "The homepage links to the project's GitHub repository at github.com/kaplayjs/kaplay.",
+          "url": "https://kaplayjs.com/"
+        }
+      ]
+    },
+    {
+      "slug": "solar2d",
+      "name": "Solar2D",
+      "site": "https://solar2d.com/",
+      "company": "Solar2D LLC",
+      "country": "United States",
+      "tagline": "MIT-licensed Lua engine with live builds",
+      "best_for": "Fast iteration on mobile and desktop",
+      "pricing": "Free under the MIT license, with no hidden fees, charges or royalties, according to the homepage.",
+      "pricing_model": "Open source",
+      "free_plan": "Open source",
+      "platforms": "iOS, tvOS, Android, Android TV, macOS, Windows, Linux and HTML5",
+      "features": [
+        "Lua-based",
+        "Cross-platform from one code base",
+        "Build Fast simulator and live builds",
+        "Plugins",
+        "Call any native library",
+        "Privacy aware"
+      ],
+      "summary": "A Lua engine with a live-build simulator and a wide device list, inherited from the Corona SDK and now MIT-licensed.",
+      "verdict": "Solar2D comes from the Corona SDK lineage and keeps the fast iteration that made it useful for small projects. The homepage describes a Lua-based, open-source 2D engine with a Build Fast simulator and live builds, plugins and the ability to call native libraries. It is MIT licensed with no hidden fees, charges or royalties, and builds cover iOS, tvOS, Android, Android TV, macOS, Windows, Linux and HTML5. A discontinued SDK, now carried by community sponsors, leaves it tenth.",
+      "weaknesses": "The engine expects Lua, and the homepage says the Corona SDK it forked from is no longer commercially supported. Development depends on user sponsorship through GitHub Sponsors and Patreon, and the page lists no visual scripting editor.",
+      "wrong_for": "Teams that want a no-code editor or a vendor support line should choose GDevelop or Construct for the weekend.",
+      "sources": [
+        {
+          "fact": "Solar2D is described on the homepage as a Lua-based, open source 2D game engine, forked from the Corona SDK.",
+          "url": "https://solar2d.com/"
+        },
+        {
+          "fact": "The homepage states Solar2D is released under the MIT license with no hidden fees, charges or royalties.",
+          "url": "https://solar2d.com/"
+        },
+        {
+          "fact": "The homepage lists iOS, tvOS, Android, Android TV, macOS, Windows, Linux and HTML5 as build targets.",
+          "url": "https://solar2d.com/"
+        }
+      ]
+    },
+    {
+      "slug": "stencyl",
+      "name": "Stencyl",
+      "site": "https://stencyl.com/",
+      "company": "Stencyl, LLC",
+      "country": "",
+      "tagline": "Block-based no-code tool for 2D games",
+      "best_for": "Beginners who prefer Scratch-style blocks",
+      "pricing": "The homepage links to a pricing section but states no prices or plan names.",
+      "pricing_model": "",
+      "free_plan": "Unknown",
+      "platforms": "iOS (iPhone and iPad), Android, Windows, Mac, Linux and HTML5",
+      "features": [
+        "Scratch-inspired drag-and-drop block builder",
+        "Scene Designer world editor",
+        "Actor Editor",
+        "Custom blocks and code extensions",
+        "In-app purchases and ad support",
+        "Sponsorship and store-sales options"
+      ],
+      "summary": "A block-based builder with scene and actor editors, a gentle start for first-time jammers, but with no published price or plan.",
+      "verdict": "Stencyl offers a Scratch-inspired block builder, a Scene Designer, an Actor Editor, custom blocks and code extensions, plus in-app purchase and ad support for mobile releases. The homepage claims 500,000 developers and lists iAds, AdMob and Newgrounds as ad networks. Exports cover iOS, Android, Windows, Mac, Linux and HTML5. A pricing link with no price or plan name leaves it eleventh.",
+      "weaknesses": "The homepage links to a pricing section without a price, plan name or free-tier statement, so cost is impossible to judge. It also gives no current version or release date, and the page's adoption and ad-network claims come from the vendor without supporting detail.",
+      "wrong_for": "A team that wants a published price and plan name before the weekend should look at GDevelop or GameMaker first.",
+      "sources": [
+        {
+          "fact": "Stencyl is described on its homepage as the easiest way to create games for mobile, web and desktop without code.",
+          "url": "https://stencyl.com/"
+        },
+        {
+          "fact": "The homepage links to a pricing section but states no prices or plan names.",
+          "url": "https://stencyl.com/"
+        },
+        {
+          "fact": "The homepage lists iOS, Android, Windows, Mac, Linux and HTML5 as export targets.",
+          "url": "https://stencyl.com/"
+        },
+        {
+          "fact": "The homepage claims 500,000 developers have adopted Stencyl.",
+          "url": "https://stencyl.com/"
+        }
+      ]
+    },
+    {
+      "slug": "buildbox",
+      "name": "Buildbox",
+      "site": "https://buildbox.com/",
+      "company": "",
+      "country": "",
+      "tagline": "No-code game creation with no published price",
+      "best_for": "Non-technical creators testing an idea",
+      "pricing": "The games page states no price and no free trial, only a Get Buildbox link to a download page.",
+      "pricing_model": "",
+      "free_plan": "Unknown",
+      "platforms": "Not stated on the vendor page",
+      "features": [
+        "No scripting required",
+        "No programming required",
+        "No software design experience required",
+        "Built for non-technical creators"
+      ],
+      "summary": "A no-code tool pitched at people with no technical skill, held back here by a page with no price, platform list or feature list.",
+      "verdict": "Buildbox makes a narrow promise: game creation for people with no scripting, programming or software design experience. The games page repeats that claim and offers a Get Buildbox link to a download page, with no price, trial details, platform list or feature list on the opened page. A recent post title mentions Android improvements, but the page itself does not state supported platforms. A page that confirms neither cost nor export targets leaves it last.",
+      "weaknesses": "The opened games page gives no price, no trial, no platform list, no feature list and no version information. Only a recent post title mentions Android, so export targets cannot be confirmed. That is too little to plan a jam build around, whatever the software can do.",
+      "wrong_for": "A jam team that needs to confirm price and export targets before Saturday should use Godot, GDevelop or GameMaker instead.",
+      "sources": [
+        {
+          "fact": "Buildbox's games page describes it as the world's first software that truly allows anyone to create amazing games regardless of technical skill.",
+          "url": "https://buildbox.com/games"
+        },
+        {
+          "fact": "The games page says Buildbox needs no scripting, programming or software design experience.",
+          "url": "https://buildbox.com/games"
+        },
+        {
+          "fact": "The games page shows a Get Buildbox link to a download page and states no price or free trial.",
+          "url": "https://buildbox.com/games"
+        }
+      ]
+    }
+  ]
+}

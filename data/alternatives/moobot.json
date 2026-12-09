@@ -1,0 +1,273 @@
+{
+  "slug": "moobot",
+  "subject": "Moobot",
+  "subject_site": "https://moo.bot",
+  "title": "Moobot Alternatives in 2026",
+  "published": "2026-12-09",
+  "description": "Ten chat bots to weigh if Moobot is not the right fit for your Twitch channel, from Nightbot and Fossabot to open-source Firebot, with pricing notes on each.",
+  "category": "best-twitch-chat-bots",
+  "intro": "Moobot is a Twitch chat bot that streamers connect with their Twitch account, and the homepage says no payment, registration or download is needed to do it. The pricing page opened for this page shows no figure in its text. That combination, a quick sign-in and unclear costs, is the usual reason a channel starts comparing. The ten bots below cover cloud services, Discord-side moderation and self-hosted options. Each note says what changes when you move, using only what each vendor states.",
+  "why_switch": [
+    "You want one bot across Twitch, YouTube and Kick, which Fossabot and Mix It Up list as supported platforms and Moobot does not.",
+    "You need moderation inside a Discord server as well as on stream, which MEE6 and Dyno are built for.",
+    "You prefer to run the bot yourself and read its code, which PhantomBot and Firebot publish as open source.",
+    "You want a custom bot name and a wider creator toolkit, which Streamlabs bundles into its Ultra subscription.",
+    "You want the bot to keep posting timers while the stream is offline, as Fossabot's site says its timers can.",
+    "You want alerts and overlays from the same service that runs chat, as WizeBot and StreamElements offer."
+  ],
+  "picks": [
+    {
+      "slug": "nightbot",
+      "name": "Nightbot",
+      "site": "https://nightbot.tv",
+      "best_for": "Multi-platform chat with commands",
+      "pricing": "Pricing is not stated on the pages opened.",
+      "free_plan": "Unknown",
+      "note": "Nightbot covers three platforms on its documentation page: Twitch, YouTube and SOOP, where Moobot is Twitch only. The docs spell out commands, variables, spam protection and a Discord integration, so the feature set is documented before you sign up. What you give up is any stated price: neither the homepage nor the docs show one in the text read for this page. It is the direct chat-bot comparison to make, with costs confirmed at sign-up.",
+      "sources": [
+        {
+          "fact": "Nightbot is a chat bot for Twitch, YouTube and SOOP that automates live stream chat with moderation.",
+          "url": "https://docs.nightbot.tv"
+        },
+        {
+          "fact": "Nightbot's documentation has sections for commands, variables, spam protection and a Discord integration.",
+          "url": "https://docs.nightbot.tv"
+        },
+        {
+          "fact": "The Nightbot homepage does not show a price in the text extracted from the page.",
+          "url": "https://nightbot.tv"
+        }
+      ]
+    },
+    {
+      "slug": "mee6",
+      "name": "MEE6",
+      "site": "https://mee6.xyz",
+      "best_for": "Discord moderation and leveling",
+      "pricing": "A premium page exists on the site, but its text is rendered by JavaScript and no prices were readable.",
+      "free_plan": "Unknown",
+      "note": "MEE6 is a Discord bot rather than a Twitch chat bot, so it answers a different question: what happens in the server around the channel. Its site lists leveling, moderation and notifications for Twitch, YouTube and Reddit. A Moobot channel that also runs a Discord community can use MEE6 for the server side, but in-chat Twitch commands are not its job. The premium page hides its prices behind JavaScript, so the budget needs a manual check.",
+      "sources": [
+        {
+          "fact": "MEE6 describes itself as a way to manage a Discord server with leveling, moderation, and Twitch, YouTube and Reddit notifications.",
+          "url": "https://mee6.xyz"
+        },
+        {
+          "fact": "MEE6 has a premium page on its site, but the text is rendered by JavaScript and no prices could be read.",
+          "url": "https://mee6.xyz/premium"
+        },
+        {
+          "fact": "The MEE6 site presents itself as a Discord bot.",
+          "url": "https://mee6.xyz"
+        }
+      ]
+    },
+    {
+      "slug": "dyno",
+      "name": "Dyno",
+      "site": "https://dyno.gg",
+      "best_for": "Modular Discord bot with web controls",
+      "pricing": "A Get Premium option and a Battle Pass are shown on the site; no prices were in the text read.",
+      "free_plan": "Unknown",
+      "note": "Dyno is another Discord-side option, with web configuration, moderation, anti-spam, auto roles and custom commands listed by the vendor. Swift Media Entertainment appears in the footer as the copyright holder, which is more company detail than several bots here give. The home page also shows a Get Premium option and a Battle Pass without readable prices. Move to it when the Discord server is the main room and Twitch chat is secondary.",
+      "sources": [
+        {
+          "fact": "Dyno describes itself as a feature-rich and modular Discord bot with web configuration, moderation, anti-spam, auto roles and custom commands.",
+          "url": "https://dyno.gg/premium"
+        },
+        {
+          "fact": "The Dyno home page shows a Get Premium option and a Battle Pass.",
+          "url": "https://dyno.gg"
+        },
+        {
+          "fact": "The Dyno home page footer names Swift Media Entertainment as the copyright holder.",
+          "url": "https://dyno.gg"
+        }
+      ]
+    },
+    {
+      "slug": "fossabot",
+      "name": "Fossabot",
+      "site": "https://fossabot.com",
+      "best_for": "Free multi-platform cloud bot",
+      "pricing": "Free, cloud hosted, with nothing to download.",
+      "free_plan": "Free",
+      "note": "Fossabot is free and cloud hosted, and it lists Twitch, YouTube, Kick and X as supported platforms, which is broader than Moobot's Twitch-only scope. Its site says it can import commands, timers, spam filters and blocked terms from Nightbot, so a channel already on that bot has a migration path. Timers can post while the streamer is offline. The import path named on the site starts from Nightbot, not Moobot, so Moobot commands are not covered by it.",
+      "sources": [
+        {
+          "fact": "Fossabot is a chat bot for Twitch, YouTube, Kick and X, and the vendor describes it as free and cloud hosted.",
+          "url": "https://fossabot.com"
+        },
+        {
+          "fact": "Fossabot supports Twitch, YouTube, Kick and X, with alerts for each platform's events.",
+          "url": "https://fossabot.com"
+        },
+        {
+          "fact": "Fossabot can import commands, timers, spam filters and blocked terms from Nightbot.",
+          "url": "https://fossabot.com"
+        }
+      ]
+    },
+    {
+      "slug": "streamlabs-cloudbot",
+      "name": "Streamlabs Cloudbot",
+      "site": "https://streamlabs.com/cloudbot",
+      "best_for": "Free cloud bot inside Streamlabs",
+      "pricing": "Free. Streamlabs Ultra adds a custom bot name plus overlays, widget themes and multistreaming.",
+      "free_plan": "Free",
+      "note": "Streamlabs Cloudbot is free, runs entirely in the cloud with no files to install, and covers Twitch, YouTube and X. That makes it a low-friction swap for a streamer already using Streamlabs tools. A custom bot name, overlays, widget themes and multistreaming arrive with Streamlabs Ultra. Against Moobot you gain a wider product bundle and lose the single-purpose bot, because the value sits inside the Streamlabs account.",
+      "sources": [
+        {
+          "fact": "Streamlabs Cloudbot is a free, cloud-based chatbot for Twitch, YouTube and X.",
+          "url": "https://streamlabs.com/cloudbot"
+        },
+        {
+          "fact": "Streamlabs Cloudbot operates completely in the cloud, so no files have to be installed.",
+          "url": "https://streamlabs.com/cloudbot"
+        },
+        {
+          "fact": "A custom Cloudbot name, overlays, widget themes and multistreaming are offered with Streamlabs Ultra.",
+          "url": "https://streamlabs.com/cloudbot"
+        }
+      ]
+    },
+    {
+      "slug": "wizebot",
+      "name": "Wizebot",
+      "site": "https://wizebot.tv/en/index",
+      "best_for": "Twitch bot with overlays and analytics",
+      "pricing": "Start for free; the homepage labels it Free and says no software is required.",
+      "free_plan": "Free",
+      "note": "WizeBot stays on Twitch like Moobot, but adds alerts, overlays and real-time analytics to moderation and commands. The homepage labels the service Free and says no software needs installing, and it claims more than a million streamers have joined. Paid tiers are not shown on the pages opened here, so a channel that outgrows the free service has no published next step to read. Pick it when overlays and analytics matter as much as chat.",
+      "sources": [
+        {
+          "fact": "WizeBot is a cloud-hosted moderation bot and streaming assistant for Twitch with alerts, overlays and analytics.",
+          "url": "https://wizebot.tv/en/index"
+        },
+        {
+          "fact": "The WizeBot homepage labels its service Free and says no software needs to be installed.",
+          "url": "https://wizebot.tv/en/index"
+        },
+        {
+          "fact": "The WizeBot homepage claims that more than a million streamers have joined.",
+          "url": "https://wizebot.tv/en/index"
+        }
+      ]
+    },
+    {
+      "slug": "phantombot",
+      "name": "PhantomBot",
+      "site": "https://phantombot.dev",
+      "best_for": "Open-source bot you host yourself",
+      "pricing": "Open source; the homepage does not state a price.",
+      "free_plan": "Open source",
+      "note": "PhantomBot is an open-source Twitch bot that you download and run, with code on GitHub and a control panel plus setup guides on the project site. That is the opposite of Moobot's sign-in model: you take on hosting and updates in exchange for reading and changing the code. The vendor calls it actively developed and interactive. The project lives at phantombot.dev, and the phantom.bot address is a parked domain, not the bot's site.",
+      "sources": [
+        {
+          "fact": "PhantomBot is described by its site as an actively developed open source interactive Twitch bot.",
+          "url": "https://phantombot.dev"
+        },
+        {
+          "fact": "PhantomBot's code is on GitHub, where the vendor invites contributions.",
+          "url": "https://phantombot.dev"
+        },
+        {
+          "fact": "PhantomBot offers a downloadable latest release, a control panel and setup guides on its site.",
+          "url": "https://phantombot.dev"
+        }
+      ]
+    },
+    {
+      "slug": "firebot",
+      "name": "Firebot",
+      "site": "https://firebot.app",
+      "best_for": "Desktop bot with an effects system",
+      "pricing": "Free and open source.",
+      "free_plan": "Open source",
+      "note": "Firebot is free, open source and built as a desktop application for Twitch, with an effects system, chat moderation and a desktop interface. It suits a streamer who wants visual control over what happens on stream and is willing to run software locally, which is the reverse of Moobot's browser sign-in. The wiki, issue tracker and source sit on GitHub. You give up the hosted setup that needs no download, the thing Moobot advertises.",
+      "sources": [
+        {
+          "fact": "Firebot is a free, open source, all-in-one bot for Twitch.",
+          "url": "https://firebot.app"
+        },
+        {
+          "fact": "Firebot's wiki, issue tracking and source code are on GitHub.",
+          "url": "https://firebot.app"
+        },
+        {
+          "fact": "Firebot includes an effects system and several chat moderation features.",
+          "url": "https://firebot.app"
+        }
+      ]
+    },
+    {
+      "slug": "mix-it-up",
+      "name": "Mix It Up",
+      "site": "https://mixitup.bot/",
+      "best_for": "Free bot with a deep feature list",
+      "pricing": "Free.",
+      "free_plan": "Free",
+      "note": "Mix It Up is free, and its platform list runs to Twitch, YouTube, Kick and Velora, with documentation also covering VPZone. The homepage counts 133 features and 43 integrations, spanning commands, overlays, events, giveaways and moderation. Where Moobot keeps to Twitch, this covers several services at once, so a multichannel streamer has less to stitch together. The trade is setup time: a feature list that long needs configuring before it earns its place.",
+      "sources": [
+        {
+          "fact": "Mix It Up is a free streaming bot for Twitch, YouTube, Kick and Velora.",
+          "url": "https://mixitup.bot/"
+        },
+        {
+          "fact": "The Mix It Up homepage lists 133 features and 43 integrations.",
+          "url": "https://mixitup.bot/"
+        },
+        {
+          "fact": "Mix It Up has platform documentation for Twitch, YouTube, Kick, Velora and VPZone.",
+          "url": "https://mixitup.bot/"
+        }
+      ]
+    },
+    {
+      "slug": "streamelements",
+      "name": "StreamElements",
+      "site": "https://streamelements.com/",
+      "best_for": "Stream toolkit with a chatbot",
+      "pricing": "Pricing is not stated on the home page opened.",
+      "free_plan": "Unknown",
+      "note": "StreamElements pairs a chatbot with overlays, alerts, tipping, merchandise tools, the SE.Live plugin for OBS Studio and the Ground Control multistreaming app, across Twitch, YouTube and Facebook Gaming. The chatbot is one part of a larger stream toolkit, so the comparison with Moobot is bundle against single purpose. The home page opened shows no price, which leaves the cost of the wider platform unstated. It suits channels that already build overlays in StreamElements.",
+      "sources": [
+        {
+          "fact": "StreamElements lists overlays, tipping, chatbot, alerts and merchandise among its features for Twitch, YouTube and Facebook Gaming.",
+          "url": "https://streamelements.com/"
+        },
+        {
+          "fact": "SE.Live is a plugin for OBS Studio, and Ground Control is a multistreaming stream management companion app.",
+          "url": "https://streamelements.com/"
+        },
+        {
+          "fact": "The StreamElements home page opened does not show a price.",
+          "url": "https://streamelements.com/"
+        }
+      ]
+    }
+  ],
+  "how_to_pick": "Decide first where your chat lives. If it is Twitch only and you want a hosted bot with no install, Nightbot, WizeBot and Streamlabs Cloudbot are the closest comparisons. If chat spans Twitch, YouTube and Kick, start with Fossabot or Mix It Up, both of which list those platforms. If a Discord server carries the community, MEE6 and Dyno handle that side. If you want to own the code, PhantomBot and Firebot are the open-source pair. Price is the last check, because most of these pages do not publish figures in their text.",
+  "faqs": [
+    {
+      "q": "Which Moobot alternative works on more than Twitch?",
+      "a": "Fossabot lists Twitch, YouTube, Kick and X. Mix It Up lists Twitch, YouTube, Kick and Velora, with documentation for VPZone too. Nightbot covers Twitch, YouTube and SOOP. Moobot's own pages describe a Twitch bot, so moving to one of these widens platform reach. Check that the commands you rely on work on each service before you switch a live channel."
+    },
+    {
+      "q": "Is there a free replacement for Moobot?",
+      "a": "Fossabot says it is free and cloud hosted. Streamlabs Cloudbot and WizeBot label themselves free, and Mix It Up lists its price as Free. PhantomBot and Firebot are open source. Moobot's pages do not show a price in the text read, so compare what each free service includes rather than assuming one is cheaper than another."
+    },
+    {
+      "q": "Can I keep my commands when I move?",
+      "a": "Fossabot's site says it can import commands, timers, spam filters and blocked terms from Nightbot. No page in this pack describes an import from Moobot, so plan to rebuild commands unless a vendor confirms otherwise. Ask support before you rely on a migration tool, because import coverage differs by bot."
+    },
+    {
+      "q": "Which option runs without installing anything?",
+      "a": "Streamlabs Cloudbot operates completely in the cloud, WizeBot says no software needs installing, and Fossabot is cloud hosted. PhantomBot is a download, and Firebot is a desktop app. Moobot itself advertises no download at sign-up. A cloud bot keeps working when your PC is off, which matters for timers and moderation."
+    },
+    {
+      "q": "What do the Discord bots have to do with a Twitch bot?",
+      "a": "MEE6 and Dyno manage Discord servers, not Twitch chat. They are alternatives when the community conversation happens in Discord and the Twitch bot only needs to cover stream chat. A channel can run one of each: Moobot for Twitch and MEE6 or Dyno for the server. The question is which service holds your members, not which bot has more commands."
+    }
+  ]
+}

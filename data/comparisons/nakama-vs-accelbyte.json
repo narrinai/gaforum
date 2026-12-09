@@ -1,0 +1,160 @@
+{
+  "slug": "nakama-vs-accelbyte",
+  "a": "nakama",
+  "b": "accelbyte",
+  "a_name": "Nakama",
+  "b_name": "AccelByte",
+  "a_site": "https://heroiclabs.com/",
+  "b_site": "https://accelbyte.io/",
+  "category": "best-game-backend-platforms",
+  "title": "Nakama vs AccelByte: Open Source or Managed Backend in 2026",
+  "description": "Nakama is an open source backend with a self-host download. AccelByte is a managed service for games with a free development tier and usage-based billing.",
+  "published": "2026-12-09",
+  "intro": "Nakama is described on its homepage as an open source game backend for social multiplayer games, offered as a download and install with a Pricing link but no license name on the page. AccelByte is a multiplatform game backend as a service with modular online services, a free development allowance of 30 CCU and usage-based pricing that scales with peak concurrent players. The choice is mostly about who operates the backend and how costs are metered.",
+  "verdict": "Nakama fits teams that want source access and server logic in JavaScript, Go or Lua, and that can handle their own operations or find a host. AccelByte fits teams that want managed player, economy and multiplayer services with a free development phase, and that accept usage-based billing tied to peak concurrency. Compliance evidence and public scale claims differ.",
+  "pick_a": "Pick Nakama if you want an open source backend you can download and run yourself, with server customization in JavaScript, Go or Lua and no per-player meter shown on the page.",
+  "pick_b": "Pick AccelByte if you want managed modular services, a free development phase for the first 30 CCU and a published usage-based estimate, and you do not want to operate the backend.",
+  "rows": [
+    {
+      "label": "Company and base",
+      "a": "The opened homepage does not name a company or headquarters.",
+      "b": "The opened homepage does not name a headquarters; the product is described as a multiplatform backend as a service."
+    },
+    {
+      "label": "Pricing model",
+      "a": "Open source, with a Pricing link and a Download and Install Nakama OSS option; no license name on the page.",
+      "b": "Usage-based, scaling with peak concurrent players."
+    },
+    {
+      "label": "Entry price or terms",
+      "a": "No price is shown; the page offers the OSS download.",
+      "b": "First 30 CCU free during development; no monthly platform fee on Public Cloud after the trial; an estimate of about $350 per month for 50,000 monthly players with peak concurrency of about 500, labeled as an estimate."
+    },
+    {
+      "label": "Free option",
+      "a": "Download and install Nakama OSS.",
+      "b": "Free trial and the first 30 CCU free during development."
+    },
+    {
+      "label": "Platforms",
+      "a": "Apple, Android, Steam, PlayStation, Xbox, Nintendo, HTML5, Windows, Apple Vision Pro, Microsoft HoloLens and Oculus.",
+      "b": "Windows, PlayStation, Xbox, Android, Apple, Nintendo Switch and Linux; 15+ platform integrations; Unity, Unreal and other engines."
+    },
+    {
+      "label": "Main strength",
+      "a": "Social gameplay, multiplayer and competitive communities, with server customization in JavaScript, Go and Lua.",
+      "b": "Modular online services for player accounts, cloud save, achievements, leaderboards, matchmaking, sessions, entitlements and multiplayer servers."
+    },
+    {
+      "label": "Main limit",
+      "a": "The homepage names no license and no price, so self-host costs and terms are not on the page.",
+      "b": "Costs rise with peak concurrency, and the $350 figure is labeled as an estimate rather than a quote."
+    },
+    {
+      "label": "Best for",
+      "a": "Teams that want an open source backend they can run and customize.",
+      "b": "Studios that want modular managed services and a free development phase."
+    },
+    {
+      "label": "Customization",
+      "a": "JavaScript, Go and Lua for server logic.",
+      "b": "A scripting or server-code model is not described on the opened homepage."
+    },
+    {
+      "label": "Scale and customer claims",
+      "a": "Vendor claims 15m+ SDK downloads, $5b+ annual games revenue and 2m+ peak CCU; trusted-by list includes Electronic Arts, Paradox Interactive, Remedy, Zynga, Halfbrick, Bandai Namco and Mattel.",
+      "b": "Vendor claims 120+ studios and 250+ titles live or in production; named customers include 2K, Krafton, SNK and Telltale Games."
+    },
+    {
+      "label": "Compliance",
+      "a": "Footer shows a SOC 2 Type II Certified badge.",
+      "b": "Not stated on the opened homepage."
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Open source download against managed services",
+      "text": [
+        "Nakama's homepage offers a Download and Install Nakama OSS option and a Pricing link, and it describes the product as open source. It does not name a license on the page opened for this comparison, so a legal review needs the repository or a vendor answer. The homepage also does not say who operates the software.",
+        "AccelByte presents itself as a multiplatform game backend as a service with modular online services. That means the vendor runs the platform, and the customer buys access to features such as player accounts, cloud save, leaderboards and matchmaking. The operational burden sits with the vendor, not the studio."
+      ]
+    },
+    {
+      "h2": "What the pricing pages say",
+      "text": [
+        "AccelByte gives more pricing detail than Nakama. The first 30 CCU are free during development, and there is no monthly platform fee on Public Cloud after the trial. Pricing is usage-based and scales with peak concurrent players, with an estimate of about $350 per month for 50,000 monthly players and peak concurrency of about 500. The page labels that figure as an estimate.",
+        "Nakama's homepage does not show a price or a free-tier statement. The Pricing link and the OSS download are the two commercial paths visible on the page. A team that wants a managed Nakama host, or a support contract, will need to follow the link or ask the vendor."
+      ]
+    },
+    {
+      "h2": "Customization and feature coverage",
+      "text": [
+        "Nakama lists server customization in JavaScript, Go and Lua. That matters for teams with custom matchmaking, economy rules or social features that do not map cleanly to a fixed service catalog.",
+        "AccelByte lists a long feature set: player accounts, cloud save, achievements, leaderboards, matchmaking, game sessions, entitlements and multiplayer servers. The opened homepage does not describe a scripting model, so a team that needs custom server code should check the documentation before choosing the managed route."
+      ]
+    },
+    {
+      "h2": "Scale claims, customers and compliance",
+      "text": [
+        "Nakama's homepage claims 15m+ SDK downloads, $5b+ annual games revenue and 2m+ peak CCU, and its trusted-by list names Electronic Arts, Paradox Interactive, Remedy, Zynga, Halfbrick, Bandai Namco and Mattel. These are vendor claims, not independent audits.",
+        "AccelByte claims 120+ studios and 250+ titles live or in production, with 2K, Krafton, SNK and Telltale Games named as customers. Nakama's footer shows a SOC 2 Type II Certified badge. No compliance statement appears on the AccelByte homepage opened for this page."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is Nakama free to use?",
+      "a": "The homepage offers a Download and Install Nakama OSS option and calls the product open source, but it does not name a license or a price on the opened page. A team that needs legal or commercial certainty should check the repository and the Pricing link rather than assume a free commercial license."
+    },
+    {
+      "q": "How does AccelByte charge?",
+      "a": "AccelByte uses usage-based pricing that scales with peak concurrent players. The first 30 CCU are free during development, and there is no monthly platform fee on Public Cloud after the trial. The homepage gives an estimate of about $350 per month for 50,000 monthly players with peak concurrency of about 500, labeled as an estimate."
+    },
+    {
+      "q": "Which one lets me write custom server logic?",
+      "a": "Nakama states server customization in JavaScript, Go and Lua. AccelByte's opened homepage lists modular services but does not describe a scripting model. If custom server code is central to your design, ask both vendors for documentation and examples before you commit."
+    },
+    {
+      "q": "Which has wider platform support?",
+      "a": "AccelByte lists Windows, PlayStation, Xbox, Android, Apple, Nintendo Switch and Linux, with 15+ platform integrations and Unity, Unreal and other engines. Nakama lists Apple, Android, Steam, PlayStation, Xbox, Nintendo, HTML5, Windows, Apple Vision Pro, Microsoft HoloLens and Oculus. The lists use different categories, so map them to your targets."
+    },
+    {
+      "q": "Do the vendors publish compliance certifications?",
+      "a": "Nakama's footer shows a SOC 2 Type II Certified badge. AccelByte's opened homepage does not state a compliance certification. Treat both as vendor statements and request the current report or certificate if your publisher or platform holder requires one."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Nakama is described on its homepage as a popular scalable open source game backend for building social multiplayer games.",
+      "url": "https://heroiclabs.com/"
+    },
+    {
+      "fact": "The homepage offers 'Download and Install Nakama OSS'; it names no license and no price.",
+      "url": "https://heroiclabs.com/"
+    },
+    {
+      "fact": "The homepage lists Electronic Arts, Paradox Interactive, Remedy, Zynga, Halfbrick, Bandai Namco and Mattel as trusted by.",
+      "url": "https://heroiclabs.com/"
+    },
+    {
+      "fact": "The homepage claims 15m+ SDK downloads, $5b+ annual games revenue and 2m+ peak CCU.",
+      "url": "https://heroiclabs.com/"
+    },
+    {
+      "fact": "AccelByte describes itself on the homepage as a multiplatform game backend that provides modular online services for game developers.",
+      "url": "https://accelbyte.io/"
+    },
+    {
+      "fact": "The homepage says the first 30 CCU are free during development and there is no monthly platform fee on Public Cloud after the trial.",
+      "url": "https://accelbyte.io/"
+    },
+    {
+      "fact": "The homepage says pricing is usage-based and scales with peak concurrent players, with an estimate of about $350 per month for 50,000 monthly players, labeled as an estimate.",
+      "url": "https://accelbyte.io/"
+    },
+    {
+      "fact": "The homepage lists Windows, PlayStation, Xbox, Android, Apple, Nintendo Switch and Linux, with 15+ platform integrations.",
+      "url": "https://accelbyte.io/"
+    }
+  ]
+}

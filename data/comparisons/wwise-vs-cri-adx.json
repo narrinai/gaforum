@@ -1,0 +1,167 @@
+{
+  "slug": "wwise-vs-cri-adx",
+  "a": "wwise",
+  "b": "cri-adx",
+  "a_name": "Wwise",
+  "b_name": "CRI ADX",
+  "a_site": "https://www.audiokinetic.com/en/",
+  "b_site": "https://game.criware.com/",
+  "category": "best-game-audio-middleware",
+  "title": "Wwise vs CRI ADX: A Published License Ladder vs an Unlisted Price",
+  "description": "Wwise publishes a license ladder from a free Indie plan to Platinum at USD 45,000. CRI ADX lists no price but names consoles, mobile and 10,000+ titles.",
+  "published": "2026-12-09",
+  "intro": "Wwise pricing is a four-tier ladder with a free Indie entry, reaching Platinum at USD 45,000 for the first platform. CRI Middleware's CRI ADX page describes audio middleware for games and embedded systems with streaming playback and runtime control, but carries no price. CRI's about page lists consoles, PCs, mobile devices and embedded systems, and its homepage claims more than 10,000 titles. One comparison is arithmetic; the other needs a conversation with the vendor.",
+  "verdict": "A team that wants to budget from a web page can work through Wwise's Indie, Pro, Premium and Platinum tiers and count its platforms. A team drawn to CRI ADX for its embedded reach, its Sofdec and LipSync suite or its 10,000-title history must request pricing directly. The two products may both fit a game, but only one lets a producer build a first-year estimate without an email.",
+  "pick_a": "Pick Wwise if you want a published license ladder, a free Indie tier up to a $250K production budget, and a per-platform price you can calculate before the first build.",
+  "pick_b": "Pick CRI ADX if streaming playback, precise runtime control and the CRIWARE suite with Sofdec and LipSync fit your target platforms, and you are ready to request a quote that includes consoles or embedded systems.",
+  "rows": [
+    {
+      "label": "Company",
+      "a": "Audiokinetic",
+      "b": "CRI Middleware Co., Ltd."
+    },
+    {
+      "label": "Headquarters",
+      "a": "Not stated on the pages opened",
+      "b": "Japan"
+    },
+    {
+      "label": "License model",
+      "a": "One-time license per title and per platform",
+      "b": "Not stated on the pages opened"
+    },
+    {
+      "label": "Entry price and tiers",
+      "a": "Indie free up to $250K production budget; Pro $8,000 first platform plus $4,000 each extra; Premium $25,000 plus $17,000; Platinum $45,000 plus $23,000",
+      "b": "Not shown on the pages opened"
+    },
+    {
+      "label": "Free option",
+      "a": "Indie plan, described as free for qualifying projects",
+      "b": "Not stated on the pages opened"
+    },
+    {
+      "label": "Platforms",
+      "a": "Multiple platforms; a license is required per platform used",
+      "b": "Consoles, PCs, mobile devices and embedded systems, per the about page"
+    },
+    {
+      "label": "Extras",
+      "a": "Premium plug-ins, Sound Engine source access with a support package, support plans, royalty-free option",
+      "b": "Sound xR Core by Yamaha, Sofdec video middleware and LipSync in the CRIWARE suite"
+    },
+    {
+      "label": "Track record",
+      "a": "Not stated on the pages opened",
+      "b": "More than 10,000 titles; ADX launched in 1995; CRI founded in 2001"
+    },
+    {
+      "label": "Main strength",
+      "a": "A published per-platform license ladder with a free Indie entry",
+      "b": "Streaming playback, runtime control and the CRIWARE suite for embedded platforms"
+    },
+    {
+      "label": "Main limit",
+      "a": "Prices rise with every platform and the top tier starts at $45,000",
+      "b": "No price or free-tier details on the pages opened"
+    },
+    {
+      "label": "Best for",
+      "a": "Teams that want to price licenses per platform before committing",
+      "b": "Teams targeting embedded hardware or wanting the CRIWARE suite"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "What each vendor puts on the page",
+      "text": [
+        "Audiokinetic's pricing page lists Indie, Pro, Premium and Platinum plans, each with a starting price. The Indie plan is free for projects with a production budget up to $250K and includes unlimited sound files and the first platform.",
+        "CRI's pages describe ADX as audio middleware for real-time interactive applications, with streaming playback and precise runtime control across games and embedded platforms. The pages opened do not show a price for any edition."
+      ]
+    },
+    {
+      "h2": "The per-platform arithmetic",
+      "text": [
+        "Wwise prices are quoted per platform. Pro starts at $8,000 for the first platform and $4,000 for each extra, for projects with a production budget up to $2M. Premium starts at $25,000 and $17,000, and Platinum at $45,000 and $23,000, with no budget cap.",
+        "A three-platform launch pays the first-platform fee once and adds two extra-platform fees. Do that sum for every tier before choosing, because the gap between Pro and Premium widens with each platform."
+      ]
+    },
+    {
+      "h2": "The CRIWARE suite and embedded reach",
+      "text": [
+        "CRI's about page says the company was founded in 2001 and specializes in middleware for real-time interactive applications. Its timeline says ADX launched in 1995 during work on the Sega Saturn, which makes it a long-running audio middleware line.",
+        "The homepage says CRI powers more than 10,000 titles. The feature list names Sound xR Core by Yamaha, Sofdec video middleware and LipSync, all under the CRIWARE suite, and the about page lists consoles, PCs, mobile devices and embedded systems."
+      ]
+    },
+    {
+      "h2": "Support and source access",
+      "text": [
+        "Audiokinetic lists support plans and source code access for the Sound Engine with a support package. Those options matter to teams that must patch or audit middleware themselves, and they are part of the paid relationship rather than the free tier.",
+        "The CRI pages opened do not describe a support plan or source access. Ask the vendor directly if your platform certification requires either. A missing price and missing support terms are separate gaps."
+      ]
+    },
+    {
+      "h2": "A decision path for an audio lead",
+      "text": [
+        "Write down the platforms, the production budget and the expected title count. Run those through Wwise's published tiers. If the result is acceptable, the vendor page has done its job and the remaining questions are technical.",
+        "If CRI ADX is the technical favorite, prepare a quote request that names the platforms, the title count and the support level you need. Without a published price, the comparison cannot be completed from web pages alone."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is Wwise free for small projects?",
+      "a": "Audiokinetic's Indie plan is free for projects with a production budget up to $250K. It includes unlimited sound files and the first platform. Above that budget, Pro starts at $8,000 for the first platform and $4,000 for each extra platform."
+    },
+    {
+      "q": "What does Wwise Platinum cost?",
+      "a": "The pricing page lists Platinum at $45,000 for the first platform and $23,000 for each extra platform, with no production budget cap. Premium starts at $25,000 and $17,000 for each extra platform. Add the cost of support plans if you need them."
+    },
+    {
+      "q": "Does CRI ADX publish a price?",
+      "a": "No price appears on the CRI pages opened for this comparison. The homepage and about page describe the product, its platforms and its title count, but not licensing costs. Request a quote from CRI Middleware and ask what the quote covers."
+    },
+    {
+      "q": "Which tool names more platforms?",
+      "a": "CRI's about page lists consoles, PCs, mobile devices and embedded systems. Wwise's page says multiple platforms and requires a license per platform used, without naming them in the text opened. Check Wwise's platform details page for the current list of supported platforms."
+    },
+    {
+      "q": "How old is CRI ADX?",
+      "a": "CRI's about page timeline says ADX launched in 1995 while the company took part in Sega Saturn development. CRI Middleware itself was founded in 2001. The Wwise pages opened do not give a comparable launch date, so the two cannot be ranked on age from these pages."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Audiokinetic offers Wwise for Games with an Indie plan that is free for projects with a production budget up to $250K.",
+      "url": "https://www.audiokinetic.com/en/wwise/pricing/for-games/"
+    },
+    {
+      "fact": "Wwise Pro licenses start at $8,000 for the first platform and $4,000 for each extra platform, for projects with a production budget up to $2M.",
+      "url": "https://www.audiokinetic.com/en/wwise/pricing/for-games/"
+    },
+    {
+      "fact": "Wwise Premium and Platinum licenses start at $25,000 and $45,000 for the first platform, with no production budget cap for Premium and Platinum.",
+      "url": "https://www.audiokinetic.com/en/wwise/pricing/for-games/"
+    },
+    {
+      "fact": "Audiokinetic's pricing page lists Indie, Pro, Premium and Platinum plans, each with a starting price on the page.",
+      "url": "https://www.audiokinetic.com/en/wwise/pricing/"
+    },
+    {
+      "fact": "ADX is CRIWARE's audio middleware for real-time interactive applications, providing streaming playback and precise runtime control across games and embedded platforms.",
+      "url": "https://game.criware.com/"
+    },
+    {
+      "fact": "CRI Middleware was founded in 2001 and is a technology company specializing in middleware for real-time interactive applications.",
+      "url": "https://game.criware.com/about-cri"
+    },
+    {
+      "fact": "The CRI about page timeline says ADX was launched in 1995 while CRI took part in the development of the Sega Saturn.",
+      "url": "https://game.criware.com/about-cri"
+    },
+    {
+      "fact": "The CRI homepage says it powers more than 10,000 titles and invites questions through its contact page; pricing is not shown on the pages opened.",
+      "url": "https://game.criware.com/"
+    }
+  ]
+}
