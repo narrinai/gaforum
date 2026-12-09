@@ -5,11 +5,11 @@ export const METRICS_DATE = "9 Dec 2026";
 export const SITE_NAME = { ep: "European Purpose", tke: "The Knowledge Engineers", ti: "The Interregnum", atc: "AI Tool Compare", stp: "Same Team Partners", fv: "FreeVector", mic: "MiCandidate", gaf: "GA Forum" };
 export const METRICS = {
   ep: { answers: 2900, approx: true },
-  tke: { answers: 764 },
-  ti: { answers: 340, date: "8 Dec 2026" },
-  atc: { answers: 538 },
-  stp: { answers: 246, focus: "mainly for HR topics" },
-  fv: { answers: 176 },
+  tke: { answers: 773 },
+  ti: { answers: 350 },
+  atc: { answers: 545 },
+  stp: { answers: 252, focus: "mainly for HR topics" },
+  fv: { answers: 186 },
 };
 export const PORTFOLIO = ["ep", "tke", "ti", "atc", "stp", "fv"];
 export const ALL_SITES = ["ep", "tke", "ti", "atc", "stp", "fv", "mic", "gaf"];
