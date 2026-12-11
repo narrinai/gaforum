@@ -8,7 +8,7 @@
   "reviewed": "2026-11-18",
   "summary_line": "AI clippers, in-game capture apps and editors that turn broadcasts and gameplay into vertical shorts for TikTok, Reels and YouTube Shorts.",
   "definition": "A clip and highlight editor for streamers finds or records the best moments of a broadcast or play session and turns them into short, often vertical, videos for TikTok, Instagram Reels and YouTube Shorts. Some tools capture clips while you play, others use AI on a finished stream, and others are general editors for polishing the result.",
-  "intro": "Streaming produces hours of video and a few minutes worth sharing. The work is finding those minutes, cutting them, adding captions and re-framing for a phone screen. This ranking looks at ten tools for that job, covering stream-based AI clippers, in-game capture apps and general editors. We read each vendor's homepage, pricing page and feature listing, compared what is published about sources, platforms and plans, and did not run the products ourselves. Vendor claims are attributed to the vendor. Placement reflects fit for a working streamer who wants vertical clips with the least manual work. Where a price was missing from the page we read, we state that instead of guessing, and we left out tools whose pages we could not verify.",
+  "intro": "Streaming produces hours of video and a few minutes worth sharing. The work is finding those minutes, cutting them, adding captions and re-framing for a phone screen. This ranking looks at eleven tools for that job, covering stream-based AI clippers, in-game capture apps and general editors. We read each vendor's homepage, pricing page and feature listing, compared what is published about sources, platforms and plans, and did not run the products ourselves. Vendor claims are attributed to the vendor. Placement reflects fit for a working streamer who wants vertical clips with the least manual work. Where a price was missing from the page we read, we state that instead of guessing, and we left out tools whose pages we could not verify.",
   "criteria": [
     {
       "heading": "Where the footage comes from",
@@ -28,7 +28,7 @@
     }
   ],
   "market_notes": [
-    "Counting the ten tools, eight offer some free entry: Medal is free on PC, StreamLadder, Eklipse, Vizard and CapCut list free plans, Outplayed has a free tier with ads, OpusClip gives a free trial without a card, and OBS Studio is open source. Only StreamLadder ($15 to $39 a month) and Vizard (free with 60 credits a month) show actual amounts on the pages we read. The others list plan names but not figures, and the two graphics-card apps list no price at all.",
+    "Counting the eleven tools, nine offer some free entry: Medal is free on PC, StreamLadder, Eklipse, Vizard and CapCut list free plans, Outplayed has a free tier with ads, ClipPrism has a free plan with 30 processing minutes a month, OpusClip gives a free trial without a card, and OBS Studio is open source. Only StreamLadder ($15 to $39 a month) and Vizard (free with 60 credits a month) show actual amounts on the pages we read. The others list plan names but not figures, and the two graphics-card apps list no price at all.",
     "The market splits into three groups. Stream-first AI clippers such as StreamLadder and Eklipse start from a broadcast and finish with vertical posts. Capture apps such as Medal, Outplayed, the NVIDIA App and AMD Software Adrenalin work during play. General editors such as CapCut and OpusClip polish or cut any video. Many creators combine one from each group, using capture or OBS for source footage and an AI clipper for the shorts. The practical trade-off is automation versus control: AI picks fast but not always well."
   ],
   "how_to_choose": [
@@ -445,6 +445,47 @@
         {
           "fact": "The homepage describes scenes made of multiple sources including window captures, browser windows, webcams and capture cards.",
           "url": "https://obsproject.com/"
+        }
+      ]
+    },
+    {
+      "slug": "clipprism",
+      "name": "ClipPrism",
+      "site": "https://www.clipprism.com/",
+      "company": "",
+      "country": "",
+      "tagline": "AI clipper for long recordings with scored, quoted suggestions",
+      "best_for": "Streamers and podcasters cutting long recordings",
+      "pricing": "Free plan with 30 processing minutes a month; Lite US$7.99 and Standard US$14.99 a month.",
+      "pricing_model": "Freemium",
+      "free_plan": "Free plan",
+      "platforms": "Web",
+      "features": [
+        "AI clip recommendations",
+        "Links from 19 platforms",
+        "Topic search",
+        "Captions and 9:16 framing"
+      ],
+      "summary": "Turns uploaded recordings or links from Twitch, YouTube and Kick into ranked clips, each with a score, transcript quote and timestamps.",
+      "verdict": "ClipPrism takes MP4, MP3 or WAV uploads and links from 19 platforms, Twitch, YouTube and Kick among them, and returns AI clip suggestions that each carry a score, a transcript quote and timestamps. That makes it easy to see why a moment was picked before cutting it. The editor adds word-level captions and 9:16 framing, and the free plan gives 30 processing minutes a month, with Lite at US$7.99 and Standard at US$14.99 a month. It suits a streamer who wants to review long broadcasts or interviews moment by moment.",
+      "weaknesses": "The free plan is capped at 30 minutes a month and 30 minutes per video, exports up to 720p and adds a ClipPrism watermark. Its pages lean toward podcasts and interviews, and the facts do not describe scheduling or posting to TikTok, Reels or Shorts.",
+      "wrong_for": "A weak match for in-game capture while you play; Medal or Outplayed record in the match, and Eklipse adds scheduled posting.",
+      "sources": [
+        {
+          "fact": "ClipPrism turns uploaded MP4, MP3 or WAV files and pasted video links into AI clip suggestions.",
+          "url": "https://www.clipprism.com/"
+        },
+        {
+          "fact": "Every ranked ClipPrism clip comes with an overall score, hook summary, transcript quote, exact timestamps and potential-issue warnings.",
+          "url": "https://www.clipprism.com/en/features"
+        },
+        {
+          "fact": "ClipPrism accepts video links from 19 platforms, including Twitch, YouTube and Kick.",
+          "url": "https://www.clipprism.com/en/pricing"
+        },
+        {
+          "fact": "ClipPrism's Free plan gives 30 processing minutes a month; Lite costs US$7.99 and Standard US$14.99 a month.",
+          "url": "https://www.clipprism.com/en/pricing"
         }
       ]
     }
