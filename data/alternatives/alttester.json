@@ -1,0 +1,226 @@
+{
+  "slug": "alttester",
+  "subject": "AltTester",
+  "subject_site": "https://alttester.com/",
+  "title": "AltTester Alternatives in 2026",
+  "published": "2026-12-12",
+  "category": "best-game-qa-and-test-automation-tools",
+  "description": "Eight game QA and test automation tools to compare with AltTester, including modl.ai, Airtest, Appium, Kobiton, BrowserStack and Testlio, with pricing notes.",
+  "intro": "AltTester is a test automation tool and service for games and apps from Altom Consulting, with support for Unity and Unreal Engine across mobile, PC, consoles, WebGL and AR/VR. Its homepage offers a free trial and a pricing link, but the opened page shows no figures. Studios look elsewhere when they need a framework that is not tied to those two engines, a real-device cloud, AI agents that play a build, or a managed testing partner. The eight options below cover those cases, from open-source automation to crowd testing, with the record for each one summarized plainly.",
+  "why_switch": [
+    "The tool is built around Unity and Unreal projects, while teams testing native apps or web builds need other drivers.",
+    "Pricing stays behind a free trial button, with no figures on the homepage for budgeting.",
+    "Teams without automation engineers may prefer AI agents that play a build without SDK integration, as modl.ai describes.",
+    "Real-device capacity for iOS and Android is sold separately by Kobiton, BrowserStack and Sauce Labs.",
+    "Studios that want a managed testing partner rather than a tool can buy crowd testing from Testlio or Applause."
+  ],
+  "picks": [
+    {
+      "slug": "modl-ai",
+      "name": "modl.ai",
+      "site": "https://modl.ai/",
+      "best_for": "AI agents that play builds",
+      "pricing": "No prices appear on the homepage; visitors are asked to book a demo or use a contact page.",
+      "free_plan": "Unknown",
+      "note": "modl.ai sends AI agents and analysts to test a game, with no SDK, plugin or code change: you upload a build and describe tasks in plain language. Runs start from a dashboard or a CI pipeline, and bug reports are generated automatically. That removes the scripting burden that an automation tool carries. You give up engine-level control and published pricing, and you depend on the vendor's bug detection claims.",
+      "sources": [
+        {
+          "fact": "modl.ai uses AI agents and analysts to automate game testing and QA, according to its homepage.",
+          "url": "https://modl.ai/"
+        },
+        {
+          "fact": "The homepage says testing needs no SDK, plugin or code change: you upload a build and define tasks in plain language.",
+          "url": "https://modl.ai/"
+        },
+        {
+          "fact": "The homepage says test runs can be started from the dashboard or triggered automatically in a CI pipeline.",
+          "url": "https://modl.ai/"
+        }
+      ]
+    },
+    {
+      "slug": "airtest-project",
+      "name": "Airtest Project",
+      "site": "https://airtest.netease.com/",
+      "best_for": "Game UI automation IDE",
+      "pricing": "Pricing is not published on the opened page.",
+      "free_plan": "Unknown",
+      "note": "Airtest IDE is a cross-platform UI automation environment with game testing among its uses, plus a Selenium plugin for web work. It runs on Windows, macOS and Ubuntu and drives Android and iOS devices. For a team that wants image-based automation without a commercial contract, it is the lightest option here. You give up a named license and stated price, since the page links repositories but says nothing about either.",
+      "sources": [
+        {
+          "fact": "The Airtest product page describes Airtest IDE as a cross-platform UI automation IDE.",
+          "url": "https://airtest.netease.com"
+        },
+        {
+          "fact": "The page lists supported platforms as Windows (64-bit and 32-bit), macOS, Ubuntu, Android and iOS.",
+          "url": "https://airtest.netease.com"
+        },
+        {
+          "fact": "The page links to GitHub and Gitee repositories for Airtest and Poco; no license is named on the page.",
+          "url": "https://airtest.netease.com"
+        }
+      ]
+    },
+    {
+      "slug": "appium",
+      "name": "Appium",
+      "site": "https://appium.io/",
+      "best_for": "Open-source UI automation",
+      "pricing": "Pricing is not stated on the opened page, and the project is described as open source.",
+      "free_plan": "Open source",
+      "note": "Appium is an open-source project and ecosystem for UI automation across iOS, Android, Tizen, browsers, macOS, Windows, Roku, tvOS and Android TV. It is the safe long-term base for a test stack because no vendor controls it, and the copyright sits with the OpenJS Foundation and contributors. You give up game-engine awareness and ready-made game test steps, so your team writes the logic that a game-specific tool supplies.",
+      "sources": [
+        {
+          "fact": "The Appium docs describe Appium as an open-source project and ecosystem of related software.",
+          "url": "https://appium.io/docs/en/latest/"
+        },
+        {
+          "fact": "The page lists supported platforms including iOS, Android, Tizen, Chrome, Firefox, Safari, macOS, Windows, Roku, tvOS and Android TV.",
+          "url": "https://appium.io/docs/en/latest/"
+        },
+        {
+          "fact": "The page attributes copyright to 'OpenJS Foundation and Appium contributors' and links the project at github.com/appium/appium.",
+          "url": "https://appium.io/docs/en/latest/"
+        }
+      ]
+    },
+    {
+      "slug": "kobiton",
+      "name": "Kobiton",
+      "site": "https://kobiton.com/",
+      "best_for": "Real mobile devices for games",
+      "pricing": "Self-serve plans start at $83 per month, a higher tier starts at $399 per month, and larger needs are quoted.",
+      "free_plan": "Unknown",
+      "note": "Kobiton provides real iOS and Android devices through a cloud or an on-premises lab, with Appium script generation, self-healing and visual and performance testing. It lists mobile gaming among its industry solutions, so the device mix is aimed partly at game teams. You gain a device fleet without buying hardware. You give up engine-level hooks and any free tier, since the record shows paid plans only.",
+      "sources": [
+        {
+          "fact": "Kobiton is a mobile device testing platform for testing mobile apps on real devices, according to its homepage.",
+          "url": "https://kobiton.com/"
+        },
+        {
+          "fact": "The pricing page lists self-serve plans starting at $83 per month and plans starting at $399 per month.",
+          "url": "https://kobiton.com/pricing/"
+        },
+        {
+          "fact": "The homepage lists Appium Script Generation and Appium Self-Healing among its capabilities.",
+          "url": "https://kobiton.com/"
+        }
+      ]
+    },
+    {
+      "slug": "browserstack",
+      "name": "BrowserStack",
+      "site": "https://www.browserstack.com/",
+      "best_for": "Browser and device cloud",
+      "pricing": "Plans start at $12.50 a month, with monthly and annual options and a free trial.",
+      "free_plan": "Free trial",
+      "note": "BrowserStack combines cross-browser testing with real iOS and Android devices in the cloud, and claims instant access to more than 3,500 browsers and devices. It fits a studio whose build includes a web client, a companion site or a mobile app alongside the game. You gain a low starting price and a free trial. You give up game-engine test hooks, because this is a generic web and app cloud.",
+      "sources": [
+        {
+          "fact": "BrowserStack offers cross-browser and real-device mobile app testing in the cloud, according to its homepage.",
+          "url": "https://www.browserstack.com/"
+        },
+        {
+          "fact": "The homepage claims instant access to 3500+ browsers and real iOS and Android devices.",
+          "url": "https://www.browserstack.com/"
+        },
+        {
+          "fact": "The pricing page title states plans start at $12.50 a month, with monthly and annual plans.",
+          "url": "https://www.browserstack.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "sauce-labs",
+      "name": "Sauce Labs",
+      "site": "https://saucelabs.com/",
+      "best_for": "Enterprise test cloud with AI",
+      "pricing": "A Try Sauce AI for Free button is shown, with no other pricing details stated.",
+      "free_plan": "Free trial",
+      "note": "Sauce Labs sells AURA, an AI platform that automates test authoring, execution and analysis, on top of a real device cloud and a virtual device cloud. That suits a larger studio with an established QA organization and enterprise procurement. You gain AI-assisted test maintenance and a mature device cloud. You give up transparent pricing and a quick self-serve start, and the customer list shows the enterprise focus.",
+      "sources": [
+        {
+          "fact": "The Sauce Labs homepage copyright line reads '© 2026 Sauce Labs Inc.'.",
+          "url": "https://saucelabs.com"
+        },
+        {
+          "fact": "The homepage describes AURA as an AI platform that automates test authoring, execution and analysis for enterprise software releases.",
+          "url": "https://saucelabs.com"
+        },
+        {
+          "fact": "The homepage names Bank of America, Microsoft, Walmart, Splunk, Indeed and Domino's among its customers.",
+          "url": "https://saucelabs.com"
+        }
+      ]
+    },
+    {
+      "slug": "testlio",
+      "name": "Testlio",
+      "site": "https://www.testlio.com/",
+      "best_for": "Managed testing with real testers",
+      "pricing": "No prices appear on the opened pricing page, which links to contact sales.",
+      "free_plan": "Unknown",
+      "note": "Testlio combines a managed model, a curated community of testers and a testing platform, with coverage of mobile, web, voice, conversational AI, streaming and location testing. LeoSuccess, its AI copilot, handles test cases, plans and issues by conversation. You gain human testers who can judge fun, feel and visual quality. You give up direct control of the test run and any published price, since the pricing page only offers a sales contact.",
+      "sources": [
+        {
+          "fact": "Testlio describes itself as a software testing partner with a managed model and a curated community of expert testers.",
+          "url": "https://www.testlio.com/"
+        },
+        {
+          "fact": "The homepage announces LeoSuccess, an AI copilot for managing test cases, plans and issues in plain language.",
+          "url": "https://www.testlio.com/"
+        },
+        {
+          "fact": "The opened pricing page shows no prices and links to Contact sales.",
+          "url": "https://www.testlio.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "applause",
+      "name": "Applause",
+      "site": "https://applause.com/",
+      "best_for": "Managed quality at scale",
+      "pricing": "Contracts are tailored to complexity, solution mix and scale, and no free plan is stated.",
+      "free_plan": "Unknown",
+      "note": "Applause is a managed software testing and digital quality provider that mixes real-world testing, AI and automation, with functional, accessibility, localization and crowdtesting services. It is the option for a publisher that wants a partner to own test coverage rather than a tool to license. You gain scale and process. You give up self-serve access and a visible price, and the homepage does not describe a playtesting product.",
+      "sources": [
+        {
+          "fact": "Applause App Quality, Inc. is named as the company on the Applause homepage.",
+          "url": "https://applause.com"
+        },
+        {
+          "fact": "The homepage describes Applause as a managed software testing and digital quality provider combining real-world testing, AI and automation.",
+          "url": "https://applause.com"
+        },
+        {
+          "fact": "The homepage states 'Contracts are tailored based on complexity, solution mix and the scale of your needs'.",
+          "url": "https://applause.com"
+        }
+      ]
+    }
+  ],
+  "how_to_pick": "Start with how much engineering time you can spend. If the answer is little, modl.ai, Testlio and Applause remove scripting but require a vendor contract. If you have automation engineers, Appium and Airtest give them free building blocks, while Kobiton, BrowserStack and Sauce Labs supply devices to run against. Check engine support first: only AltTester's record names Unity and Unreal. Then match device coverage to your build, and ask for a trial before committing to a managed partner.",
+  "faqs": [
+    {
+      "q": "What does AltTester cost?",
+      "a": "Its homepage shows a Pricing link and a Start Free Trial button, but no prices or free-plan details on the opened page. Budget talks therefore start with the vendor. The page does name Rovio, Tripledot Studios, MAG Interactive and Space Go as customers."
+    },
+    {
+      "q": "Which alternative tests a game without writing automation code?",
+      "a": "modl.ai says its AI agents play an uploaded build with no SDK, plugin or code change, and tasks are defined in plain language. Applause and Testlio sell managed testing with human testers. Both routes trade engineering time for a vendor contract, though neither publishes prices."
+    },
+    {
+      "q": "Can I use a general mobile testing cloud for a game?",
+      "a": "Yes, with limits. Kobiton, BrowserStack and Sauce Labs provide real iOS and Android devices and automation clouds. None of the three records lists Unity or Unreal support, so you supply the test logic that game-specific tooling provides."
+    },
+    {
+      "q": "Is there an open-source option?",
+      "a": "Appium describes itself as an open-source project and ecosystem for UI automation across mobile, browser, desktop and TV platforms. Airtest links GitHub and Gitee repositories but names no license on its page. For game-specific automation, check whether the framework supports your engine before committing."
+    },
+    {
+      "q": "Which pick suits a studio shipping on consoles?",
+      "a": "AltTester lists consoles among its platforms. Cloud device farms such as Kobiton, BrowserStack and Sauce Labs focus on iOS and Android. For console coverage, ask the vendor directly, because the other records here do not name consoles."
+    }
+  ]
+}

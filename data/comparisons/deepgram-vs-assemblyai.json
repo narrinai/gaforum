@@ -1,0 +1,129 @@
+{
+  "slug": "deepgram-vs-assemblyai",
+  "a": "deepgram",
+  "b": "assemblyai",
+  "a_name": "Deepgram",
+  "b_name": "AssemblyAI",
+  "a_site": "https://deepgram.com/",
+  "b_site": "https://www.assemblyai.com/",
+  "category": "best-live-captioning-and-translation-for-livestreams",
+  "title": "Deepgram vs AssemblyAI: Speech APIs for Live Captions in 2026",
+  "description": "Deepgram gives a $200 credit then per-use rates; AssemblyAI bills per product with a free API trial. Compare speech API models for stream caption work.",
+  "intro": "Deepgram and AssemblyAI both sell speech recognition through an API, which makes them candidates for the transcription step behind live captions. Deepgram offers speech-to-text, text-to-speech and voice agent APIs, with a $200 credit and pay-as-you-go pricing after it. AssemblyAI provides AI models to transcribe and understand speech, also through an API, with a text-to-speech model for voice agents and pay-as-you-go pricing by product. Neither vendor page we read describes a caption overlay or a translation product, so this page compares the APIs and marks that gap.",
+  "verdict": "Choose Deepgram when a $200 credit with no card, no minimum and no expiry is the easiest way to start, and prepaid annual credits fit your finance team. Choose AssemblyAI when you prefer to buy per product after a free API trial and want a custom plan through sales. Neither record confirms caption rendering or translation, so plan to build the overlay yourself and test word timing before a live event.",
+  "pick_a": "Pick Deepgram if you want to prototype immediately on a credit, then move to usage billing with prepaid annual options from $4,000 per year.",
+  "pick_b": "Pick AssemblyAI if you want to test the API free, buy transcription and audio intelligence as separate products, and talk to sales for a custom plan.",
+  "rows": [
+    {
+      "label": "Company",
+      "a": "Not named on the pages opened",
+      "b": "Not named on the pages opened"
+    },
+    {
+      "label": "Core offer",
+      "a": "Speech-to-text, text-to-speech and voice agent APIs",
+      "b": "Models to transcribe and understand speech, plus text-to-speech for voice agents"
+    },
+    {
+      "label": "Free entry",
+      "a": "$200 credit, no credit card required to start",
+      "b": "The API can be tried for free"
+    },
+    {
+      "label": "Pricing basis",
+      "a": "Pay-as-you-go after the credit, with no minimums and no expiration",
+      "b": "Pay-as-you-go by product"
+    },
+    {
+      "label": "Published amounts",
+      "a": "Pre-paid annual credits from $4,000+ per year",
+      "b": "No per-hour rates on the page opened"
+    },
+    {
+      "label": "Audio intelligence",
+      "a": "Listed as part of the platform",
+      "b": "Listed as a product"
+    },
+    {
+      "label": "Caption or translation product",
+      "a": "Not described on the page opened",
+      "b": "Not described on the page opened"
+    },
+    {
+      "label": "Best for",
+      "a": "Teams that want a credit to start and annual prepay",
+      "b": "Teams that want to try the API free and buy per product"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "What a caption pipeline actually needs",
+      "text": [
+        "A live caption on a stream is assembled from several parts: audio capture, a speech-to-text service, timing data, a render layer and, for translation, a second model. Deepgram and AssemblyAI can supply the recognition step. Neither page we opened describes caption display, speaker overlay or translation, so those pieces remain your build or another vendor's product.",
+        "That matters when reading the category label. A speech API is necessary for captions, not sufficient. Ask each vendor for streaming transcription, word-level timestamps and interim results, since a caption that appears three seconds late is worse than no caption at all."
+      ]
+    },
+    {
+      "h2": "Two ways to buy the same hour of audio",
+      "text": [
+        "Deepgram starts with a $200 credit and then bills usage with no minimums, no expiration and no card needed to begin. It also sells pre-paid credits for the year from $4,000 and up, which suits a team that knows its annual volume and would rather pay upfront.",
+        "AssemblyAI bills pay-as-you-go by product, so transcription, audio intelligence and text-to-speech are priced as separate items, and the API can be tried free first. A custom plan is available through sales. The two models differ mainly in commitment: Deepgram's prepay rewards planning, AssemblyAI's per-product billing keeps each line visible."
+      ]
+    },
+    {
+      "h2": "Features the vendors name",
+      "text": [
+        "Deepgram lists speech-to-text, text-to-speech and a voice agent API, plus audio intelligence. That combination points at interactive voice products as well as transcription, such as an agent that listens and replies in a stream.",
+        "AssemblyAI names speech-to-text, text-to-speech, audio intelligence and an API reference, with the same emphasis on understanding speech rather than only transcribing it. Both offer more than raw recognition, but the pages we read do not break down which intelligence features are included at which price, so ask for the current product list."
+      ]
+    },
+    {
+      "h2": "What to test before a live show",
+      "text": [
+        "Record ten minutes of your own stream audio: game sound, music, overlapping voices and a noisy mic. Run it through both APIs and measure how long each takes to return text, how it handles names and slang from your community, and how it punctuates. Vendor pages say nothing about latency, so only your test answers it.",
+        "Then price the same ten hours of audio on both. Include the translation step if you need one, and add engineering time for the overlay. A cheaper per-hour rate can lose to a service that returns stable word timings, because unstable timing is what makes captions jump."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do these tools produce captions I can display on a stream?",
+      "a": "Their pages describe speech APIs, not caption products. You would use the API to transcribe audio and build or buy the overlay that displays text. Ask each vendor about streaming transcription and word timestamps, which a caption layer needs."
+    },
+    {
+      "q": "Which has the simpler free start?",
+      "a": "Deepgram offers a $200 credit with no card required, no minimums and no expiration. AssemblyAI says the API can be tried for free. Both are trial paths rather than free tiers for production, so check limits before running an event."
+    },
+    {
+      "q": "Is translation included?",
+      "a": "Neither page we opened describes a translation product. Both are speech transcription and understanding APIs. If your stream needs captions in another language, plan a separate translation step and test how it handles the latency of a live show."
+    },
+    {
+      "q": "How does annual pricing work?",
+      "a": "Deepgram lists pre-paid credits for the year from $4,000 and up, on top of its pay-as-you-go option. AssemblyAI describes pay-as-you-go pricing by product plus custom plans through sales. Ask both for a quote based on your monthly audio hours."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Deepgram offers speech-to-text, text-to-speech and voice agent APIs for enterprise voice AI.",
+      "url": "https://deepgram.com/"
+    },
+    {
+      "fact": "Deepgram's pricing page states a free $200 credit, then pay-as-you-go pricing with no card required to start.",
+      "url": "https://deepgram.com/pricing"
+    },
+    {
+      "fact": "Deepgram's pricing page lists pre-paid credits for the year from $4,000+ per year.",
+      "url": "https://deepgram.com/pricing"
+    },
+    {
+      "fact": "AssemblyAI provides AI models to transcribe and understand speech, offered through an API.",
+      "url": "https://www.assemblyai.com/"
+    },
+    {
+      "fact": "AssemblyAI's pricing page describes pay-as-you-go pricing by product, with the option to try the API for free or contact sales for a custom plan.",
+      "url": "https://www.assemblyai.com/pricing"
+    }
+  ],
+  "published": "2026-12-12"
+}

@@ -1,0 +1,277 @@
+{
+  "slug": "livekit",
+  "subject": "LiveKit",
+  "subject_site": "https://livekit.com/",
+  "title": "LiveKit Alternatives in 2026",
+  "published": "2026-12-12",
+  "description": "Ten live video APIs and SDKs to compare with LiveKit, including Mux, Amazon IVS, api.video, Cloudflare Stream, Agora and Twilio, with published rates noted.",
+  "category": "best-live-streaming-apis-and-sdks",
+  "intro": "LiveKit is an open source framework and developer platform for building, testing, deploying, scaling and observing voice, video and physical AI agents. Its free plan includes 1,000 agent session minutes per month with no credit card, and paid plans are quoted through sales rather than listed. Teams look at other vendors when they want a managed pipeline with published per-minute rates, when the job is broadcast rather than two-way conversation, or when the stack already sits on one cloud. This page sets out ten alternatives, ordered for small studios and event teams, with the rates and limits each vendor prints on its own pages.",
+  "why_switch": [
+    "You want a managed video API with published per-minute rates instead of custom pricing through sales.",
+    "The workload is one-way broadcast to a large audience rather than interactive agent sessions.",
+    "Your infrastructure already runs on AWS or Cloudflare and you prefer video on the same bill.",
+    "You want prebuilt UI components for classrooms, watch parties or two-way streams.",
+    "Your team is building voice AI and prefers an open agent framework with optional managed hosting.",
+    "You need voice, messaging and contact center products from a single communications account."
+  ],
+  "picks": [
+    {
+      "slug": "mux",
+      "name": "Mux",
+      "site": "https://www.mux.com/",
+      "best_for": "Managed live video with clear rates",
+      "pricing": "Pay as you go with no platform or per-seat fee, a $20 monthly usage credit, and 100,000 delivery minutes free each month.",
+      "free_plan": "Free",
+      "note": "Mux is the closest managed substitute for teams that want live and on-demand video behind one API without running media servers. Its pricing page publishes usage rates, with live 1080p Plus encoding at $0.03125 per minute and storage at $0.003 per minute per month. You gain per-minute transparency and a player. You give up the open-source route entirely: there is no self-hosted edition in the record, and the lowest committed plan is $20 per month for a $100 credit.",
+      "sources": [
+        {
+          "fact": "Mux is a video API platform for developers covering streaming, moderation, search, analytics and video transformation.",
+          "url": "https://www.mux.com/"
+        },
+        {
+          "fact": "The pricing page lists live 1080p Plus encoding at $0.03125 per minute and storage at $0.003 per minute per month, with 100,000 delivery minutes free each month.",
+          "url": "https://www.mux.com/pricing"
+        },
+        {
+          "fact": "The pricing page lists plans Launch ($20/month for a $100 credit) and Scale ($500/month for a $1,000 credit).",
+          "url": "https://www.mux.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "amazon-ivs",
+      "name": "Amazon IVS",
+      "site": "https://aws.amazon.com/ivs/",
+      "best_for": "Live streaming inside AWS",
+      "pricing": "Pay-as-you-go, with a first-12-months free usage tier and basic channel input listed at $0.20 per hour.",
+      "free_plan": "Free",
+      "note": "Amazon IVS is a hosted live-streaming service on AWS, which suits teams already inside that cloud. It is pay-as-you-go, and the first 12 months include a free usage tier with 5 hours of basic-channel input, 100 hours of SD output and 20 participant hours. Rates include basic channel input at $0.20 per hour and standard channel input at $2.00 per hour. You gain managed ingest and delivery on AWS billing. You give up vendor neutrality, since usage lands on your AWS account.",
+      "sources": [
+        {
+          "fact": "Amazon IVS is a hosted live-streaming service that delivers video worldwide with low or near-instant delay so developers can build interactive live experiences.",
+          "url": "https://aws.amazon.com/ivs/"
+        },
+        {
+          "fact": "IVS is pay-as-you-go, with a first-12-months free usage tier and per-hour rates such as basic channel input at $0.20 per hour.",
+          "url": "https://aws.amazon.com/ivs/pricing/"
+        },
+        {
+          "fact": "The IVS product page sits under AWS Media Services and carries the copyright of Amazon Web Services, Inc.",
+          "url": "https://aws.amazon.com/ivs/"
+        }
+      ]
+    },
+    {
+      "slug": "api-video",
+      "name": "api.video",
+      "site": "https://api.video/",
+      "best_for": "Low unit rates from the EU",
+      "pricing": "Pay-as-you-go with free encoding; hosting from $0.00285 per minute stored per month and delivery from $0.0017 per minute delivered.",
+      "free_plan": "Free",
+      "note": "api.video is a French video API for hosting, managing and delivering on-demand and live video. Its published rates are the lowest entry point on this page: hosting from $0.00285 per minute stored per month and delivery from $0.0017 per minute delivered, with free encoding. The free sandbox caps videos at 30 seconds, adds a watermark and deletes them after 24 hours, so it is a test bed. You gain clear unit pricing and an EU base. You give up agent orchestration, because this is a video pipeline.",
+      "sources": [
+        {
+          "fact": "api.video is a video API platform that lets developers host, manage and deliver on-demand and live-streaming video in their websites and apps.",
+          "url": "https://api.video/"
+        },
+        {
+          "fact": "Pricing is pay-as-you-go with free encoding, hosting from $0.00285 per minute stored per month and delivery from $0.0017 per minute delivered.",
+          "url": "https://api.video/pricing/"
+        },
+        {
+          "fact": "The free plan is a sandbox with all features where videos are limited to 30 seconds, carry a watermark and are deleted after 24 hours.",
+          "url": "https://api.video/pricing/"
+        }
+      ]
+    },
+    {
+      "slug": "cloudflare-stream",
+      "name": "Cloudflare Stream",
+      "site": "https://www.cloudflare.com/products/cloudflare-stream/",
+      "best_for": "Video inside an existing Cloudflare account",
+      "pricing": "The product page does not state per-minute prices or a free tier; it links to a separate pricing page.",
+      "free_plan": "Unknown",
+      "note": "Cloudflare Stream stores, encodes and delivers live and on-demand video, with RTMP/SRT ingest and HLS/DASH output plus a built-in player and global delivery. If your traffic already sits behind Cloudflare, adding video keeps one vendor and one bill. The product page does not print per-minute rates or a free tier; it points to a separate pricing page, so open that before you plan. You gain edge delivery and a simple player. You give up published figures on the page we read.",
+      "sources": [
+        {
+          "fact": "Cloudflare Stream is a managed video platform for storing, encoding and delivering live and on-demand video.",
+          "url": "https://www.cloudflare.com/products/cloudflare-stream/"
+        },
+        {
+          "fact": "The product page lists RTMP/SRT ingest and HLS/DASH output, with automatic encoding and global delivery.",
+          "url": "https://www.cloudflare.com/products/cloudflare-stream/"
+        },
+        {
+          "fact": "Per-minute prices are not shown on the product page; the vendor refers to a separate pricing page.",
+          "url": "https://www.cloudflare.com/products/cloudflare-stream/"
+        }
+      ]
+    },
+    {
+      "slug": "100ms",
+      "name": "100ms",
+      "site": "https://www.100ms.live/",
+      "best_for": "Prebuilt audio and video rooms",
+      "pricing": "Not stated on the homepage; the page has a Try for Free button and links to a pricing page.",
+      "free_plan": "Free trial",
+      "note": "100ms sells SDKs and APIs for adding audio and video experiences to apps, including prebuilt interfaces, live streaming and interactive APIs. For a team that wants to assemble a virtual classroom, a watch party or a two-way stream from ready-made components, it shortens the path from prototype to app. The home page offers a Try for Free button and links to a pricing page, but shows no amounts. You gain prebuilt UI blocks and give up the open-source option.",
+      "sources": [
+        {
+          "fact": "100ms is a live video infrastructure provider offering SDKs and APIs for building audio and video experiences into apps.",
+          "url": "https://www.100ms.live/"
+        },
+        {
+          "fact": "The homepage has a Try for Free button and links to a pricing page; prices are not on the homepage.",
+          "url": "https://www.100ms.live/"
+        },
+        {
+          "fact": "The copyright notice on the homepage names 100ms, Inc.",
+          "url": "https://www.100ms.live/"
+        }
+      ]
+    },
+    {
+      "slug": "agora",
+      "name": "Agora",
+      "site": "https://www.agora.io/en/",
+      "best_for": "Interactive sessions with a free start",
+      "pricing": "A free tier of 10,000 minutes to start; paid rates are not stated on the page.",
+      "free_plan": "Free",
+      "note": "Agora provides low-latency real-time APIs for voice, video, chat and conversational AI, and it starts with a free tier of 10,000 minutes. Paid rates are not on the page, so the next step is a quote. It fits teams that want interactive sessions rather than broadcast-only streaming, such as co-op play sessions or live question rounds. You gain a real-time network, a chat product and a free starting allowance. You give up self-hosting and published per-minute prices.",
+      "sources": [
+        {
+          "fact": "Agora describes itself as a real-time engagement platform providing low-latency APIs for voice, video, chat and conversational AI.",
+          "url": "https://www.agora.io/en/"
+        },
+        {
+          "fact": "The homepage states a free tier of 10,000 minutes to start, with payment beginning when usage scales; paid rates are not on the page.",
+          "url": "https://www.agora.io/en/"
+        },
+        {
+          "fact": "The homepage lists products including video calling, voice calling and interactive live streaming.",
+          "url": "https://www.agora.io/en/"
+        }
+      ]
+    },
+    {
+      "slug": "daily",
+      "name": "Daily",
+      "site": "https://www.daily.co/",
+      "best_for": "Voice AI with an open framework",
+      "pricing": "A free sign-up; prices sit on separate pages for Daily Video and Pipecat Cloud, with none on the homepage.",
+      "free_plan": "Free",
+      "note": "Daily runs a WebRTC platform for voice, video and conversational AI, and it maintains the open-source Pipecat framework alongside Pipecat Cloud and its Video SDK. That makes it a natural landing spot for a team building agents that talk, since the framework is open and the hosted parts are optional. Sign-up starts free and prices sit on separate pages. You gain an open framework plus managed hosting. You give up a single published rate card on the page we read.",
+      "sources": [
+        {
+          "fact": "Daily is a realtime voice, video and AI infrastructure company whose WebRTC platform supports low-latency conversational AI.",
+          "url": "https://www.daily.co/"
+        },
+        {
+          "fact": "The homepage maintains the open-source Pipecat framework and names Pipecat Cloud and the Daily Video SDK.",
+          "url": "https://www.daily.co/"
+        },
+        {
+          "fact": "The homepage offers Get started for free and links to separate pricing pages; no prices are on the homepage.",
+          "url": "https://www.daily.co/"
+        }
+      ]
+    },
+    {
+      "slug": "twilio",
+      "name": "Twilio",
+      "site": "https://www.twilio.com/en-us/video",
+      "best_for": "Video SDK with a per-minute rate",
+      "pricing": "Pay-as-you-go from $0.004 per participant per minute, with volume discounts and no upfront commitment; free trial without a credit card.",
+      "free_plan": "Free trial",
+      "note": "Twilio Video offers JavaScript, iOS and Android SDKs for embedding video calls, priced pay-as-you-go from $0.004 per participant per minute with volume discounts and no upfront commitment. Anyone already using Twilio for SMS or voice can keep one account. The rate is published, which makes budgeting easier than a sales call. You gain a documented SDK set and a free trial without a credit card. You give up the agent framework and the open-source path.",
+      "sources": [
+        {
+          "fact": "Twilio Video is a real-time video calling platform that lets developers embed video chat in web and mobile apps using SDKs for JavaScript, iOS and Android.",
+          "url": "https://www.twilio.com/en-us/video"
+        },
+        {
+          "fact": "Pricing is pay-as-you-go from $0.004 per participant per minute, with volume discounts and no upfront commitments.",
+          "url": "https://www.twilio.com/en-us/video"
+        },
+        {
+          "fact": "The page describes a free trial that requires no credit card.",
+          "url": "https://www.twilio.com/en-us/video"
+        }
+      ]
+    },
+    {
+      "slug": "vonage",
+      "name": "Vonage",
+      "site": "https://www.vonage.com/",
+      "best_for": "One account for messaging and video",
+      "pricing": "The homepage links to pricing pages for communications APIs and unified communications; no prices are shown on the homepage.",
+      "free_plan": "Unknown",
+      "note": "Vonage sells voice, messaging, video and data capabilities across unified communications, contact centers and communications APIs. A studio that wants video inside a broader communications account, rather than a dedicated video vendor, can consolidate there. The home page links to separate pricing pages for APIs and unified communications but shows no amounts. You gain one vendor for messaging and video. You give up published video rates and any open-source edition.",
+      "sources": [
+        {
+          "fact": "Vonage offers voice, messaging, video and data capabilities across unified communications, contact centers and communications APIs.",
+          "url": "https://www.vonage.com/"
+        },
+        {
+          "fact": "The homepage links to a communications APIs pricing page and a unified communications pricing page; no prices are shown on the homepage.",
+          "url": "https://www.vonage.com/"
+        },
+        {
+          "fact": "The homepage also lists contact center products alongside its communications APIs.",
+          "url": "https://www.vonage.com/"
+        }
+      ]
+    },
+    {
+      "slug": "ceeblue",
+      "name": "Ceeblue",
+      "site": "https://www.ceeblue.net/",
+      "best_for": "Low-latency delivery at steady volume",
+      "pricing": "Transcoding starts at 375 EUR per month and the Real Time Service Mesh starts at 460 EUR per month.",
+      "free_plan": "Unknown",
+      "note": "Ceeblue's Media Fabric transcodes and delivers streams in near real time, aiming at sub-second latency at scale. It publishes floor prices that most vendors here hide: transcoding starts at 375 EUR per month and the Real Time Service Mesh starts at 460 EUR per month, with hourly and 24x7 packages mentioned without prices. That suits a broadcaster with steady volume. You gain low-latency delivery and a known monthly floor. You give up a developer SDK story and a free tier.",
+      "sources": [
+        {
+          "fact": "Ceeblue is a live video company whose Media Fabric platform transcodes and delivers streams in near real time, aiming for sub-second latency at scale.",
+          "url": "https://www.ceeblue.net/"
+        },
+        {
+          "fact": "The homepage states transcoding starts at 375 EUR per month and the Real Time Service Mesh starts at 460 EUR per month.",
+          "url": "https://www.ceeblue.net/"
+        },
+        {
+          "fact": "The homepage footer names Ceeblue B.V.",
+          "url": "https://www.ceeblue.net/"
+        }
+      ]
+    }
+  ],
+  "how_to_pick": "Start with the shape of the workload. Broadcast to a large audience points to Amazon IVS, Cloudflare Stream or Ceeblue, where delivery scale matters most. Two-way interaction points to Agora, Daily or Twilio Video, which price by participant minute. If AI agents speak in the product, Daily's Pipecat framework and the prebuilt SDKs at 100ms are the shortest routes. Then check the money: Mux, api.video and Twilio publish rates you can model, while Vonage, Cloudflare and 100ms ask you to open another page or call sales.",
+  "faqs": [
+    {
+      "q": "Is there a free way to try these video APIs?",
+      "a": "Several start free. Mux is free to start with no credit card and 100,000 delivery minutes each month. Amazon IVS has a first-12-months free usage tier. Agora gives 10,000 minutes, Twilio offers a trial without a credit card, Daily has a free sign-up, and api.video runs a sandbox capped at 30 second videos with a watermark."
+    },
+    {
+      "q": "Which options publish per-minute prices?",
+      "a": "Mux lists live 1080p Plus encoding at $0.03125 per minute and storage at $0.003 per minute per month. api.video lists hosting from $0.00285 and delivery from $0.0017 per minute. Twilio starts at $0.004 per participant per minute and Amazon IVS lists channel input at $0.20 per hour. Ceeblue publishes monthly floors instead."
+    },
+    {
+      "q": "Can I self-host any of these?",
+      "a": "None of the vendors on this page advertises a self-hosted edition in the records we read; the pages describe hosted APIs and SDKs. If running the media server yourself is a hard requirement, the open-source framework described in the intro is the route, not the vendors listed here. Confirm any private-cloud offer directly before you rule a vendor out."
+    },
+    {
+      "q": "What is Pipecat?",
+      "a": "Pipecat is an open-source framework maintained by Daily, named on its home page alongside Pipecat Cloud and the Daily Video SDK. The company describes its platform as supporting low-latency conversational AI. If your team plans to build its own agent pipeline, starting from an open framework keeps the orchestration layer portable while hosted capacity remains an option."
+    },
+    {
+      "q": "Do any of these handle chat as well as video?",
+      "a": "Agora lists real-time chat beside voice and video, and Amazon IVS lists IVS Chat. Vonage covers voice, messaging, video and data across its product lines. The other vendors on this page are video-first in the facts we hold. If one vendor must cover chat plus streaming, start with those three and confirm the channel list on each product page."
+    },
+    {
+      "q": "How should I estimate cost for a live event?",
+      "a": "Use the published unit rates. Mux prices encoding per minute and storage per minute per month, Twilio prices per participant per minute, and Amazon IVS prices channel input per hour. Multiply by expected event hours and participant counts, then add room for restreams. Where a vendor quotes by sales, ask for the same three variables so the offers can be compared."
+    }
+  ]
+}

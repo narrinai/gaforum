@@ -1,0 +1,133 @@
+{
+  "slug": "modulate-vs-ggwp",
+  "a": "modulate",
+  "b": "ggwp",
+  "a_name": "Modulate",
+  "b_name": "GGWP",
+  "a_site": "https://www.modulate.ai/",
+  "b_site": "https://www.ggwp.com/",
+  "category": "best-trust-and-safety-moderation-software-for-games",
+  "title": "Modulate vs GGWP: Game Moderation Tools Compared for 2026",
+  "description": "Modulate moderates voice with ToxMod and lists tiers from $0; GGWP covers chat, voice, images and reports by quote. Compare scope, price and human review.",
+  "intro": "Modulate and GGWP both sell moderation to game communities, but they start from different places. Modulate is a voice AI company whose ToxMod product moderates voice, backed by the Velma API for detection, transcription and redaction. GGWP describes a community operations platform that watches chat, voice, images, usernames, player reports and Discord, with AI enforcement and an optional human review team. Modulate publishes its tiers; GGWP asks for a demo. This page compares what each vendor states about scope, cost and staffing.",
+  "verdict": "Choose Modulate when voice is the hard problem, you want published tiers you can budget, and your team can act on flagged audio itself. Choose GGWP when you need one console across text, voice, images and reports, and you value access to a human moderation team. The two can coexist, with voice specialists and a broader operations layer, if the budget allows.",
+  "pick_a": "Pick Modulate if voice chat is where harassment actually happens in your game, and you want per-hour API pricing or a fixed ToxMod tier rather than a custom quote.",
+  "pick_b": "Pick GGWP if your trust and safety team handles reports, usernames and images as well as voice, and wants a managed human review option behind the software.",
+  "rows": [
+    {
+      "label": "Company",
+      "a": "Modulate",
+      "b": "GGWP"
+    },
+    {
+      "label": "Scope",
+      "a": "Voice moderation for games and social platforms, plus a voice AI API",
+      "b": "Chat, voice, images, usernames, player reports and Discord"
+    },
+    {
+      "label": "Pricing display",
+      "a": "Published ToxMod tiers and per-hour API rates",
+      "b": "No prices published; visitors are invited to get a demo"
+    },
+    {
+      "label": "Entry price",
+      "a": "ToxMod Starter at $0 monthly with 1,500 included voice hours, one time",
+      "b": "Not stated on the pages opened"
+    },
+    {
+      "label": "Paid tiers",
+      "a": "Epic $5,000, Legendary $10,000 and Mythic $20,000 per month, plus Custom",
+      "b": "Quote only"
+    },
+    {
+      "label": "Human review",
+      "a": "Not described on the pages opened",
+      "b": "Managed Moderation with a human review team"
+    },
+    {
+      "label": "Vendor claims",
+      "a": "No accuracy or volume figure on the pages opened",
+      "b": "99% AI moderation accuracy and 3B+ monthly interactions, described as vendor statements"
+    },
+    {
+      "label": "Best for",
+      "a": "Teams that need voice-specific moderation with published pricing",
+      "b": "Teams that want every channel in one console plus human backup"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "What each product listens to",
+      "text": [
+        "Modulate's center of gravity is audio. ToxMod moderates voice in games and social platforms, and the same company sells the Velma API for speech-to-text, emotion detection, deepfake and synthetic voice detection, language detection and PII or PHI redaction. A studio with proximity chat or team voice gets coverage of a channel that text filters never see.",
+        "GGWP spreads across channels. Its platform covers chat, voice, images, usernames, player reports and Discord, with behavior pattern analysis and automated enforcement decisions. That breadth is useful when a report can arrive as a slur in text, a modified image or a voice clip, and one team has to triage all three."
+      ]
+    },
+    {
+      "h2": "A published ladder versus a quote",
+      "text": [
+        "Modulate prints its ToxMod tiers. Starter is $0 monthly with 1,500 included voice hours, described as a one-time allowance, and 7.5 cents per additional hour. Epic is $5,000 monthly for 50,000 hours, Legendary $10,000 for 100,000 and Mythic $20,000 for 200,000, with a Custom tier above. The API is separate, pay-as-you-go per hour of audio with batch and streaming rates from $0.025 per hour.",
+        "GGWP publishes no prices and invites a demo. That is normal for a platform with human review attached, because the service element varies with volume and coverage hours. A buyer cannot compare the two on a spreadsheet without a sales conversation, so ask GGWP for a scenario quote using your monthly player reports and voice hours."
+      ]
+    },
+    {
+      "h2": "Where humans sit in the loop",
+      "text": [
+        "GGWP offers Managed Moderation, a service where a human review team handles cases alongside the software. For a studio with no dedicated trust and safety staff, that can be the difference between a policy document and enforcement that happens at 3 a.m. on a launch weekend.",
+        "Modulate's pages we read describe software and API tiers, not a review service. The assumption is that your team receives the flags and acts on them. If you have moderators but no voice tooling, that division of labor is fine. If you have neither, price the staffing before choosing."
+      ]
+    },
+    {
+      "h2": "Reading the claims and running a pilot",
+      "text": [
+        "GGWP states 99% AI moderation accuracy, 3B+ monthly interactions processed and that 91% of scanned content is cleared automatically. Those are vendor figures with no method published on the page we read, so treat them as marketing until your own sample confirms them. Modulate's pages we opened give no accuracy number at all.",
+        "Build a test set from your own reports: 200 chat messages, 50 voice clips and 20 usernames, half of them clear violations. Run it through each vendor and count false positives, because over-moderation annoys paying players as much as abuse does. Ask how appeals reach a human."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Modulate moderate text chat?",
+      "a": "Its pages describe voice moderation through ToxMod and a voice API for transcription, detection and redaction. Text chat is not named as a covered channel. If you need text, images and reports in one place, GGWP lists those channels explicitly."
+    },
+    {
+      "q": "What does ToxMod cost?",
+      "a": "Starter is $0 monthly with 1,500 included voice hours, one time, then 7.5 cents per additional hour. Epic is $5,000 monthly for 50,000 hours, Legendary $10,000 for 100,000 and Mythic $20,000 for 200,000, with a Custom tier. Check the page for current terms."
+    },
+    {
+      "q": "Can GGWP provide human moderators?",
+      "a": "Yes, it offers Managed Moderation with a human review team in addition to the software platform. That suits studios without in-house trust and safety staff, though the price is quoted rather than published."
+    },
+    {
+      "q": "Are the accuracy figures independently verified?",
+      "a": "No method is published on the page we read. GGWP states 99% AI moderation accuracy and 3B+ monthly interactions as vendor claims. Test both products on a labeled sample from your own community before relying on those numbers."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Modulate describes itself as a frontier voice AI company, offering the Velma API and ToxMod for voice moderation of social and gaming communities.",
+      "url": "https://www.modulate.ai/"
+    },
+    {
+      "fact": "The Modulate API pricing page describes self-serve, pay-as-you-go pricing per hour of audio processed, with batch and streaming rates and optional add-ons for emotion, accent and PII tagging.",
+      "url": "https://www.modulate.ai/api-pricing"
+    },
+    {
+      "fact": "The ToxMod pricing page lists a Starter tier at $0 monthly with 1,500 included voice hours one time, and Epic at $5,000, Legendary at $10,000 and Mythic at $20,000 per month, plus a Custom tier.",
+      "url": "https://www.modulate.ai/toxmod-pricing"
+    },
+    {
+      "fact": "GGWP describes itself as a community operations platform with AI moderation for chat, voice, images, usernames, player reports and Discord.",
+      "url": "https://www.ggwp.com/"
+    },
+    {
+      "fact": "GGWP offers a managed moderation service with a human review team, in addition to its software platform.",
+      "url": "https://www.ggwp.com/"
+    },
+    {
+      "fact": "Pricing is not published on the GGWP site; the vendor invites visitors to Get a Demo.",
+      "url": "https://www.ggwp.com/"
+    }
+  ],
+  "published": "2026-12-12"
+}

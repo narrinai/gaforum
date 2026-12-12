@@ -1,0 +1,277 @@
+{
+  "slug": "ovhcloud",
+  "subject": "OVHcloud",
+  "subject_site": "https://ovhcloud.com/",
+  "title": "OVHcloud Alternatives in 2026",
+  "published": "2026-12-12",
+  "description": "Ten game server hosting and orchestration providers to weigh against OVHcloud, including Amazon GameLift, Edgegap, Gameye, GameFabric, Agones and i3D.net.",
+  "category": "best-game-server-hosting-providers",
+  "intro": "OVHcloud is a cloud computing and web hosting provider offering public and private cloud, dedicated servers, VPS, domains and email. Its home page lists dedicated servers (Eco) from € 13,99 excl. VAT per month, says anti-DDoS infrastructure is rolled out by default on all products, and features a DDoS Protection Game offer for games and esports. Studios leave because a game server fleet needs orchestration, per-match scaling and global matchmaking, not just a machine and a network. This page lists ten hosting and orchestration providers, from managed AWS services to open-source Kubernetes tooling, with the rates each vendor publishes.",
+  "why_switch": [
+    "You need per-match orchestration and autoscaling rather than a fixed server.",
+    "You want a managed service that runs the fleet so a small team does not operate a scheduler.",
+    "You want bare metal and cloud behind one API with burst capacity.",
+    "You want an open-source path on Kubernetes to avoid vendor lock-in.",
+    "You want game-specific online services such as an orchestrator or server-side anti-cheat.",
+    "You want published per-vCPU rates to model match costs before committing."
+  ],
+  "picks": [
+    {
+      "slug": "amazon-gamelift",
+      "name": "Amazon GameLift",
+      "site": "https://aws.amazon.com/gamelift/",
+      "best_for": "Managed fleets inside AWS",
+      "pricing": "No GameLift-specific pricing on the page; it links to general AWS pricing and the AWS Pricing Calculator.",
+      "free_plan": "Unknown",
+      "note": "Amazon GameLift is a fully managed AWS service with game streaming and multiplayer server capabilities, split into GameLift Servers and GameLift Streams. The page says autoscaling can launch up to 9,000 game servers per minute and FlexMatch connects up to 200 players per session. Streaming runs in a browser at up to 1080p and 60 frames per second. You gain managed scaling on AWS. You give up published GameLift prices, since the page links to general AWS pricing.",
+      "sources": [
+        {
+          "fact": "The AWS page describes Amazon GameLift as a fully managed service with game streaming and multiplayer game server capabilities, provided by Amazon Web Services, Inc.",
+          "url": "https://aws.amazon.com/gamelift/"
+        },
+        {
+          "fact": "The page states autoscaling can launch up to 9,000 game servers per minute and FlexMatch connects up to 200 players per game session.",
+          "url": "https://aws.amazon.com/gamelift/"
+        },
+        {
+          "fact": "The page links only general AWS pricing pages and the AWS Pricing Calculator; no GameLift-specific prices are shown.",
+          "url": "https://aws.amazon.com/gamelift/"
+        }
+      ]
+    },
+    {
+      "slug": "edgegap",
+      "name": "Edgegap",
+      "site": "https://edgegap.com/",
+      "best_for": "Per-minute edge hosting",
+      "pricing": "Edge cloud $0.00115 per vCPU per minute, billed on usage; Private Fleet bare metal $0.0261 per vCPU per hour.",
+      "free_plan": "Free trial",
+      "note": "Edgegap is an automated game server hosting and orchestration service for any engine, running across 615+ edge locations. Edge cloud is $0.00115 per vCPU per minute billed on usage, with deployments from 0.25 to 4 vCPU, and Private Fleet bare metal is $0.0261 per vCPU per hour. The free trial needs no credit card. You gain granular per-minute pricing and a large location list. You give up the simple dedicated-server model.",
+      "sources": [
+        {
+          "fact": "The homepage describes Edgegap as an automated game server hosting and orchestration service for any engine and service.",
+          "url": "https://edgegap.com/"
+        },
+        {
+          "fact": "The pricing page lists edge cloud at $0.00115 per vCPU per minute, billed by the minute on usage, across 615+ locations, with $0.10 per GB of monthly egress and deployments from 0.25 to 4 vCPU.",
+          "url": "https://edgegap.com/pricing"
+        },
+        {
+          "fact": "The free trial on the pricing page is $0 with no credit card and offers 1.5 vCPU, 1 app with 2 versions and usage caps.",
+          "url": "https://edgegap.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "gameye",
+      "name": "Gameye",
+      "site": "https://gameye.com/",
+      "best_for": "One API across many providers",
+      "pricing": "On-demand $0.07 per vCPU per hour; reserved from $0.035 per vCPU per hour, billed per second.",
+      "free_plan": "Free trial",
+      "note": "Gameye orchestrates dedicated servers through one REST API, is engine-agnostic, and runs on 21 providers and 200+ datacenters. On-demand pricing is $0.07 per vCPU per hour, reserved from $0.035, billed per second with no minimum session length and bandwidth included. A self-serve Developer Trial is offered. You gain failover across providers and no egress bill. You give up the option to manage the metal yourself.",
+      "sources": [
+        {
+          "fact": "The Gameye homepage describes it as a game server orchestration platform that deploys dedicated servers globally through one REST API.",
+          "url": "https://gameye.com/"
+        },
+        {
+          "fact": "The homepage lists on-demand pricing of $0.07 per vCPU per hour and reserved pricing from $0.035 per vCPU per hour, billed per second.",
+          "url": "https://gameye.com/"
+        },
+        {
+          "fact": "The homepage states Gameye has 21 providers and 200+ datacenters across six continents, and a self-serve Developer Trial is offered.",
+          "url": "https://gameye.com/"
+        }
+      ]
+    },
+    {
+      "slug": "gamefabric",
+      "name": "GameFabric",
+      "site": "https://gamefabric.com/",
+      "best_for": "Hybrid bare metal and cloud fleets",
+      "pricing": "Individual pricing tailored to each studio; no amounts published, demo request required.",
+      "free_plan": "Unknown",
+      "note": "GameFabric is an orchestration layer that runs game server fleets on bare metal, cloud or both under one API and dashboard, with 22 bare metal regions and GameFabric Cloud on Google Cloud. Pricing is tailored per studio with a demo request and no published amounts, and the pricing page claims savings of as much as 60% on server fees. You gain hybrid bare metal and cloud bursting plus SteelShield DDoS protection. You give up published rates.",
+      "sources": [
+        {
+          "fact": "The GameFabric homepage describes an orchestration layer for studios shipping multiplayer titles, deployable on bare metal, cloud or both under one API, one dashboard and one fleet.",
+          "url": "https://gamefabric.com/"
+        },
+        {
+          "fact": "The homepage lists 22 bare metal regions across five continents and cloud options through GameFabric Cloud on Google Cloud or bring-your-own AWS, Azure or GCP accounts.",
+          "url": "https://gamefabric.com/"
+        },
+        {
+          "fact": "The pricing page offers individual pricing tailored to each studio with a demo request and no price amounts.",
+          "url": "https://gamefabric.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "agones",
+      "name": "Agones",
+      "site": "https://agones.dev/",
+      "best_for": "Open-source Kubernetes hosting",
+      "pricing": "Open source; no pricing. The license is not stated on the page.",
+      "free_plan": "Open source",
+      "note": "Agones is an open source platform to host, run and scale dedicated game servers on Kubernetes, with an engine-agnostic SDK and metrics. It is a Cloud Native Computing Foundation sandbox project, and version 1.62.0 is the newest release listed. A team with Kubernetes experience can run it anywhere Kubernetes runs. You gain no license cost and full control. You give up a managed service, since you operate the cluster yourself.",
+      "sources": [
+        {
+          "fact": "The Agones homepage describes it as an open source platform to host, run and scale dedicated game servers on Kubernetes.",
+          "url": "https://agones.dev/"
+        },
+        {
+          "fact": "The homepage describes Agones as a Cloud Native Computing Foundation sandbox project and carries an LF Projects, LLC copyright line.",
+          "url": "https://agones.dev/"
+        },
+        {
+          "fact": "The homepage lists version 1.62.0 as the newest release in its release menu.",
+          "url": "https://agones.dev/"
+        }
+      ]
+    },
+    {
+      "slug": "i3d-net",
+      "name": "i3D.net",
+      "site": "https://www.i3d.net/",
+      "best_for": "Metal plus game online services",
+      "pricing": "Not published on the opened pages; the site offers expert advice and call scheduling.",
+      "free_plan": "Unknown",
+      "note": "i3D.net is a managed private cloud and global network provider with bare metal, GPU servers and bare metal cloud, plus game online services that include a Game Server Orchestrator and server-side anti-cheat. It does not publish prices; the site offers expert advice and call scheduling. That fits a studio that wants one provider for metal and game services. You give up self-serve pricing and instant sign-up, since business requires a contract.",
+      "sources": [
+        {
+          "fact": "i3D.net describes itself as a managed private cloud and global network provider.",
+          "url": "https://www.i3d.net/"
+        },
+        {
+          "fact": "i3D.net's Game Online Services include a Game Server Orchestrator for scaling game instances with automated global orchestration.",
+          "url": "https://www.i3d.net/"
+        },
+        {
+          "fact": "i3D.net does not publish prices on the opened pages; the site offers expert advice and a call scheduling option.",
+          "url": "https://www.i3d.net/"
+        }
+      ]
+    },
+    {
+      "slug": "vultr",
+      "name": "Vultr",
+      "site": "https://www.vultr.com/",
+      "best_for": "General cloud compute for fleets",
+      "pricing": "Not readable on the opened pages; the vendor site returned an access block and no price is recorded.",
+      "free_plan": "Unknown",
+      "note": "Vultr is a cloud infrastructure provider that its documentation calls The Everywhere Cloud, with cloud compute, Kubernetes and GPU products. Pricing could not be read on the opened pages because the vendor site blocked the fetch, so no rate is recorded here. It is a candidate when you want general cloud instances to run your own game server fleet. You gain a broad compute catalogue. You give up game-specific orchestration and readable pricing.",
+      "sources": [
+        {
+          "fact": "Vultr's documentation site describes the platform as The Everywhere Cloud, with cloud compute, Kubernetes and GPU tutorials.",
+          "url": "https://docs.vultr.com"
+        },
+        {
+          "fact": "Vultr's documentation is organised into product documentation, platform documentation and support documentation.",
+          "url": "https://docs.vultr.com"
+        },
+        {
+          "fact": "Vultr pricing could not be read on any opened Vultr page, so no price is recorded.",
+          "url": "https://docs.vultr.com"
+        }
+      ]
+    },
+    {
+      "slug": "gcore",
+      "name": "Gcore",
+      "site": "https://gcore.com/",
+      "best_for": "Edge security for game backends",
+      "pricing": "A Pricing link is shown but no prices appear on the opened page.",
+      "free_plan": "Free plan",
+      "note": "Gcore bundles cloud, edge network, security and AI products on one platform, and its home page links a pricing page without showing rates. It cites 200Tbps of DDoS filtering capacity and protects citizen-facing sites and APIs at no cost until 31 December 2026. For a game backend that needs edge protection, that security layer is the draw. You gain DDoS capacity and edge delivery. You give up game server orchestration and published compute rates.",
+      "sources": [
+        {
+          "fact": "Gcore's homepage describes its cloud, edge network, security and AI products as available through one platform.",
+          "url": "https://gcore.com"
+        },
+        {
+          "fact": "The homepage says citizen-facing sites and APIs are protected at no cost until 31 December 2026.",
+          "url": "https://gcore.com"
+        },
+        {
+          "fact": "The homepage cites 200Tbps of DDoS filtering capacity.",
+          "url": "https://gcore.com"
+        }
+      ]
+    },
+    {
+      "slug": "akamai",
+      "name": "Akamai",
+      "site": "https://akamai.com",
+      "best_for": "DDoS protection and cloud credits",
+      "pricing": "The homepage offers US$100 in credits to try Akamai Cloud; free trials are linked under Security and Delivery pricing.",
+      "free_plan": "Free trial",
+      "note": "Akamai provides cloud computing, cybersecurity and content delivery, with Prolexic and a DDoS Protection product, and it offers US$100 in credits to try Akamai Cloud. Free trials are linked under Security and Delivery pricing. A studio that expects attacks on a launcher or web shop can put those assets behind a network built for mitigation. You gain DDoS expertise and cloud credits. You give up game-specific orchestration and published rates.",
+      "sources": [
+        {
+          "fact": "Akamai's homepage describes the company as providing cloud computing, cybersecurity and content delivery (CDN) services.",
+          "url": "https://akamai.com"
+        },
+        {
+          "fact": "The homepage lists Prolexic and a DDoS Protection solution among its security products.",
+          "url": "https://akamai.com"
+        },
+        {
+          "fact": "The homepage says 'Try Akamai Cloud with US$100 in credits'.",
+          "url": "https://akamai.com"
+        }
+      ]
+    },
+    {
+      "slug": "cloudflare",
+      "name": "Cloudflare",
+      "site": "https://cloudflare.com/",
+      "best_for": "Serverless edge next to game services",
+      "pricing": "Pay for what you use with CPU-time based billing; plan prices are not shown on the homepage.",
+      "free_plan": "Unknown",
+      "note": "Cloudflare is a global network platform with Workers, containers, Durable Objects, R2 and Workers AI, priced pay for what you use with CPU-time based billing rather than wall-clock time. Its homepage lists DNS, CDN, WAF, load balancing and bot mitigation. For a multiplayer backend's edge logic and protection, it is a different shape from a server host. You gain a serverless edge and security. You give up per-match game server orchestration and published plan prices.",
+      "sources": [
+        {
+          "fact": "Cloudflare's homepage describes Cloudflare Workers as a serverless platform that runs code across Cloudflare's global network of data centers.",
+          "url": "https://cloudflare.com"
+        },
+        {
+          "fact": "The homepage lists network services including DNS, CDN, WAF, Load Balancing, Rate Limiting and Bot Mitigation.",
+          "url": "https://cloudflare.com"
+        },
+        {
+          "fact": "The homepage states pricing is 'Pay for What You Use', with CPU-time based billing rather than wall-clock time.",
+          "url": "https://cloudflare.com"
+        }
+      ]
+    }
+  ],
+  "how_to_pick": "Decide whether you want a machine, an orchestrator or a network. A studio that will run its own scheduler should compare bare metal and cloud hosts, and Agones is the open-source orchestration layer that runs on them. A studio that wants the fleet managed should look at Amazon GameLift, Edgegap, Gameye, GameFabric and i3D.net, then compare per-vCPU rates and free trials. If the risk is DDoS and edge traffic rather than match hosting, Akamai, Cloudflare and Gcore cover that layer. Model one month of peak concurrency in each pricing model before signing.",
+  "faqs": [
+    {
+      "q": "Which providers publish per-vCPU rates?",
+      "a": "Edgegap lists edge cloud at $0.00115 per vCPU per minute and Private Fleet at $0.0261 per vCPU per hour. Gameye lists $0.07 per vCPU per hour on demand and reserved from $0.035. OVHcloud lists dedicated servers from € 13,99 per month. Amazon GameLift, GameFabric, i3D.net, Gcore and Cloudflare do not print game hosting rates on the pages we read."
+    },
+    {
+      "q": "Which option is free or open source?",
+      "a": "Agones is open source with no pricing. Edgegap and Gameye offer free trials, Akamai offers US$100 in credits, and Gcore protects citizen-facing sites and APIs at no cost until 31 December 2026. Amazon GameLift states free network bandwidth on eligible instances. None of the managed fleet services is free at production scale."
+    },
+    {
+      "q": "Can I run Agones on these hosts?",
+      "a": "Agones runs anywhere Kubernetes runs, per its page. Vultr lists Kubernetes among its products, GameFabric supports bring-your-own AWS, Azure or GCP accounts, and Cloudflare lists containers and Workers. The records do not confirm a tested Agones setup on each host, so check node requirements, networking and support terms before you build on the combination."
+    },
+    {
+      "q": "What is the difference between bare metal and edge cloud?",
+      "a": "Edgegap runs edge cloud across 615+ locations at $0.00115 per vCPU per minute on demand, and Private Fleet bare metal across 58 locations at $0.0261 per vCPU per hour with reserved commitments. GameFabric lists 22 bare metal regions and a cloud option on Google Cloud. Bare metal suits steady load, while edge cloud suits spikes and short match sessions."
+    },
+    {
+      "q": "Do these providers offer DDoS protection?",
+      "a": "Several do. OVHcloud says anti-DDoS infrastructure is default on all products and features a DDoS Protection Game offer. Gcore cites 200Tbps of filtering capacity, Akamai lists Prolexic and DDoS Protection, GameFabric lists SteelShield, i3D.net lists DDoS Protection, and Cloudflare lists WAF, rate limiting and bot mitigation. Ask how game traffic is filtered before a launch."
+    },
+    {
+      "q": "Which is best for a studio with no infrastructure team?",
+      "a": "The managed services are the shorter path: Amazon GameLift, Edgegap, Gameye and GameFabric handle orchestration, and three of them offer a free trial or a self-serve start. Agones gives control but expects Kubernetes skills, and hosts such as Vultr supply machines without game scheduling. Match the option to the skills you already have on staff."
+    }
+  ]
+}

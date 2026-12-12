@@ -1,0 +1,159 @@
+{
+  "slug": "carl-bot-vs-yagpdb",
+  "a": "carl-bot",
+  "b": "yagpdb",
+  "a_name": "Carl-bot",
+  "b_name": "YAGPDB",
+  "a_site": "https://carl.gg",
+  "b_site": "https://yagpdb.xyz",
+  "category": "best-discord-moderation-and-community-bots",
+  "title": "Carl-bot vs YAGPDB: Discord Moderation Bots Compared for 2026",
+  "description": "Carl-bot sells a modular bot with reaction roles and automod; YAGPDB is open source and can be self-hosted. Compare features, premium terms and hosting.",
+  "intro": "Carl-bot and YAGPDB are two Discord bots that handle moderation, roles and logging, and they differ most in how you run them. Carl-bot calls itself a fully customizable and modular bot with reaction roles, automod, logging and custom commands. YAGPDB stands for Yet Another General Purpose Discord Bot, and its site says the bot is open source and can be hosted yourself for more customization. Both sites mention a paid tier, and neither showed prices in the text we could read. This page compares the published details and marks what remains unknown.",
+  "verdict": "Pick Carl-bot when you want a hosted bot with a dashboard and reaction roles without running any infrastructure. Pick YAGPDB when open source code and self-hosting matter to your team, or when you want the option to move the bot onto your own server later. Both vendors keep premium prices off the readable page, so confirm the paid terms before you commit a community to either one.",
+  "pick_a": "Pick Carl-bot if your moderators want reaction roles, automod and logging configured from a dashboard, and nobody on the team wants to maintain a server for the bot itself.",
+  "pick_b": "Pick YAGPDB if open source code and the option to self-host outweigh a managed setup, and you have someone who can run and update the bot if you move it in house.",
+  "rows": [
+    {
+      "label": "Company",
+      "a": "Not named on the pages opened",
+      "b": "Not named on the pages opened"
+    },
+    {
+      "label": "Self-description",
+      "a": "A fully customizable and modular Discord bot with reaction roles, automod, logging and custom commands",
+      "b": "Yet Another General Purpose Discord Bot, described as open source"
+    },
+    {
+      "label": "Hosting",
+      "a": "Vendor hosted; the site is a dashboard",
+      "b": "Vendor hosted, or self-hosted for more customization"
+    },
+    {
+      "label": "Source code",
+      "a": "Not described as open source on the pages opened",
+      "b": "Open source, per the vendor site"
+    },
+    {
+      "label": "Reaction roles",
+      "a": "Listed",
+      "b": "Not itemized on the page opened"
+    },
+    {
+      "label": "Automod",
+      "a": "Listed",
+      "b": "Not itemized on the page opened"
+    },
+    {
+      "label": "Logging",
+      "a": "Listed",
+      "b": "Not itemized on the page opened"
+    },
+    {
+      "label": "Custom commands",
+      "a": "Listed",
+      "b": "Not itemized on the page opened"
+    },
+    {
+      "label": "Premium terms",
+      "a": "A premium page exists; prices were not readable because it loads with JavaScript",
+      "b": "A Premium subscription is described; no price was read"
+    },
+    {
+      "label": "Free option",
+      "a": "Unknown from the pages opened",
+      "b": "Open source"
+    },
+    {
+      "label": "Best for",
+      "a": "Servers that want a hosted bot with a dashboard",
+      "b": "Teams that want code access and a self-hosted path"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Two ways to run the same job",
+      "text": [
+        "The first sentence of each site sets the tone. Carl-bot presents a finished product: a customizable and modular Discord bot that covers reaction roles, automod, logging and custom commands. You invite it, sign in at carl.gg and configure from what the site calls a dashboard.",
+        "YAGPDB opens by spelling out its own name, Yet Another General Purpose Discord Bot, and then explains that the code is open source and that you can host it yourself if you want more customization. That is a different offer: the vendor still runs a bot you can invite, but the escape hatch to your own hardware is part of the pitch."
+      ]
+    },
+    {
+      "h2": "Which features each vendor names",
+      "text": [
+        "The feature lists do not line up neatly. Carl-bot names four jobs in its description: reaction roles, automod, logging and custom commands. For a community manager, that covers the common loop of letting members pick roles with an emoji, filtering spam, keeping an audit trail and building a few bespoke commands.",
+        "The YAGPDB page we read does not itemize features the same way, so a comparison row that says missing would be wrong. The absence sits in the text we opened, not in the product. Anyone who needs a specific behavior should check the documentation or a test server before deciding."
+      ]
+    },
+    {
+      "h2": "Why self-hosting changes the calculation",
+      "text": [
+        "Self-hosting is the clearest structural difference. YAGPDB says the bot can be hosted yourself for more customization, which matters to studios that must keep member data or command logic inside their own infrastructure. It also means someone owns updates, uptime and backups.",
+        "Carl-bot's pages we read describe no self-hosted option. That is a simpler arrangement for a volunteer moderation team with no engineer on call, because the vendor carries the operational work. The trade is less control over the code that sits in your server."
+      ]
+    },
+    {
+      "h2": "What the premium pages reveal",
+      "text": [
+        "Both bots mention a paid tier and neither gives a price in readable text. Carl-bot has a premium page at carl.gg/premium, but it loads its content with JavaScript, so no numbers were available to us. YAGPDB's site has a Premium section that describes a Premium subscription without a price.",
+        "Treat that as an open item rather than a warning. Open both pages in a normal browser, note the monthly amount and which features move behind payment, and compare that against what your server actually uses. A paid tier is only worth it if the gated features are the ones your moderators touch every day."
+      ]
+    },
+    {
+      "h2": "How to test before you commit",
+      "text": [
+        "Create a spare server, invite both bots and give them separate channels for a week. Assign one moderator to reaction roles in Carl-bot and one to the YAGPDB setup, then compare how long each took and how many questions came up.",
+        "Keep the bot you choose on the smallest permission set that does the job, and write down which commands the team relies on. That list is the real specification for a move later, whether you switch products or take YAGPDB onto your own hosting."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is YAGPDB free to use?",
+      "a": "Its site says the bot is open source and can be self-hosted for more customization, and it also describes a Premium subscription without a price. Open source code and a paid tier therefore exist side by side. Check the Premium section for what the subscription adds before you plan around the free path."
+    },
+    {
+      "q": "Does Carl-bot publish prices?",
+      "a": "Not in text we could read. The premium page on carl.gg loads with JavaScript, so our fetch returned no amounts. Open it in a browser to see the current terms and which features sit behind payment."
+    },
+    {
+      "q": "Can I run Carl-bot on my own server?",
+      "a": "The pages we opened do not describe a self-hosted option for Carl-bot. It is presented as a hosted bot configured through the carl.gg dashboard. If self-hosting is a requirement for your team, YAGPDB states that option directly."
+    },
+    {
+      "q": "Which of the two has reaction roles?",
+      "a": "Carl-bot names reaction roles in its own description, alongside automod, logging and custom commands. The YAGPDB page we read does not itemize features, so confirm reaction roles in its documentation rather than assuming either way."
+    },
+    {
+      "q": "Do moderators need coding skills for either bot?",
+      "a": "Carl-bot is described as configurable from a dashboard, so no code is implied. YAGPDB works as a hosted bot too, and its self-hosted path is where technical work enters. Choose that path only if someone on the team can maintain it."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Carl-bot describes itself as a fully customizable and modular Discord bot with reaction roles, automod, logging, custom commands and more.",
+      "url": "https://carl.gg"
+    },
+    {
+      "fact": "The Carl-bot site is titled Carl-bot Dashboard.",
+      "url": "https://carl.gg"
+    },
+    {
+      "fact": "The Carl-bot premium page on carl.gg loads its content with JavaScript, so no prices were readable.",
+      "url": "https://carl.gg/premium"
+    },
+    {
+      "fact": "YAGPDB stands for Yet Another General Purpose Discord Bot, per its site.",
+      "url": "https://yagpdb.xyz"
+    },
+    {
+      "fact": "The YAGPDB site says the bot is open source and can be hosted yourself for more customization.",
+      "url": "https://yagpdb.xyz"
+    },
+    {
+      "fact": "The YAGPDB site has a Premium section that describes a Premium subscription.",
+      "url": "https://yagpdb.xyz"
+    }
+  ],
+  "published": "2026-12-12"
+}

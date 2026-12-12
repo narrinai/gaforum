@@ -1,0 +1,153 @@
+{
+  "slug": "google-admob-vs-unity-ads",
+  "a": "google-admob",
+  "b": "unity-ads",
+  "a_name": "Google AdMob",
+  "b_name": "Unity Ads",
+  "a_site": "https://admob.google.com/",
+  "b_site": "https://unity.com/products/unity-ads",
+  "category": "best-mobile-game-ad-networks-and-mediation",
+  "title": "Google AdMob vs Unity Ads: Which Fits Your Game in 2026?",
+  "description": "AdMob is Google's in-app ad platform with mediation; Unity Ads pairs user acquisition with monetization. Compare what each publishes on fees, reach and fit.",
+  "published": "2026-12-12",
+  "intro": "Google AdMob and Unity Ads both sell mobile game monetization, but their pages describe different jobs. AdMob presents itself as Google's platform for in-app ads, analytics and mediation, where participating networks bid at the same priority and the highest bid wins each impression. Unity Ads presents user acquisition and monetization together, powered by Unity's Vector AI model, with bidding that works across leading mediation platforms. Neither page states a fee or a revenue share. This comparison sets out what each vendor publishes, where the two overlap, and what a producer should ask before splitting budget.",
+  "verdict": "Pick AdMob when the priority is filling impressions through a mediation pool with many networks and Google's analytics behind it. Pick Unity Ads when you also buy users and want the Unity Exchange reachable through one SDK, especially if the game is already built in Unity. Both pages leave fees unpublished, so ask each vendor for a written revenue share before comparing net income rather than gross.",
+  "pick_a": "Pick AdMob if your game is live and the job is monetization: mediation across participating networks, in-app ad formats and analytics from Google, with a Get started path and an earnings calculator to size the opportunity.",
+  "pick_b": "Pick Unity Ads if you need to buy players as well as earn from them, want the Unity Exchange through a single SDK, and are comfortable testing its bids against other mediation partners.",
+  "rows": [
+    {
+      "label": "Company / HQ",
+      "a": "Google; headquarters not stated on the page",
+      "b": "Unity Technologies; headquarters not stated on the page"
+    },
+    {
+      "label": "Pricing model",
+      "a": "No fees or revenue share stated on the page",
+      "b": "Not stated; a Pricing link exists without a pricing model"
+    },
+    {
+      "label": "Entry price or terms",
+      "a": "Get started button and an earnings calculator with no guarantee of the amount shown",
+      "b": "No entry terms published; the page describes one SDK for the Unity Exchange"
+    },
+    {
+      "label": "Free option",
+      "a": "Not stated",
+      "b": "Not stated"
+    },
+    {
+      "label": "Platforms",
+      "a": "Mobile apps; operating systems not listed",
+      "b": "Mobile apps; operating systems not stated"
+    },
+    {
+      "label": "Main strength",
+      "a": "Mediation where participating networks bid at equal priority on every impression",
+      "b": "User acquisition and monetization in one offer, with the Unity Exchange via one SDK"
+    },
+    {
+      "label": "Main limit",
+      "a": "No published fee or revenue share, so net revenue is hard to model from the page",
+      "b": "No published pricing or platform list on the page"
+    },
+    {
+      "label": "Scale signal",
+      "a": "1 million+ apps use AdMob; 81% of the Android 1,000 highest-ranked apps use it, per the page",
+      "b": "Case study says Qcplay raised ad ARPDAU 29% with the Unity Ads bidder"
+    },
+    {
+      "label": "Best for",
+      "a": "Publishers who want a wide mediation pool and Google analytics",
+      "b": "Studios already in Unity that want buying and selling in one place"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "What the pages publish, and what they leave out",
+      "text": [
+        "AdMob's page is clear about function and silent about money. It describes in-app ad monetization, mediation, analytics and bidding across networks, offers a Get started button and an earnings calculator, and warns that there is no guarantee or commitment to the amount shown. It does not state fees or a revenue share.",
+        "Unity Ads is equally quiet on cost. The page has a Pricing navigation link but no pricing model in the text. What it does describe is scope: user acquisition and monetization in one offer, powered by the Vector AI model, with the Unity Exchange reached through a single SDK and bidding that works with leading mediation platforms."
+      ]
+    },
+    {
+      "h2": "How the two auctions work",
+      "text": [
+        "AdMob describes an auction in which all participating networks compete at the same priority and the highest-paying bid wins each impression. That is a simple rule to explain to a finance team, and it puts competition on price per impression rather than on a manual waterfall order set by the publisher.",
+        "Unity Ads positions its bidder inside other mediation platforms rather than only inside its own. The page says bidding works with leading mediation platforms and that the Unity Exchange is reached through one SDK. For a studio already running a mediation stack, Unity can compete for impressions without replacing that stack."
+      ]
+    },
+    {
+      "h2": "Reach and the evidence behind it",
+      "text": [
+        "AdMob gives two scale claims: 1 million+ apps use it, and 81% of the Android 1,000 highest-ranked apps use AdMob. Both are vendor statements on the page, not independent audits, but they indicate the size of the demand pool a publisher joins.",
+        "Unity Ads offers case studies instead of totals. One headline says Qcplay increased ad ARPDAU 29% with the Unity Ads bidder, and another names Lihuhu, a match-three game developer. Those are selected results, so treat them as examples of what the vendor chooses to show rather than as an average."
+      ]
+    },
+    {
+      "h2": "Buying users versus earning from them",
+      "text": [
+        "The structural difference sits on the demand side. Unity Ads sells user acquisition alongside monetization, so a studio can spend and earn through the same company and SDK. AdMob's page describes monetization, analytics and mediation only; buying users is not part of its offer as written.",
+        "That changes how success is measured. A monetization-only platform is judged on revenue per impression and fill. A platform that also sells installs can be judged on return on ad spend, but only if spend and revenue are separable in reporting. Ask both vendors how their dashboards attribute the two flows when one company sits on both sides."
+      ]
+    },
+    {
+      "h2": "A test that survives the sales call",
+      "text": [
+        "Build the comparison around net revenue, not gross. Run the same game build with the same placements in the same countries for a fixed period, then subtract every fee. Since neither page publishes a revenue share, the first deliverable from each sales team is a written rate card and a sample payout report.",
+        "Test the operational questions too: integration time, supported ad formats, behavior on low-end Android devices, and who handles policy violations. Those answers rarely appear on a product page, and they decide whether a monetization partner is a one-month experiment or a two-year relationship."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does AdMob charge a fee or take a revenue share?",
+      "a": "The page does not state fees or a revenue share. It offers a Get started button and an earnings calculator, with a disclaimer that there is no guarantee or commitment to the amount shown. Ask for the current rate card in writing before you model net revenue."
+    },
+    {
+      "q": "Can Unity Ads work with mediation platforms other than its own?",
+      "a": "Yes, per its page. Unity Ads says its bidding works with leading mediation platforms and that the Unity Exchange is reached through a single SDK. That lets it compete inside a stack you already run, though you should confirm the current partner list with the vendor."
+    },
+    {
+      "q": "Which one helps me acquire users?",
+      "a": "Unity Ads, based on the pages we read. It lists user acquisition and monetization together, powered by the Vector AI model. AdMob describes in-app ad monetization, mediation, analytics and bidding across networks, with no user acquisition product on the page."
+    },
+    {
+      "q": "Do the pages list supported platforms?",
+      "a": "Both describe mobile apps and neither lists operating systems. That is a gap for a studio shipping to Android, iOS or both, so confirm SDK support and minimum OS versions with each vendor before integration."
+    },
+    {
+      "q": "How should I compare payouts?",
+      "a": "Use net revenue after all fees, on the same traffic and geographies, over at least four weeks. Because neither vendor publishes a revenue share, collect written rate cards and sample reports first. Then compare fill rate, eCPM and revenue per daily active user on your own data."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "AdMob is Google's mobile app monetization platform for in-app ads, analytics and mediation tools.",
+      "url": "https://admob.google.com/"
+    },
+    {
+      "fact": "The page states that 1 million+ apps use AdMob.",
+      "url": "https://admob.google.com/"
+    },
+    {
+      "fact": "The page states that all participating networks compete at the same priority and the highest-paying bid wins each impression.",
+      "url": "https://admob.google.com/"
+    },
+    {
+      "fact": "The page does not state fees or a revenue share; it offers a Get started button and an earnings calculator.",
+      "url": "https://admob.google.com/"
+    },
+    {
+      "fact": "Unity Ads is a mobile app offering for user acquisition and monetization, powered by Unity's Vector AI model.",
+      "url": "https://unity.com/products/unity-ads"
+    },
+    {
+      "fact": "The page says Unity Ads bidding works with leading mediation platforms, with the Unity Exchange reached through a single SDK.",
+      "url": "https://unity.com/products/unity-ads"
+    },
+    {
+      "fact": "The page does not state Unity Ads pricing; it has a Pricing navigation link but no pricing model.",
+      "url": "https://unity.com/products/unity-ads"
+    }
+  ]
+}

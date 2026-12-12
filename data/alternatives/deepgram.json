@@ -1,0 +1,222 @@
+{
+  "slug": "deepgram",
+  "subject": "Deepgram",
+  "subject_site": "https://deepgram.com/",
+  "title": "Deepgram Alternatives in 2026",
+  "published": "2026-12-12",
+  "category": "best-live-captioning-and-translation-for-livestreams",
+  "description": "Eight specialist live captioning and translation services to compare with Deepgram, from Speechmatics and AssemblyAI APIs to Interprefy, KUDO and 3Play Media.",
+  "intro": "Deepgram is an enterprise voice AI platform that sells speech-to-text, text-to-speech and voice agent APIs. Its pricing page offers a free $200 credit before pay-as-you-go billing, with no card required to start, and pre-paid annual credits from $4,000 a year. Teams building live captions for streams often need more than a raw transcription API: they need translated captions on screen, a captioner who joins a broadcast, or human review for accuracy. The eight services below cover those jobs, from direct API competitors to event platforms and managed captioning houses.",
+  "why_switch": [
+    "The product is an API, so a streamer must build caption display and language switching instead of buying a finished workflow.",
+    "Billing is usage-based, with a $200 credit and annual pre-paid credits from $4,000, which suits developers more than one-off events.",
+    "On-screen translation into several languages is a feature of event platforms such as Interprefy, KUDO and Wordly, not of the base transcription API.",
+    "Broadcast-grade caption delivery and human review are sold by captioning houses such as Ai-Media, Verbit and 3Play Media.",
+    "Speechmatics and AssemblyAI offer comparable speech-to-text APIs with their own free credits and published per-hour rates."
+  ],
+  "picks": [
+    {
+      "slug": "speechmatics",
+      "name": "Speechmatics",
+      "site": "https://www.speechmatics.com/",
+      "best_for": "Developer speech-to-text API",
+      "pricing": "Speech to text from $0.12 per hour, with $100 in free credits and enterprise pricing through sales.",
+      "free_plan": "Free",
+      "note": "Speechmatics sells speech-to-text APIs built for multiple speakers, accents and multilingual speech, priced from $0.12 per hour with $100 in free credits. That is a close like-for-like swap for a developer who only needs transcription: the same API shape, with a published per-hour rate that is easy to budget. You give up the text-to-speech and voice agent products, so a build that also needs synthesized speech must add another vendor.",
+      "sources": [
+        {
+          "fact": "Speechmatics builds speech-to-text APIs for voice AI and real conversations with multiple speakers and multilingual speech.",
+          "url": "https://www.speechmatics.com/"
+        },
+        {
+          "fact": "Speechmatics' pricing page states speech to text from $0.12 per hour.",
+          "url": "https://www.speechmatics.com/pricing"
+        },
+        {
+          "fact": "Speechmatics' pricing page says it offers $100 in free credits with no card required, and custom enterprise pricing through sales.",
+          "url": "https://www.speechmatics.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "assemblyai",
+      "name": "AssemblyAI",
+      "site": "https://www.assemblyai.com/",
+      "best_for": "Speech models with text to speech",
+      "pricing": "Pay-as-you-go by product, with a free API trial and custom plans through sales.",
+      "free_plan": "Free trial",
+      "note": "AssemblyAI offers speech transcription and understanding models through an API, plus a text-to-speech model for voice agents, billed pay-as-you-go by product. The API can be tried free. For live captions, it covers the recognition layer and leaves display and translation to your code, much like the platform it replaces. You give up the dedicated event services below, which put translated captions on screen without engineering work.",
+      "sources": [
+        {
+          "fact": "AssemblyAI provides AI models to transcribe and understand speech, offered through an API.",
+          "url": "https://www.assemblyai.com/"
+        },
+        {
+          "fact": "AssemblyAI's pricing page describes pay-as-you-go pricing by product, with the option to try the API for free or contact sales for a custom plan.",
+          "url": "https://www.assemblyai.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "interprefy",
+      "name": "Interprefy",
+      "site": "https://www.interprefy.com/",
+      "best_for": "Remote interpretation for events",
+      "pricing": "No price is stated on the opened pages; the homepage links to a pricing page.",
+      "free_plan": "Unknown",
+      "note": "Interprefy runs remote simultaneous interpretation, AI speech translation and live captions for events and meetings, accessed through a web platform, a mobile app and integrations. A streamer or event team gains a finished multilingual caption layer, with ISO 27001 certification and end-to-end encryption stated on the site. You give up direct API control and usage-based developer pricing, and prices are only linked, not shown.",
+      "sources": [
+        {
+          "fact": "Interprefy offers remote simultaneous interpretation, AI speech translation and live captions for multilingual events and meetings.",
+          "url": "https://www.interprefy.com/"
+        },
+        {
+          "fact": "Interprefy's Web Platform and Mobile App are two access modes for its service.",
+          "url": "https://www.interprefy.com/"
+        },
+        {
+          "fact": "Interprefy states that it is ISO 27001 certified and uses end-to-end encryption.",
+          "url": "https://www.interprefy.com/"
+        }
+      ]
+    },
+    {
+      "slug": "kudo",
+      "name": "KUDO",
+      "site": "https://kudo.ai/",
+      "best_for": "AI or human interpretation",
+      "pricing": "Plans sit on a separate page that could not be opened, and the homepage asks visitors to request a demo.",
+      "free_plan": "Unknown",
+      "note": "KUDO combines AI speech translation with professional human interpretation and live captions in 200 languages, on any device, with integrations into meeting and event platforms. That human option is the reason to pick it: an event where errors are costly can have a person in the loop. You give up self-serve API access and visible pricing, since the homepage asks for a demo.",
+      "sources": [
+        {
+          "fact": "KUDO is a platform for live speech translation and captions, using AI speech translation or professional human interpretation.",
+          "url": "https://kudo.ai/"
+        },
+        {
+          "fact": "KUDO states that its live translated speech and captions cover 200 languages on any device or platform.",
+          "url": "https://kudo.ai/"
+        },
+        {
+          "fact": "KUDO's homepage links to a Plans and Features page and asks visitors to request a demo for pricing.",
+          "url": "https://kudo.ai/"
+        }
+      ]
+    },
+    {
+      "slug": "wordly",
+      "name": "Wordly",
+      "site": "https://www.wordly.ai/",
+      "best_for": "Event translation with engagement",
+      "pricing": "The pricing page shows no prices and offers a contact link.",
+      "free_plan": "Unknown",
+      "note": "Wordly provides AI translation, captions and audience engagement for meetings, webinars and events, with a Zoom integration and a web platform. Its product list includes live translation, captioning, transcription, summaries and Zoom translation, plus items such as Caption Bridge. You gain an event-oriented package with engagement features. You give up raw speech API access, and the pricing page shows no figures.",
+      "sources": [
+        {
+          "fact": "Wordly is a provider of AI translation, captions and audience engagement for meetings and events.",
+          "url": "https://www.wordly.ai/"
+        },
+        {
+          "fact": "Wordly's product list includes live translation, AI captioning, AI transcription, AI summaries and Zoom translation.",
+          "url": "https://www.wordly.ai/pricing"
+        },
+        {
+          "fact": "The Wordly pricing page does not show prices in the text that could be read; it offers a contact link.",
+          "url": "https://www.wordly.ai/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "ai-media",
+      "name": "Ai-Media",
+      "site": "https://www.ai-media.tv/",
+      "best_for": "Broadcast caption delivery",
+      "pricing": "No price is shown in the record opened for this page.",
+      "free_plan": "Unknown",
+      "note": "Ai-Media supplies AI-powered captioning and translation for broadcast, corporate, education and event work, and describes its EEG caption encoder technology as the basis of its broadcast captioning. That broadcast background matters when captions must be reliable on a live feed rather than in a browser. You gain a managed captioning partner; you give up developer APIs and published pricing, and the record shows no price or free plan.",
+      "sources": [
+        {
+          "fact": "Ai-Media provides AI-powered captioning technology and solutions, from automated captioning to translation.",
+          "url": "https://www.ai-media.tv/"
+        },
+        {
+          "fact": "Ai-Media describes its EEG caption encoder technology as the basis of its captioning for broadcast.",
+          "url": "https://www.ai-media.tv/"
+        },
+        {
+          "fact": "Ai-Media serves broadcast, corporate, education and event sectors, according to its homepage.",
+          "url": "https://www.ai-media.tv/"
+        }
+      ]
+    },
+    {
+      "slug": "verbit",
+      "name": "Verbit",
+      "site": "https://verbit.ai/",
+      "best_for": "Reviewed captions for productions",
+      "pricing": "Custom plans with pricing tailored to the customer, and no amounts shown in the text that could be read.",
+      "free_plan": "Unknown",
+      "note": "Verbit provides AI-based transcription and captioning for law firms, courts, media, higher education and corporates, with captioning, audio description, dubbing and translation among its capabilities. Its plans are custom-priced. A production team gains a vendor used to reviewed captions and regulated sectors. You give up self-serve API billing and a published price list; this is a sales-led service rather than a developer platform.",
+      "sources": [
+        {
+          "fact": "Verbit provides AI-based transcription and captioning services aimed at law firms, courts, media, higher education and corporates.",
+          "url": "https://verbit.ai/"
+        },
+        {
+          "fact": "Verbit's plans page describes custom plans with pricing tailored to the customer.",
+          "url": "https://verbit.ai/plans/"
+        },
+        {
+          "fact": "Verbit lists captioning, transcription, audio description, dubbing, note taking and translation among its core capabilities.",
+          "url": "https://verbit.ai/"
+        }
+      ]
+    },
+    {
+      "slug": "3play-media",
+      "name": "3Play Media",
+      "site": "https://www.3playmedia.com/",
+      "best_for": "VOD captioning and localization",
+      "pricing": "No pricing is recorded; the pricing URL returned HTTP 404.",
+      "free_plan": "Unknown",
+      "note": "3Play Media describes itself as powered by responsible AI and perfected by humans, aimed at taking video content global through captioning, transcription and localization. For recorded streams and VOD libraries that need accurate captions and translations, that human review step is the draw. You give up real-time API access and visible pricing, since the pricing URL returned a 404 and no figures are recorded. Ask for a quote before planning a budget.",
+      "sources": [
+        {
+          "fact": "3Play Media is a video content platform whose homepage says it is powered by responsible AI and perfected by humans.",
+          "url": "https://www.3playmedia.com/"
+        },
+        {
+          "fact": "3Play Media's homepage describes its goal as taking video content global, which points to captioning and localization services.",
+          "url": "https://www.3playmedia.com/"
+        },
+        {
+          "fact": "The 3Play Media pricing URL returned HTTP 404, so no pricing is recorded.",
+          "url": "https://www.3playmedia.com/"
+        }
+      ]
+    }
+  ],
+  "how_to_pick": "Start with who will operate the captions. If your team writes code, the API route is Speechmatics or AssemblyAI, and both publish enough to estimate a bill. If a producer will run the show, choose an event platform: Interprefy and KUDO for interpretation, Wordly for engagement features, Ai-Media for broadcast delivery. Verbit and 3Play Media fit recorded or regulated content where human review is part of the service. Ask each vendor for a sample in your languages before you commit.",
+  "faqs": [
+    {
+      "q": "Does Deepgram offer free usage?",
+      "a": "Yes. Its pricing page states a free $200 credit, then pay-as-you-go billing with no card required to start. Pre-paid annual credits start at $4,000 a year. That structure suits a developer testing an integration, not an event team that needs captions for one show."
+    },
+    {
+      "q": "Which alternative is closest for a developer?",
+      "a": "Speechmatics and AssemblyAI both sell speech-to-text APIs. Speechmatics prices from $0.12 per hour with $100 in free credits, and AssemblyAI bills pay-as-you-go by product with a free API trial. Neither includes the event services that put translated captions on a stream."
+    },
+    {
+      "q": "Can I get translated captions without building them?",
+      "a": "Yes. Interprefy, KUDO and Wordly sell live translation and captions for events and meetings as finished services. KUDO also offers professional human interpretation in 200 languages. You trade API control for a managed workflow, and none of the three shows prices on the pages read."
+    },
+    {
+      "q": "Which service handles broadcast captions?",
+      "a": "Ai-Media describes its EEG caption encoder technology as the basis of its broadcast captioning and serves broadcast, corporate, education and event sectors. Verbit and 3Play Media also provide managed captioning, with human review in the 3Play offer. All three are sales-led, so expect a quote rather than a rate card."
+    },
+    {
+      "q": "Is there a free option for meeting transcription?",
+      "a": "The options here are mostly quote-based, but AssemblyAI lets you try its API free and Speechmatics offers $100 in credits. Among the event platforms, none of the records shows a free tier. Test recognition accuracy on your own audio before committing to a paid plan."
+    }
+  ]
+}

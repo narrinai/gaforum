@@ -1,0 +1,222 @@
+{
+  "slug": "testlio",
+  "subject": "Testlio",
+  "subject_site": "https://www.testlio.com/",
+  "title": "Testlio Alternatives in 2026",
+  "published": "2026-12-12",
+  "category": "best-game-testing-and-qa-services",
+  "description": "Eight game testing and QA services to weigh against Testlio's managed model in 2026, from PlaytestCloud and modl.ai to BrowserStack, Kobiton and Applause.",
+  "intro": "Testlio describes itself as a software testing partner that combines a managed model, a curated community of expert testers and a testing platform. Its homepage announces LeoSuccess, an AI copilot for test cases, plans and issues, and lists AI agent and conversational AI testing. The pricing page we opened shows no prices and routes visitors to Contact sales. Teams look elsewhere when they want to start without a sales call, when the work is game playtesting rather than release QA, or when a device cloud with a published entry price is enough.",
+  "why_switch": [
+    "The pricing page shows no figures and links to Contact sales, so a small team cannot budget from the site.",
+    "The offer is a managed service, which means Testlio's testers run the work rather than your own staff using a tool.",
+    "Game feedback and playtesting are not named on the pages we read, while several alternatives are built around player sessions.",
+    "Teams that only need a device or browser matrix can pay per month elsewhere instead of buying a managed engagement.",
+    "An AI agent that plays a build can cover regression checks between human passes, and that category is sold separately."
+  ],
+  "picks": [
+    {
+      "slug": "playtestcloud",
+      "name": "PlaytestCloud",
+      "site": "https://playtestcloud.com/",
+      "best_for": "Recorded player sessions for game builds",
+      "pricing": "PlaytestCloud lists no plan prices; its free trial shows two players for up to 30 minutes, and the page mentions special pricing for small studios.",
+      "free_plan": "Free trial",
+      "note": "This is the game-specific option: a Player Insights Platform that recruits players, records video, audio and touch input, and runs AI analysis. The home page claims sessions are recruited, recorded and analyzed in about 48 hours, and customers named include Bethesda, Zynga and Supercell. You gain player behavior rather than a test script. You give up managed release QA, and the page prints no plan prices.",
+      "sources": [
+        {
+          "fact": "PlaytestCloud describes itself on its home page as a Player Insights Platform.",
+          "url": "https://playtestcloud.com/"
+        },
+        {
+          "fact": "The home page offers a free trial in which you can watch two players play your game for up to 30 minutes.",
+          "url": "https://playtestcloud.com/"
+        },
+        {
+          "fact": "The home page says there is special pricing for small studios and gives no plan prices.",
+          "url": "https://playtestcloud.com/"
+        }
+      ]
+    },
+    {
+      "slug": "modl-ai",
+      "name": "modl.ai",
+      "site": "https://modl.ai/",
+      "best_for": "AI agents that play uploaded builds",
+      "pricing": "modl.ai shows no prices and directs visitors to a Book a Demo contact page.",
+      "free_plan": "Unknown",
+      "note": "modl.ai runs AI agents and analysts against a build with no SDK, plugin or code change. You upload the build, describe tasks in plain language, and let the agents look for visual glitches, missing assets, performance issues and gameplay logic bugs, with runs started from a dashboard or a CI pipeline. It covers the regression layer that a managed crowd handles slowly. What it does not do is judge fun or record think-aloud feedback.",
+      "sources": [
+        {
+          "fact": "modl.ai uses AI agents and analysts to automate game testing and QA, according to its homepage.",
+          "url": "https://modl.ai/"
+        },
+        {
+          "fact": "The homepage says testing needs no SDK, plugin or code change: you upload a build and define tasks in plain language.",
+          "url": "https://modl.ai/"
+        },
+        {
+          "fact": "The homepage says test runs can be started from the dashboard or triggered automatically in a CI pipeline.",
+          "url": "https://modl.ai/"
+        }
+      ]
+    },
+    {
+      "slug": "browserstack",
+      "name": "BrowserStack",
+      "site": "https://www.browserstack.com/",
+      "best_for": "Published entry price for device testing",
+      "pricing": "BrowserStack's pricing page title says plans start at $12.50 a month, with monthly or annual billing.",
+      "free_plan": "Free trial",
+      "note": "BrowserStack is the cheapest way into a device and browser matrix: the homepage claims 3500+ browsers and real iOS and Android devices, and the pricing page title names $12.50 a month. A studio can run its own manual passes without buying a managed engagement. The trade is labor: nobody plans, runs or reports the tests for you, and game-specific checks such as frame pacing or controller input are outside its pitch.",
+      "sources": [
+        {
+          "fact": "BrowserStack offers cross-browser and real-device mobile app testing in the cloud, according to its homepage.",
+          "url": "https://www.browserstack.com/"
+        },
+        {
+          "fact": "The homepage claims instant access to 3500+ browsers and real iOS and Android devices.",
+          "url": "https://www.browserstack.com/"
+        },
+        {
+          "fact": "The pricing page title states plans start at $12.50 a month, with monthly and annual plans.",
+          "url": "https://www.browserstack.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "kobiton",
+      "name": "Kobiton",
+      "site": "https://kobiton.com/",
+      "best_for": "Mobile device lab with self-serve plans",
+      "pricing": "Kobiton lists self-serve plans from $83 a month and a higher tier from $399 a month.",
+      "free_plan": "Unknown",
+      "note": "Kobiton rents real iOS and Android devices and adds Appium script generation and self-healing, so an existing automation suite keeps working when the device roster changes. Pricing is published, which is the contrast with Testlio. It suits a mobile team that already writes tests and wants a lab. It does not replace a managed test lead, and its gaming angle is a listed industry rather than a set of game-specific tools.",
+      "sources": [
+        {
+          "fact": "Kobiton is a mobile device testing platform for testing mobile apps on real devices, according to its homepage.",
+          "url": "https://kobiton.com/"
+        },
+        {
+          "fact": "The pricing page lists self-serve plans starting at $83 per month and plans starting at $399 per month.",
+          "url": "https://kobiton.com/pricing/"
+        },
+        {
+          "fact": "The homepage lists Appium Script Generation and Appium Self-Healing among its capabilities.",
+          "url": "https://kobiton.com/"
+        }
+      ]
+    },
+    {
+      "slug": "applause",
+      "name": "Applause",
+      "site": "https://applause.com/",
+      "best_for": "Enterprise managed testing at scale",
+      "pricing": "Applause says contracts are tailored to complexity, solution mix and the scale of the engagement.",
+      "free_plan": "Unknown",
+      "note": "Applause is the closest match in shape: a managed testing and digital quality provider combining real-world testing, AI and automation, with tailored contracts. Its page lists functional, accessibility, localization and AI evaluation work rather than playtesting, and names Audi, Microsoft and Cisco as clients. Choose it when the engagement is large and global. The drawback is the same as Testlio's, in that no price appears before a conversation.",
+      "sources": [
+        {
+          "fact": "The homepage describes Applause as a managed software testing and digital quality provider combining real-world testing, AI and automation.",
+          "url": "https://applause.com"
+        },
+        {
+          "fact": "The homepage states 'Contracts are tailored based on complexity, solution mix and the scale of your needs'.",
+          "url": "https://applause.com"
+        },
+        {
+          "fact": "The homepage names Audi, Microsoft, Cisco, Western Union and Peet's Coffee among its clients.",
+          "url": "https://applause.com"
+        }
+      ]
+    },
+    {
+      "slug": "userlytics",
+      "name": "Userlytics",
+      "site": "https://www.userlytics.com/",
+      "best_for": "UX studies on menus and store flows",
+      "pricing": "Userlytics sells pay-per-session and subscription plans named Project-based, Enterprise, Self-recruitment, Limitless and Custom, with no prices in the page text.",
+      "free_plan": "Unknown",
+      "note": "Userlytics handles the research question rather than the crash question: moderated, unmoderated and AI-moderated studies on websites, apps and prototypes, with a participant panel and bring-your-own participants. For a game studio that means store pages, onboarding and account flows can be tested with recorded feedback. It is a lighter commitment than a managed QA contract. It will not tell you whether the build is stable on a mid-range Android phone.",
+      "sources": [
+        {
+          "fact": "Userlytics describes itself as an all-in-one user testing and UX research platform for websites, apps and digital experiences.",
+          "url": "https://www.userlytics.com/"
+        },
+        {
+          "fact": "The pricing page says customers can pay per session or choose a subscription.",
+          "url": "https://www.userlytics.com/user-experience-research/pricing-and-plans/"
+        },
+        {
+          "fact": "The homepage offers a Global Participant Panel, Specialized Recruitment and Bring Your Own Participants.",
+          "url": "https://www.userlytics.com/"
+        }
+      ]
+    },
+    {
+      "slug": "usertesting",
+      "name": "UserTesting",
+      "site": "https://www.usertesting.com/",
+      "best_for": "Structured human insight programs",
+      "pricing": "UserTesting's plans page offers Request pricing and Book a demo instead of published prices.",
+      "free_plan": "Unknown",
+      "note": "UserTesting is a human insight platform with an MCP Server, advanced targeting, AI moderation and an Insights Hub, aimed at teams that run feedback as a repeating program. It fits a publisher with several live games that wants a shared research library. Against Testlio it moves the work from QA to player understanding. The plans page publishes no prices, and the customer list, Canva, Adobe Photoshop and Burberry, is not games-led.",
+      "sources": [
+        {
+          "fact": "UserTesting describes itself as a Human Insight Platform for customer experience insights.",
+          "url": "https://www.usertesting.com/"
+        },
+        {
+          "fact": "The plans page offers Request pricing and Book a demo instead of published prices.",
+          "url": "https://www.usertesting.com/plans"
+        },
+        {
+          "fact": "The homepage lists popular features including an MCP Server, Advanced Targeting, UserTesting AI, AI Moderation and Insights Hub.",
+          "url": "https://www.usertesting.com/"
+        }
+      ]
+    },
+    {
+      "slug": "dscout",
+      "name": "dscout",
+      "site": "https://www.dscout.com/",
+      "best_for": "Diary and field studies with players",
+      "pricing": "dscout's pricing page shows no published prices and the homepage offers a demo request.",
+      "free_plan": "Unknown",
+      "note": "dscout runs diary, field, interview and intercept studies with recruited Scouts or your own users, which is the right shape for questions that unfold over days, such as how a live event lands or why players churn after a week. Testlio would test the build; dscout studies the people. It gives up speed and functional coverage, and pricing is behind a demo, so it suits teams with a research plan rather than a launch deadline.",
+      "sources": [
+        {
+          "fact": "dscout describes itself as an AI-powered feedback and testing platform.",
+          "url": "https://www.dscout.com/"
+        },
+        {
+          "fact": "The homepage lists methods including usability testing, website intercepts, field studies, diary studies, media-rich surveys, interviews and AI-moderated studies.",
+          "url": "https://www.dscout.com/"
+        },
+        {
+          "fact": "The homepage says dscout recruits its verified Scouts or lets customers invite their own users.",
+          "url": "https://www.dscout.com/"
+        }
+      ]
+    }
+  ],
+  "how_to_pick": "Separate the question you need answered. If the build crashes on a specific phone, buy a device cloud: BrowserStack and Kobiton publish entry prices and let your own team work. If players do not understand the first ten minutes, buy recorded sessions from PlaytestCloud. If you want a partner to own the plan end to end, Applause is the closest like-for-like, with the same no-price conversation as Testlio. Automated regression has its own line now, and modl.ai is the option to price first.",
+  "faqs": [
+    {
+      "q": "How much does Testlio cost?",
+      "a": "The pricing page we opened shows no prices and links to Contact sales. That is normal for managed testing, where a quote depends on device coverage, hours and tester count. Budget talks start with a call, which is awkward when you compare vendors on a spreadsheet. Alternatives with published entry prices include BrowserStack at $12.50 a month and Kobiton at $83 a month."
+    },
+    {
+      "q": "Which alternative is closest to Testlio's managed model?",
+      "a": "Applause matches the shape: managed testing and digital quality with real-world testers, AI and automation, under tailored contracts. It also publishes no prices. The emphasis differs, since its page lists accessibility, localization and AI evaluation rather than playtesting, and its clients are large enterprises such as Audi and Cisco."
+    },
+    {
+      "q": "Can I test a game without hiring a managed service?",
+      "a": "Yes. PlaytestCloud recruits players, records sessions and offers a free trial of two players for up to 30 minutes. modl.ai sends AI agents into an uploaded build with no SDK, and BrowserStack or Kobiton cover device checks by subscription. What you lose is a test lead who owns the plan, which is the part Testlio actually sells."
+    },
+    {
+      "q": "Do any of these options cover console certification?",
+      "a": "None of the pages in this list states console certification or compliance testing as a service, so ask directly if you ship to PlayStation, Xbox or Switch. PlaytestCloud lists PC and mobile and does not explicitly name console. The device clouds here, BrowserStack and Kobiton, target mobile and web rather than console hardware."
+    }
+  ]
+}

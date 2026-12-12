@@ -1,0 +1,140 @@
+{
+  "slug": "how-to-choose-a-game-testing-partner",
+  "title": "How to Choose a Game Testing Partner",
+  "description": "Choose a game testing partner by naming the question, separating playtesting from QA and device coverage, checking platform access and comparing contract terms.",
+  "kind": "Playbook",
+  "topic": "Game development",
+  "published": "2026-12-12",
+  "intro": "A game testing partner is an outside team or platform that finds problems in your build, or finds out how players respond to it, before your own players do. The label covers three different services: playtesting with recruited players, managed quality assurance with professional testers and device clouds that rent you real hardware. Choosing well means knowing which of the three you need and what each vendor actually sells. This playbook uses PlaytestCloud, Testlio, Applause, Userlytics and BrowserStack to show the differences.",
+  "key_takeaways": [
+    "Write the question the test must answer before you shop, because fun, defects and device coverage need different partners.",
+    "Read each vendor page for the service it sells, not the service in its name.",
+    "Check the platforms and build formats the partner can accept, including console if that is your target.",
+    "Compare contract models on the same scope: fixed contract, per session and per seat produce very different totals.",
+    "Keep the test script and the consent language under your control, even when the partner recruits the players."
+  ],
+  "sections": [
+    {
+      "h2": "Name the question the test must answer",
+      "paras": [
+        "Three questions get mixed together in buying conversations. Does the game work on the devices we support? Does the game hold a player's attention and make sense? And can a stranger install it, sign in and reach the first level without help? The first is quality assurance, the second is playtesting and the third sits between them.",
+        "Write your question as a sentence with a decision attached. For example: we need to know whether new players understand the crafting screen before we lock the tutorial. That sentence rules out a device cloud and points at a moderated or recorded playtest. A sentence such as we need to know whether the build runs on the ten phones our audience uses points at a device cloud. Buying before you can write the sentence is how teams end up with a report they cannot act on."
+      ]
+    },
+    {
+      "h2": "Separate the three kinds of partner",
+      "paras": [
+        "PlaytestCloud describes itself as a Player Insights Platform for recruiting, recording and analyzing playtests, with PC browser and Steam plus Android and iOS support; its page does not explicitly list console. Userlytics describes itself as an all-in-one user testing and UX research platform for websites, apps and digital experiences, with moderated, unmoderated and AI-moderated studies. Those two sell player or user insight.",
+        "Testlio describes itself as a software testing partner with a managed model and a curated community of expert testers, covering mobile apps, web, voice, conversational AI, streaming and location testing. Applause describes itself as a managed software testing and digital quality provider combining real-world testing, AI and automation, with functional testing, test automation, accessibility, localization and crowdtesting among its services. Those two sell managed QA capacity. BrowserStack is the fourth shape: a cloud platform for cross-browser web testing and real-device mobile app testing, with a homepage claim of instant access to more than 3,500 browsers and real iOS and Android devices.",
+        "Most studios need one of these at a time. Buying two at once doubles the coordination work, and the reports arrive in different formats. If you must run two, give each a separate question and a separate owner so the reports do not compete for the same meeting. Put both schedules in one calendar before the first kickoff."
+      ]
+    },
+    {
+      "h2": "Check platforms, build access and console",
+      "paras": [
+        "A partner can only test what it can run. Ask which platforms, operating system versions and store builds are accepted, and how the build is delivered. PlaytestCloud lists PC through browser and Steam, and mobile on Android and iOS, but not console. Testlio lists mobile apps, web, voice, conversational AI, streaming and location. BrowserStack covers browsers and real iOS and Android devices. Applause lists functional, automation, accessibility, localization and AI evaluation work without naming a platform list on the page we read.",
+        "Console access is the question that ends conversations late. If your game ships on a console, ask who holds the devkit, how builds are provisioned and whether the partner is authorized to test them. If the answer is no, the partner can still test PC and mobile builds, but the console gap stays yours. Put that gap in the plan rather than discovering it a week before submission."
+      ]
+    },
+    {
+      "h2": "Decide between a recruited panel and your own players",
+      "paras": [
+        "A recruited panel gives you strangers, which is often what you want for first-time user testing. Userlytics offers a Global Participant Panel, Specialized Recruitment and Bring Your Own Participants. PlaytestCloud lists a Player Panel and runs single-session, multi-session, longitudinal and moderated playtests. Those options cover both ends of the spectrum.",
+        "Your own players give you context and enthusiasm, but they also know the game. If you use them, say so in the report, because their feedback measures a different thing. A useful compromise is a mixed cohort: a handful of experienced players for depth and a larger group of strangers for first impressions. Decide the mix before you book, since recruitment changes the schedule and the price."
+      ]
+    },
+    {
+      "h2": "Compare the commercial models on one scope",
+      "paras": [
+        "The pricing pages in this group do not line up. Testlio's opened pricing page shows no prices and links to Contact sales. Applause says contracts are tailored based on complexity, solution mix and the scale of your needs, and states no free plan. PlaytestCloud shows no plan prices or per-tester rates, offers a free trial in which you can watch two players play your game for up to 30 minutes, and mentions special pricing for small studios. Userlytics says customers can pay per session or choose a subscription, with plans named Project-based, Enterprise, Self-recruitment, Limitless and Custom, without showing amounts. BrowserStack's pricing page title states plans start at $12.50 a month, with monthly and annual plans.",
+        "Convert all of that into one number: the cost of answering your question once. For a playtest, that includes recruitment, session time, analysis and the report. For managed QA, it includes the test cycle, the devices and the retest. A per-seat device cloud looks cheap until you count the engineer who drives it. Write the scope down and send the same scope to every vendor.",
+        "Ask what a change order costs, too. A partner that quotes a fixed scope will charge for extra sessions, extra devices or a retest, and those charges are where budgets move. Get the rate for an additional session and an additional device in writing, then compare the totals after your first study rather than before it."
+      ]
+    },
+    {
+      "h2": "Write the test plan and the consent rules",
+      "paras": [
+        "The partner runs the session, but you own the plan. A clear plan is also the best protection against a report full of opinions you cannot use."
+      ],
+      "list": [
+        "State the decision the test informs and the date you need the answer.",
+        "Write five tasks in player language, without internal names for systems or screens.",
+        "Choose the cohort: recruited strangers, your own players or a mix, and record which.",
+        "Prepare the build, the account and the save state so every session starts in the same place.",
+        "Write the consent and recording notice, including how long recordings are kept and who can view them.",
+        "Run one pilot session and fix the tasks before the rest of the cohort.",
+        "Ask for raw recordings as well as the summary, so you can check the conclusions.",
+        "Book a review meeting within a week of delivery, while the sessions are still fresh."
+      ],
+      "ordered": true,
+      "after": [
+        "If the partner cannot provide raw recordings, ask why. Summaries are useful, but the moment a player hesitates is usually the finding, and it is easy to lose in a summary."
+      ]
+    },
+    {
+      "h2": "Checklist for the vendor conversation",
+      "paras": [
+        "Bring these questions to the first call and ask for written answers before the contract."
+      ],
+      "list": [
+        "Which platforms and build formats do you accept, and is console covered?",
+        "Who recruits the players, and can we bring our own?",
+        "What is delivered: recordings, transcripts, surveys, a summary or a live debrief?",
+        "How long do you keep the recordings, and can we download them?",
+        "What is the price for one study at our scope, and what changes it?",
+        "Who signs the consent form, and in which language?",
+        "What happens if a session fails because of our build?"
+      ],
+      "ordered": false
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do we need both a playtesting platform and a QA vendor?",
+      "a": "Not always, but they answer different questions. PlaytestCloud and Userlytics focus on how players respond to a build. Testlio and Applause focus on whether the build works across devices, languages and flows. BrowserStack rents devices and browsers for your own testers. Start with the question you need answered this month and buy the partner that answers it."
+    },
+    {
+      "q": "How many testers should a playtest include?",
+      "a": "There is no universal number, and any guide that gives one is guessing. Start from the number of distinct player types you need to hear from, then add sessions for the tasks that produce the most disagreement. A small moderated set often finds the big problems, and a larger unmoderated set tells you how often they occur. Ask the vendor what their standard cohort is and why."
+    },
+    {
+      "q": "What should a playtest report contain?",
+      "a": "At minimum: the questions asked, the tasks, the cohort, the build tested and the date. Then the findings, each tied to a recording or a timestamp. PlaytestCloud lists video, audio and touch recording plus transcripts and surveys. Ask for those raw materials alongside the summary, and check that the findings reference them. A report without evidence is a set of opinions with a logo on it."
+    }
+  ],
+  "related_categories": [
+    "best-game-testing-and-qa-services",
+    "best-playtesting-platforms"
+  ],
+  "related_guides": [
+    "how-to-run-a-game-playtest",
+    "how-to-run-a-closed-beta-on-mobile"
+  ],
+  "sources": [
+    {
+      "title": "PlaytestCloud homepage",
+      "url": "https://playtestcloud.com/",
+      "publisher": "PlaytestCloud GmbH"
+    },
+    {
+      "title": "Testlio homepage",
+      "url": "https://www.testlio.com/",
+      "publisher": "Testlio"
+    },
+    {
+      "title": "Applause homepage",
+      "url": "https://applause.com",
+      "publisher": "Applause App Quality, Inc."
+    },
+    {
+      "title": "Userlytics homepage",
+      "url": "https://www.userlytics.com/",
+      "publisher": "Userlytics"
+    },
+    {
+      "title": "BrowserStack pricing",
+      "url": "https://www.browserstack.com/pricing",
+      "publisher": "BrowserStack"
+    }
+  ]
+}

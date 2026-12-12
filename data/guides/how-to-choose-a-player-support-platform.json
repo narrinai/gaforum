@@ -1,0 +1,142 @@
+{
+  "slug": "how-to-choose-a-player-support-platform",
+  "title": "How to Choose a Player Support Platform",
+  "description": "Choose player support software by mapping channels, deciding how much AI handles the first reply, comparing seat and outcome pricing, and testing real tickets.",
+  "kind": "Playbook",
+  "topic": "Game development",
+  "published": "2026-12-12",
+  "intro": "A player support platform is the system that receives a player's problem, routes it, suggests or sends an answer, and records what happened. Games add requirements that general helpdesks do not face: in-game ticket forms, console players without a keyboard, purchase restoration, ban appeals and abuse reports that arrive alongside ordinary questions. This guide sets out a buying order that starts with channels and ends with a contract checklist, using Helpshift, Zendesk, Freshdesk, Intercom and Kustomer as the examples.",
+  "key_takeaways": [
+    "List the channels players actually use before comparing tools, including in-game forms and console handoff.",
+    "Decide in advance how much of the first reply an AI agent may send without a human reading it.",
+    "Compare per-seat pricing with per-outcome pricing on your own monthly ticket volume.",
+    "Put ban appeals, purchase restoration and console contacts into the demo script, not just a password reset.",
+    "Test answer quality on a sample of your own closed tickets before you commit to a plan."
+  ],
+  "sections": [
+    {
+      "h2": "Map the channels your players use",
+      "paras": [
+        "Support starts where the player already is. Helpshift says it offers in-game support SDKs for mobile, PC and web, plus console support through QR codes and links, which is the closest thing to a native console ticket form in this group. Zendesk lists email, messaging, live chat, phone, social media and help centers. Intercom lists phone, email, chat and Slack channels, a desktop app and a customer-facing messenger. Kustomer describes omnichannel support across every channel, and Freshdesk describes omnichannel ticketing with automated workflows.",
+        "Write the list in two columns: channels you must answer on at launch and channels you can add later. Then ask what a conversation looks like when it moves between them, because a player who starts in-game and replies by email should not have to repeat the story. The handoff matters more in games than in most businesses, since a player may contact you from a device that cannot receive email."
+      ]
+    },
+    {
+      "h2": "Decide how much AI writes the first reply",
+      "paras": [
+        "Every vendor in this group now sells an AI layer, and they package it differently. Helpshift calls itself the AI-native player engagement platform and lists CARE AI, an AI agent copilot and policy enforcement workflows among its features. Zendesk describes itself as an AI-first service platform with self-learning AI agents and the Zendesk Resolution Platform. Intercom describes its product as the only helpdesk with a natively integrated AI Agent, Fin. Freshdesk lists an AI agent and sells Freddy AI Copilot as an add-on. Kustomer lists Concierge, Envoy and Architect among its AI features.",
+        "The buying question is not whether AI exists but where it is allowed to act. Decide whether the agent may answer billing questions, whether it may issue a refund, and whether it may close a ticket. Then ask each vendor to show you the review step, the escalation rule and the log of what the agent did. A vendor that cannot show the log in the demo is asking you to trust a black box with your players."
+      ]
+    },
+    {
+      "h2": "Compare seat pricing with outcome pricing",
+      "paras": [
+        "Pricing models in this group are genuinely different, so convert each quote into a cost per resolved ticket at your volume. Intercom lists the helpdesk with Fin AI Agent at $19 per seat per month plus $0.99 per outcome, with spending limits available and a 14 day free trial with no credit card required; no free plan is mentioned. Freshdesk lists plans at $19 and $55 per agent per month billed annually, with monthly billing also offered, and adds Freddy AI Copilot at $29 per agent per month and AI agent sessions at $49 per 100 sessions; its meta description says pricing starts at $15. Zendesk offers a 14 day free trial with no credit card required and says eligible startups can get up to 2 years free, but the homepage does not list plan prices.",
+        "Helpshift does not show pricing on the page we read, and Kustomer links to a pricing page without publishing amounts or a free plan. For those two, the quote is the comparison. Build a table with seats, expected tickets, expected AI resolutions and overage rates, then ask each vendor to fill the same rows. The model will show quickly whether a per-outcome charge rewards or punishes your mix of simple and complex tickets."
+      ]
+    },
+    {
+      "h2": "Put game-specific workflows in the demo",
+      "paras": [
+        "A generic demo shows a password reset. Your players bring different problems: a purchase that did not arrive, a ban they want reviewed, a progress loss after a patch, a report about another player, and a console player who cannot type a long description. Ask the vendor to walk through each of those in your own language, with your own policy.",
+        "Two details separate game support from retail support. The first is identity: the support agent needs to see the player's account and entitlement state without asking the player to prove ownership three times. The second is enforcement: a ban appeal is not a normal ticket, because the outcome may be decided by a different team and must be recorded. Helpshift lists policy enforcement workflows and community insights on its homepage, which points at this need. Check how each platform stores the decision and who can change it.",
+        "A third detail is language. If your game ships in several languages, the tool has to route a ticket in Polish to an agent who reads Polish, and the AI has to answer in that language too. Test one ticket in each language you support, and check that the knowledge base has an article behind the answer. A translation layer that produces a fluent answer with the wrong policy is worse than no answer at all."
+      ]
+    },
+    {
+      "h2": "Test answer quality on your own tickets",
+      "paras": [
+        "Before you buy, take 50 closed tickets from the last month, remove the answers and run them through the vendor's suggested replies. Score them on correctness, tone and whether a human had to rewrite them. This is the single most useful hour you can spend in the buying process."
+      ],
+      "list": [
+        "Pick tickets across billing, technical, account and conduct categories, in the languages you support.",
+        "Remove personal data and anything that identifies a player before you share the sample.",
+        "Ask the vendor to run the sample and return the suggested answers with the sources they used.",
+        "Score each answer as correct, partly correct or wrong, and note the rewrite time.",
+        "Repeat the exercise with an unusual question, such as a cross-platform save failure.",
+        "Ask what happens when the knowledge base has no matching article.",
+        "Get the same exercise in writing as part of the trial terms."
+      ],
+      "ordered": true,
+      "after": [
+        "Keep the scores. They are your baseline for the first quarterly review, and they make a renewal conversation about evidence rather than impressions."
+      ]
+    },
+    {
+      "h2": "Plan for safety work and data access",
+      "paras": [
+        "Player support overlaps with trust and safety. Helpshift says its community and trust and safety coverage spans in-game chat, Discord, forums and social platforms, which is wider than a ticket queue. Zendesk lists a marketplace of more than 1,800 apps, so integrations with moderation and community tools are likely to exist, but you still have to check the specific one you need. Kustomer puts CRM, workflows and conversation intelligence in the same product, which suits teams that want the player record and the conversation together.",
+        "Then settle data questions. Where are conversations stored, how long are they kept, who can read them, and what happens when a player asks for deletion. A support platform holds some of the most sensitive messages your players send, including reports about other people. The vendor's security page and data processing terms belong in the same folder as the contract."
+      ]
+    },
+    {
+      "h2": "Checklist before you sign",
+      "paras": [
+        "Use this list on the final call and keep the written answers with the contract."
+      ],
+      "list": [
+        "The channels included in the plan, and the cost of adding in-game or console support.",
+        "The price per seat, per outcome and per AI session at your expected monthly volume.",
+        "The trial length, what carries over after it ends and what is deleted.",
+        "A named owner for AI answers and a documented escalation rule.",
+        "The audit log for agent actions and the retention period for conversations.",
+        "The export format for tickets and player conversations.",
+        "The support terms for the vendor's own platform during an outage."
+      ],
+      "ordered": false
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How is player support software different from a normal helpdesk?",
+      "a": "A normal helpdesk handles email and chat well. A player support platform adds in-game ticket forms, console contact routes and workflows for bans, purchases and account recovery. Helpshift, for example, lists in-game SDKs for mobile, PC and web plus console support through QR codes and links. General tools such as Zendesk and Freshdesk can cover the same ground with configuration and integrations, so compare the setup work as well as the subscription."
+    },
+    {
+      "q": "Should we pay per seat or per AI outcome?",
+      "a": "Model both on your own volume. Per-seat pricing is predictable and rewards small teams that handle many tickets with automation. Per-outcome pricing, such as Intercom's $19 per seat plus $0.99 per outcome, moves cost with usage and can fall when the AI resolves more. Whichever you choose, ask for the overage rate and a spending limit before launch."
+    },
+    {
+      "q": "Do we need console support on day one?",
+      "a": "Only if console players are in your launch audience. Console players often cannot open a web form easily, which is why Helpshift highlights QR codes and links as a console handoff. If you launch on PC first, add the console route when the console build ships. Write the decision down so it does not get lost between the support plan and the release plan."
+    }
+  ],
+  "related_categories": [
+    "best-player-support-software-for-games"
+  ],
+  "related_guides": [
+    "how-to-run-a-closed-beta-on-mobile",
+    "how-to-plan-a-game-liveops-calendar"
+  ],
+  "sources": [
+    {
+      "title": "Helpshift homepage",
+      "url": "https://helpshift.com/",
+      "publisher": "Helpshift"
+    },
+    {
+      "title": "Zendesk homepage",
+      "url": "https://www.zendesk.nl/#georedirect",
+      "publisher": "Zendesk"
+    },
+    {
+      "title": "Freshdesk product page",
+      "url": "https://www.freshworks.com/freshdesk/",
+      "publisher": "Freshworks Inc."
+    },
+    {
+      "title": "Freshdesk pricing",
+      "url": "https://www.freshworks.com/freshdesk/pricing/",
+      "publisher": "Freshworks Inc."
+    },
+    {
+      "title": "Intercom homepage",
+      "url": "https://intercom.com/",
+      "publisher": "Intercom"
+    },
+    {
+      "title": "Kustomer homepage",
+      "url": "https://kustomer.com/",
+      "publisher": "Kustomer"
+    }
+  ]
+}

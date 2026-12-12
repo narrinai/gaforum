@@ -1,0 +1,159 @@
+{
+  "slug": "livekit-vs-daily",
+  "a": "livekit",
+  "b": "daily",
+  "a_name": "LiveKit",
+  "b_name": "Daily",
+  "a_site": "https://livekit.com/",
+  "b_site": "https://www.daily.co/",
+  "category": "best-live-streaming-apis-and-sdks",
+  "title": "LiveKit vs Daily: Realtime Video and Voice Stacks in 2026",
+  "description": "LiveKit offers an open source agent framework with 1,000 free session minutes; Daily runs WebRTC video plus Pipecat. Compare open code, free tiers and APIs.",
+  "published": "2026-12-12",
+  "intro": "LiveKit and Daily both sell realtime audio and video to developers, and both publish an open source project a team can self-host. LiveKit describes an open source framework and developer platform for voice, video and AI agents, with a free account that includes 1,000 agent session minutes each month and no credit card. Daily describes realtime voice, video and AI infrastructure, maintains the Pipecat framework, and sells the Daily Video SDK and Pipecat Cloud. The choice turns on which open code you want to build on and how much of the bill the vendor is willing to print.",
+  "verdict": "Choose LiveKit when AI agents are central and you want an open framework, a hosted platform and an inference gateway in one place, with a free allowance that lets a prototype run. Choose Daily when you want a WebRTC video SDK with prebuilt components and live streaming, alongside Pipecat for voice agents. Neither publishes standard paid rates on the pages we read, so ask both for a quote at your expected volume.",
+  "pick_a": "Pick LiveKit if your product needs voice or video agents, you like the idea of starting on open source and moving to a managed cloud, and 1,000 free agent minutes cover the prototype.",
+  "pick_b": "Pick Daily if you need a video SDK with recording, prebuilt UI and live streaming, and you want the Pipecat project that Daily maintains for the agent path.",
+  "rows": [
+    {
+      "label": "What it is",
+      "a": "Open source framework and developer platform for voice, video and AI agents",
+      "b": "Realtime voice, video and AI infrastructure on WebRTC"
+    },
+    {
+      "label": "Open source project",
+      "a": "The LiveKit framework itself",
+      "b": "Pipecat, a framework for voice agents"
+    },
+    {
+      "label": "Free offer",
+      "a": "Free account, no card, 1,000 agent session minutes per month",
+      "b": "Get started for free sign-up on the homepage"
+    },
+    {
+      "label": "Published paid rates",
+      "a": "None listed; custom pricing through sales",
+      "b": "None on the homepage; separate pricing pages for Video and Pipecat Cloud"
+    },
+    {
+      "label": "Agent tooling",
+      "a": "Agents plus an inference gateway for TTS, LLM and STT",
+      "b": "Pipecat and Pipecat Cloud, with the Daily Video SDK"
+    },
+    {
+      "label": "Telephony",
+      "a": "Phone numbers and SIP integrations",
+      "b": "Not named in the record"
+    },
+    {
+      "label": "Live streaming",
+      "a": "Not among the features listed",
+      "b": "Listed as a platform feature"
+    },
+    {
+      "label": "Observability",
+      "a": "Full-stack observability",
+      "b": "Not stated in the record"
+    },
+    {
+      "label": "Prebuilt front end",
+      "a": "Not listed in the facts we hold",
+      "b": "Prebuilt and recording features listed"
+    },
+    {
+      "label": "Operating history",
+      "a": "Not stated on the page read",
+      "b": "Global WebRTC infrastructure since 2016, per the homepage"
+    },
+    {
+      "label": "Best for",
+      "a": "Teams building conversational agents first",
+      "b": "Teams building video rooms and broadcasts first"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Where the open source sits",
+      "text": [
+        "LiveKit's open source layer is the framework the company also sells as a cloud service, covering voice, video and agents. A team can begin locally, prove the flow, then move to the hosted version when traffic arrives. The same code base on both sides of that move is the appeal, because a migration changes the deployment rather than the programming model.",
+        "Daily's open source contribution is Pipecat, a framework for voice agents, while the video side is the commercial Daily Video SDK. That split is clean in a different way: the agent pipeline is open, and the realtime transport is a product with a support contract. Which split suits you depends on whether you expect to fork the transport or the orchestration."
+      ]
+    },
+    {
+      "h2": "The free tiers compared",
+      "text": [
+        "LiveKit is precise about its allowance. A free account needs no credit card and carries 1,000 agent session minutes a month. That figure gives an engineer a concrete test: an hour of internal calls a day for a week fits, a public beta does not. The free tier is aimed at proving an agent, not running one.",
+        "Daily's homepage offers a free sign-up and sends readers to separate pricing pages for Daily Video and Pipecat Cloud. Without opening those pages we cannot say what the free plan includes or where it stops. A developer evaluating both should put the two pricing pages side by side and check whether minutes, participants or streams drive the meter."
+      ]
+    },
+    {
+      "h2": "Agents versus rooms",
+      "text": [
+        "The product names say a lot. LiveKit's record leads with agents and adds an inference gateway for text to speech, LLM calls and speech to text, so a developer can keep model vendors behind one interface. Phone numbers and SIP integrations extend that to ordinary calls, which matters for support lines and voice bots that answer a landline.",
+        "Daily's record leads with video and adds Pipecat for the voice agent path. Recording, prebuilt components and live streaming appear as features, and its WebRTC platform is described as supporting low-latency conversational AI. For a product that is mostly a room with people in it, plus a broadcast out, that is the more natural starting set."
+      ]
+    },
+    {
+      "h2": "What a production bill depends on",
+      "text": [
+        "Neither vendor prints a standard rate card in the pages we read. LiveKit routes paid use through sales, and Daily keeps prices on separate product pages. That is common at this layer, and it means the comparison a procurement team runs is not list price against list price but quote against quote.",
+        "Ask each vendor what unit is metered: participant minutes, agent minutes, streams, recording storage, or egress. Then describe a realistic week, including peak concurrency and the number of agents listening but silent. A pilot on the free tier will expose latency and API friction; only the quote will expose the cost curve."
+      ]
+    },
+    {
+      "h2": "Running a short trial",
+      "text": [
+        "Build the same small feature twice: a room that two people join and an agent that answers one question. Measure time to first frame, how much glue code the SDK needs, and what the dashboard shows when a call fails. LiveKit's observability claim is worth testing at that moment, since debugging a bad call without traces is the expensive part of realtime work.",
+        "Then repeat with a broadcast, if that is on your roadmap. Daily lists live streaming and prebuilt components, so check whether the audience path needs extra services. Keep the trial to two weeks and write down the monthly volume you reached, because that number is the one the vendor will price."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is LiveKit fully open source?",
+      "a": "The vendor describes an open source framework alongside a developer platform and cloud. Some parts, such as the hosted service and its billing, are commercial. Check the repository licenses for the components you plan to self-host before assuming the whole stack is free."
+    },
+    {
+      "q": "What can I do with 1,000 free agent minutes?",
+      "a": "At roughly 16 hours a month, the allowance covers internal testing and a small private demo, not a public launch. A team running daily standups with an agent would use it up in a few weeks, so treat it as a prototype budget."
+    },
+    {
+      "q": "Does Daily publish its prices?",
+      "a": "The homepage does not. It offers a free sign-up and links to separate pricing pages for Daily Video and Pipecat Cloud. Those pages are where any figure would appear, and we did not read them for this comparison."
+    },
+    {
+      "q": "Can I use either platform for voice only?",
+      "a": "Both describe voice work. LiveKit lists voice agents and an inference gateway for speech models. Daily's Pipecat framework targets voice agents too. For an audio-only product, compare the speech pipeline each provides rather than the video features."
+    },
+    {
+      "q": "Which one should a live show use?",
+      "a": "Daily names live streaming as a feature and lists recording and prebuilt components, which fits a produced show with an audience. LiveKit's record emphasizes voice, video and agents without a streaming feature, so confirm the broadcast path in its documentation first."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "LiveKit is an open source framework and developer platform for building, testing, deploying, scaling and observing voice, video and physical AI agents.",
+      "url": "https://livekit.com/"
+    },
+    {
+      "fact": "The free plan includes 1,000 free agent session minutes per month and needs no credit card.",
+      "url": "https://livekit.com/"
+    },
+    {
+      "fact": "Paid plans are not listed with prices; custom pricing is offered through sales.",
+      "url": "https://livekit.com/"
+    },
+    {
+      "fact": "Daily is a realtime voice, video and AI infrastructure company whose WebRTC platform supports low-latency conversational AI.",
+      "url": "https://www.daily.co/"
+    },
+    {
+      "fact": "The homepage maintains the open-source Pipecat framework and names Pipecat Cloud and the Daily Video SDK.",
+      "url": "https://www.daily.co/"
+    },
+    {
+      "fact": "The homepage offers Get started for free and links to separate pricing pages; no prices are on the homepage.",
+      "url": "https://www.daily.co/"
+    }
+  ]
+}

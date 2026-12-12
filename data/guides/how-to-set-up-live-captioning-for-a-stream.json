@@ -1,0 +1,145 @@
+{
+  "slug": "how-to-set-up-live-captioning-for-a-stream",
+  "title": "How to Set Up Live Captioning for a Stream",
+  "description": "Set up live captioning for a stream: pick an API or captioning service, set the delay budget, wire the pipeline, prepare names and check pricing and retention.",
+  "kind": "Playbook",
+  "topic": "Livestreaming",
+  "published": "2026-12-12",
+  "intro": "Live captioning turns the speech in a stream into text on the viewer's screen while the stream is still running. The setup has four parts: a clean audio feed, a speech-to-text engine or a human captioner, a way to render the text over the video, and a plan for what happens when a name or a game term comes out wrong. This guide covers those parts in order, with Deepgram, AssemblyAI, Rev, 3Play Media and Verbit as the examples for the engine or service you might choose.",
+  "key_takeaways": [
+    "Decide whether captions are for accessibility, reach or the archive, because each goal sets a different quality bar.",
+    "Separate the speech engine from the caption renderer, since the two are bought and tested differently.",
+    "Set a delay budget for the whole chain and measure it with a clock on screen.",
+    "Feed the engine a list of player names, game terms and sponsors before the stream starts.",
+    "Check where the transcript is stored and who can download it before you enable recording."
+  ],
+  "sections": [
+    {
+      "h2": "Decide what the captions must do",
+      "paras": [
+        "Captions serve at least three goals. They make a stream usable for deaf and hard of hearing viewers, they make it readable for people watching with the sound off, and they create a text record you can search, translate or publish later. The goal sets the bar for accuracy and delay. Accessibility captions need to be timely and complete. A searchable archive can tolerate a slower, cleaner pass.",
+        "Write the goal next to the stream it applies to. A live esports broadcast with fast commentary is the hardest case, because names, abilities and numbers arrive quickly and errors are visible. A studio update or a developer interview is easier, because the speakers are fewer and the vocabulary is known in advance. Match the service to the difficulty, not to the marketing page."
+      ]
+    },
+    {
+      "h2": "Choose an API, a service or a hybrid",
+      "paras": [
+        "The market offers engines that you integrate and services that deliver finished captions. Deepgram offers speech-to-text, text-to-speech and voice agent APIs for enterprise voice AI, with a free $200 credit and pay-as-you-go pricing that requires no card to start. AssemblyAI provides AI models to transcribe and understand speech through an API, priced pay-as-you-go by product, with the option to try the API for free or contact sales for a custom plan. Those are engines: you send audio, you get text, and you build the rest.",
+        "Rev is a platform for investigative intelligence and legal transcription with transcription and captioning services, and its homepage says human captions are available in English and Spanish. 3Play Media is a video content platform whose homepage says it is powered by responsible AI and perfected by humans, aimed at taking video content global. Verbit provides AI-based transcription and captioning services for law firms, courts, media, higher education and corporates, and lists live captioning among its capabilities. Those are services: they combine software and people, and they deliver a finished result.",
+        "A hybrid is common. Use an API for the live pass and a service for the recording. The live pass keeps delay low, and the service cleans up the archive afterward. Decide which one owns the published transcript so two versions do not appear under the same video."
+      ]
+    },
+    {
+      "h2": "Set the accuracy and delay tradeoff",
+      "paras": [
+        "Every live captioning setup trades delay against accuracy. An engine that waits for more context produces better sentences and arrives later. A human captioner can correct as they type but costs more per hour and needs a booking. The right point depends on the stream. A competitive match needs text close to the action, while a keynote can run a few seconds behind without hurting anyone.",
+        "Measure both numbers in the test. Put a clock in the video and compare it with the caption timestamp, then count errors in a two-minute sample. Do this with the engine or service you plan to use, on the audio feed you plan to send. A vendor demo recorded in a quiet room tells you little about a stream with game audio, crowd noise and three people talking over each other."
+      ]
+    },
+    {
+      "h2": "Match the output to how viewers watch",
+      "paras": [
+        "Captions can be burned into the video, overlaid by the player or delivered as a separate track the viewer turns on. A burned-in caption is visible to everyone and cannot be switched off. An overlay can be styled and placed, but it sits inside your video composition and may cover game UI. A separate track gives the viewer control and is often the better choice for accessibility, but it depends on the player and the platform supporting it.",
+        "Check the path from the caption text to the screen before you buy anything. If you stream through a platform that accepts a caption track, the engine output has to match that format. If you render in OBS or a similar tool, you need a browser source or a plugin that accepts text over a local connection. Write the path down as a diagram with the format at each arrow. Most captioning failures are format failures, not speech engine failures."
+      ]
+    },
+    {
+      "h2": "Wire the pipeline step by step",
+      "paras": [
+        "Build the smallest version that works, then improve it. The order below keeps the audio clean and the failure points visible."
+      ],
+      "list": [
+        "Take a dedicated audio feed from the mixer, not a copy of the stream, so the engine hears the voices without music or game sound on top.",
+        "Send the feed to the engine and confirm text arrives in the test window.",
+        "Render the text in the player or overlay and check the position at 390px wide as well as on a desktop.",
+        "Add a delay measurement: a clock in the video and a timestamp on the caption.",
+        "Load the custom vocabulary: player handles, team names, game terms and sponsor names.",
+        "Run a ten-minute rehearsal with the real hosts and the real game audio.",
+        "Write the failure plan: who notices a stopped feed, who restarts it and what viewers see in the meantime.",
+        "Record the session and compare the live text with the cleaned transcript."
+      ],
+      "ordered": true,
+      "after": [
+        "Run the rehearsal twice if the first one went badly. The second run is where the team learns the restart procedure, and the restart procedure is what saves a live show."
+      ]
+    },
+    {
+      "h2": "Prepare the vocabulary and the speakers",
+      "paras": [
+        "Speech engines mishear what they have never seen. A player handle such as a made-up word, an ability name with an apostrophe or a sponsor with two capital letters in the middle will come out wrong unless you supply it. Build a vocabulary file before the season and update it after every broadcast with the words that failed.",
+        "Speakers matter too. Ask hosts to introduce themselves at the start, because a name the engine hears once can be corrected later, while a name it never hears cannot. If the stream includes several languages, decide which one the captions follow and whether a second track is needed. Rev's human captions are offered in English and Spanish, and Verbit lists translation and dubbing among its capabilities, so the options exist. The decision is about cost and delay, not availability."
+      ]
+    },
+    {
+      "h2": "Check pricing, rights and retention",
+      "paras": [
+        "Prices in this group are mostly usage-based or quoted. Deepgram's pricing page states a free $200 credit, then pay-as-you-go with no card required, and lists pre-paid credits for the year from $4,000 or more per year. AssemblyAI describes pay-as-you-go pricing by product. Verbit's plans page describes custom plans with pricing tailored to the customer. Rev's page shows no price in the text we read, and 3Play Media's pricing URL returned a 404, so no pricing is recorded for it here.",
+        "Then settle rights and retention. Who owns the transcript, where is it stored, how long is it kept and can you delete it. A transcript of a live stream may contain personal stories, unpublished game details or a sponsor's confidential plans. If the service keeps a copy for training, that is a decision you are making on behalf of everyone on the stream. Put the answer in the vendor questions and in the consent note you read to guests."
+      ],
+      "list": [
+        "The price per minute or per hour at your stream length, including a second language.",
+        "The delay the service commits to, and how it is measured.",
+        "The custom vocabulary support and how often it can be updated.",
+        "The output formats and the platforms they work with.",
+        "The retention period, the download option and the deletion process.",
+        "The support channel during a live broadcast.",
+        "The terms for using the transcript in marketing or training."
+      ],
+      "ordered": false
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can one stream carry captions in more than one language?",
+      "a": "Yes, but it is a second pipeline rather than a setting. Rev offers human captions in English and Spanish, and Verbit lists translation and dubbing among its capabilities. Each language needs its own engine or captioner, its own vocabulary and its own delay measurement. Price it as a separate line and test it separately, because a second language doubles the ways the broadcast can fail."
+    },
+    {
+      "q": "Do we need human captioners for a live stream?",
+      "a": "Not always. An API such as Deepgram or AssemblyAI can carry a live stream at a lower cost per minute, and many streams use one. Human review earns its place when accuracy matters more than delay, or when the content is legal or medical. 3Play Media describes its service as powered by responsible AI and perfected by humans, which is the hybrid model. Decide from the cost of an error, not from the price of a minute."
+    },
+    {
+      "q": "What is the difference between captions and subtitles?",
+      "a": "Captions describe the audio for viewers who cannot hear it, including speaker labels and meaningful sounds such as a crowd or an alarm. Subtitles translate dialogue for viewers who can hear the original. A live game stream usually needs captions first, because the commentary and the game audio carry information. If you later translate the transcript, that is a subtitle job built on the caption job."
+    }
+  ],
+  "related_categories": [
+    "best-live-captioning-and-translation-for-livestreams"
+  ],
+  "related_guides": [
+    "rtmp-srt-webrtc-streaming-latency-explained",
+    "how-to-start-streaming-games-on-twitch-and-youtube",
+    "how-to-stream-a-hybrid-event-or-game-showcase"
+  ],
+  "sources": [
+    {
+      "title": "Deepgram homepage",
+      "url": "https://deepgram.com/",
+      "publisher": "Deepgram"
+    },
+    {
+      "title": "Deepgram pricing",
+      "url": "https://deepgram.com/pricing",
+      "publisher": "Deepgram"
+    },
+    {
+      "title": "AssemblyAI homepage",
+      "url": "https://www.assemblyai.com/",
+      "publisher": "AssemblyAI"
+    },
+    {
+      "title": "Rev homepage",
+      "url": "https://www.rev.com/",
+      "publisher": "Rev"
+    },
+    {
+      "title": "3Play Media homepage",
+      "url": "https://www.3playmedia.com/",
+      "publisher": "3Play Media"
+    },
+    {
+      "title": "Verbit plans",
+      "url": "https://verbit.ai/plans/",
+      "publisher": "Verbit"
+    }
+  ]
+}

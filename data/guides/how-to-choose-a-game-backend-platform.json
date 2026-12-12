@@ -1,0 +1,136 @@
+{
+  "slug": "how-to-choose-a-game-backend-platform",
+  "title": "How to Choose a Game Backend Platform",
+  "description": "Pick a game backend by listing the online services you need, checking engine and store support, reading free tier limits and load testing peak concurrency.",
+  "kind": "Playbook",
+  "topic": "Game development",
+  "published": "2026-12-12",
+  "intro": "A game backend platform supplies the online services a live game needs, such as player accounts, saves, matchmaking, leaderboards, inventory and telemetry, so the studio does not build them from scratch. The decision turns on four things: which services you actually need, which engines and stores the platform reaches, what the free tier really allows, and how the bill behaves when concurrent players spike. This playbook walks through those checks with PlayFab, Nakama, AccelByte, Supabase and Firebase as examples.",
+  "key_takeaways": [
+    "Inventory the services the game needs before looking at platforms, because most teams need six or seven, not sixty.",
+    "Check the engine, store and console support that your release plan requires, and test the SDK in your own project.",
+    "Read free tier limits carefully, since a development allowance is not the same as a production allowance.",
+    "Price the peak concurrent player count, not the monthly active user count, because usage-based bills follow the peak.",
+    "Keep an exit path: schema, player data and service configuration should be exportable before you sign."
+  ],
+  "sections": [
+    {
+      "h2": "Inventory the online services the game needs",
+      "paras": [
+        "Start with a list of features that require a server. Typical entries are account creation and login, cloud saves, player progression, leaderboards, matchmaking, game sessions, inventory, virtual currency, friends and telemetry. Mark each one as must have at launch, wanted later or not needed. That list becomes the column headings of every comparison you make.",
+        "Most studios discover that their launch list is shorter than they expected. A single-player game with leaderboards may need identity and a leaderboard service and nothing else. A competitive title may need matchmaking, sessions, progression and anti-cheat integration before the first public test. Writing the list first stops a sales demo from expanding the scope. It also gives you a fair way to compare vendors, because each one can be scored against the same rows."
+      ]
+    },
+    {
+      "h2": "Separate game services from general app services",
+      "paras": [
+        "The market contains two kinds of product that look similar in a demo. Game backends are built around player identity, progression, economy, matchmaking and live operations. General application backends are built around a database, authentication, file storage and functions. PlayFab describes itself as complete backend services for live games and lists Community, Identity, Multiplayer, Player Progression, Game Data Stream, Economy and Live Service Management among its services. AccelByte describes itself as a multiplatform game backend with modular online services, listing Player Accounts, Cloud Save, Achievements, Leaderboards, Matchmaking, Game Sessions, Entitlements and Multiplayer Servers.",
+        "Supabase is the general case: an open source backend built on Postgres, with REST, GraphQL and Realtime APIs generated from the schema, Edge Functions in TypeScript and Deno, Auth, Storage and Vector. Firebase describes itself as a platform of services for building and running intelligent apps, with App Hosting, SQL Connect, Crashlytics, Remote Config and App Distribution on its homepage. Both can host game data, and both leave matchmaking and game sessions to you. Nakama sits in the game camp as well, described on its homepage as a scalable open source game backend for building social multiplayer games."
+      ]
+    },
+    {
+      "h2": "Check engines, stores and console support",
+      "paras": [
+        "A backend is only useful if your client can talk to it. PlayFab lists Unreal and Unity SDKs plus language support for custom engines, with PC, console, mobile and streaming targets and integrations with Xbox, Steam, PlayStation 4 and 5, Nintendo Switch, the App Store and Google Play. AccelByte names Windows, PlayStation, Xbox, Android, Apple, Nintendo Switch and Linux, with more than 15 platform integrations and Unity, Unreal and other engines. Nakama lists Apple, Android, Steam, PlayStation, Xbox, Nintendo, HTML5, Windows, Apple Vision Pro, Microsoft HoloLens and Oculus as devices, with server customization in JavaScript, Go and Lua.",
+        "Firebase lists SDK platforms including Apple, Android, Web, Flutter, Unity and C++. Supabase says any Postgres client, driver or ORM works, with REST, GraphQL and Realtime APIs and a CLI. Ask for the exact SDK version and the store or console plugin you need, then build a login and a save on your own machine. A platform that supports your engine on paper but not on your engine version is not supported."
+      ]
+    },
+    {
+      "h2": "Read the free tier limits line by line",
+      "paras": [
+        "Free tiers are written for evaluation, not for launch. PlayFab offers a free-to-start tier at no additional cost and pay-as-you-go pricing as games scale, with no dollar figures on the page, and limits Development Mode to 1,000 lifetime player account creations per title and 10 titles per account. AccelByte says the first 30 CCU are free during development and that there is no monthly platform fee on Public Cloud after the trial. Supabase offers a Free plan, but free-plan projects pause after 7 days of low activity while paid-plan projects do not pause. Firebase offers $300 in credit when you create a Billing Account and shows no Spark or Blaze plan figures on the homepage.",
+        "Nakama's homepage offers a Download and Install Nakama OSS option, names no license and no price, and points to a Pricing link. That combination is common in open source backends: the software is free to run, and the hosted service has terms you have to ask about. Write down which limit would stop your first public test, then confirm the paid behavior of that limit before the test."
+      ]
+    },
+    {
+      "h2": "Price the peak, not the average",
+      "paras": [
+        "Usage-based pricing follows concurrent players, and concurrent players do not follow monthly actives in a straight line. AccelByte says its pricing is usage-based and scales with peak concurrent players, and gives an estimate of about $350 per month for 50,000 monthly players with peak concurrency of about 500, labeled as an estimate. That figure is a useful anchor only if your peak ratio resembles theirs. A game that spikes on a weekly event can run a much higher peak on the same monthly audience.",
+        "Build a small model with three rows: monthly players, expected peak concurrent players and the peak during your largest event. Ask each vendor to price those three rows in writing. PlayFab publishes no dollar figures on the product page, so the answer has to come from the vendor or its calculator. Firebase's homepage shows credit rather than unit prices. Do not sign a contract whose overage rate you have not seen, because the overage is what an unexpected launch does to the budget."
+      ]
+    },
+    {
+      "h2": "Run a load test before the first public test",
+      "paras": [
+        "A backend that works for ten testers tells you almost nothing. Run the same sequence a real player would, at a volume you choose, and keep the results with the date. This is also the point where the vendor's support terms are tested, so open a ticket during the exercise and time the response."
+      ],
+      "list": [
+        "Create accounts at ten times your expected launch rate and record the error rate.",
+        "Log in from every platform you plan to support, including one console devkit if you have access.",
+        "Write and read a save for each account, then restore one from a backup.",
+        "Run a leaderboard update burst and check how long stale entries persist.",
+        "Start and stop a matchmaking queue at your expected peak, then at twice that peak.",
+        "Break the network on the client and confirm that the game recovers without losing progress.",
+        "Export the player table and read it outside the vendor's dashboard."
+      ],
+      "ordered": true,
+      "after": [
+        "Repeat the test after any pricing or plan change. A vendor can move a feature between tiers without changing the SDK, and the test is the only evidence you will have of what your build actually used."
+      ]
+    },
+    {
+      "h2": "Checklist for the contract and the exit",
+      "paras": [
+        "The technical choice is reversible at the start and expensive later. Before you sign, confirm the following in writing, and keep the answers with the architecture notes."
+      ],
+      "list": [
+        "The price at your launch peak and at twice that peak, including overage rates.",
+        "The services included in each tier, especially matchmaking, sessions and multiplayer servers.",
+        "The data export format for player accounts, saves and progression, and whether you can run it yourself.",
+        "The hosting region and the rules that apply to player data in each market you serve.",
+        "The support terms, including response times and what happens during an outage.",
+        "The notice period and what remains available after cancellation."
+      ],
+      "ordered": false
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a general app backend such as Supabase or Firebase run a multiplayer game?",
+      "a": "It can hold accounts, saves and data, and both publish client SDKs for common platforms. It does not provide game sessions or matchmaking as named services, so you build or buy those separately. Supabase is built on Postgres and is self-hostable, and Firebase is backed by Google and runs on Google Cloud. Compare the total build cost against a game backend that includes those services."
+    },
+    {
+      "q": "Is an open source backend cheaper than a managed one?",
+      "a": "It can be, if you count engineering time honestly. Nakama offers a Download and Install Nakama OSS option and names no license or price on its homepage. Running it yourself means paying for servers, backups, monitoring and the person on call. A managed service bundles those costs into a bill. Compare the two totals at your peak, not at your test volume."
+    },
+    {
+      "q": "How do we avoid a surprise bill at launch?",
+      "a": "Get the peak concurrent player price in writing, including the overage rate, and set a spending alert with the vendor. Model your largest event separately from an average week. PlayFab and AccelByte both use usage-based pricing, and AccelByte labels its monthly estimate as an estimate. A budget without an overage rate is not a budget."
+    }
+  ],
+  "related_categories": [
+    "best-game-backend-platforms"
+  ],
+  "related_guides": [
+    "how-to-build-a-multiplayer-game-backend",
+    "how-to-protect-a-game-server-from-ddos",
+    "how-to-set-up-anti-cheat-for-a-multiplayer-game"
+  ],
+  "sources": [
+    {
+      "title": "PlayFab product page",
+      "url": "https://developer.microsoft.com/en-us/games/products/playfab/",
+      "publisher": "Microsoft"
+    },
+    {
+      "title": "Nakama homepage",
+      "url": "https://heroiclabs.com/",
+      "publisher": "Heroic Labs"
+    },
+    {
+      "title": "AccelByte homepage",
+      "url": "https://accelbyte.io/",
+      "publisher": "AccelByte"
+    },
+    {
+      "title": "Supabase homepage",
+      "url": "https://supabase.com/",
+      "publisher": "Supabase"
+    },
+    {
+      "title": "Firebase homepage",
+      "url": "https://firebase.google.com/",
+      "publisher": "Google"
+    }
+  ]
+}

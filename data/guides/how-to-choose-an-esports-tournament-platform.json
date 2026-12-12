@@ -1,0 +1,144 @@
+{
+  "slug": "how-to-choose-an-esports-tournament-platform",
+  "title": "How to Choose an Esports Tournament Platform",
+  "description": "Pick an esports tournament platform by format and field size, registration and check-in needs, admin rights, public pages and the cost of running a series.",
+  "kind": "Playbook",
+  "topic": "Esports",
+  "published": "2026-12-12",
+  "intro": "An esports tournament platform is the software that holds your brackets, registrations, results and public event pages, so your admins can run a competition without a spreadsheet and a group chat. The choice depends on the shape of your event: a weekly community cup, a sponsored series across several games and a paid entry tournament ask for different features and different levels of support. This playbook works from format to contract, using start.gg, Challonge, Battlefy, Toornament and Challengermode as examples.",
+  "key_takeaways": [
+    "Fix the format and expected field size before you look at software, because both decide which features matter.",
+    "Separate a bracket maker from a competition platform: one draws a tree, the other runs registration, results and a public page.",
+    "Confirm who can edit a result, who can reverse it and what evidence the platform keeps.",
+    "Ask for the public event page and the API in the trial, since both are part of the product you are buying.",
+    "Run one small event on the shortlist before you commit a season to it."
+  ],
+  "sections": [
+    {
+      "h2": "Write down the format and the field size",
+      "paras": [
+        "Format is the first constraint because it decides how many matches your admins must supervise and how long the event runs. Challonge lists single elimination, double elimination, round robin, Swiss and group stage formats on its homepage, and its about page says the platform offers more than 25 competition types. That range is useful, but only the formats you will actually run belong in the requirements.",
+        "Next to the format, write the expected field size, the number of games in the event and the length of a match. A 16 team double-elimination cup on one game is a different product from a 256 player open bracket across three titles. Platforms price and behave differently at those sizes. Challonge, for instance, says its free Standard plan allows up to 256 participants per tournament. Check the participant limit on every plan you consider, not only on the free one."
+      ]
+    },
+    {
+      "h2": "Decide between a bracket maker and a competition platform",
+      "paras": [
+        "The market has two layers. A bracket maker draws and updates a tree. A competition platform also handles registration, check-in, seeding, results, disputes, public pages and often a developer API. start.gg describes itself as the leading destination to create, run, play and watch esports tournaments, with sections for Create Tournament, Rankings, Shops and Fantasy. Challonge describes itself as a global competition platform that helps organizers manage registration, progression and record keeping, offered as a web-based service and as an API. Those are platform claims, not bracket claims.",
+        "Battlefy describes itself as the simplest way to start, manage and find esports tournaments, and Toornament says it has everything needed for esports competitions. Challengermode describes itself as a competition management platform for gaming that runs tournaments, matchmaking and gamification, and says it covers more than 200 games in more than 80 countries. Matchmaking is the word to watch: if your event needs players to find opponents outside a fixed bracket, that is a different requirement from drawing a tree."
+      ]
+    },
+    {
+      "h2": "Check registration, check-in and seeding",
+      "paras": [
+        "Most tournament problems happen before the first match. Registration collects the roster, the game account and the region. Check-in confirms who actually showed up. Seeding decides who meets whom. Ask each vendor to show all three, with your rules, in the trial.",
+        "Registration also has to fit the region. A tournament that runs across regions needs a way to collect each player's region and to stop a team from entering twice. If the platform cannot store a region field, an admin will keep that list somewhere else, and the bracket will not know about it. Test a registration form with the fields you need before you test the bracket, because a bracket built on bad registration data is a bracket you rebuild by hand.",
+        "Seeding deserves special attention. A community cup may seed randomly, while a sponsored series may seed from previous results or a ranking. start.gg lists Rankings among its sections, which suggests ranking data is part of its product, but you still need to know how a ranking becomes a seed in your bracket. If the platform cannot import your seeding list, an admin will type it, and typing is where mistakes enter."
+      ]
+    },
+    {
+      "h2": "Plan results, disputes and admin rights",
+      "paras": [
+        "A tournament is a sequence of small decisions, and the platform has to record who made each one. Decide before the demo who can report a score, who can confirm it, who can reverse it and what proof is required. Then ask where that history lives and whether it can be exported.",
+        "Admin roles are the practical test. You may want a tournament director with full control, game admins who can only touch their own matches, and a broadcaster who can read but not edit. If the platform offers only one admin role, your team will share a password, and shared passwords make disputes harder to settle. Ask for the role list in writing and test it with two accounts during the trial."
+      ]
+    },
+    {
+      "h2": "Look at the public page, the API and the store",
+      "paras": [
+        "Players judge an event by its public page. Check how the bracket, schedule, standings and rules appear on a phone, because most players will open the link on a phone between matches. Check whether you can use your own domain and branding, and whether the page updates without a manual refresh.",
+        "For a series, the developer interface matters as much as the page. start.gg links to a Developer Portal and to its Terms of Service. Challonge says it is offered as an API as well as a web service. An API lets you pull results into a website, a Discord bot or a broadcast graphic without copying them by hand. Ask for documentation and a test key, then try one call that lists your event's matches.",
+        "The public page is also where sponsors appear. If a sponsor logo must sit above the bracket, check that the page allows it without breaking the layout on a phone. A page that looks wrong on a phone is the page most players will see, and a sponsor will notice before you do."
+      ]
+    },
+    {
+      "h2": "Run one small event on the shortlist",
+      "paras": [
+        "A pilot event with real players will expose more than any demo. Keep it small enough that a failure is survivable and large enough to use the features you need."
+      ],
+      "list": [
+        "Create the event with the exact format and rules you plan to use in the series.",
+        "Register 16 to 32 players and make half of them complete check-in late.",
+        "Seed the bracket from a list you prepared in advance, not by hand.",
+        "Have two admins work at once, one reporting scores and one reversing a mistake.",
+        "Open the public page on a phone and time how long it takes to find a player's next match.",
+        "Pull the results through the API or export them, and check that the file matches the bracket.",
+        "Ask the admins to write down every moment they needed the vendor's help."
+      ],
+      "ordered": true,
+      "after": [
+        "The last item is the one that predicts your season. If the admins needed help for routine tasks in a 32 player event, they will need more of it at 256."
+      ]
+    },
+    {
+      "h2": "Checklist on cost and terms",
+      "paras": [
+        "Tournament platforms publish less about price than about features, so the final call is mostly a set of questions. Challonge is the clearest example in this group: its pricing page lists a Standard plan at $0 supported by advertising and a Premier plan at $12 per month, or $6.99 per month billed yearly. start.gg, Battlefy, Toornament and Challengermode either render their pricing with JavaScript or show none in the text we could read, so ask directly."
+      ],
+      "list": [
+        "The price per event and per season, including the participant limit on each plan.",
+        "Whether advertising appears on your public event page and whether you can remove it.",
+        "The fee for paid entry, if the platform handles payments.",
+        "The admin seats included and the cost of adding more.",
+        "The export format for brackets, results and player lists.",
+        "The notice period and what happens to old event pages after cancellation.",
+        "Who owns the event page URL and whether it can redirect to your own site."
+      ],
+      "ordered": false
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is a free bracket maker enough for a paid entry event?",
+      "a": "Only if it also handles registration, check-in, disputes and a public page you can trust. Challonge's Standard plan is listed at $0 with advertising and allows up to 256 participants per tournament; its Premier plan is listed at $12 per month, or $6.99 per month billed yearly. For a paid event, the cost of a mistake in registration or results usually exceeds the subscription difference."
+    },
+    {
+      "q": "Can players register and check in without an admin?",
+      "a": "That is the point of a competition platform, but the details vary. Ask to see a player register, edit a roster and check in from a phone during the trial. Then check what happens when a player misses check-in and an admin has to add them manually. The manual path is the one your admins will use under time pressure."
+    },
+    {
+      "q": "What should we ask about game integrations?",
+      "a": "Ask whether match results are reported by players, by admins or by the game itself, and which titles support each route. Challengermode says it covers more than 200 games in more than 80 countries. That reach is a vendor claim, so test the specific title and mode you run. If the integration does not exist, plan for manual reporting and the admin hours it costs."
+    }
+  ],
+  "related_categories": [
+    "best-esports-tournament-management-software",
+    "best-tournament-bracket-makers"
+  ],
+  "related_guides": [
+    "how-to-run-an-online-esports-tournament",
+    "how-to-plan-and-run-a-game-jam"
+  ],
+  "sources": [
+    {
+      "title": "start.gg homepage",
+      "url": "https://www.start.gg",
+      "publisher": "start.gg"
+    },
+    {
+      "title": "About Challonge",
+      "url": "https://challonge.com/about",
+      "publisher": "Challonge"
+    },
+    {
+      "title": "Challonge pricing",
+      "url": "https://challonge.com/pricing",
+      "publisher": "Challonge"
+    },
+    {
+      "title": "Battlefy homepage",
+      "url": "https://battlefy.com/",
+      "publisher": "Battlefy"
+    },
+    {
+      "title": "Toornament homepage",
+      "url": "https://www.toornament.com/en_US/",
+      "publisher": "Toornament"
+    },
+    {
+      "title": "Challengermode homepage",
+      "url": "https://www.challengermode.com",
+      "publisher": "Challengermode"
+    }
+  ]
+}

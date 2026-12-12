@@ -1,0 +1,162 @@
+{
+  "slug": "how-to-choose-a-game-community-platform",
+  "title": "How to Choose a Game Community Platform",
+  "description": "Choose a game community platform by the job it must do, the devices your players use, the moderation load and the contract terms, with four vendor examples.",
+  "kind": "Playbook",
+  "topic": "Game development",
+  "published": "2026-12-12",
+  "intro": "A game community platform is the place players go between matches: a chat server, a forum, a support board or a branded app. The right one follows from the job you need it to do, from where your players already spend time, and from how many people you can put on moderation. Features come after those three answers. This guide works through the checks in the order that removes candidates fastest, with Discord, Circle, Bettermode and Higher Logic Vanilla as the worked examples.",
+  "key_takeaways": [
+    "Name the main job of the space first, because social chat, searchable support answers and paid courses pull toward different products.",
+    "Meet players on the devices they already use, since a community that demands another install starts with a handicap.",
+    "Put moderation on the schedule as a weekly cost with a named owner, not as a setting you switch on.",
+    "Treat contact sales as an unknown rather than a price, because none of the four vendor pages in this guide published one.",
+    "Pilot with one cohort for two weeks and test a data export before you migrate a larger community."
+  ],
+  "sections": [
+    {
+      "h2": "Define the job before you compare products",
+      "paras": [
+        "Community is a word that covers at least four products. Discord describes itself as a group chat app for gaming and for hanging out with friends or building communities, and its homepage puts voice, text, video and streaming in the same place. Circle sells a branded home for communities, events and courses, with a branded app for iOS and Android. Bettermode calls itself an all-in-one customer community platform for building, running and measuring community engagement. Higher Logic Vanilla is customer community software with self-service support, Q&A, a drag-and-drop layout editor and moderation tools.",
+        "If two of those descriptions sound like your plan, rank them. A studio that needs fast social chatter and a place to post patch notes is buying chat. A studio that wants searchable answers to repeat questions is buying a support forum. A creator business that sells courses is buying something else again. Write the first job in one sentence and use it as the filter for every demo you book. The usual mistake is picking the product with the longest feature list and then finding that nobody on the team owns it."
+      ]
+    },
+    {
+      "h2": "Decide whether chat and structured threads belong together",
+      "paras": [
+        "Chat and forum threads behave differently under load. Chat rewards speed and presence, and its history is hard to search after a week. Threads reward patience and structure, and a good answer stays useful for months. Discord's model is the first: group chat with voice and text, plus a Developer Portal for apps, Activities and built-in games. Vanilla's model is the second: Q&A and discussions, federated search, and content and moderation tools. Bettermode sits closer to the second, with a knowledge base, help center, changelog, roadmap and wishlist among its listed features.",
+        "Running both is legitimate, and many studios do: a chat server for the everyday and a forum for the answers worth keeping. The cost is a second login, a second moderation rota and a second member list that can drift out of date. If you run both, decide which one is the source of truth for announcements and link the other to it. Do not let two channels publish release dates independently."
+      ]
+    },
+    {
+      "h2": "Check the doors your players can walk through",
+      "paras": [
+        "Platform reach decides how much friction sits between a player and the community. Discord says it is available on PC, phone and console, with Windows and Mac downloads and browser access, which covers the devices most players already own. Circle's branded app runs on iOS and Android. Bettermode and Vanilla are web products in the records we read, so their reach depends on the browser.",
+        "Console players deserve their own line in the notes. A console player who has to pick up a phone to reach your support forum will not do it twice. Ask each vendor how a console account connects to a community identity, and test that path in the demo rather than accepting a diagram. The same question applies to younger players, whose account and consent rules may keep them out of a space that assumes an adult login."
+      ]
+    },
+    {
+      "h2": "Budget moderation as a weekly cost",
+      "paras": [
+        "Every public space needs someone responsible for it. Discord's homepage lists Safety, Parent, Policy, Privacy and Wellbeing hubs, which shows the company expects safety work to be a standing task rather than a setting. Vanilla lists content and moderation tools. Neither page will moderate for you.",
+        "Write a rota before you choose: who reads reports on Saturday, who answers a ban appeal, who may delete a post, and how a decision gets reviewed. Then ask what each platform gives that person, such as role permissions, an audit trail, saved replies or a report queue. A tool with strong controls and no owner is worse than a plain forum with a named moderator. If your community includes a competitive scene, add a second name for match disputes, because those arrive at the same time as the general reports."
+      ]
+    },
+    {
+      "h2": "Read the commercial model without a published price",
+      "paras": [
+        "None of the four vendor pages in this guide showed a price. Discord's homepage links to Nitro and shows no figures. Circle offers a Start free trial button that points to app.circle.so and shows no prices. Bettermode links to a pricing page without amounts. Vanilla offers a Book a Demo button and a Packages link, again with no numbers. That is not a reason to skip the step; it is a reason to ask for numbers in writing before the pilot ends.",
+        "Marketing claims are not terms either. Circle's homepage cites more than 70,000 reviews and calls itself a G2 Leader, and Bettermode names HiBob, IBM, Lenovo, Webflow and HubSpot as customers. Those statements tell you the vendors sell to serious buyers. They do not tell you what your bill will be next year, so keep the two kinds of evidence apart."
+      ],
+      "list": [
+        "What is the monthly cost at our current member count, and at three times that number?",
+        "Which features sit in a higher tier, and do we lose access to them if we downgrade?",
+        "What happens to our archive if we stop paying?",
+        "Is there a setup or migration fee, and who pays it?",
+        "How much notice is required before renewal?"
+      ],
+      "ordered": false
+    },
+    {
+      "h2": "Weigh identity, search and the data you would have to move",
+      "paras": [
+        "Two years of threads are an asset only if people can find them. Vanilla lists federated search and a drag-and-drop layout editor, which matter when an answer has to surface from several sources. Bettermode lists a knowledge base, academy and help center on its homepage, and says it is SOC 2 Type II compliant and supports GDPR. Circle keeps the community, events and courses in one branded app. Discord's strength is identity and presence across devices, with apps built through its Developer Portal.",
+        "Ask for a sample export before you sign. You want posts, replies, attachments, member profiles, roles and timestamps in a format you can read without the vendor's help. Then check where that data would live and which rules apply to it, especially if your players include children. A support answer that cannot leave the platform is a support answer you will write again somewhere else."
+      ]
+    },
+    {
+      "h2": "Run a two-week pilot with one cohort",
+      "paras": [
+        "A demo shows the product at its best. A pilot shows what your community does to it. Pick a cohort of 30 to 100 players who already talk to you, and give them one clear reason to be there, such as a beta feedback board or a tournament channel."
+      ],
+      "list": [
+        "Day 1: open the space with a welcome post that states the rules and where to report problems.",
+        "Days 2 to 4: seed ten real threads or channels with questions you already know the answers to, so the space does not look empty.",
+        "Day 5: send one announcement through the platform only, and count how many members read it.",
+        "Days 8 to 11: hand moderation to the person who will actually own it, and log every report and every unanswered question.",
+        "Day 12: export the member list and one thread, then try to read the export on a machine that does not have the vendor's tool installed.",
+        "Day 14: ask the cohort three questions: did you find the space, did you find an answer, would you return."
+      ],
+      "ordered": true,
+      "after": [
+        "Score the pilot on those logs, not on enthusiasm in the channel. A platform that produced searchable answers and a clean export is doing its job even if the chat was quiet."
+      ]
+    },
+    {
+      "h2": "Checklist before you sign",
+      "paras": [
+        "Bring this list to the final call and do not accept a verbal answer for any line."
+      ],
+      "list": [
+        "A written price at your current size and at three times your current size.",
+        "The name of the tier that includes search, roles, audit logs and exports, and the cost of moving up.",
+        "A sample export of posts, members and attachments, opened on your own machine.",
+        "A named moderation owner inside your team and a written escalation path.",
+        "The data processing terms, the hosting region and the age policy.",
+        "A migration plan for the community you are leaving, including redirects for any public threads.",
+        "A review date 90 days after launch."
+      ],
+      "ordered": false
+    },
+    {
+      "h2": "Plan the exit while the community is small",
+      "paras": [
+        "Communities outlive products. Vanilla's own history is a reminder: the page says Vanilla Forums was founded in 2009 in Montreal, was acquired by Higher Logic in 2021 and was rebranded as Higher Logic Vanilla. Products change hands, and the community has to survive the change.",
+        "Keep the archive portable and the member list yours. Publish your rules somewhere you control, such as the game's own site, and link to the community rather than making the community the only copy. If a move becomes necessary, the export you tested on day 12 of the pilot is the rehearsal.",
+        "When you are ready to compare shortlists, the rankings of [community platforms for game studios](/software/best-community-platforms-for-game-studios) and [community management tools for game studios](/software/best-community-management-tools-for-game-studios) list verified options in each group."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do we need a separate platform if we already run a Discord server?",
+      "a": "Discord covers chat, voice and presence, and its homepage lists a Developer Portal for apps. What it does not do is act as a searchable knowledge base. If players ask the same question every week, add a forum or a help center and link the two. Keep one place as the announcement source so members are not told two different release dates."
+    },
+    {
+      "q": "How can we compare prices when none of the vendors publish them?",
+      "a": "Ask each vendor for a written quote at your current member count and at three times that count, plus the tier that includes search, roles, audit logs and exports. Put the quotes in one table with the date they were issued. A verbal range is not a quote, and a free trial is not a commitment about what the paid tier will cost."
+    },
+    {
+      "q": "Should the community live inside the game or on the web?",
+      "a": "Start from the device your players use. Discord lists PC, phone, console and browser access. Circle ships branded apps for iOS and Android. Bettermode and Vanilla are web products in the records we read. In-game chat keeps people playing but handles long answers badly, so many studios pair it with a web space for support threads and patch notes."
+    },
+    {
+      "q": "What is the smallest useful pilot?",
+      "a": "One cohort of 30 to 100 players, one clear purpose, two weeks and a named moderator. Seed ten real threads, send one announcement, then export the data on day 12. You will learn more from that export and from the questions nobody answered than from any feature matrix."
+    },
+    {
+      "q": "Who should own moderation?",
+      "a": "Someone inside your team, with a backup, even if a volunteer helps. Write down who can delete a post, who can suspend a member and who reviews an appeal. Then check that the platform can give that person a role with the right permissions and a record of what was done. Ownership matters more than the length of the safety page."
+    }
+  ],
+  "related_categories": [
+    "best-community-platforms-for-game-studios",
+    "best-community-management-tools-for-game-studios"
+  ],
+  "related_guides": [
+    "how-to-build-a-modding-community",
+    "how-to-moderate-a-discord-server"
+  ],
+  "sources": [
+    {
+      "title": "Discord homepage",
+      "url": "https://discord.com",
+      "publisher": "Discord"
+    },
+    {
+      "title": "Circle homepage",
+      "url": "https://circle.so",
+      "publisher": "Circle"
+    },
+    {
+      "title": "Bettermode homepage",
+      "url": "https://bettermode.com",
+      "publisher": "Bettermode Inc."
+    },
+    {
+      "title": "Higher Logic Vanilla",
+      "url": "https://www.higherlogic.com/vanilla/",
+      "publisher": "Higher Logic, LLC"
+    }
+  ]
+}

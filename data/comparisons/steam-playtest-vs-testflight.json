@@ -1,0 +1,154 @@
+{
+  "slug": "steam-playtest-vs-testflight",
+  "a": "steam-playtest",
+  "b": "testflight",
+  "a_name": "Steam Playtest",
+  "b_name": "TestFlight",
+  "a_site": "https://partner.steamgames.com/doc/features/playtest",
+  "b_site": "https://developer.apple.com/testflight/",
+  "category": "best-playtesting-platforms",
+  "title": "Steam Playtest vs TestFlight: Which Beta Route Fits in 2026?",
+  "description": "Steam Playtest runs free betas through Steamworks; TestFlight covers Apple platforms with up to 10,000 external testers. Compare access rules, limits and fit.",
+  "published": "2026-12-12",
+  "intro": "Steam Playtest and TestFlight both run pre-release tests, on different platforms and with different rules. Steam Playtest is a free Steam feature set up through Steamworks that gives developers playtest data, with Limited and Open signup and keys that cannot be sold. TestFlight is Apple's beta service for apps, games and App Clips across Apple platforms, with up to 10,000 external testers and App Review before external testing. This comparison lines up access, audience limits and commercial terms from each vendor's documentation.",
+  "verdict": "Pick Steam Playtest for a PC game that needs a free beta inside Steam, whether open to the public or limited by keys. Pick TestFlight for an Apple-platform game that needs a large external beta with structured feedback, and accept that the first build must pass App Review. They are not substitutes: one is a storefront feature, the other a platform service, so a cross-platform title may use both.",
+  "pick_a": "Pick Steam Playtest if your build ships on Steam, you want signup and keys handled by the storefront, and you can run the beta without charging for access, which the documentation prohibits.",
+  "pick_b": "Pick TestFlight if your testers are on Apple devices, you need up to 10,000 external testers and in-app feedback, and you can put the first build through App Review.",
+  "rows": [
+    {
+      "label": "Company / HQ",
+      "a": "Valve; headquarters not stated on the page",
+      "b": "Apple Inc; headquarters not stated on the page"
+    },
+    {
+      "label": "Pricing model",
+      "a": "Free for customers and developers; charging for access is prohibited",
+      "b": "The page makes no statement about whether it costs money"
+    },
+    {
+      "label": "Entry price or terms",
+      "a": "No charge; Playtest keys may not be sold or put in paid bundles or subscriptions",
+      "b": "No price stated; the first build needs App Review approval before external testing"
+    },
+    {
+      "label": "Free option",
+      "a": "Free",
+      "b": "Unknown"
+    },
+    {
+      "label": "Platforms",
+      "a": "Steam, with desktop and mobile clients for notifications",
+      "b": "Apple platforms; no per-OS list in the page text"
+    },
+    {
+      "label": "Audience limits",
+      "a": "More than 50,000 keys can be requested, reviewed case by case by Valve",
+      "b": "Up to 10,000 external testers, 100 internal testers and 100 builds"
+    },
+    {
+      "label": "Signup and access control",
+      "a": "Limited and Open signup, friend invites and store-page visibility controls",
+      "b": "Internal testers, external testers by email or public link"
+    },
+    {
+      "label": "Main strength",
+      "a": "Free large beta inside Steam with keys, signup pages and friend invites",
+      "b": "Large external audience with screenshot feedback and tester metrics"
+    },
+    {
+      "label": "Main limit",
+      "a": "Cannot be sold, and Valve may reject key requests",
+      "b": "Apple platforms only, with App Review before external testing"
+    },
+    {
+      "label": "Best for",
+      "a": "PC games that want a public or limited beta on Steam",
+      "b": "Apple-platform games that need a wide external beta"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Two different kinds of beta",
+      "text": [
+        "Steam Playtest is a feature of Steamworks, described on the page as the set of tools and services built by Valve. It exists to give developers playtest data for their game, and it is free for both customers and developers. The beta lives on the storefront where the game will eventually sell, which keeps discovery and signup in one place.",
+        "TestFlight is a platform service from Apple for beta testing apps, games and App Clips across Apple platforms before release. It carries its own review gate, tester management and feedback tools. The two overlap in purpose but not in plumbing: one is tied to a store page, the other to an app build and an Apple developer account."
+      ]
+    },
+    {
+      "h2": "Audience size and access control",
+      "text": [
+        "Steam Playtest offers Limited and Open signup types, Steam Keys for access, friend invites, and Playable or Not Playable status on the store page. Developers can request more than 50,000 Playtest keys, but Valve reviews requests case by case and may reject them. Friend Invites allow 1, 2 or 3 invites per player, and the inviter must have been a friend for at least 30 days.",
+        "TestFlight allows up to 100 builds, up to 100 internal testers from the development team and up to 10,000 external testers invited by email or public link. Tester metrics and feedback with screenshot annotation are part of the service. For a mobile game that needs a large, measurable beta, those numbers are the main draw."
+      ]
+    },
+    {
+      "h2": "Money and commercial rules",
+      "text": [
+        "The Steam documentation is unusually blunt: Steam Playtest is completely free for customers and developers, and charging customers for access is not allowed. Playtest keys may not be sold or placed in paid bundles or subscriptions, and Release State Override keys are limited to 2,500 per app. That rules out using a beta as a paid demo or a pre-order perk.",
+        "The TestFlight page makes no statement about whether the service costs money. It describes the workflow and limits, not the commercial terms. Before budgeting, read the current Apple developer agreement rather than assuming the beta is free because the page is silent."
+      ]
+    },
+    {
+      "h2": "Review gates and platform coverage",
+      "text": [
+        "TestFlight has a visible gate: the first build must be approved by App Review before external testing. After that, builds can go to internal testers and then to external groups. The page describes coverage as Apple platforms and does not list operating systems, so confirm the current device matrix in App Store Connect.",
+        "Steam Playtest has a different gate. Valve reviews requests for more than 50,000 keys case by case and may reject them, while the beta itself runs on Steam with desktop and mobile clients for notifications. If your launch is on Steam, the beta sits where the wishlists and reviews will be, which is a practical advantage a separate test service cannot match."
+      ]
+    },
+    {
+      "h2": "Running both for one cross-platform launch",
+      "text": [
+        "A studio shipping on Steam and iOS can use both, but should keep the cohorts separate. Steam Playtest signups come from a store page and friend invites; TestFlight invitations come from email lists or a public link. Mixing the two makes retention and crash data harder to read, because the populations and session lengths differ.",
+        "Align the builds on a single content version, then compare each cohort against its own baseline rather than against each other. Record what you changed between builds, and keep the feedback channels distinct. The value of a beta comes from clean comparisons, not from the total number of testers."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I charge players for Steam Playtest access?",
+      "a": "No. The Steamworks documentation says Steam Playtest is completely free for customers and developers and that charging customers for access is not allowed. Playtest keys may not be sold or put in paid bundles or subscriptions, and Release State Override keys are limited to 2,500 per app."
+    },
+    {
+      "q": "How many testers can each service reach?",
+      "a": "Steam developers can request more than 50,000 Playtest keys, but Valve reviews each request and may reject it. TestFlight allows up to 10,000 external testers, up to 100 internal testers and up to 100 builds. The Steam figure is a request ceiling, not a guaranteed allocation."
+    },
+    {
+      "q": "Is TestFlight free?",
+      "a": "The page makes no statement about whether TestFlight costs money. It describes tester limits, feedback and review steps but not commercial terms. Steam Playtest, by contrast, states plainly that it is free for customers and developers. Read the current Apple developer agreement before you budget."
+    },
+    {
+      "q": "Do I need Apple review before testing?",
+      "a": "For external testing, yes. The TestFlight page says the first build must be approved by App Review before external testing. Internal testers, up to 100 from the development team, are handled separately. Plan the review step into your schedule rather than treating it as a formality."
+    },
+    {
+      "q": "Can TestFlight test an Android or PC build?",
+      "a": "No. TestFlight covers apps, games and App Clips across Apple platforms, with no Android or PC coverage in the page text. Steam Playtest runs on Steam, with desktop and mobile clients used for notifications. A cross-platform title needs a separate route for each platform."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "The Steamworks documentation describes Steam Playtest as a free way for developers to get playtesting data for their game.",
+      "url": "https://partner.steamgames.com/doc/features/playtest"
+    },
+    {
+      "fact": "The Steamworks documentation says it is not allowed to charge customers to access Steam Playtest.",
+      "url": "https://partner.steamgames.com/doc/features/playtest"
+    },
+    {
+      "fact": "Developers can request more than 50,000 Playtest keys, but Valve reviews requests case by case and may reject them.",
+      "url": "https://partner.steamgames.com/doc/features/playtest"
+    },
+    {
+      "fact": "The TestFlight page describes it as beta testing that lets testers give feedback on apps, games and App Clips across Apple platforms before you publish.",
+      "url": "https://developer.apple.com/testflight/"
+    },
+    {
+      "fact": "The page says you can invite up to 10,000 external testers to join your beta program.",
+      "url": "https://developer.apple.com/testflight/"
+    },
+    {
+      "fact": "The page says you can share up to 100 builds and designate up to 100 development team members as internal beta testers.",
+      "url": "https://developer.apple.com/testflight/"
+    }
+  ]
+}

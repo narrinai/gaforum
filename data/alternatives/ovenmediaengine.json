@@ -1,0 +1,226 @@
+{
+  "slug": "ovenmediaengine",
+  "subject": "OvenMediaEngine",
+  "subject_site": "https://ovenmedia.com/ome.html",
+  "title": "OvenMediaEngine Alternatives in 2026",
+  "published": "2026-12-12",
+  "category": "best-streaming-media-servers",
+  "description": "Eight streaming media server options to compare with OvenMediaEngine, from Ant Media Server and SRS to MediaMTX, Nimble Streamer, Red5, Wowza and Janus.",
+  "intro": "OvenMediaEngine is a live streaming server from OvenMedia Labs, offered as an open-source community edition, an enterprise edition and a managed OvenMedia Cloud. The vendor page lists all three without prices, so buyers usually compare it on protocol support, hosting model and how much they want to operate themselves. Teams look at alternatives when they need a documented per-instance price, a server they can run from a single binary, a media library to embed in an app, or a vendor with enterprise support. The eight picks below cover those cases.",
+  "why_switch": [
+    "The vendor page lists the community, enterprise and cloud editions without prices, so cost comparison needs a sales contact.",
+    "Teams that want a lightweight self-hosted setup can use SRS or MediaMTX and read the source.",
+    "Ant Media Server and Red5 publish per-instance terms and a free trial, which simplifies budgeting.",
+    "Applications that embed real-time video in their own code need a library such as mediasoup rather than a finished server.",
+    "Enterprises that want a long-established commercial media server with several deployment models can look at Wowza."
+  ],
+  "picks": [
+    {
+      "slug": "ant-media-server",
+      "name": "Ant Media Server",
+      "site": "https://antmedia.io/",
+      "best_for": "Real-time streaming with Unity SDK",
+      "pricing": "Flex at $0.35 per instance-hour, a monthly plan at $129 per instance and an annual plan at $1,308, with a 14-day free trial.",
+      "free_plan": "Free trial",
+      "note": "Ant Media Server is a real-time streaming engine for WebRTC, CMAF, HLS, RTMP, RTSP and SRT, deployed on your own hardware or in any cloud, with SDKs for iOS, Android, Unity, React Native, Flutter and JavaScript. The Unity SDK makes it a natural fit for game-adjacent streams. You gain published rates and a 14-day Enterprise trial. You give up an open-source licence, since pricing is per instance.",
+      "sources": [
+        {
+          "fact": "Ant Media Server is a real-time streaming engine supporting WebRTC, CMAF, HLS, RTMP, RTSP, SRT and more, deployed on your own infrastructure or any cloud.",
+          "url": "https://antmedia.io/"
+        },
+        {
+          "fact": "The pricing page lists Flex at $0.35 per instance-hour and a monthly plan with a regular price of $129 per instance per month.",
+          "url": "https://antmedia.io/pricing/"
+        },
+        {
+          "fact": "The pricing page offers a 14-day free trial on the Enterprise Edition and an own-license option for long-term projects.",
+          "url": "https://antmedia.io/pricing/"
+        }
+      ]
+    },
+    {
+      "slug": "srs",
+      "name": "SRS",
+      "site": "https://ossrs.io/",
+      "best_for": "Open-source multi-protocol server",
+      "pricing": "Free open-source project, with GitHub and licence information linked from the vendor page.",
+      "free_plan": "Open source",
+      "note": "SRS, or Simple Realtime Server, is an open-source realtime video server covering RTMP, WebRTC, HLS, HTTP-FLV, SRT and MPEG-DASH, with a Docker image and Kubernetes deployment. It is the closest free swap for someone who wants the community path without a vendor contract. You gain a broad protocol list and cloud-native packaging. You give up paid support and a managed cloud, so your team owns operations.",
+      "sources": [
+        {
+          "fact": "SRS (Simple Realtime Server) is a simple, high efficiency and realtime video server supporting RTMP, WebRTC, HLS, HTTP-FLV, SRT and MPEG-DASH.",
+          "url": "https://ossrs.io/lts/en-us/"
+        },
+        {
+          "fact": "The site footer gives an official address in North York, Ontario, Canada, and copyright to the OSSRS Community.",
+          "url": "https://ossrs.io/lts/en-us/"
+        },
+        {
+          "fact": "The site describes SRS as cloud native, with a Docker image and Kubernetes deployment.",
+          "url": "https://ossrs.io/lts/en-us/"
+        }
+      ]
+    },
+    {
+      "slug": "mediamtx",
+      "name": "MediaMTX",
+      "site": "https://github.com/bluenviron/mediamtx",
+      "best_for": "Lightweight stream proxy",
+      "pricing": "Distributed through the public GitHub repository, and no vendor pricing page was opened.",
+      "free_plan": "Unknown",
+      "note": "MediaMTX is a ready-to-use live media server and proxy that reads, publishes, proxies, records and plays back streams over Media-over-QUIC, SRT, WebRTC, RTSP, RTMP, LL-HLS, MPEG-TS and RTP. It suits a small team that wants a single binary in front of cameras or encoders. You gain protocol breadth and a proxy mode. You give up a vendor support contract and any published commercial terms.",
+      "sources": [
+        {
+          "fact": "MediaMTX is a ready-to-use live media server and media proxy that reads, publishes, proxies, records and plays back real-time video and audio streams.",
+          "url": "https://github.com/bluenviron/mediamtx"
+        },
+        {
+          "fact": "The project supports Media-over-QUIC, SRT, WebRTC, RTSP, RTMP, LL-HLS, MPEG-TS and RTP, according to its repository description.",
+          "url": "https://github.com/bluenviron/mediamtx"
+        },
+        {
+          "fact": "The project is hosted in the public GitHub repository bluenviron/mediamtx.",
+          "url": "https://github.com/bluenviron/mediamtx"
+        }
+      ]
+    },
+    {
+      "slug": "nimble-streamer",
+      "name": "Nimble Streamer",
+      "site": "https://softvelum.com/nimble/",
+      "best_for": "Cost-focused software server",
+      "pricing": "Not captured, because the vendor pricing page address returned a 404 and the homepage lists no prices.",
+      "free_plan": "Unknown",
+      "note": "Nimble Streamer is a lightweight software media server for live and VOD delivery, with SRT, RTMP, WebRTC WHIP ingest and WHEP playback, NDI, SDI via DeckLink and AJA, Low Latency HLS, DVR and VOD packaging. The Live Transcoder is a premium add-on. It fits teams that need SDI or NDI input alongside web delivery. You give up visible pricing, since the vendor pricing URL returned a 404.",
+      "sources": [
+        {
+          "fact": "Nimble Streamer is a light-weight, efficient software media server for live and VOD content delivery, described as one of the most cost-effective media servers on the market.",
+          "url": "https://softvelum.com/nimble/"
+        },
+        {
+          "fact": "The homepage lists live protocols including SRT, RTMP, WebRTC with WHIP ingest, NDI, SDI and Apple Low Latency HLS.",
+          "url": "https://softvelum.com/nimble/"
+        },
+        {
+          "fact": "The homepage describes the Live Transcoder as a premium add-on for decoding and encoding live streams.",
+          "url": "https://softvelum.com/nimble/"
+        }
+      ]
+    },
+    {
+      "slug": "red5",
+      "name": "Red5",
+      "site": "https://www.red5.net/",
+      "best_for": "Open core with paid Pro",
+      "pricing": "Red5 Pro is sold as monthly or annual subscriptions for developers, startups, SMEs and enterprises, with a 30-day free trial.",
+      "free_plan": "Free trial",
+      "note": "Red5 pairs an open-source Red5 media server with the licensed Red5 Pro, Red5 Cloud and Red5 SDKs, and advertises sub-250 millisecond latency and a 30-day free trial. It is the middle path between a community project and a fully commercial server. You gain an open core plus vendor products when you need scale. You give up simple published rates, because Pro and Cloud are priced separately by subscription.",
+      "sources": [
+        {
+          "fact": "Red5 offers real-time streaming with an open-source Red5 media server and licensed products Red5 Pro, Red5 Cloud and Red5 SDKs.",
+          "url": "https://www.red5.net/"
+        },
+        {
+          "fact": "The Red5 Pro pricing page offers monthly or annual subscriptions for developers, startups, SMEs and enterprises.",
+          "url": "https://www.red5.net/pricing/"
+        },
+        {
+          "fact": "The homepage advertises a 30-day free trial and sub-250 millisecond latency.",
+          "url": "https://www.red5.net/"
+        }
+      ]
+    },
+    {
+      "slug": "wowza",
+      "name": "Wowza",
+      "site": "https://www.wowza.com",
+      "best_for": "Enterprise media server",
+      "pricing": "The pricing page offers a start-a-trial option and premium support plans, with no amounts in the pages opened.",
+      "free_plan": "Free trial",
+      "note": "Wowza sells Streaming Engine for live and on-demand video, deployable on-premises, in the cloud, at the edge or air-gapped, plus Flowplayer OVP as a managed platform and a REST API. It is the choice for an organization that needs deployment flexibility and a support contract. You gain a mature product line and premium support options. You give up transparent pricing and the simplicity of a single open-source binary.",
+      "sources": [
+        {
+          "fact": "Wowza describes its Streaming Engine as video streaming server software for live and on-demand video, deployable on-prem, in the cloud, at the edge or air-gapped.",
+          "url": "https://www.wowza.com"
+        },
+        {
+          "fact": "Wowza's product list includes Flowplayer OVP, described as a fully managed, cloud-based streaming platform for live and on-demand video.",
+          "url": "https://www.wowza.com"
+        },
+        {
+          "fact": "The Wowza pricing page offers a Start a Trial option and lists premium support plans.",
+          "url": "https://www.wowza.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "mediasoup",
+      "name": "mediasoup",
+      "site": "https://mediasoup.org/",
+      "best_for": "WebRTC building blocks",
+      "pricing": "Free to use under the ISC License.",
+      "free_plan": "Open source",
+      "note": "mediasoup is a WebRTC media server library that runs as a Node.js module or Rust crate, with a JavaScript client and a C++ client library for browsers and devices. It is not a finished server: you build the routing and session logic. That suits a product team embedding multi-party video in its own app. You gain low-level control and an ISC licence. You give up ready-made ingest, recording and delivery features.",
+      "sources": [
+        {
+          "fact": "mediasoup is a library that runs as a Node.js module or Rust crate, built for multi-party video conferencing and real-time streaming apps.",
+          "url": "https://mediasoup.org/"
+        },
+        {
+          "fact": "mediasoup comes with a JavaScript client and a C++ client library for building apps in browsers and other devices.",
+          "url": "https://mediasoup.org/"
+        },
+        {
+          "fact": "The license page states the ISC License.",
+          "url": "https://mediasoup.org/license/"
+        }
+      ]
+    },
+    {
+      "slug": "janus",
+      "name": "Janus",
+      "site": "https://janus.conf.meetecho.com/",
+      "best_for": "Plugin-based WebRTC server",
+      "pricing": "Pricing is not stated on the page.",
+      "free_plan": "Unknown",
+      "note": "Janus is a general-purpose WebRTC server from Meetecho whose functionality comes from server-side plugins that browsers contact through the server. The plugin model means you enable only the features you need, from streaming to multistream. It fits developers who are comfortable building on a WebRTC core. You give up packaged HLS or RTMP delivery and a stated price, so protocol coverage beyond WebRTC is your responsibility.",
+      "sources": [
+        {
+          "fact": "Janus is a general-purpose WebRTC server developed by Meetecho.",
+          "url": "https://janus.conf.meetecho.com/"
+        },
+        {
+          "fact": "Janus functionality is provided by server-side plugins that browsers contact through the server.",
+          "url": "https://janus.conf.meetecho.com/"
+        },
+        {
+          "fact": "The About page links to the Janus documentation.",
+          "url": "https://janus.conf.meetecho.com/"
+        }
+      ]
+    }
+  ],
+  "how_to_pick": "Decide who operates the server. If your team runs infrastructure, SRS, MediaMTX, mediasoup and Janus are free starting points, and Red5 adds an open-source core with paid products. If you want a vendor contract, Ant Media Server publishes per-instance rates and a trial, whereas Wowza, Nimble Streamer and OvenMediaEngine ask for a conversation. Check the protocols your cameras, encoders and players use, then test one open-source and one commercial option with a real stream before committing.",
+  "faqs": [
+    {
+      "q": "Is OvenMediaEngine free?",
+      "a": "The vendor offers a source and community edition alongside an Enterprise edition and OvenMedia Cloud, but the page lists no prices for any of them. The copyright names OvenMedia Labs Inc., formerly AirenSoft, with an address in Seoul, South Korea."
+    },
+    {
+      "q": "Which open-source server supports the most protocols?",
+      "a": "SRS lists RTMP, WebRTC, HLS, HTTP-FLV, SRT and MPEG-DASH, and MediaMTX lists Media-over-QUIC, SRT, WebRTC, RTSP, RTMP, LL-HLS, MPEG-TS and RTP. Both are self-hosted. Match the list to your ingest and playback clients before choosing."
+    },
+    {
+      "q": "What does Ant Media Server cost?",
+      "a": "Flex is $0.35 per instance-hour, the monthly plan has a regular price of $129 per instance per month, and the annual plan is $1,308 per year. An own-license option exists for long-term projects, and a 14-day free trial runs on the Enterprise Edition."
+    },
+    {
+      "q": "Do I need a server or a library?",
+      "a": "A server such as SRS, MediaMTX, Ant Media Server or Wowza accepts streams and delivers them to viewers. A library such as mediasoup gives you building blocks for WebRTC inside your own application, which means more code and more control."
+    },
+    {
+      "q": "Which option offers a free trial?",
+      "a": "Ant Media Server offers a 14-day free trial on its Enterprise Edition, Red5 advertises a 30-day free trial, and Wowza lists a Start a Trial option with premium support plans. Open-source servers such as SRS and MediaMTX have no trial because there is no licence to buy."
+    }
+  ]
+}

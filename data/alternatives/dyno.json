@@ -1,0 +1,222 @@
+{
+  "slug": "dyno",
+  "subject": "Dyno",
+  "subject_site": "https://dyno.gg",
+  "title": "Dyno Alternatives in 2026",
+  "published": "2026-12-12",
+  "category": "best-discord-moderation-and-community-bots",
+  "description": "Eight Discord bots to use instead of Dyno in 2026, including Carl-bot, Sapphire, YAGPDB, MEE6 and Ticket Tool, with what each one covers and what it costs.",
+  "intro": "Dyno is a modular Discord bot with web configuration, moderation, anti-spam, auto roles and custom commands. Its site shows a Get Premium option and a Battle Pass, names Swift Media Entertainment in the footer, and prints no prices in the text we read. Servers move away from it for ordinary reasons: a feature that lives in another bot, a premium page they cannot read, or a preference for code they can audit or host. The eight bots below cover the same ground, usually one job at a time, and two of them are free or open source.",
+  "why_switch": [
+    "Premium and Battle Pass options are shown without prices, so the upgrade cost is unclear until checkout.",
+    "A server that needs support tickets or an event calendar may prefer a bot built around that single job.",
+    "The code is not published, while YAGPDB is open source and can be hosted yourself for more customization.",
+    "Running several focused bots is often easier to configure than one general bot with every module switched on.",
+    "Moderation is table stakes now, so the alternatives that lead on automod or logging put those controls first."
+  ],
+  "picks": [
+    {
+      "slug": "carl-bot",
+      "name": "Carl-bot",
+      "site": "https://carl.gg",
+      "best_for": "Closest general-purpose replacement",
+      "pricing": "Carl-bot has a premium page, but it renders with JavaScript and no prices could be read.",
+      "free_plan": "Unknown",
+      "note": "Carl-bot is the nearest like-for-like: reaction roles, automod, logging and custom commands, configured from a dashboard. A server can usually rebuild its Dyno setup here without changing its habits, and reaction roles are the feature teams miss most when they leave a general bot. The premium page exists but does not render without JavaScript, so the paid tier is a black box from the site alone. Start on the free feature set.",
+      "sources": [
+        {
+          "fact": "Carl-bot describes itself as a fully customizable and modular Discord bot with reaction roles, automod, logging, custom commands and more.",
+          "url": "https://carl.gg"
+        },
+        {
+          "fact": "The Carl-bot site is titled Carl-bot Dashboard.",
+          "url": "https://carl.gg"
+        },
+        {
+          "fact": "The Carl-bot premium page on carl.gg loads its content with JavaScript, so no prices were readable.",
+          "url": "https://carl.gg/premium"
+        }
+      ]
+    },
+    {
+      "slug": "sapphire",
+      "name": "Sapphire",
+      "site": "https://sapph.xyz",
+      "best_for": "Free bot with slash commands",
+      "pricing": "Sapphire says on its site that the bot is completely free.",
+      "free_plan": "Free",
+      "note": "Sapphire states plainly that it is completely free, which none of the other general bots here does. It covers custom slash commands with buttons and select menus, auto moderation, reaction roles, logging, scheduled messages and social notifications. For a community that wants Dyno-style automation without a premium tier, that is the whole pitch. The trade is a smaller feature surface and no published roadmap, so check each module against what you actually use.",
+      "sources": [
+        {
+          "fact": "Sapphire describes itself as a Discord bot with custom slash commands, buttons, select menus, auto moderation and reaction roles.",
+          "url": "https://sapph.xyz"
+        },
+        {
+          "fact": "The Sapphire site says the bot is completely free.",
+          "url": "https://sapph.xyz"
+        },
+        {
+          "fact": "The Sapphire site lists scheduled messages and automated or triggered messages among its features.",
+          "url": "https://sapph.xyz"
+        }
+      ]
+    },
+    {
+      "slug": "yagpdb",
+      "name": "YAGPDB",
+      "site": "https://yagpdb.xyz",
+      "best_for": "Open source and self-hostable",
+      "pricing": "YAGPDB is open source and self-hostable, and its site mentions a Premium subscription without a price.",
+      "free_plan": "Open source",
+      "note": "YAGPDB, Yet Another General Purpose Discord Bot, is the option for a server that wants to own its tooling. The site says it is open source and can be hosted yourself for more customization, which matters for large communities with custom logic or data rules. It is a general bot with a steeper setup than Dyno. What you gain is control and an escape from premium pricing. What you give up is a hosted dashboard and a support desk.",
+      "sources": [
+        {
+          "fact": "YAGPDB stands for Yet Another General Purpose Discord Bot, per its site.",
+          "url": "https://yagpdb.xyz"
+        },
+        {
+          "fact": "The YAGPDB site says the bot is open source and can be hosted yourself for more customization.",
+          "url": "https://yagpdb.xyz"
+        },
+        {
+          "fact": "The YAGPDB site has a Premium section that describes a Premium subscription.",
+          "url": "https://yagpdb.xyz"
+        }
+      ]
+    },
+    {
+      "slug": "mee6",
+      "name": "MEE6",
+      "site": "https://mee6.xyz",
+      "best_for": "Leveling and creator notifications",
+      "pricing": "MEE6 has a premium page, but it renders with JavaScript and no prices could be read.",
+      "free_plan": "Unknown",
+      "note": "MEE6 leans on leveling and notifications from Twitch, YouTube and Reddit, which suits a creator community more than a competitive server. If Dyno is doing moderation but the community lives on streams and clips, MEE6 covers the engagement side that Dyno's page does not mention. Moderation is part of the package, not the headline. The premium page does not render without JavaScript, so the paid tiers have to be checked in the app.",
+      "sources": [
+        {
+          "fact": "MEE6 describes itself as a way to manage a Discord server with leveling, moderation, and Twitch, YouTube and Reddit notifications.",
+          "url": "https://mee6.xyz"
+        },
+        {
+          "fact": "MEE6 has a premium page on its site, but the text is rendered by JavaScript and no prices could be read.",
+          "url": "https://mee6.xyz/premium"
+        },
+        {
+          "fact": "The MEE6 site presents itself as a Discord bot.",
+          "url": "https://mee6.xyz"
+        }
+      ]
+    },
+    {
+      "slug": "arcane",
+      "name": "Arcane",
+      "site": "https://arcane.bot",
+      "best_for": "Leveling plus clean moderation tools",
+      "pricing": "Arcane has a premium page, but it renders with JavaScript and no prices could be read.",
+      "free_plan": "Unknown",
+      "note": "Arcane combines leveling, moderation, logging, custom commands and member count channels, and its page calls itself the best Discord bot without offering evidence for the claim. The practical appeal is a smaller, tidier feature list than Dyno's modular sprawl: fewer modules to misconfigure. It is a reasonable swap for a mid-size community that wants leveling and logs in one place. Pricing sits behind a JavaScript premium page.",
+      "sources": [
+        {
+          "fact": "Arcane describes itself as a Discord bot offering leveling, moderation, logging, custom commands and member count channels.",
+          "url": "https://arcane.bot"
+        },
+        {
+          "fact": "The Arcane site is titled Arcane: The Best Discord Bot.",
+          "url": "https://arcane.bot"
+        },
+        {
+          "fact": "The Arcane premium page loads without readable text, so no prices could be read.",
+          "url": "https://arcane.bot/premium"
+        }
+      ]
+    },
+    {
+      "slug": "ticket-tool",
+      "name": "Ticket Tool",
+      "site": "https://tickettool.xyz",
+      "best_for": "Support tickets in their own bot",
+      "pricing": "Ticket Tool has a premium page, but no prices were readable without JavaScript.",
+      "free_plan": "Unknown",
+      "note": "Ticket Tool does one job: support tickets, with a highly customizable setup and a page title that calls it the number one Discord support bot. A studio running a game server usually wants player reports and appeals to become tickets with a staff queue, not to sit in a general chat. That is a case where two bots beat one: keep moderation where it is and add this. The premium page does not render without JavaScript.",
+      "sources": [
+        {
+          "fact": "Ticket Tool describes itself as an advanced, highly customizable ticket bot for handling community support.",
+          "url": "https://tickettool.xyz"
+        },
+        {
+          "fact": "The Ticket Tool home page is titled Ticket Tool - The #1 Discord support bot.",
+          "url": "https://tickettool.xyz"
+        },
+        {
+          "fact": "The Ticket Tool premium page loads without readable text, so no prices could be read.",
+          "url": "https://tickettool.xyz/premium"
+        }
+      ]
+    },
+    {
+      "slug": "sesh",
+      "name": "Sesh",
+      "site": "https://sesh.fyi",
+      "best_for": "Event calendars for community nights",
+      "pricing": "Sesh lists a Premium tier on its site, and no prices were in the text read.",
+      "free_plan": "Unknown",
+      "note": "Sesh is a calendar and event bot, so it replaces a Dyno module only if your server actually runs scheduled events: game nights, tournaments, watch parties. It adds availability polls to find when members are free, which a general bot does not offer. For an esports or creator community, that scheduling layer is the missing piece. It is not a moderation replacement, so expect to keep a second bot alongside it.",
+      "sources": [
+        {
+          "fact": "The Sesh site is titled sesh.fyi - The best calendar and event bot for Discord.",
+          "url": "https://sesh.fyi"
+        },
+        {
+          "fact": "The Sesh site describes availability polls to find when everyone is free.",
+          "url": "https://sesh.fyi"
+        },
+        {
+          "fact": "The Sesh premium page lists a Premium tier, and no prices were in the text read.",
+          "url": "https://sesh.fyi/premium"
+        }
+      ]
+    },
+    {
+      "slug": "statbot",
+      "name": "Statbot",
+      "site": "https://statbot.net",
+      "best_for": "Member counters and server dashboards",
+      "pricing": "Statbot's page shows no prices in the text read.",
+      "free_plan": "Unknown",
+      "note": "Statbot is a stats bot: customizable channel counters, automatic role rewards and personalized dashboards. It answers the question a growing community asks first, which is whether the server is actually growing, and it does so without the moderation baggage. Use it beside a moderation bot rather than instead of one. The site renders with JavaScript and prints no prices, so the paid tier is unknown from the page.",
+      "sources": [
+        {
+          "fact": "Statbot describes itself as a server stats bot for Discord with customizable channel counters, automatic role rewards and personalized dashboards.",
+          "url": "https://statbot.net"
+        },
+        {
+          "fact": "The Statbot site says it is trusted by Discord communities and businesses.",
+          "url": "https://statbot.net"
+        },
+        {
+          "fact": "The Statbot site is titled Statbot | Discord Server Stats Bot.",
+          "url": "https://statbot.net"
+        }
+      ]
+    }
+  ],
+  "how_to_pick": "Count how many jobs you expect one bot to do. If the answer is most of them, start with Carl-bot and keep Sapphire as the free fallback. If the server has custom logic or data rules, YAGPDB's self-hosting is worth the setup. When the need is narrow, buy narrow: Ticket Tool for player support, Sesh for scheduled events, Statbot for growth numbers, MEE6 or Arcane for leveling. Two focused bots are easier to debug than one overloaded dashboard, so begin with the free options and upgrade only when a limit bites.",
+  "faqs": [
+    {
+      "q": "Is there a free replacement for Dyno?",
+      "a": "Sapphire states on its site that the bot is completely free and lists custom slash commands, auto moderation, reaction roles and scheduled messages. YAGPDB is open source and can be self-hosted, which removes a subscription if you can run the server. The premium pages for Dyno, Carl-bot, MEE6, Arcane and Ticket Tool do not render prices without JavaScript, so their paid tiers stay unclear."
+    },
+    {
+      "q": "Can I run two Discord bots at once?",
+      "a": "Yes, and it is common. Moderation, tickets, events and stats are separate jobs, and the bots here are built around one of them. Ticket Tool for player support and Sesh for event scheduling are examples where a second bot does the job better than a module. Watch permissions, since two bots with admin rights double the ways a misconfiguration can go wrong."
+    },
+    {
+      "q": "Does any bot here replace Dyno's custom commands?",
+      "a": "Carl-bot lists custom commands, and Sapphire builds custom slash commands with buttons and select menus. Arcane also lists custom commands. The syntax differs between bots, so a migration means rewriting commands rather than copying them. Test the most used commands first, since those are the ones members notice."
+    },
+    {
+      "q": "Which bot suits a game server with player reports?",
+      "a": "Ticket Tool is the direct answer, since it is built for support tickets with a customizable flow. Pair it with a moderation bot for automod and logging rather than expecting one bot to do both well. If the server also runs tournaments or community nights, add Sesh for the calendar. That stack covers reports, moderation and events without a single point of failure."
+    }
+  ]
+}

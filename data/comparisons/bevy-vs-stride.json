@@ -1,0 +1,151 @@
+{
+  "slug": "bevy-vs-stride",
+  "a": "bevy",
+  "b": "stride",
+  "a_name": "Bevy",
+  "b_name": "Stride",
+  "a_site": "https://bevy.org/",
+  "b_site": "https://stride3d.net/",
+  "category": "best-open-source-game-engines",
+  "title": "Bevy vs Stride: Rust ECS or C# Engine in 2026?",
+  "description": "Bevy is a free Rust engine with an ECS and no sales cut; Stride is a free MIT C# engine for desktop and VR. Compare both languages, platforms and funding.",
+  "published": "2026-12-12",
+  "intro": "Bevy and Stride are both free, open source and aimed at people who would rather not pay a license fee, and that is roughly where the similarity ends. Bevy calls itself a data-driven game engine built in Rust, dual-licensed under MIT or Apache 2.0, with Windows, macOS, Linux, web, iOS and Android as targets. Stride is a cross-platform C# engine with an MIT license, desktop and VR targets, and a Vulkan and Direct3D 12 rewrite shipped in version 4.4. The choice is mostly about language, tooling and the kind of team you can hire.",
+  "verdict": "Pick Bevy for a code-first team that knows Rust, wants an entity component system at the center and values a permissive license with no revenue share. Pick Stride for a C# team, especially one already on .NET, that wants built-in templates, an asset toolchain and a rendering pipeline with Vulkan and Direct3D 12. Both cost nothing in license fees, so weigh hiring, tooling and the platforms you must ship to.",
+  "pick_a": "Pick Bevy if your programmers are fluent in Rust, you like composing behavior through an ECS, and a browser or mobile build is on the roadmap.",
+  "pick_b": "Pick Stride if you want to stay in C# and .NET, need a template-led start and an asset pipeline, and target desktop or VR rather than phones.",
+  "rows": [
+    {
+      "label": "Language",
+      "a": "Rust",
+      "b": "C# 14 on .NET 10"
+    },
+    {
+      "label": "License",
+      "a": "MIT or Apache 2.0, at your option",
+      "b": "MIT, covering editor and runtime source"
+    },
+    {
+      "label": "Cost",
+      "a": "No contracts, license fees or sales cuts",
+      "b": "Free; donation option through Open Collective"
+    },
+    {
+      "label": "Funding model",
+      "a": "Optional donor tiers from $25 to $6,000 per month",
+      "b": "Donations, with support from the .NET Foundation"
+    },
+    {
+      "label": "Platforms named",
+      "a": "Windows, macOS, Linux, web, iOS, Android",
+      "b": "Desktop and VR"
+    },
+    {
+      "label": "Rendering",
+      "a": "2D renderer, 3D renderer and render graph",
+      "b": "Vulkan and Direct3D 12, photorealistic rendering, VR readiness"
+    },
+    {
+      "label": "Toolchain",
+      "a": "ECS, scenes, Bevy UI, animation, hot reloading",
+      "b": "Game templates, full asset creation toolchain, flexible pipeline"
+    },
+    {
+      "label": "Release signal",
+      "a": "Compile times of 0.8 to 3.0 seconds with the fast compiles configuration",
+      "b": "Stride 4.4 dated October 9, 2026, with a Vulkan and Direct3D 12 rewrite and Native AOT"
+    },
+    {
+      "label": "Governance",
+      "a": "Not stated on the page read",
+      "b": "Supported by the .NET Foundation"
+    },
+    {
+      "label": "Best for",
+      "a": "Rust teams that want an ECS and many export targets",
+      "b": "C# teams shipping desktop or VR titles"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "The language decides the hire",
+      "text": [
+        "Bevy is written in Rust and expects its users to write Rust. That narrows the pool of applicants compared with C#, but it also attracts programmers who want the language's safety guarantees in a long-running simulation. A studio already using Rust for a backend or tools will find the transition shorter than a team learning it from scratch.",
+        "Stride runs on C# 14 and .NET 10, so a gameplay programmer coming from Unity or a .NET web team can read the code on day one. For studios in cities where C# developers are plentiful and Rust developers are not, that difference in hiring can outweigh any technical preference."
+      ]
+    },
+    {
+      "h2": "Two versions of free",
+      "text": [
+        "Bevy states plainly that there are no contracts, license fees or sales cuts, and lists optional donor tiers from $25 to $6,000 a month. Donations fund the project without giving donors a claim on a game's revenue. The dual MIT or Apache 2.0 license is about as permissive as open source gets, and it lets a studio choose the terms that fit its legal review.",
+        "Stride places the editor and runtime source under the MIT license and links an Open Collective for donations. It also notes support from the .NET Foundation, which matters to a studio that wants a project with an institutional home rather than a single maintainer. Neither engine asks for a royalty, so the license line in a budget stays at zero."
+      ]
+    },
+    {
+      "h2": "Where each engine can ship",
+      "text": [
+        "Bevy's homepage lists Windows, macOS, Linux, web, iOS and Android. That spread is unusual for an open source engine and makes it a candidate for a game that starts on desktop and later appears in a browser or on a phone. Check the maturity of each target before promising a platform to a publisher.",
+        "Stride names desktop and VR, with Vulkan and Direct3D 12 support and a rendering pipeline built for those APIs. Its 4.4 release, dated October 9, 2026, is a rewrite of that graphics layer plus Native AOT support. VR is the differentiator here; mobile is not listed, so a phone release is a question for the maintainers."
+      ]
+    },
+    {
+      "h2": "Day to day in the editor",
+      "text": [
+        "Stride advertises built-in game templates and a full asset creation toolchain. For a small team without a technical artist, that means fewer custom tools to write before a prototype looks like something. The flexible rendering pipeline is there for teams that later need a custom pass, but the default path is the selling point.",
+        "Bevy's feature list reads as building blocks: an ECS, scenes, Bevy UI, animation, hot reloading and a render graph. It rewards programmers who like assembling systems in code and iterating with fast compiles, quoted at 0.8 to 3.0 seconds with the recommended configuration. A team that wants a scene editor out of the box should confirm the current state before committing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is Bevy free for a commercial game?",
+      "a": "Yes according to its homepage, which says there are no contracts, license fees or sales cuts, and places the code under MIT or Apache 2.0. Donor tiers from $25 to $6,000 a month are optional contributions, not a license condition."
+    },
+    {
+      "q": "Does Stride target mobile?",
+      "a": "Its homepage names desktop and VR as targets and does not list phones. If an Android or iOS build is required, ask the maintainers or check the current documentation, because the page we read does not settle it."
+    },
+    {
+      "q": "Can a C# team use Bevy?",
+      "a": "Not directly. Bevy is built in Rust and its docs assume Rust. There have been community binding efforts over the years, but the vendor page describes a Rust engine, so a C# studio should count the cost of learning a new language."
+    },
+    {
+      "q": "Which engine has the newer graphics work?",
+      "a": "Stride 4.4, announced October 9, 2026, includes a Vulkan and Direct3D 12 rewrite with Native AOT support, which is the most specific recent release signal in either record. Bevy lists a render graph and 2D and 3D renderers without a dated release in the facts we hold."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Bevy is described on its homepage as 'A refreshingly simple data-driven game engine built in Rust'.",
+      "url": "https://bevy.org/"
+    },
+    {
+      "fact": "The homepage says Bevy is open source under the permissive MIT or Apache 2.0 licenses.",
+      "url": "https://bevy.org/"
+    },
+    {
+      "fact": "The homepage states there are no contracts, license fees or sales cuts, and lists optional donor tiers from $25 to $6,000 per month.",
+      "url": "https://bevy.org/"
+    },
+    {
+      "fact": "The homepage lists Windows, macOS, Linux, Web, iOS and Android as targets.",
+      "url": "https://bevy.org/"
+    },
+    {
+      "fact": "Stride is described on its homepage as a free and open-source cross-platform C# game engine.",
+      "url": "https://stride3d.net/"
+    },
+    {
+      "fact": "The homepage states the editor and runtime source code are MIT licensed.",
+      "url": "https://stride3d.net/"
+    },
+    {
+      "fact": "The homepage announces Stride 4.4, dated October 9, 2026, with a Vulkan and Direct3D 12 rewrite and Native AOT support.",
+      "url": "https://stride3d.net/"
+    },
+    {
+      "fact": "The homepage says Stride is supported by the .NET Foundation.",
+      "url": "https://stride3d.net/"
+    }
+  ]
+}

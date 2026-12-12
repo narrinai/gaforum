@@ -1,0 +1,222 @@
+{
+  "slug": "steam-playtest",
+  "subject": "Steam Playtest",
+  "subject_site": "https://partner.steamgames.com/doc/features/playtest",
+  "title": "Steam Playtest Alternatives in 2026",
+  "published": "2026-12-12",
+  "category": "best-playtesting-platforms",
+  "description": "Eight playtesting tools to compare with Steam Playtest, from PlaytestCloud and TestFlight to Lookback, Userlytics and Testlio, with cost and platform notes.",
+  "intro": "Steam Playtest is a free Steamworks feature that gives developers playtest data for their game, set up through Valve's tools. It supports limited and open signups, Steam keys, friend invites and a playable status on the store page, and the documentation states that charging customers for access is not allowed. Valve reviews large key requests case by case and caps release state override keys at 2,500 per app. Developers look beyond it when they need recorded sessions, moderated interviews, mobile builds or hardware Steam does not cover.",
+  "why_switch": [
+    "Steam Playtest collects signups and play data, not recorded sessions with think-aloud commentary.",
+    "Its keys live on Steam, so an iOS, Android or console build cannot use it.",
+    "Charging for access is prohibited, which rules out a paid beta as a funding or filtering mechanism.",
+    "Key volumes above 50,000 need Valve's review, so a very large test has a gate in front of it.",
+    "There is no built-in survey, transcript or analysis layer, so the data arrives without interpretation."
+  ],
+  "picks": [
+    {
+      "slug": "playtestcloud",
+      "name": "PlaytestCloud",
+      "site": "https://playtestcloud.com/",
+      "best_for": "Recruited players with recorded sessions",
+      "pricing": "PlaytestCloud publishes no plan prices; the free trial covers two players for up to 30 minutes and small studios get special pricing.",
+      "free_plan": "Free trial",
+      "note": "PlaytestCloud adds what a Steam Playtest signup does not produce: recruited players, video, audio and touch recording, transcripts, surveys and AI analysis. The home page claims sessions in about 48 hours and lists single-session, multi-session, longitudinal and moderated formats. It covers PC through browser and Steam plus mobile on Android and iOS. You gain interpretation and a panel. You give up Steam's zero cost, and console is not explicitly listed.",
+      "sources": [
+        {
+          "fact": "PlaytestCloud describes itself on its home page as a Player Insights Platform.",
+          "url": "https://playtestcloud.com/"
+        },
+        {
+          "fact": "The home page says there is special pricing for small studios and gives no plan prices.",
+          "url": "https://playtestcloud.com/"
+        },
+        {
+          "fact": "The PlaytestCloud footer names PlaytestCloud GmbH as the company.",
+          "url": "https://playtestcloud.com/"
+        }
+      ]
+    },
+    {
+      "slug": "testflight",
+      "name": "TestFlight",
+      "site": "https://developer.apple.com/testflight/",
+      "best_for": "iOS beta builds with tester feedback",
+      "pricing": "The TestFlight page makes no statement about whether it costs money.",
+      "free_plan": "Unknown",
+      "note": "TestFlight is the Apple-side complement: internal and external testers, up to 100 builds, up to 10,000 external testers and feedback with screenshot annotation. It is the only way to put a build in front of iOS testers at scale if your Steam Playtest cannot reach them. You gain Apple platform coverage and structured feedback. You give up the Steam store page signup, and the first external build needs App Review.",
+      "sources": [
+        {
+          "fact": "The TestFlight page describes it as beta testing that lets testers give feedback on apps, games and App Clips across Apple platforms before you publish.",
+          "url": "https://developer.apple.com/testflight/"
+        },
+        {
+          "fact": "The page says you can invite up to 10,000 external testers to join your beta program.",
+          "url": "https://developer.apple.com/testflight/"
+        },
+        {
+          "fact": "The page says you can share up to 100 builds and designate up to 100 development team members as internal beta testers.",
+          "url": "https://developer.apple.com/testflight/"
+        }
+      ]
+    },
+    {
+      "slug": "firebase-app-distribution",
+      "name": "Firebase App Distribution",
+      "site": "https://firebase.google.com/products/app-distribution",
+      "best_for": "Free distribution to Android testers",
+      "pricing": "Firebase describes App Distribution as a no cost tool within the Firebase platform.",
+      "free_plan": "Free",
+      "note": "Firebase App Distribution sends pre-release iOS and Android builds to tester groups, with multiple channels, in-app updates, a central dashboard and optional Crashlytics pairing. It is free, which makes it the obvious mobile counterpart to Steam Playtest's free signup. It manages builds and crashes, not opinions. There is no survey or session recording, so pair it with a research tool if you want to learn why players stopped.",
+      "sources": [
+        {
+          "fact": "The Firebase page describes App Distribution as a tool for sending pre-release versions of an app to testers across iOS and Android.",
+          "url": "https://firebase.google.com/products/app-distribution"
+        },
+        {
+          "fact": "The page states that App Distribution is a no cost tool within the Firebase platform.",
+          "url": "https://firebase.google.com/products/app-distribution"
+        },
+        {
+          "fact": "The page says App Distribution can be paired with Crashlytics for real-time crash reporting.",
+          "url": "https://firebase.google.com/products/app-distribution"
+        }
+      ]
+    },
+    {
+      "slug": "lookback",
+      "name": "Lookback",
+      "site": "https://www.lookback.com/",
+      "best_for": "Moderated sessions on a published plan",
+      "pricing": "Lookback prices Freelance at $299 a year, Team at $1,782 a year and Insights Hub at $4,122 a year, with Enterprise on request.",
+      "free_plan": "Free trial",
+      "note": "Lookback runs moderated and unmoderated interviews with AI follow-ups, suggested findings and a live stakeholder view, and it prints its prices. For a small studio that wants a handful of observed sessions rather than a large open beta, the Freelance plan at $299 a year is a low-risk start. You gain structure and analysis. You give up scale, since 10 sessions is a fraction of what a Steam Playtest can attract.",
+      "sources": [
+        {
+          "fact": "Lookback is described as the AI-powered user research platform for interviews, usability testing, and analysis.",
+          "url": "https://www.lookback.com/"
+        },
+        {
+          "fact": "The Freelance plan costs $299 per year and includes 10 sessions and one panel participant.",
+          "url": "https://www.lookback.com/pricing"
+        },
+        {
+          "fact": "The Enterprise plan is priced on request and the trial gives 5 sessions free for 60 days.",
+          "url": "https://www.lookback.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "userlytics",
+      "name": "Userlytics",
+      "site": "https://www.userlytics.com/",
+      "best_for": "UX studies around the game client",
+      "pricing": "Userlytics sells pay-per-session and subscription plans named Project-based, Enterprise, Self-recruitment, Limitless and Custom, with no prices in the page text.",
+      "free_plan": "Unknown",
+      "note": "Userlytics handles the parts around the game: store pages, onboarding, account creation and web flows, with moderated, unmoderated and AI-moderated studies and a global panel. A team that already knows the build runs can use it to check whether new players understand the first screen. It is not a build distribution tool, so it complements rather than replaces Steam Playtest. Prices are not printed.",
+      "sources": [
+        {
+          "fact": "Userlytics describes itself as an all-in-one user testing and UX research platform for websites, apps and digital experiences.",
+          "url": "https://www.userlytics.com/"
+        },
+        {
+          "fact": "The pricing page says customers can pay per session or choose a subscription.",
+          "url": "https://www.userlytics.com/user-experience-research/pricing-and-plans/"
+        },
+        {
+          "fact": "The homepage offers a Global Participant Panel, Specialized Recruitment and Bring Your Own Participants.",
+          "url": "https://www.userlytics.com/"
+        }
+      ]
+    },
+    {
+      "slug": "itch-io",
+      "name": "itch.io",
+      "site": "https://itch.io/",
+      "best_for": "Public demo and early build hosting",
+      "pricing": "itch.io's homepage describes finding and sharing indie games online for free and lists no paid plan for players.",
+      "free_plan": "Free",
+      "note": "itch.io is the distribution alternative: publish a build or a demo, run a game jam, post developer logs and gather a community around it. It suits a studio that wants a public playable page without Steam's store setup, and free games are a listed browse category. You gain reach and a feedback loop. You give up Steam's key system, the playable status flag and the analytics that come with Valve's client.",
+      "sources": [
+        {
+          "fact": "itch.io describes itself as a simple way to find and share indie games online for free.",
+          "url": "https://itch.io/"
+        },
+        {
+          "fact": "The homepage offers a desktop app to install and manage games.",
+          "url": "https://itch.io/"
+        },
+        {
+          "fact": "The homepage navigation lists Game jams, Developer Logs, Community, Sales and Bundles.",
+          "url": "https://itch.io/"
+        }
+      ]
+    },
+    {
+      "slug": "hotjar",
+      "name": "Hotjar",
+      "site": "https://www.hotjar.com/",
+      "best_for": "Session replay on web storefronts",
+      "pricing": "Hotjar invites visitors to sign up for free, and the Contentsquare pricing page lists plans from Free to Enterprise.",
+      "free_plan": "Free plan",
+      "note": "Hotjar records sessions, heatmaps and surveys on web pages, which is useful when the playtest funnel runs through a site: a signup page, a demo download, a press kit. It is now part of Contentsquare, and the page targets midsize and small businesses. It cannot see inside a game client. Use it to find where a web funnel leaks, and keep build feedback in a playtesting tool. No Hotjar-specific price appears on the pages read.",
+      "sources": [
+        {
+          "fact": "Contentsquare has joined forces with Hotjar, which the page describes as the leading behavior insights platform in the midsize and SMB market.",
+          "url": "https://contentsquare.com/hotjar/?utm_campaign=exp__hj_hp_redirection"
+        },
+        {
+          "fact": "The Hotjar page lists Session Replay, Heatmaps and Zoning, and Surveys among its platform capabilities.",
+          "url": "https://contentsquare.com/hotjar/?utm_campaign=exp__hj_hp_redirection"
+        },
+        {
+          "fact": "The Contentsquare pricing page describes plans from Free or Growth with Experience Analytics up to Pro or Enterprise.",
+          "url": "https://contentsquare.com/pricing/"
+        }
+      ]
+    },
+    {
+      "slug": "testlio",
+      "name": "Testlio",
+      "site": "https://www.testlio.com/",
+      "best_for": "Managed QA before the playtest opens",
+      "pricing": "Testlio's pricing page shows no prices and links to Contact sales.",
+      "free_plan": "Unknown",
+      "note": "Testlio is the QA layer that keeps a playtest from being wasted on crashes. A managed community of testers covers functional, payment, voice and conversational AI testing across mobile, web, streaming and location, and the LeoSuccess copilot manages cases and issues in plain language. Book it before a Steam Playtest opens so session data reflects design, not bugs. You give up self-serve pricing, since the page routes to sales.",
+      "sources": [
+        {
+          "fact": "Testlio describes itself as a software testing partner with a managed model and a curated community of expert testers.",
+          "url": "https://www.testlio.com/"
+        },
+        {
+          "fact": "The homepage lists AI agent testing and conversational AI testing among its technology solutions.",
+          "url": "https://www.testlio.com/"
+        },
+        {
+          "fact": "The opened pricing page shows no prices and links to Contact sales.",
+          "url": "https://www.testlio.com/pricing"
+        }
+      ]
+    }
+  ],
+  "how_to_pick": "Choose by what you want back from the test. If the goal is volume and a store page signal, Steam Playtest is free and already connected to your build. If the goal is to watch people play, PlaytestCloud or Lookback will record it. If the goal is mobile coverage, TestFlight and Firebase App Distribution handle the build side at little or no cost. If the goal is a clean build before any of that, Testlio runs the QA pass first.",
+  "faqs": [
+    {
+      "q": "Can I charge players for access to a Steam Playtest?",
+      "a": "No. The Steamworks documentation says it is not allowed to charge customers to access Steam Playtest, and playtest keys may not be sold or placed in paid bundles or subscriptions. That is the main structural difference from a paid beta. If funding the test matters, a separate demo or early access product is the route, not a paid playtest key."
+    },
+    {
+      "q": "How many keys can I request for a Steam Playtest?",
+      "a": "Developers can request more than 50,000 Playtest keys, but Valve reviews requests case by case and may reject them, according to the documentation. Release State Override keys are limited to 2,500 per app. Friend invites allow 1, 2 or 3 invites per player, and the inviter must have been a friend for at least 30 days."
+    },
+    {
+      "q": "What is the difference between Steam Playtest and PlaytestCloud?",
+      "a": "Steam Playtest distributes builds and collects players through Steam. PlaytestCloud recruits players, records video, audio and touch input, and analyzes the sessions, with a free trial of two players for up to 30 minutes. One is a distribution and signup tool, the other is a research tool. Many studios use both, with the free test for reach and the paid one for depth."
+    },
+    {
+      "q": "Can I playtest a mobile or console game without Steam?",
+      "a": "For mobile, Firebase App Distribution is free and sends iOS and Android builds to tester groups, while TestFlight covers Apple platforms with up to 10,000 external testers. For console, none of the pages here describes console distribution, so the platform holder's own program is the place to look. Steam Playtest itself is tied to Steam."
+    }
+  ]
+}

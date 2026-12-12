@@ -1,0 +1,143 @@
+{
+  "slug": "how-to-choose-a-streaming-media-server",
+  "title": "How to Choose a Streaming Media Server",
+  "description": "Choose a streaming media server by protocols and delay budget, deployment shape, license plus operations cost, player support and a test on your worst network.",
+  "kind": "Playbook",
+  "topic": "Livestreaming",
+  "published": "2026-12-12",
+  "intro": "A streaming media server receives a live stream from an encoder, repackages it and delivers it to viewers, either on your own hardware or in a cloud you control. The right one depends on the protocols your cameras and players speak, the delay your audience will accept, how much of the operation you want to run yourself, and what the license plus the on-call rota will cost. This guide covers those decisions in order, with Ant Media Server, SRS, MediaMTX, Red5 and Nimble Streamer as examples.",
+  "key_takeaways": [
+    "Write the protocol list from the encoder and the player side before comparing servers.",
+    "Set a delay budget for the whole chain, then check which vendor claims and features support it.",
+    "Decide whether you are buying software or an operation, because self-hosting moves cost from the invoice to the rota.",
+    "Read open source and commercial editions as different products, since the paid edition usually carries the support and the extras.",
+    "Test on the worst network you expect, not on the office connection."
+  ],
+  "sections": [
+    {
+      "h2": "Start from protocols and a delay budget",
+      "paras": [
+        "Protocol support is the first filter. Ant Media Server describes itself as a real-time streaming engine supporting WebRTC, CMAF, HLS, RTMP, RTSP, SRT and more. SRS, or Simple Realtime Server, lists RTMP, WebRTC, HLS, HTTP-FLV, SRT and MPEG-DASH. MediaMTX lists Media-over-QUIC, SRT, WebRTC, RTSP, RTMP, LL-HLS, MPEG-TS and RTP. Red5 offers an open source media server plus licensed Red5 Pro and Red5 Cloud products. Nimble Streamer lists SRT, RTMP, WebRTC with WHIP ingest and WHEP playback, NDI, SDI and Apple Low Latency HLS.",
+        "Then set a delay budget. The budget is the total you can tolerate from camera to viewer, and it has to cover capture, encoding, the trip to the server, any processing, delivery and the player buffer. Vendors quote the part they control. Ant Media's homepage claims about 300ms latency, and Red5's meta description claims sub-250 millisecond latency. Those figures are starting points for a test, not promises about your chain. Write your own target, such as under two seconds for a watch party, and check every stage against it."
+      ]
+    },
+    {
+      "h2": "Choose the deployment shape",
+      "paras": [
+        "The same software behaves differently depending on where it runs. Ant Media says it deploys on your own infrastructure or in any cloud, with SDKs for iOS, Android, Unity, React Native, Flutter and JavaScript. SRS describes itself as cloud native, with a Docker image and Kubernetes deployment. MediaMTX is distributed through its GitHub repository and runs as a live media server and media proxy. Red5 offers on-premises or cloud deployment. Nimble Streamer is a software server, with SDI input through DeckLink and AJA devices.",
+        "Ask three questions about the shape. Who patches the operating system, who watches the dashboards at 2 a.m., and who scales capacity when a stream goes viral. A managed cloud product answers those with a contract. A self-hosted server answers them with your team. Neither answer is wrong, but the cost belongs in the comparison. If you already run Kubernetes, a container-native server fits your habits; if you do not, a single binary with a config file may be kinder."
+      ]
+    },
+    {
+      "h2": "Work out license plus operations cost",
+      "paras": [
+        "Prices in this group range from zero to a per-instance subscription. Ant Media's pricing page lists Flex at $0.35 per instance-hour and a monthly plan with a regular price of $129 per instance per month, plus an annual regular price of $1,308 per year and an own-license option for long-term projects; it also offers a 14-day free trial on the Enterprise Edition. Red5 Pro offers monthly or annual subscriptions for developers, startups, SMEs and enterprises, Red5 Cloud has separate pricing, and the homepage advertises a 30-day free trial. Nimble Streamer's pricing was not captured, because the vendor pricing page address returned a 404 and the homepage links to a Pricing page without listing prices.",
+        "SRS is a free open source project that links to its GitHub repository and license information. MediaMTX is distributed through a public GitHub repository with no vendor pricing page opened. Free software is not a free operation: add servers, bandwidth, storage, monitoring and the hours of the person who maintains it. Put both columns in the same spreadsheet, because a $0 license with twenty engineering hours a month is not cheaper than a subscription you can budget for."
+      ]
+    },
+    {
+      "h2": "Decide between the open source edition and the commercial one",
+      "paras": [
+        "Several vendors in this group ship both. Red5 offers an open source media server alongside the licensed Red5 Pro, Red5 Cloud and Red5 SDKs. SRS is positioned as an open source project with a companion product called Oryx. Nimble Streamer sells a Live Transcoder as a premium add-on for decoding and encoding live streams. Ant Media sells editions with a free trial on the Enterprise Edition, which tells you the trial is not the free tier.",
+        "Map your must-have features onto the editions before the trial. Transcoding, recording, DVR, authentication, analytics and support are the usual dividing lines. If a feature you need sits in the paid edition, price that edition. If the open source edition covers your needs and you can operate it, the license saving is real. Do not choose the open source edition because it is free and then discover that the feature you assumed was included is an add-on. If the open source edition ships without a packaged installer, budget a day for the first deployment on a clean machine."
+      ]
+    },
+    {
+      "h2": "Check the player side and recording",
+      "paras": [
+        "Delivery is only half the chain. Confirm how viewers will watch: a browser player over WebRTC, an HLS or LL-HLS player, a native app with an SDK, or a set of outputs to social platforms. Nimble Streamer lists DVR and VOD packaging, which matters if viewers arrive late or want a replay. MediaMTX says it can read, publish, proxy, record and play back streams. Ant Media lists transcoding, open APIs and SDKs, IP camera monitoring and auto-scaling among its features.",
+        "Recording and rights are easy to forget. Decide whether you need a recording of every stream, where it is stored, for how long and who can download it. If your content includes music or a game feed, check that the recording does not create a distribution problem you did not plan for. Put the answer in the operations runbook, not in a chat thread."
+      ]
+    },
+    {
+      "h2": "Test on the worst network you expect",
+      "paras": [
+        "A server that looks fine on a wired office connection can fall apart on a hotel Wi-Fi or a mobile network. Run the test with the encoders and the viewing devices your audience actually uses."
+      ],
+      "list": [
+        "Publish one stream with the encoder you will use, over the protocol you plan to run in production.",
+        "Measure glass-to-glass delay with a clock in front of the camera and a clock on the player screen.",
+        "Add packet loss and jitter to the contribution link and watch whether the stream recovers.",
+        "Open the player on a phone, a laptop and a TV browser, and note the delay on each.",
+        "Start a second and a third stream to see how the server behaves under your expected load.",
+        "Record the stream and play it back, checking the audio and video stay in sync.",
+        "Leave it running for the length of a real event and watch memory, CPU and disk.",
+        "Repeat the test on the paid edition if the trial ran on a different one."
+      ],
+      "ordered": true,
+      "after": [
+        "Keep the numbers from each run. A vendor claim is useful for a shortlist, but your own measurements are what you will use when a stream misbehaves in front of an audience."
+      ]
+    },
+    {
+      "h2": "Checklist before you commit",
+      "paras": [
+        "These are the items that are expensive to change after launch, so settle them in writing."
+      ],
+      "list": [
+        "The protocol your encoder will publish and the protocol your viewers will play.",
+        "The latency target for the whole chain and the vendor feature that supports it.",
+        "Who operates the server, including patching, monitoring and on-call.",
+        "The license cost at your expected stream count and the cost of the next tier.",
+        "The recording and storage terms, including retention and download.",
+        "The support terms and the escalation path during a live event.",
+        "The exit plan: can you move the configuration and the recordings to another server?"
+      ],
+      "ordered": false
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is an open source media server good enough for a paid event?",
+      "a": "It can be, if you can operate it and you have tested it under load. SRS is a free open source project and MediaMTX is distributed through a public GitHub repository. What you save on the license you spend on servers, monitoring and the person who answers at 2 a.m. For a paid event with a sponsor watching, the support terms often matter more than the license price."
+    },
+    {
+      "q": "How much latency should we plan for?",
+      "a": "Start from the interaction the stream needs. A watch party with chat wants delay low enough that reactions line up, while a one-way presentation can tolerate more. Ant Media claims about 300ms and Red5 claims sub-250 milliseconds, both on the part of the chain they control. Your total includes encoding, network and player buffering, so measure glass to glass before you promise a number."
+    },
+    {
+      "q": "Can we start self-hosted and move to a cloud service later?",
+      "a": "Usually yes, if you keep the configuration and the recordings portable. Ant Media, SRS, MediaMTX and Red5 all describe deployment on your own infrastructure or in a cloud, and several offer container images. The harder part is the player URL and the SDK in your app. Choose those with a migration in mind, and keep a copy of the server configuration outside the server."
+    }
+  ],
+  "related_categories": [
+    "best-streaming-media-servers"
+  ],
+  "related_guides": [
+    "rtmp-srt-webrtc-streaming-latency-explained",
+    "how-to-multistream-without-lag",
+    "how-to-stream-a-hybrid-event-or-game-showcase"
+  ],
+  "sources": [
+    {
+      "title": "Ant Media Server homepage",
+      "url": "https://antmedia.io/",
+      "publisher": "Ant Media"
+    },
+    {
+      "title": "Ant Media Server pricing",
+      "url": "https://antmedia.io/pricing/",
+      "publisher": "Ant Media"
+    },
+    {
+      "title": "SRS documentation site",
+      "url": "https://ossrs.io/lts/en-us/",
+      "publisher": "OSSRS Community"
+    },
+    {
+      "title": "MediaMTX repository",
+      "url": "https://github.com/bluenviron/mediamtx",
+      "publisher": "bluenviron"
+    },
+    {
+      "title": "Red5 homepage",
+      "url": "https://www.red5.net/",
+      "publisher": "Red5"
+    },
+    {
+      "title": "Nimble Streamer",
+      "url": "https://softvelum.com/nimble/",
+      "publisher": "Softvelum"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "slug": "alttester-vs-airtest-project",
+  "a": "alttester",
+  "b": "airtest-project",
+  "a_name": "AltTester",
+  "b_name": "Airtest Project",
+  "a_site": "https://alttester.com/",
+  "b_site": "https://airtest.netease.com/",
+  "category": "best-game-qa-and-test-automation-tools",
+  "title": "AltTester vs Airtest Project: Game QA Automation in 2026",
+  "description": "AltTester targets Unity and Unreal games with a service arm; Airtest IDE automates UI across Android, iOS and desktop. Compare platform reach and support.",
+  "intro": "AltTester and Airtest Project both automate the clicking that game QA teams do by hand, from a different starting point. AltTester is a test automation tool and service for games and apps from Altom Consulting, with named support for Unity and Unreal Engine and platforms that include mobile, PC, consoles, WebGL and AR/VR. Airtest Project's Airtest IDE is a cross-platform UI automation IDE that runs on Windows, macOS and Ubuntu and drives Android and iOS devices, with a Selenium plugin for web testing. This page compares the two on engine fit, reach and services.",
+  "verdict": "Choose AltTester when your game is built in Unity or Unreal, you test on consoles or in VR, and you want a vendor that also sells workshops and training. Choose Airtest Project when your targets are Android, iOS and desktop screens, and a general UI automation IDE with image-based scripting covers your test cases. AltTester names its company and customers; Airtest's page names neither.",
+  "pick_a": "Pick AltTester if you need a tool that speaks Unity or Unreal directly and a team behind it that will help set up game automation.",
+  "pick_b": "Pick Airtest Project if you want an IDE that drives Android, iOS and desktop apps and can extend to web testing through its Selenium plugin.",
+  "rows": [
+    {
+      "label": "Company",
+      "a": "Altom Consulting",
+      "b": "Not named on the page opened"
+    },
+    {
+      "label": "What it is",
+      "a": "A test automation tool and service for games and apps",
+      "b": "A cross-platform UI automation IDE"
+    },
+    {
+      "label": "Engine support",
+      "a": "Unity and Unreal Engine",
+      "b": "Not framed by engine on the page opened"
+    },
+    {
+      "label": "Platforms",
+      "a": "Mobile, PC, consoles, WebGL and AR/VR",
+      "b": "Windows 64-bit and 32-bit, macOS, Ubuntu, Android and iOS"
+    },
+    {
+      "label": "Web testing",
+      "a": "WebGL named among supported platforms",
+      "b": "A Selenium plugin for web testing"
+    },
+    {
+      "label": "Pricing",
+      "a": "A pricing link and a Start Free Trial button; no prices on the page opened",
+      "b": "Not stated on the page opened"
+    },
+    {
+      "label": "Licence and source",
+      "a": "Not stated on the page opened",
+      "b": "No licence named on the page; GitHub and Gitee repositories linked"
+    },
+    {
+      "label": "Best for",
+      "a": "Studios that want vendor help alongside the tool",
+      "b": "Teams that want a general UI automation IDE across mobile and desktop"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Built for games versus built for screens",
+      "text": [
+        "AltTester's page reads like a game QA product. It names Unity and Unreal Engine, lists consoles and AR/VR among the platforms, and describes a game automation kickstart workshop along with trainings. That framing assumes a build with a game engine inside it and tests that touch gameplay, not just menus.",
+        "Airtest IDE is described as a cross-platform UI automation IDE, and its feature list covers game testing next to Android native app testing and Windows application testing. The approach is screen-level: find an element or an image on screen and act on it. That works for games, and it also works for the store page, the launcher and the support tool beside them."
+      ]
+    },
+    {
+      "h2": "Where each tool runs",
+      "text": [
+        "AltTester lists mobile, PC, consoles, WebGL and AR/VR. Console and headset coverage is the part that matters most for studios shipping on closed platforms, because generic UI tools often stop at desktop and mobile. The page does not break down which console families or devices are covered, so confirm your target before committing.",
+        "Airtest lists Windows in 64-bit and 32-bit builds, macOS and Ubuntu for the IDE itself, and Android and iOS as test targets, with a Selenium plugin for web. That is broad on desktop and phones and silent on consoles. If your test matrix includes a console certification pass, that silence is the first question to ask."
+      ]
+    },
+    {
+      "h2": "Price, licence and the open repositories",
+      "text": [
+        "AltTester shows a Pricing link and a Start Free Trial button, but no amounts on the page we read. A free trial exists; the cost after it does not appear in the text. Ask for a quote that covers seats and any workshop or training days, since the service side is part of the offer.",
+        "Airtest states no price on its page and names no licence, though it links to GitHub and Gitee repositories for Airtest and Poco. A linked repository is not the same as a stated licence, so read the repository before you build a test suite around it. The page also names no developer company, which is worth knowing when you need support."
+      ]
+    },
+    {
+      "h2": "Choosing for a small QA team",
+      "text": [
+        "Start with the build. If it is Unity or Unreal and ships to console or VR, AltTester's stated coverage is the closer match, and its workshop offer can shorten the first month. If the work is mostly Android and iOS builds plus desktop tools, Airtest's IDE and device support fit without a game engine in the picture.",
+        "Then weigh support. AltTester names Rovio, Tripledot Studios, MAG Interactive and Space Go as customers and cites 15+ years of experience. Airtest names no company or customers on the page we read. For a two-person QA team, a vendor who answers questions can matter more than a feature list."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does AltTester work with Unreal Engine?",
+      "a": "Yes, its homepage lists support for Unity and Unreal Engine, along with platforms including mobile, PC, consoles, WebGL and AR/VR. The page does not itemize which console or headset models are covered, so confirm your targets."
+    },
+    {
+      "q": "Is Airtest IDE free?",
+      "a": "Its page states no price, and no licence is named on the page we read. It links to GitHub and Gitee repositories for Airtest and Poco, so check the repository licence before relying on it for a production test suite."
+    },
+    {
+      "q": "Which tool covers consoles?",
+      "a": "AltTester lists consoles among its supported platforms. Airtest's page lists Windows, macOS and Ubuntu for the IDE and Android and iOS as targets, with no console coverage named. If console certification is in scope, ask AltTester for specifics."
+    },
+    {
+      "q": "Do either offer training or services?",
+      "a": "AltTester lists a game automation kickstart workshop plus trainings and workshops, and its page names Altom Consulting as the company. Airtest's page describes the IDE and links to its repositories but names no services or company."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "The homepage describes AltTester as a test automation tool and service for games and apps.",
+      "url": "https://alttester.com"
+    },
+    {
+      "fact": "The copyright line on the homepage names Altom Consulting.",
+      "url": "https://alttester.com"
+    },
+    {
+      "fact": "The homepage lists support for Unity and Unreal Engine, and platforms including mobile, PC, consoles, WebGL and AR/VR.",
+      "url": "https://alttester.com"
+    },
+    {
+      "fact": "The homepage shows a 'Start Free Trial' button; no prices are stated on the opened page.",
+      "url": "https://alttester.com"
+    },
+    {
+      "fact": "The Airtest product page describes Airtest IDE as a cross-platform UI automation IDE.",
+      "url": "https://airtest.netease.com"
+    },
+    {
+      "fact": "The page lists supported platforms as Windows (64-bit and 32-bit), macOS, Ubuntu, Android and iOS.",
+      "url": "https://airtest.netease.com"
+    },
+    {
+      "fact": "The page links to GitHub and Gitee repositories for Airtest and Poco; no license is named on the page.",
+      "url": "https://airtest.netease.com"
+    }
+  ],
+  "published": "2026-12-12"
+}

@@ -1,0 +1,277 @@
+{
+  "slug": "bevy",
+  "subject": "Bevy",
+  "subject_site": "https://bevy.org/",
+  "title": "Bevy Alternatives in 2026",
+  "published": "2026-12-12",
+  "description": "Ten open-source engines and frameworks to weigh against Bevy, from Godot and Stride to Phaser, LOVE, raylib and Babylon.js, with language and license notes.",
+  "category": "best-open-source-game-engines",
+  "intro": "Bevy is a data-driven game engine built in Rust, free under MIT or Apache 2.0 with no contracts, license fees or sales cuts. It targets Windows, macOS, Linux, Web, iOS and Android, and its optional donor tiers run from $25 to $6,000 per month. Teams look past it when nobody writes Rust, when a visual editor matters more than a code-first workflow, or when a 2D or browser-first tool would ship faster. This page lists ten open-source engines and frameworks that overlap with Bevy and notes what each one gives you instead.",
+  "why_switch": [
+    "The team does not write Rust and would rather work in C#, C++, Lua, TypeScript or JavaScript.",
+    "Designers need a visual scene editor rather than a code-first engine.",
+    "You want a 2D engine with a built-in editor and a single scripting language.",
+    "The target is the browser, and a JavaScript framework fits better than a compiled toolchain.",
+    "You want a foundation-governed 3D engine for a larger, longer project.",
+    "Console release needs a documented publishing route, which the engine's own page does not list."
+  ],
+  "picks": [
+    {
+      "slug": "godot",
+      "name": "Godot",
+      "site": "https://godotengine.org/",
+      "best_for": "Visual editor with wide language support",
+      "pricing": "Free and open source; the homepage says 'Your free, open-source game engine' and states no other price.",
+      "free_plan": "Open source",
+      "note": "Godot is a free, open-source 2D and 3D engine with a node and scene system, its own GDScript plus C#, C++ and GDExtension, and exports to desktop, mobile and web. It is the usual first stop for a team leaving a code-first Rust engine, because the editor is visual and the language set is wider. You gain a scene editor and a large talent pool. You give up Rust's type safety and the entity component system model.",
+      "sources": [
+        {
+          "fact": "Godot is described on the vendor homepage as a free, open-source 2D and 3D game engine.",
+          "url": "https://godotengine.org/"
+        },
+        {
+          "fact": "The homepage makes no pricing statement beyond calling Godot a free, open-source game engine.",
+          "url": "https://godotengine.org/"
+        },
+        {
+          "fact": "The homepage names Juan Linietsky and Ariel Manzur as creators and says the project is hosted by the Godot Foundation.",
+          "url": "https://godotengine.org/"
+        }
+      ]
+    },
+    {
+      "slug": "stride",
+      "name": "Stride",
+      "site": "https://stride3d.net/",
+      "best_for": "C# teams with an MIT engine",
+      "pricing": "Free; the MIT license covers the editor and runtime source code, with an Open Collective donation option.",
+      "free_plan": "Open source",
+      "note": "Stride is a free, open-source C# engine for 2D and 3D games on desktop and VR, with the editor and runtime source under MIT. Stride 4.4, dated October 9, 2026, brings a Vulkan and Direct3D 12 rewrite and Native AOT support, and the .NET Foundation backs the project. A C# studio gets a closer match to its existing skills than Rust does. You give up the Rust ecosystem and Bevy's data-driven design.",
+      "sources": [
+        {
+          "fact": "Stride is described on its homepage as a free and open-source cross-platform C# game engine.",
+          "url": "https://stride3d.net/"
+        },
+        {
+          "fact": "The homepage states the editor and runtime source code are MIT licensed.",
+          "url": "https://stride3d.net/"
+        },
+        {
+          "fact": "The homepage announces Stride 4.4, dated October 9, 2026, with a Vulkan and Direct3D 12 rewrite and Native AOT support.",
+          "url": "https://stride3d.net/"
+        }
+      ]
+    },
+    {
+      "slug": "o3de",
+      "name": "O3DE",
+      "site": "https://o3de.org/",
+      "best_for": "Foundation-governed 3D engine",
+      "pricing": "No pricing stated; the page promotes donations and membership through 'Become a Member'.",
+      "free_plan": "Open source",
+      "note": "O3DE is an open source, community-driven 3D engine supported by the Open 3D Foundation, with the Linux Foundation running the site's policies and O3DE 26.05 as the release named on the homepage. It suits a larger 3D project that wants foundation governance and a modular engine. You gain an institutional home and high-fidelity rendering ambitions. You give up a small code-first footprint: the homepage names no license and no specific platforms.",
+      "sources": [
+        {
+          "fact": "O3DE is described on its homepage as an open source, community-driven and continuously evolving 3D engine.",
+          "url": "https://o3de.org/"
+        },
+        {
+          "fact": "The homepage credits the Open 3D Foundation, with the Linux Foundation running the site's policies.",
+          "url": "https://o3de.org/"
+        },
+        {
+          "fact": "The homepage states no pricing and promotes donations and membership through 'Become a Member'.",
+          "url": "https://o3de.org/"
+        }
+      ]
+    },
+    {
+      "slug": "phaser",
+      "name": "Phaser",
+      "site": "https://github.com/phaserjs/phaser",
+      "best_for": "HTML5 games in TypeScript",
+      "pricing": "Free, MIT license, per the official GitHub repository.",
+      "free_plan": "Open source",
+      "note": "Phaser is a free, MIT-licensed 2D framework for HTML5 games in JavaScript or TypeScript, with Canvas and WebGL rendering and a current release of v4.2.1. It runs in desktop and mobile browsers and also targets YouTube Playables, Discord Activities, Reddit games and Twitch overlays. For a web-first game, it removes the compile step that a Rust engine imposes. You give up native builds and a full editor.",
+      "sources": [
+        {
+          "fact": "Phaser is described on its official GitHub repository as a fun, free and fast 2D game framework for HTML5 games.",
+          "url": "https://github.com/phaserjs/phaser"
+        },
+        {
+          "fact": "The repository page states the project is licensed under the MIT license.",
+          "url": "https://github.com/phaserjs/phaser"
+        },
+        {
+          "fact": "The repository page references v4.2.1 as the current release, with Phaser 4 built on a new WebGL renderer.",
+          "url": "https://github.com/phaserjs/phaser"
+        }
+      ]
+    },
+    {
+      "slug": "solar2d",
+      "name": "Solar2D",
+      "site": "https://solar2d.com/",
+      "best_for": "Lua 2D with fast device builds",
+      "pricing": "Free under the MIT license, with no hidden fees, charges or royalties per the homepage.",
+      "free_plan": "Open source",
+      "note": "Solar2D is a Lua-based open source 2D engine forked from the Corona SDK, MIT licensed with no hidden fees, charges or royalties. It builds to iOS, tvOS, Android, Android TV, macOS, Windows, Linux and HTML5, and its build tooling is aimed at fast iteration. A team that wants Lua and quick device testing gets a shorter path than a Rust toolchain. You give up 3D and the entity component model.",
+      "sources": [
+        {
+          "fact": "Solar2D is described on the homepage as a Lua-based, open source 2D game engine, forked from the Corona SDK.",
+          "url": "https://solar2d.com/"
+        },
+        {
+          "fact": "The homepage states Solar2D is released under the MIT license with no hidden fees, charges or royalties.",
+          "url": "https://solar2d.com/"
+        },
+        {
+          "fact": "The homepage lists iOS, tvOS, Android, Android TV, macOS, Windows, Linux and HTML5 as build targets.",
+          "url": "https://solar2d.com/"
+        }
+      ]
+    },
+    {
+      "slug": "love",
+      "name": "LOVE",
+      "site": "https://love2d.org/",
+      "best_for": "Minimal Lua 2D framework",
+      "pricing": "Free; the homepage says it costs nothing and can be used commercially without limitations.",
+      "free_plan": "Open source",
+      "note": "LOVE is a free, open-source framework for 2D games in Lua, licensed zlib/libpng, with builds for Windows, macOS, Linux, Android and iOS and version 11.5 as the current release. It ships graphics, audio, physics and input modules and has been used for commercial games. It is the lightest option here: you write the game loop yourself. You give up the editor, the component system and built-in tooling.",
+      "sources": [
+        {
+          "fact": "LÖVE is described on the homepage as a free, open-source framework for making 2D games in Lua.",
+          "url": "https://love2d.org/"
+        },
+        {
+          "fact": "The homepage says LÖVE is licensed under the liberal zlib/libpng license and costs nothing, with commercial use without limitations.",
+          "url": "https://love2d.org/"
+        },
+        {
+          "fact": "The homepage lists builds for Windows, macOS, Linux, Android (APK) and iOS (source and libraries).",
+          "url": "https://love2d.org/"
+        }
+      ]
+    },
+    {
+      "slug": "excalibur-js",
+      "name": "Excalibur.js",
+      "site": "https://excaliburjs.com/",
+      "best_for": "Typed 2D games for browsers",
+      "pricing": "Free and open source under the BSD 2 Clause license; a Premium Support page is linked with no price shown.",
+      "free_plan": "Open source",
+      "note": "Excalibur.js is a TypeScript 2D engine for the web, free under the BSD 2 Clause license, with an online playground and a tutorial. Games compile to modern JavaScript, and the homepage mentions packaging with Apache Cordova, Universal Windows Apps or Electron. A web team that wants typed JavaScript and browser output can start without a native toolchain. You give up native console paths and Rust performance.",
+      "sources": [
+        {
+          "fact": "Excalibur.js is described on its homepage as a TypeScript 2D game engine for the web.",
+          "url": "https://excaliburjs.com/"
+        },
+        {
+          "fact": "The homepage says Excalibur is and always will be free and open source, under the BSD 2 Clause license.",
+          "url": "https://excaliburjs.com/"
+        },
+        {
+          "fact": "The homepage links to a Premium Support page but states no price for it.",
+          "url": "https://excaliburjs.com/"
+        }
+      ]
+    },
+    {
+      "slug": "raylib",
+      "name": "raylib",
+      "site": "https://raylib.com/",
+      "best_for": "Plain C with no dependencies",
+      "pricing": "Free and open source; optional donations through GitHub Sponsors, Patreon and others, with no license named on the page.",
+      "free_plan": "Open source",
+      "note": "raylib is a plain C library for game programming, free and open source, with no external dependencies and targets including Windows, Linux, macOS, FreeBSD, Raspberry Pi, Android and HTML5. It handles graphics, audio, fonts, 3D and shaders without an editor or scene format. That suits programmers who want to own the architecture. You give up a built-in ECS, asset pipeline and visual tooling.",
+      "sources": [
+        {
+          "fact": "raylib is described on its homepage as a simple and easy-to-use library to enjoy videogames programming.",
+          "url": "https://raylib.com/"
+        },
+        {
+          "fact": "The homepage says raylib is free and open source and links to a LICENSE page without naming the license in the page text.",
+          "url": "https://raylib.com/"
+        },
+        {
+          "fact": "The homepage lists supported platforms including Windows, Linux, macOS, FreeBSD, Raspberry Pi, Android and HTML5.",
+          "url": "https://raylib.com/"
+        }
+      ]
+    },
+    {
+      "slug": "kaplay",
+      "name": "KAPLAY",
+      "site": "https://kaplayjs.com/",
+      "best_for": "Quick browser game prototypes",
+      "pricing": "Free and open source, with optional donations through Open Collective and Cafecito; no license named on the page.",
+      "free_plan": "Open source",
+      "note": "KAPLAY is a JavaScript and TypeScript game library for the web, free and open source, with built-in physics and collision helpers, effects and an online playground. It is aimed at small browser games and quick prototypes, with a friendly API. A team testing a web game idea can ship a build in an afternoon. You give up native targets, 3D and the scale of a full engine.",
+      "sources": [
+        {
+          "fact": "KAPLAY is described on its homepage as a JavaScript and TypeScript game library for creating games for the web.",
+          "url": "https://kaplayjs.com/"
+        },
+        {
+          "fact": "The homepage says KAPLAY is open source, free and always will be, with optional donations through Open Collective and Cafecito.",
+          "url": "https://kaplayjs.com/"
+        },
+        {
+          "fact": "The homepage lists Colyseus, Wavedash and RD Consultance as sponsors.",
+          "url": "https://kaplayjs.com/"
+        }
+      ]
+    },
+    {
+      "slug": "babylon-js",
+      "name": "Babylon.js",
+      "site": "https://www.babylonjs.com/",
+      "best_for": "Browser 3D with WebGPU",
+      "pricing": "Not stated on the homepage; the homepage states no license either.",
+      "free_plan": "Unknown",
+      "note": "Babylon.js is a web rendering engine with WebGPU support and a desktop editor, and its homepage welcomes readers to version 9.0. It covers clustered lighting, Gaussian splat support and frame graphs, which points at 3D scenes rather than 2D sprites. For a browser-based 3D project, it replaces a compiled engine with a JavaScript stack. You give up a stated license and price, since the homepage names neither.",
+      "sources": [
+        {
+          "fact": "The homepage lists Babylon Native Runtime, Babylon React Native and a desktop Babylon.js Editor.",
+          "url": "https://www.babylonjs.com/"
+        },
+        {
+          "fact": "The homepage welcomes readers to Babylon.js 9.0.",
+          "url": "https://www.babylonjs.com/"
+        },
+        {
+          "fact": "The homepage does not state a license or pricing.",
+          "url": "https://www.babylonjs.com/"
+        }
+      ]
+    }
+  ],
+  "how_to_pick": "Pick by language first, since that is the hardest thing to change. Rust teams stay closest to the subject; C# teams look at Stride; Lua teams at Solar2D or LOVE; JavaScript and TypeScript teams at Phaser, Excalibur.js, KAPLAY or Babylon.js. Then pick by dimension: 3D points to O3DE, Godot or Babylon.js, while 2D points to the rest. If you need an editor, Godot and Stride have one; the libraries expect you to build your own structure. Check license terms on each project page before production.",
+  "faqs": [
+    {
+      "q": "Which of these engines uses a language other than Rust?",
+      "a": "All of them. Stride uses C#, Godot offers GDScript with C#, C++ and GDExtension, Solar2D and LOVE use Lua, raylib is plain C, and Phaser, Excalibur.js, KAPLAY and Babylon.js use JavaScript or TypeScript. O3DE's homepage does not name its scripting languages, so check its documentation if that matters."
+    },
+    {
+      "q": "Is Bevy free for commercial games?",
+      "a": "Its homepage says it is open source under MIT or Apache 2.0 with no contracts, license fees or sales cuts, and lists optional donor tiers from $25 to $6,000 per month. Donations are voluntary. The same page lists Windows, macOS, Linux, Web, iOS and Android as targets."
+    },
+    {
+      "q": "Which option suits a browser game?",
+      "a": "Phaser is the most established 2D choice, with Canvas and WebGL rendering and targets that include YouTube Playables, Discord Activities, Reddit games and Twitch overlays. Excalibur.js compiles to modern JavaScript, KAPLAY is aimed at small prototypes, and Babylon.js handles 3D with WebGPU. All four keep you in JavaScript or TypeScript."
+    },
+    {
+      "q": "Do any of these support consoles?",
+      "a": "Godot says consoles are supported through third-party publishers. The other project pages we read do not list console targets; Solar2D lists iOS, tvOS, Android, Android TV, macOS, Windows, Linux and HTML5, and LOVE lists desktop and mobile. Treat console release as a separate publishing question and confirm it with each project."
+    },
+    {
+      "q": "What do I give up by leaving an entity component system?",
+      "a": "Bevy organizes game data around an entity component system, per its feature list. The engines here use scenes and nodes in Godot, entities and components in C# with Stride, or plain objects and libraries with LOVE, raylib and KAPLAY. Porting means rewriting game logic, though art, audio and design documents carry over."
+    },
+    {
+      "q": "Which projects state a license on their page?",
+      "a": "Stride states MIT, Solar2D states MIT, LOVE states zlib/libpng, Phaser states MIT and Excalibur.js states BSD 2 Clause. Godot calls itself free and open source without naming a license, O3DE names no license, raylib and KAPLAY link to repositories, and Babylon.js states neither license nor price. Read the repository before you ship."
+    }
+  ]
+}

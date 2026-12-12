@@ -1,0 +1,133 @@
+{
+  "slug": "edgegap-vs-gameye",
+  "a": "edgegap",
+  "b": "gameye",
+  "a_name": "Edgegap",
+  "b_name": "Gameye",
+  "a_site": "https://edgegap.com/",
+  "b_site": "https://gameye.com/",
+  "category": "best-game-server-hosting-providers",
+  "title": "Edgegap vs Gameye: Game Server Hosting Compared for 2026",
+  "description": "Edgegap bills edge cloud by the vCPU minute; Gameye bills per vCPU hour with no egress fee. Compare rates, reserved capacity, locations and free trials.",
+  "intro": "Edgegap and Gameye both run dedicated game servers for multiplayer studios, and their pricing pages can be compared line by line. Edgegap charges $0.00115 per vCPU per minute on its edge cloud and sells reserved bare metal as a Private Fleet. Gameye charges $0.07 per vCPU per hour on demand, bills per second, and includes bandwidth with no separate egress charge. One sells very small increments across many locations, the other sells minutes of compute with the network cost folded in. This page sets the published terms side by side.",
+  "verdict": "Choose Edgegap when you want per-minute metering, a very large edge footprint and a reserved bare metal tier with automatic overflow to the cloud. Choose Gameye when a per-second meter, included bandwidth and reserved capacity from $0.035 per vCPU per hour suit your session lengths better. Both offer a free trial, so compare them on the same test build before signing a commitment.",
+  "pick_a": "Pick Edgegap if your sessions are short and spread across many regions, and per-minute billing plus 615+ edge locations matches how your players connect.",
+  "pick_b": "Pick Gameye if you want one REST API, per-second billing, no egress line on the invoice and reserved capacity that costs less than on-demand.",
+  "rows": [
+    {
+      "label": "Company",
+      "a": "Not named on the pages opened",
+      "b": "Not named on the pages opened"
+    },
+    {
+      "label": "Pricing model",
+      "a": "Usage-based edge cloud plus reserved Private Fleet bare metal",
+      "b": "Usage-based, on demand or reserved"
+    },
+    {
+      "label": "On-demand rate",
+      "a": "Edge cloud at $0.00115 per vCPU per minute, billed by the minute",
+      "b": "$0.07 per vCPU per hour, billed per second"
+    },
+    {
+      "label": "Reserved rate",
+      "a": "$0.0261 per vCPU per hour for Private Fleet, or $280 per host per month on a 12-month rate",
+      "b": "From $0.035 per vCPU per hour"
+    },
+    {
+      "label": "Bandwidth",
+      "a": "$0.10 per GB of monthly egress on edge cloud",
+      "b": "Included, with no separate egress charge"
+    },
+    {
+      "label": "Footprint",
+      "a": "615+ edge cloud locations and 58 bare metal locations",
+      "b": "21 providers and 200+ datacenters across six continents"
+    },
+    {
+      "label": "Free trial",
+      "a": "$0, no credit card, 1.5 vCPU, 1 app with 2 versions and usage caps",
+      "b": "Self-serve Developer Trial offered"
+    },
+    {
+      "label": "Best for",
+      "a": "Teams that want minute-level increments across many edge sites",
+      "b": "Teams that want reserved capacity without an egress bill"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Minutes versus seconds on the meter",
+      "text": [
+        "Edgegap's edge cloud rate is $0.00115 per vCPU per minute. Multiply that by 60 and the hourly equivalent is about $0.069 per vCPU, just under Gameye's $0.07 on-demand rate. The two headline numbers are therefore close, and the real difference sits in how each vendor rounds and bills: Edgegap bills by the minute, Gameye bills per second with no minimum session length.",
+        "For a match that lasts 12 minutes, the difference is small. For a lobby that opens and closes in 40 seconds, per-second billing can matter more than the headline rate. Run your own session lengths through both meters rather than comparing the per-hour figures alone."
+      ]
+    },
+    {
+      "h2": "Reserved capacity and overflow",
+      "text": [
+        "Edgegap sells Private Fleet bare metal at $0.0261 per vCPU per hour, or $280 per host per month on a 12-month rate and $350 monthly, with 16 vCPU per host and 6 TB of egress included. Commitments run 1, 6 or 12 months, and the pricing page states that traffic overflows automatically to edge cloud.",
+        "Gameye offers reserved capacity from $0.035 per vCPU per hour, alongside on-demand. Its platform spans 21 providers, which is the basis of its failover story. The two reserved rates differ, but check what each includes: Edgegap's host bundle comes with egress, while Gameye removes the egress charge from every tier."
+      ]
+    },
+    {
+      "h2": "Bandwidth and location coverage",
+      "text": [
+        "Egress is the line item that surprises teams. Edgegap charges $0.10 per GB per month on edge cloud, so a game that streams large state updates pays for that traffic. Gameye says bandwidth is included with no separate egress charge, which makes its $0.07 easier to model when traffic is heavy.",
+        "Coverage points in different directions. Edgegap cites 615+ edge cloud locations and 58 bare metal sites, a footprint aimed at putting servers close to players. Gameye cites 200+ datacenters through 21 providers across six continents, a smaller count but a multi-provider design. Map both against where your players actually are."
+      ]
+    },
+    {
+      "h2": "Engines and the free trial",
+      "text": [
+        "Edgegap describes itself as automated hosting and orchestration for any engine and service, and lists matchmaking and a server browser as features. Gameye is engine-agnostic for any server packaged as a Docker container, and names Unreal Engine, Unity and Godot, with no SDK required in the game server.",
+        "Both let you start without a card. Edgegap's trial gives 1.5 vCPU, one app with two versions and usage caps. Gameye offers a self-serve Developer Trial. Put the same build behind each API, measure cold start and session teardown, and check the invoice after a fixed number of test matches."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which provider is cheaper per hour?",
+      "a": "The headline rates are close. Edgegap's $0.00115 per vCPU per minute works out to about $0.069 per hour, against Gameye's $0.07 per vCPU per hour on demand. Gameye bills per second and includes bandwidth, while Edgegap charges $0.10 per GB of monthly egress on edge cloud, so model your traffic before deciding."
+    },
+    {
+      "q": "Do both offer reserved capacity?",
+      "a": "Yes. Edgegap sells Private Fleet bare metal at $0.0261 per vCPU per hour, with 1, 6 or 12 month commitments and automatic overflow to edge cloud. Gameye offers reserved capacity from $0.035 per vCPU per hour alongside its on-demand tier."
+    },
+    {
+      "q": "Is there a free trial?",
+      "a": "Edgegap lists a $0 trial with no credit card, 1.5 vCPU, one app with two versions and usage caps. Gameye offers a self-serve Developer Trial. Neither trial is a production tier, so treat both as a way to test the API and cold start behavior."
+    },
+    {
+      "q": "Which engines are supported?",
+      "a": "Edgegap says it works with any engine and service. Gameye is engine-agnostic for servers packaged as Docker containers and names Unreal Engine, Unity and Godot, with no SDK required inside the game server."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "The homepage describes Edgegap as an automated game server hosting and orchestration service for any engine and service.",
+      "url": "https://edgegap.com/"
+    },
+    {
+      "fact": "The pricing page lists edge cloud at $0.00115 per vCPU per minute, billed by the minute on usage, across 615+ locations, with $0.10 per GB of monthly egress and deployments from 0.25 to 4 vCPU.",
+      "url": "https://edgegap.com/pricing"
+    },
+    {
+      "fact": "The pricing page lists Private Fleet (bare metal) reserved capacity at $0.0261 per vCPU per hour, or $280 per host per month on a 12 month rate and $350 monthly, with 16 vCPU per host (14.7 usable), 58 locations and 6 TB of egress included per host per month.",
+      "url": "https://edgegap.com/pricing"
+    },
+    {
+      "fact": "The free trial on the pricing page is $0 with no credit card and offers 1.5 vCPU, 1 app with 2 versions and usage caps.",
+      "url": "https://edgegap.com/pricing"
+    },
+    {
+      "fact": "The homepage lists on-demand pricing of $0.07 per vCPU per hour and reserved pricing from $0.035 per vCPU per hour, billed per second.",
+      "url": "https://gameye.com/"
+    },
+    {
+      "fact": "The homepage states Gameye has 21 providers and 200+ datacenters across six continents, and a self-serve Developer Trial is offered.",
+      "url": "https://gameye.com/"
+    }
+  ],
+  "published": "2026-12-12"
+}

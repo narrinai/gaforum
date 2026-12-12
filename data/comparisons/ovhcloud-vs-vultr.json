@@ -1,0 +1,147 @@
+{
+  "slug": "ovhcloud-vs-vultr",
+  "a": "ovhcloud",
+  "b": "vultr",
+  "a_name": "OVHcloud",
+  "b_name": "Vultr",
+  "a_site": "https://ovhcloud.com/",
+  "b_site": "https://www.vultr.com/",
+  "category": "best-game-server-hosting-providers",
+  "title": "OVHcloud vs Vultr: Game Server Infrastructure in 2026",
+  "description": "OVHcloud sells cloud, dedicated servers and a game DDoS shield with prices on its page; Vultr sells compute, Kubernetes and GPU but showed no rates. Compare.",
+  "published": "2026-12-12",
+  "intro": "OVHcloud and Vultr both rent infrastructure a game team can build on, from a single server to a cluster, but the two records are not equally readable. OVHcloud describes itself as a cloud computing and web hosting provider with public and private cloud, dedicated servers, VPS, domains and email, and its homepage prints entry prices plus a game-specific DDoS offer. Vultr's documentation describes The Everywhere Cloud with cloud compute, Kubernetes and GPU products, while its homepage and pricing page returned an access block, so no rate is recorded. That gap shapes this comparison as much as the product lists do.",
+  "verdict": "Choose OVHcloud when you want a European hosting catalog with printed entry prices, anti-DDoS rolled out by default and an offer aimed at games and esports. Choose Vultr when your architecture is cloud compute, Kubernetes and GPU instances bought through an API-first provider, and you are willing to request a quote or read a pricing page we could not open. The DDoS line is the clearest technical difference in the records.",
+  "pick_a": "Pick OVHcloud if you want dedicated servers, VPS and domains from one vendor, with anti-DDoS on every product and a game protection offer to evaluate.",
+  "pick_b": "Pick Vultr if you need cloud compute, Kubernetes and GPU capacity, and you can price the exact instance types from the vendor's own calculator.",
+  "rows": [
+    {
+      "label": "What it sells",
+      "a": "Public and private cloud, dedicated servers, VPS, domains and email",
+      "b": "Cloud compute, Kubernetes, GPU and a marketplace"
+    },
+    {
+      "label": "Self description",
+      "a": "Cloud computing and web hosting provider",
+      "b": "The Everywhere Cloud, per its documentation"
+    },
+    {
+      "label": "Pricing model",
+      "a": "Subscription with monthly prices on the homepage",
+      "b": "Not recorded; pricing pages could not be opened"
+    },
+    {
+      "label": "Entry price",
+      "a": "Dedicated servers (Eco) from EUR 13.99 excl. VAT per month",
+      "b": "No figure in the record"
+    },
+    {
+      "label": "Free option",
+      "a": "Unknown; free installation on selected servers",
+      "b": "Unknown"
+    },
+    {
+      "label": "DDoS protection",
+      "a": "Anti-DDoS Infrastructure by default on all products; DDoS Protection Game for games and esports",
+      "b": "Not stated in the record"
+    },
+    {
+      "label": "Extras",
+      "a": "DNSSEC, SSL Gateway, domains and email",
+      "b": "Marketplace of deployable applications"
+    },
+    {
+      "label": "Documentation",
+      "a": "Not assessed for this page",
+      "b": "Docs split into product, platform and support sections"
+    },
+    {
+      "label": "Reference customers",
+      "a": "Societe Generale, Louis Vuitton, Capgemini, Sopra Steria",
+      "b": "Not named on the pages opened"
+    },
+    {
+      "label": "Best for",
+      "a": "Teams that want a broad catalog with printed prices",
+      "b": "Teams that want API-driven compute and GPU"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "A catalog versus a compute platform",
+      "text": [
+        "OVHcloud's homepage reads like a catalog. It lists public and private cloud, dedicated servers, VPS, domains and email, and adds DNSSEC and an SSL Gateway. A studio can buy a bare metal box for a game server, a VPS for a website and a domain in one basket. That breadth is convenient for a small team without a platform engineer.",
+        "Vultr's documentation frames the company as The Everywhere Cloud and organizes material around cloud compute, Kubernetes, GPU and a marketplace. That reads as a platform for teams that provision with an API or a control panel and expect to script their infrastructure. A studio with a DevOps habit will be at home; one that wants a managed game panel will need to build it."
+      ]
+    },
+    {
+      "h2": "DDoS is the sharpest difference",
+      "text": [
+        "OVHcloud states that Anti-DDoS Infrastructure is rolled out by default on all products and separately features a DDoS Protection Game offer for video games and esports. For a multiplayer title, that is the first item to test, because a launch week attack can take a server down faster than any capacity plan predicts.",
+        "Vultr's record does not mention DDoS protection. That is an absence of evidence, not evidence of absence, since its pricing and product pages could not be read. Ask the vendor directly about mitigation capacity, scrubbing centers and what happens to a game server under a volumetric attack before you assume it is covered."
+      ]
+    },
+    {
+      "h2": "Reading prices when one page is closed",
+      "text": [
+        "OVHcloud prints a starting point: dedicated Eco servers from EUR 13.99 excluding VAT per month, free installation on selected servers, and a no hidden costs line on the homepage. That is enough to sanity-check a budget, though the configuration you need will cost more than the entry model.",
+        "Vultr returned an access block to our fetch tool on both the homepage and the pricing page, so the record holds no rate. That is a research limit rather than a verdict on value. Open the pricing page in a normal browser, price the exact instance types and regions, and compare the monthly total against OVHcloud's configured quote."
+      ]
+    },
+    {
+      "h2": "Questions a game team should ask",
+      "text": [
+        "Start with location: where are the regions relative to your players, and can you place a server in each? Then ask about the network path and whether the game traffic is filtered before it reaches the machine. A cheap instance with poor routing produces complaints that no amount of CPU fixes.",
+        "Finally, ask about the contract. OVHcloud sells on subscription with monthly terms printed on its page, while Vultr's terms were not captured. Check setup fees, cancellation windows and what happens to a dedicated server when a launch flops. Write the answers beside the monthly price, because they decide the real cost of the first year."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does OVHcloud protect game servers from DDoS?",
+      "a": "Its homepage describes Anti-DDoS Infrastructure as standard on all products and features a DDoS Protection Game offer for video games and esports. The details of that game offer, including mitigation size and terms, are not on the homepage, so request them."
+    },
+    {
+      "q": "Why are there no Vultr prices in this comparison?",
+      "a": "The vendor homepage and pricing page returned an access block to our fetch tool, so no figure could be recorded. The documentation site opened and describes the products. Use Vultr's own pricing page or calculator for current rates before budgeting."
+    },
+    {
+      "q": "Which provider lists Kubernetes?",
+      "a": "Vultr's documentation names Kubernetes among its products, along with cloud compute and GPU. OVHcloud's record mentions public and private cloud but not Kubernetes by name. If containers are central, check both vendors' current product pages."
+    },
+    {
+      "q": "Can I buy a domain and email from either?",
+      "a": "OVHcloud lists domains and email on its homepage, plus DNSSEC and an SSL Gateway. Vultr's record focuses on compute, Kubernetes, GPU and a marketplace. For a studio that wants hosting and DNS in one invoice, OVHcloud's catalog is the clearer fit."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "OVHcloud's homepage describes it as a cloud computing and web hosting provider offering public and private cloud, dedicated servers, VPS, domains and email.",
+      "url": "https://ovhcloud.com"
+    },
+    {
+      "fact": "The homepage describes Anti-DDoS Infrastructure as rolled out by default on all products.",
+      "url": "https://ovhcloud.com"
+    },
+    {
+      "fact": "The homepage lists dedicated servers (Eco) from € 13,99 excl. VAT per month.",
+      "url": "https://ovhcloud.com"
+    },
+    {
+      "fact": "The homepage features a DDoS Protection Game offer for video games and e-sports.",
+      "url": "https://ovhcloud.com"
+    },
+    {
+      "fact": "Vultr's documentation site describes the platform as The Everywhere Cloud, with cloud compute, Kubernetes and GPU tutorials.",
+      "url": "https://docs.vultr.com"
+    },
+    {
+      "fact": "Vultr's documentation is organised into product documentation, platform documentation and support documentation.",
+      "url": "https://docs.vultr.com"
+    },
+    {
+      "fact": "Vultr pricing could not be read on any opened Vultr page, so no price is recorded.",
+      "url": "https://docs.vultr.com"
+    }
+  ]
+}
