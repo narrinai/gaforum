@@ -1,0 +1,139 @@
+{
+  "slug": "how-to-choose-a-game-server-hosting-provider",
+  "title": "How to Choose a Game Server Hosting Provider in 2026",
+  "description": "Pick a game server host by region coverage, pricing unit, egress rules, API fit and reserved terms, with Gameye, Edgegap and Amazon GameLift as examples.",
+  "kind": "Playbook",
+  "topic": "Game development",
+  "published": "2026-12-13",
+  "intro": "A game server hosting provider rents the compute that runs a match and the orchestration layer that decides where each match starts. The bill depends on units that are easy to misread: vCPU hours, vCPU minutes, egress, minimum session length and reserved capacity. Gameye, Edgegap and Amazon GameLift publish enough detail to compare, provided you convert everything to the same basis first. This guide walks through the comparisons that change the monthly cost and the player experience.",
+  "key_takeaways": [
+    "Convert every price to one unit before comparing, because per-minute and per-hour rates look closer or further apart than they are.",
+    "Count the regions your players actually occupy and check the number of locations each provider publishes.",
+    "Add egress and bandwidth to the bill, since a host that includes them and one that charges per GB diverge at scale.",
+    "Test the API with your own matchmaker before you commit, rather than assuming the integration will be simple.",
+    "Ask for a written quote at your peak concurrency, not your average, because the peak is what you pay for."
+  ],
+  "sections": [
+    {
+      "h2": "Separate the three things you can rent",
+      "paras": [
+        "Game server hosting is sold in three shapes. The first is orchestration: a control layer that starts and stops dedicated servers across many providers. Gameye describes itself as a game server orchestration platform that deploys dedicated servers globally through one REST API, with 21 providers and 200+ datacenters across six continents. Edgegap describes itself as an automated game server hosting and orchestration service for any engine and service, with 615+ edge cloud locations and 58 bare metal locations.",
+        "The second shape is a fully managed cloud service with its own matchmaking and scaling. Amazon GameLift is described by AWS as a fully managed service with game streaming and multiplayer game server capabilities, split into GameLift Servers and GameLift Streams. The third shape is raw capacity: a host or a container you run yourself. Most studios combine the first two, using an orchestrator for match servers and a managed service for the parts they do not want to operate."
+      ]
+    },
+    {
+      "h2": "Map regions against where your players are",
+      "paras": [
+        "Latency is a geography problem before it is a software problem. Gameye publishes 21 providers and 200+ datacenters across six continents, spanning EU, NA, APAC, LATAM and MEA. Edgegap publishes 615+ edge cloud locations and 58 bare metal locations. The GameLift page used for this guide did not state a region count, so ask AWS for the current list before you assume coverage.",
+        "Turn your player map into a shortlist of launch regions, then check each one against the provider's list. A provider with hundreds of locations may still be thin in the country where your players are. Ask for the location nearest to your five largest markets, the latency you should expect from each, and whether a match can be routed to a neighbour region when the local capacity is full. Record the answers in the same table so they can be compared."
+      ]
+    },
+    {
+      "h2": "Read the pricing unit before the headline rate",
+      "paras": [
+        "Gameye lists on-demand pricing of $0.07 per vCPU per hour, with reserved pricing from $0.035 per vCPU per hour, billed per second. Edgegap lists edge cloud at $0.00115 per vCPU per minute, billed by the minute on usage, with deployments from 0.25 to 4 vCPU. One rate is per hour and the other per minute, so the numbers cannot be placed side by side without converting both to a common period.",
+        "Amazon GameLift does not publish a GameLift-specific price on its product page; the page links to general AWS pricing and the AWS Pricing Calculator. That makes a direct comparison harder, not impossible. Build a spreadsheet with one row per provider and one column per unit: vCPU per hour, minutes per month, egress per GB and reserved discount. Fill it from the pricing pages, then ask each vendor to confirm the row in writing."
+      ]
+    },
+    {
+      "h2": "Model your session length and density",
+      "paras": [
+        "The shape of your matches decides which pricing model fits. A five-minute party game opens and closes servers constantly, so per-second billing and no minimum session length matter. Gameye states that billing is per second with no minimum session length, and that the service is matchmaker-agnostic with no SDK required in the game server. A long survival session with a stable player base behaves differently: reserved capacity can cost less than on-demand, if you can commit.",
+        "Edgegap lists reserved Private Fleet commitments of 1, 6 or 12 months with automatic overflow to edge cloud, and Private Fleet bare metal at $0.0261 per vCPU per hour, or $280 per host per month on a 12 month rate and $350 monthly, with 16 vCPU per host and 14.7 usable. Put your own session length and concurrency next to those terms and calculate the monthly total for each model before you talk to sales."
+      ]
+    },
+    {
+      "h2": "Add egress and bandwidth to the total",
+      "paras": [
+        "Network charges are where hosting bills surprise people. Gameye states that bandwidth is included, with no separate egress charge. Edgegap lists $0.10 per GB of monthly egress on its edge cloud, and includes 6 TB of egress per host per month on Private Fleet. Amazon GameLift states free network bandwidth on eligible instances for GameLift Servers, without saying what makes an instance eligible.",
+        "Estimate your monthly egress from match count, average session length and the data rate per player. Then run the estimate against each provider's rule. A game with small state updates may never notice the difference, while a title that sends large snapshots or voice traffic can see egress become a material line. Ask whether the rate is charged on outbound traffic only, whether it is tiered, and what happens during a launch spike."
+      ]
+    },
+    {
+      "h2": "Test the API and the matchmaker fit",
+      "paras": [
+        "Orchestration is an integration project. Gameye says servers deploy through one REST API and that any server packaged as a Docker container can run, naming Unreal Engine, Unity and Godot. Edgegap says it works with any engine and service and lists matchmaking and a server browser among its features. Amazon GameLift offers FlexMatch, which the page says connects up to 200 players per game session, and autoscaling that the page claims can launch up to 9,000 game servers per minute.",
+        "Read those claims as questions for a test, not as settled facts. Ask for a sandbox key and start a server from your own code, using your own matchmaker. Measure the time from request to a running server, the time to a player joining, and what the API returns when capacity is full. If you already run a matchmaker, confirm that the provider does not require you to replace it. Gameye states that it is matchmaker-agnostic, which is the kind of claim a test can verify in an afternoon."
+      ]
+    },
+    {
+      "h2": "Run a load test in four steps",
+      "paras": [
+        "A load test with synthetic players will not reproduce real behaviour, but it will expose the control plane and the bill. Run it before you commit to a reserved term."
+      ],
+      "list": [
+        "Deploy one build to the provider and start ten servers through the API, timing each request.",
+        "Simulate your expected peak concurrency with bots, then raise it by half again and watch for failed starts.",
+        "Log every server minute and compare the total with the provider's usage report for the same window.",
+        "Repeat in your three largest regions and note the latency from a client in each market."
+      ],
+      "ordered": true,
+      "after": [
+        "Keep the usage report from the test. It is the baseline you will use to check the first real invoice, and the evidence you need if a billing line looks wrong."
+      ]
+    },
+    {
+      "h2": "Negotiate the contract and plan the exit",
+      "paras": [
+        "Hosting contracts are easier to leave than game communities, but only if you keep the server image portable. Before signing, confirm that your build runs as a container or a plain binary that another provider can start, and that no proprietary agent is required inside the server process. Test the export of your server configuration and the matchmaker rules.",
+        "On the commercial side, ask for the reserved term, the overflow rule and the notice period. Edgegap's automatic overflow from Private Fleet to edge cloud is an example of a term that should be written down, because it determines what you pay when demand exceeds the reservation. Get the peak concurrency figure into the contract as the basis for the quote, and set a review date before the term renews."
+      ],
+      "list": [
+        "A written quote at your peak concurrency, in the unit the provider bills.",
+        "The egress rule, including any included allowance and the overage rate.",
+        "The reserved term, the overflow behaviour and the notice period.",
+        "A server image that starts on a second provider in a test.",
+        "The regions you need at launch, confirmed against the provider's location list.",
+        "A named owner for the monthly invoice check."
+      ],
+      "ordered": false
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should we use an orchestrator or a single cloud provider?",
+      "a": "An orchestrator such as Gameye or Edgegap spreads matches across many providers and locations, which helps when players are scattered or when one region fills up. A single managed service such as Amazon GameLift keeps billing and support in one place and includes matchmaking through FlexMatch. The trade-off is control against simplicity. Test both with the same build and compare the time to a running server, the latency in your main markets and the monthly total."
+    },
+    {
+      "q": "How do we compare a per-minute rate with a per-hour rate?",
+      "a": "Convert both to the same period before you compare. Gameye publishes $0.07 per vCPU per hour on demand, and Edgegap publishes $0.00115 per vCPU per minute. Multiply or divide so both sit in the same unit, then add egress and any minimum session rule. Build the comparison in a spreadsheet and ask each vendor to confirm your arithmetic, because a small difference in the unit becomes a large difference at peak concurrency."
+    },
+    {
+      "q": "What is the biggest hidden cost in game server hosting?",
+      "a": "Egress and idle capacity. Gameye includes bandwidth with no separate egress charge, Edgegap charges $0.10 per GB on edge cloud, and Amazon GameLift offers free network bandwidth on eligible instances. Idle capacity is the second: a server that stays up between matches still bills. Per-second billing with no minimum session length, as Gameye describes, helps with short matches. Model both lines before you choose a reserved term."
+    },
+    {
+      "q": "How many regions do we need at launch?",
+      "a": "Start with the markets where most of your players live and add regions only when the latency data justifies it. Gameye publishes 200+ datacenters across six continents and Edgegap publishes 615+ edge locations, but coverage numbers do not tell you which city is closest to your players. Ask for the nearest location to your five largest markets and test latency from each before you commit to a region list."
+    }
+  ],
+  "related_categories": [
+    "best-game-server-hosting-providers",
+    "best-dedicated-game-server-orchestration-platforms"
+  ],
+  "related_guides": [
+    "how-to-host-a-dedicated-server-for-an-indie-game"
+  ],
+  "sources": [
+    {
+      "title": "Gameye homepage",
+      "url": "https://gameye.com/",
+      "publisher": "Gameye"
+    },
+    {
+      "title": "Edgegap homepage",
+      "url": "https://edgegap.com/",
+      "publisher": "Edgegap"
+    },
+    {
+      "title": "Edgegap pricing",
+      "url": "https://edgegap.com/pricing",
+      "publisher": "Edgegap"
+    },
+    {
+      "title": "Amazon GameLift",
+      "url": "https://aws.amazon.com/gamelift/",
+      "publisher": "Amazon Web Services, Inc."
+    }
+  ]
+}

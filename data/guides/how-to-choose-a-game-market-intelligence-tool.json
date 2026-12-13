@@ -1,0 +1,135 @@
+{
+  "slug": "how-to-choose-a-game-market-intelligence-tool",
+  "title": "How to Choose a Game Market Intelligence Tool in 2026",
+  "description": "Choose a game market intelligence tool by the question it must answer, its storefront coverage, the estimate method and the access model, not the dashboard.",
+  "kind": "Playbook",
+  "topic": "Game development",
+  "published": "2026-12-13",
+  "intro": "A game market intelligence tool turns storefront and consumer data into estimates of revenue, downloads, players and audience, so a studio can size a genre or a competitor before spending a budget. Sensor Tower covers mobile apps, advertising and audiences, VGInsights covers more than 150,000 games with 50 or more datapoints each, and Gamalytic covers 100,000 or more Steam games with estimated revenue, sales and player data. This guide orders the choice by the question first and the dashboard last.",
+  "key_takeaways": [
+    "Write the decision the tool has to support, because sizing a mobile genre and tracking a Steam competitor need different data.",
+    "Check the storefronts covered before the depth of the estimates.",
+    "Ask how each estimate is produced, because a number with no method cannot be defended in a budget meeting.",
+    "Note what is free and what is quoted, and do not treat a free extension as a full subscription.",
+    "Test the tool on games whose numbers you already know."
+  ],
+  "sections": [
+    {
+      "h2": "Write the question before you open a dashboard",
+      "paras": [
+        "Market intelligence is bought to answer a small number of questions: how large is this genre, what did a comparable game earn, which publishers are active in this segment, how is a competitor's audience moving. Each question points at a different product. Sensor Tower's home page lists app performance insights, advertising insights, web insights, Pathmatics, retail media insights, gaming insights under GameIQ, and audience insights. Gamalytic's record is narrower: a database of 100,000 or more Steam games with estimated revenue, sales and player data.",
+        "Write your question in one sentence and put it above the shortlist. A publisher asking whether a genre is worth entering needs market and audience data; a developer asking how a rival's launch performed needs storefront estimates and player counts. If the question cannot be answered with the tool's data, the tool is wrong no matter how good the charts look."
+      ]
+    },
+    {
+      "h2": "Check the storefronts and the platform scope",
+      "paras": [
+        "Sensor Tower covers mobile apps, web, advertising channels such as Facebook, Instagram, TikTok, X, Reddit, OTT and YouTube, retail media, gaming and audiences, per its home page. VGInsights covers more than 150,000 games with 50 or more datapoints per game. Gamalytic covers 100,000 or more Steam games. The three overlap on games but not on the same games.",
+        "If your title ships on Steam and consoles, a Steam-only database answers part of the question. If your title is mobile-first, the app store and advertising view matters more than the Steam view. Check the storefront list line by line and ask what happens to a game that exists on two platforms: is it one record or two, and are the estimates combined?"
+      ]
+    },
+    {
+      "h2": "Ask how the estimates are made",
+      "paras": [
+        "Sensor Tower's home page says its data comes from a global panel of consumers and app store APIs. Gamalytic labels its revenue and sales figures as estimates. VGInsights' record does not describe a method on the fetched page. That difference matters when a number leaves your team: an estimate built from a consumer panel and one built from storefront signals will not agree, and neither is a bank statement.",
+        "Ask each vendor what the estimate is based on, how often it is refreshed, and how it handles a game with a short launch window or a long tail. Then ask what error range the vendor expects. A vendor that can describe its method and its limits is easier to quote internally than one that presents every figure as exact."
+      ]
+    },
+    {
+      "h2": "Match the depth to the decision",
+      "paras": [
+        "VGInsights states 50 or more datapoints per game across more than 150,000 games. Gamalytic lists Steam analytics, a games list, publishers, genres and tags, revenue and sales estimates, and player data. Sensor Tower adds advertising, web and audience views through its product areas, including Pathmatics for advertising and GameIQ for gaming.",
+        "A genre scan needs breadth and a consistent set of fields. A competitor deep dive needs history, player counts and a way to see the last several updates. Buying the widest product for a narrow question wastes budget; buying the narrowest product for a portfolio decision leaves gaps you will fill with guesses.",
+        "History is the feature that separates a snapshot from a trend. Sensor Tower's product list includes app performance insights and audience insights, Gamalytic lists player data alongside revenue estimates, and VGInsights lists 50 or more datapoints per game. Ask for a twelve-month view on one title before the demo ends, and check whether the tool can show the launch month separately from the long tail, because a launch spike and a steady tail support different decisions."
+      ]
+    },
+    {
+      "h2": "Compare the access model and what is actually free",
+      "paras": [
+        "Sensor Tower's home page offers a Sign Up for Free button and a free Chrome extension called Web Insights, and does not list paid prices; it invites a demo request or a sales contact. Gamalytic's home page has a Pricing link but no plans or prices on the page itself. VGInsights' pricing page is hosted on app.sensortower.com and the fetched text shows no prices.",
+        "A free extension is useful for a quick look at a website's traffic signals; it is not a subscription to game estimates. Ask what the free access includes, where the paid tier begins and what a seat costs at your team size. Since two of the three products are quote-only in the records read, ask for the same scope from each: number of seats, export rights and history depth.",
+        "Seats are the quiet cost. One analyst can work from an export, while a publishing team may need several logins and a shared folder of saved reports. Ask how many people can log in at the quoted price, whether viewing is priced separately from exporting, and whether read-only access is charged. Those answers rarely appear on the pricing page, and they change the cost of each decision the tool supports."
+      ]
+    },
+    {
+      "h2": "Test on games you already know",
+      "paras": [
+        "The quickest way to judge a data product is to ask it about games where you can check the answer. Pick a small set, run the same lookup in every tool, and compare what comes back."
+      ],
+      "list": [
+        "Pick five games: one you shipped, one close competitor, one genre leader, one recent launch and one old title with a long tail.",
+        "Pull each vendor's revenue, sales and player estimate for the five and put them side by side.",
+        "Mark where the estimates differ by more than you would accept in a board slide.",
+        "Check the history: does the tool show the launch window and the last twelve months?",
+        "Export the five rows and try to read the file without the vendor's tool.",
+        "Ask a vendor representative to explain the widest gap in your own data."
+      ],
+      "ordered": true,
+      "after": [
+        "The five-game test is quick and hard to fake. It also gives you a shared vocabulary for the contract conversation, because you will be arguing about specific titles rather than about coverage in general."
+      ]
+    },
+    {
+      "h2": "Read the limits before the totals",
+      "paras": [
+        "Every figure in these tools is an estimate, and some are labelled as such. Gamalytic's home page says it is not affiliated with Valve or Steam in any way, which is a reminder that a third-party database is not the platform's own reporting. Sensor Tower's home page names Activision Blizzard, Duolingo, Spotify and Coca-Cola among the companies that use its data, and says its data is cited by outlets including the Wall Street Journal, Fortune, CNBC, TechCrunch, the New York Times and Bloomberg. Those names speak to adoption, not to the accuracy of any single estimate.",
+        "Write the caveat into the deliverable. State the source, the date and the fact that the number is an estimate. A forecast that says where the figure came from survives a challenge; one that does not will be re-litigated in every meeting."
+      ]
+    },
+    {
+      "h2": "Settle the buying questions",
+      "paras": [
+        "Bring these lines to the final call and get an answer for each one in the quote, not in the meeting notes."
+      ],
+      "list": [
+        "Which storefronts and platforms are covered, and how often is the data refreshed?",
+        "What is the method behind revenue, sales and player estimates, and what error range does the vendor state?",
+        "How far back does the history go, and can it be exported?",
+        "How many seats are included, and what does an extra seat cost?",
+        "Which product areas sit in a higher tier?",
+        "What is the notice period, and what happens to saved reports if the contract ends?"
+      ],
+      "ordered": false
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is a free tool enough for market research?",
+      "a": "For a first look, sometimes. Sensor Tower offers a free sign-up and a free Chrome extension called Web Insights, and Gamalytic shows estimates in a web database. Neither is a substitute for a paid plan with history and export. Use the free access to test whether the coverage includes your genre, then ask for a quote at the seat count your team needs."
+    },
+    {
+      "q": "Can Steam estimates tell us how a game performed on console?",
+      "a": "No. Gamalytic's database covers Steam, and its figures are described as estimates. VGInsights covers 150,000 or more games without a console breakdown in the record read. If console performance is the question, ask each vendor separately what console data it holds before you assume the Steam figure travels to another platform."
+    },
+    {
+      "q": "How do we choose between Sensor Tower and a Steam-only database?",
+      "a": "Start from your platform mix. Sensor Tower's record spans mobile apps, advertising, web and gaming, which suits a studio that ships on mobile or buys user acquisition. Gamalytic's Steam database suits a PC-focused team that needs revenue and player estimates across a large catalog. If you need both views, ask whether the products can be bought together and how the game records match."
+    },
+    {
+      "q": "What should we ask about the method?",
+      "a": "Ask what the estimate is built from, how often it refreshes and how it handles launch windows and long tails. Sensor Tower says its data comes from a global consumer panel and app store APIs. Gamalytic labels its figures as estimates. Ask each vendor for the error range it expects, and write the method and the date next to any number you publish."
+    }
+  ],
+  "related_categories": [
+    "best-game-market-intelligence-tools",
+    "best-app-store-optimization-tools-for-games"
+  ],
+  "related_guides": [],
+  "sources": [
+    {
+      "title": "Sensor Tower homepage",
+      "url": "https://sensortower.com/",
+      "publisher": "Sensor Tower"
+    },
+    {
+      "title": "Video Game Insights",
+      "url": "https://app.sensortower.com/vgi/",
+      "publisher": "Sensor Tower"
+    },
+    {
+      "title": "Gamalytic homepage",
+      "url": "https://gamalytic.com/",
+      "publisher": "Gamalytic"
+    }
+  ]
+}

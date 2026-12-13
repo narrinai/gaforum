@@ -1,0 +1,226 @@
+{
+  "slug": "appium",
+  "subject": "Appium",
+  "subject_site": "https://appium.io/",
+  "title": "Appium Alternatives in 2026",
+  "published": "2026-12-13",
+  "description": "Eight game QA and test automation tools to weigh against Appium, from AltTester and Airtest to modl.ai, Kobiton, BrowserStack, Sauce Labs and Playwright.",
+  "category": "best-game-qa-and-test-automation-tools",
+  "intro": "Appium is an open-source project and ecosystem of related software for UI automation across many app platforms, documented through drivers, clients and plugins. Its documentation lists iOS, Android, Tizen, Chrome, Firefox, Safari, macOS, Windows, Roku, tvOS and Android TV, and attributes copyright to the OpenJS Foundation and Appium contributors. No price is stated on the documentation page. Studios look past it when they need game-object awareness, a supplied device lab or a service that plays builds on its own. This page lists eight QA and test automation tools that fill those needs.",
+  "why_switch": [
+    "The documentation is organized around drivers, clients and plugins, so a studio testing Unity or Unreal scenes needs an engine-aware layer on top.",
+    "Testers who would rather describe a task in plain language than write automation code are served by AI services that play a build.",
+    "A team without its own device lab may prefer a vendor that provides real iOS and Android devices in the cloud.",
+    "Browser-only web games fit a browser automation framework with one API for Chromium, Firefox and WebKit.",
+    "Pricing is not stated on the Appium documentation page, so procurement needs a commercial route for a quoted contract and support terms."
+  ],
+  "picks": [
+    {
+      "slug": "alttester",
+      "name": "AltTester",
+      "site": "https://alttester.com/",
+      "best_for": "Unity and Unreal game automation",
+      "pricing": "The homepage has a Pricing link and a Start Free Trial button; no prices or free-plan details are shown on the opened page.",
+      "free_plan": "Free trial",
+      "note": "AltTester is a test automation tool and service for games and apps from Altom Consulting, with support for Unity and Unreal Engine across mobile, PC, consoles, WebGL and AR/VR. Engine coverage is the closest match here for a studio that needs to reach inside a game build. A free trial starts the evaluation. A general mobile and web automation stack is what you set aside.",
+      "sources": [
+        {
+          "fact": "The homepage describes AltTester as a test automation tool and service for games and apps.",
+          "url": "https://alttester.com"
+        },
+        {
+          "fact": "The homepage lists support for Unity and Unreal Engine, and platforms including mobile, PC, consoles, WebGL and AR/VR.",
+          "url": "https://alttester.com"
+        },
+        {
+          "fact": "The homepage shows a 'Start Free Trial' button; no prices are stated on the opened page.",
+          "url": "https://alttester.com"
+        }
+      ]
+    },
+    {
+      "slug": "airtest-project",
+      "name": "Airtest Project",
+      "site": "https://airtest.netease.com/",
+      "best_for": "Lightweight IDE for game testing",
+      "pricing": "Not stated on the opened page.",
+      "free_plan": "Unknown",
+      "note": "Airtest IDE is a cross-platform UI automation IDE from the Airtest Project, covering game testing, Android app testing, Windows application testing, iOS support and a Selenium plugin for web. It runs on Windows, macOS and Ubuntu, and the page links to GitHub and Gitee repositories. For a small studio testing a desktop game build, the IDE puts capture and playback in one download. The page names no price or license.",
+      "sources": [
+        {
+          "fact": "The Airtest product page describes Airtest IDE as a cross-platform UI automation IDE.",
+          "url": "https://airtest.netease.com"
+        },
+        {
+          "fact": "The page lists supported platforms as Windows (64-bit and 32-bit), macOS, Ubuntu, Android and iOS.",
+          "url": "https://airtest.netease.com"
+        },
+        {
+          "fact": "The page links to GitHub and Gitee repositories for Airtest and Poco; no license is named on the page.",
+          "url": "https://airtest.netease.com"
+        }
+      ]
+    },
+    {
+      "slug": "modl-ai",
+      "name": "modl.ai",
+      "site": "https://modl.ai/",
+      "best_for": "AI agents that play builds",
+      "pricing": "Not published on the opened homepage; visitors are asked to book a demo or click Get started.",
+      "free_plan": "Unknown",
+      "note": "modl.ai uses AI agents and analysts on a game build with no SDK, plugin or code change: the team uploads a build and writes tasks in plain language, and runs can start from a dashboard or a CI pipeline. The agents report visual glitches, missing assets, performance issues and gameplay logic bugs. It is the furthest from scripted UI automation on this list. The homepage shows no prices.",
+      "sources": [
+        {
+          "fact": "modl.ai uses AI agents and analysts to automate game testing and QA, according to its homepage.",
+          "url": "https://modl.ai/"
+        },
+        {
+          "fact": "The homepage says testing needs no SDK, plugin or code change: you upload a build and define tasks in plain language.",
+          "url": "https://modl.ai/"
+        },
+        {
+          "fact": "The homepage says test runs can be started from the dashboard or triggered automatically in a CI pipeline.",
+          "url": "https://modl.ai/"
+        }
+      ]
+    },
+    {
+      "slug": "kobiton",
+      "name": "Kobiton",
+      "site": "https://kobiton.com/",
+      "best_for": "Real devices with Appium scripts",
+      "pricing": "Self-serve plans start at $83 per month, with a higher plan starting at $399 per month and quotes for larger needs.",
+      "free_plan": "Unknown",
+      "note": "Kobiton runs mobile app tests on real iOS and Android devices and lists Appium Script Generation and Appium Self-Healing among its capabilities, which makes it a direct way to keep existing Appium scripts while renting hardware. Self-serve plans start at $83 per month, with a higher plan from $399 per month. Browser and desktop coverage is what it does not offer.",
+      "sources": [
+        {
+          "fact": "Kobiton is a mobile device testing platform for testing mobile apps on real devices, according to its homepage.",
+          "url": "https://kobiton.com/"
+        },
+        {
+          "fact": "The pricing page lists self-serve plans starting at $83 per month and plans starting at $399 per month.",
+          "url": "https://kobiton.com/pricing/"
+        },
+        {
+          "fact": "The homepage lists Appium Script Generation and Appium Self-Healing among its capabilities.",
+          "url": "https://kobiton.com/"
+        }
+      ]
+    },
+    {
+      "slug": "browserstack",
+      "name": "BrowserStack",
+      "site": "https://www.browserstack.com/",
+      "best_for": "Broad browser and device coverage",
+      "pricing": "Plans start at $12.50 a month according to the pricing page title, with monthly or annual plans.",
+      "free_plan": "Free trial",
+      "note": "BrowserStack provides cross-browser testing and real-device mobile app testing in the cloud, with App Automate for automation and a claim of 3500+ browsers and real devices. Plans start at $12.50 a month according to the pricing page title, and a free trial is offered. It widens Appium's reach to browsers without owning a lab. Game-engine awareness is what it will not add.",
+      "sources": [
+        {
+          "fact": "BrowserStack offers cross-browser and real-device mobile app testing in the cloud, according to its homepage.",
+          "url": "https://www.browserstack.com/"
+        },
+        {
+          "fact": "The homepage claims instant access to 3500+ browsers and real iOS and Android devices.",
+          "url": "https://www.browserstack.com/"
+        },
+        {
+          "fact": "The pricing page title states plans start at $12.50 a month, with monthly and annual plans.",
+          "url": "https://www.browserstack.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "sauce-labs",
+      "name": "Sauce Labs",
+      "site": "https://saucelabs.com/",
+      "best_for": "Enterprise test estate with AURA",
+      "pricing": "The homepage shows a Try Sauce AI for free button and no other pricing details.",
+      "free_plan": "Free trial",
+      "note": "Sauce Labs sells AURA, an AI platform that automates test authoring, execution and analysis for enterprise software releases, running on real and virtual device clouds. It is aimed at large organizations, and the homepage names Bank of America, Microsoft, Walmart, Splunk, Indeed and Domino's as customers. A light open-source setup is what you leave; an enterprise test estate is what you get.",
+      "sources": [
+        {
+          "fact": "The homepage describes AURA as an AI platform that automates test authoring, execution and analysis for enterprise software releases.",
+          "url": "https://saucelabs.com"
+        },
+        {
+          "fact": "The homepage shows a 'Try Sauce AI FOR FREE' button; no other pricing is stated.",
+          "url": "https://saucelabs.com"
+        },
+        {
+          "fact": "The homepage names Bank of America, Microsoft, Walmart, Splunk, Indeed and Domino's among its customers.",
+          "url": "https://saucelabs.com"
+        }
+      ]
+    },
+    {
+      "slug": "lambdatest",
+      "name": "LambdaTest",
+      "site": "https://www.testmuai.com/",
+      "best_for": "Agentic AI test authoring",
+      "pricing": "Start free with Email and Start free with Google are shown, with enterprise pricing through Contact Sales.",
+      "free_plan": "Free",
+      "note": "LambdaTest rebranded to TestMu AI on 12 January 2026 and now describes itself as an agentic AI quality engineering platform for testing web, mobile, chat, voice and other AI agents, with Kane AI, HyperExecute and a real device cloud. The page offers free starts with email or Google and quotes for enterprise. The trade is a narrower focus for a wider test surface.",
+      "sources": [
+        {
+          "fact": "The testmuai.com page says LambdaTest rebranded to TestMu AI on 12 January 2026.",
+          "url": "https://www.testmuai.com/"
+        },
+        {
+          "fact": "The page describes TestMu AI as an agentic AI quality engineering platform for testing web, mobile, chat, voice and other AI agents.",
+          "url": "https://www.testmuai.com/"
+        },
+        {
+          "fact": "The page offers 'Start free with Email' and 'Start free with Google'; enterprise pricing is via 'Contact Sales'.",
+          "url": "https://www.testmuai.com/"
+        }
+      ]
+    },
+    {
+      "slug": "playwright",
+      "name": "Playwright",
+      "site": "https://playwright.dev/",
+      "best_for": "Browser games and web surfaces",
+      "pricing": "Not stated on the opened page.",
+      "free_plan": "Unknown",
+      "note": "Playwright from Microsoft is a browser automation framework for testing, scripting and AI agent workflows, with one API across Chromium, Firefox and WebKit and support for TypeScript, Python, .NET and Java. For a web game or a browser-based test surface, it replaces Appium's driver stack with one framework and a trace viewer. Pricing is not stated. Native mobile automation is outside it.",
+      "sources": [
+        {
+          "fact": "The Playwright homepage describes it as a browser automation framework for testing, scripting and AI agent workflows.",
+          "url": "https://playwright.dev"
+        },
+        {
+          "fact": "The homepage copyright notice reads 'Copyright © 2026 Microsoft'.",
+          "url": "https://playwright.dev"
+        },
+        {
+          "fact": "The homepage states support for TypeScript, Python, .NET and Java, and for Chromium, Firefox and WebKit.",
+          "url": "https://playwright.dev"
+        }
+      ]
+    }
+  ],
+  "how_to_pick": "Start with the surface under test. A Unity or Unreal build points to AltTester, while a desktop game with a Windows client and an iOS build can start with Airtest IDE. If the work is exploratory and the team would rather write tasks than code, modl.ai is the AI route. When Appium scripts already exist and the problem is devices, Kobiton, BrowserStack and Sauce Labs supply real hardware at different price points, and LambdaTest adds AI authoring. A browser game calls for Playwright. Check each price page before committing.",
+  "faqs": [
+    {
+      "q": "Is Appium free?",
+      "a": "Its documentation page states no price and describes the project as open source, with copyright attributed to the OpenJS Foundation and Appium contributors. The code sits at github.com/appium/appium. That covers the framework itself, not the devices or cloud capacity a test run needs. Budget for hardware or a device cloud separately, and confirm the license terms in the repository before shipping."
+    },
+    {
+      "q": "Which tool is built for game engines?",
+      "a": "AltTester lists support for Unity and Unreal Engine across mobile, PC, consoles, WebGL and AR/VR, and Airtest IDE lists game testing among its uses. modl.ai takes a different route, playing an uploaded build with AI agents and no SDK or code change. Appium's documentation is built around drivers, clients and plugins rather than engine hooks, so pair it with one of these when game objects matter."
+    },
+    {
+      "q": "How much do the device clouds cost?",
+      "a": "Kobiton lists self-serve plans starting at $83 per month, with a higher plan from $399 per month and quotes above that. BrowserStack's pricing page title says plans start at $12.50 a month. LambdaTest offers free starts with email or Google and quotes for enterprise. Sauce Labs shows a Try Sauce AI for free button and no other price. Read each pricing page before comparing."
+    },
+    {
+      "q": "Can Playwright replace Appium?",
+      "a": "Only for browser targets. Playwright covers Chromium, Firefox and WebKit on Linux, macOS and Windows with TypeScript, Python, .NET and Java, which suits a web game or a browser test surface. Appium's documentation lists iOS, Android, Tizen, macOS, Windows, Roku, tvOS and Android TV. A studio shipping a native mobile game still needs a mobile tool, so the two can sit side by side."
+    },
+    {
+      "q": "Do any of these publish a price?",
+      "a": "Kobiton and BrowserStack do, at $83 and $12.50 per month respectively on their pricing pages. AltTester, modl.ai, Sauce Labs and LambdaTest steer visitors to a trial, a demo or a sales contact, and Airtest, Playwright and Appium state no price at all. Treat every listed figure as a starting tier and confirm what it includes."
+    }
+  ]
+}

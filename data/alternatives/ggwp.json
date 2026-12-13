@@ -1,0 +1,257 @@
+{
+  "slug": "ggwp",
+  "subject": "GGWP",
+  "subject_site": "https://www.ggwp.com/",
+  "title": "GGWP Alternatives in 2026",
+  "published": "2026-12-13",
+  "description": "Nine trust and safety platforms to weigh against GGWP, from Modulate and Bodyguard.ai to Tisane, Sightengine, Checkstep and Besedo, with pricing notes.",
+  "category": "best-trust-and-safety-moderation-software-for-games",
+  "intro": "GGWP is a community operations and moderation platform that applies AI to chat, voice, images, usernames, player reports and Discord, with a managed moderation service staffed by human reviewers. Its site publishes no prices and invites visitors to request a demo. Teams compare other vendors when they want a self-serve API with listed rates, a voice-only tool, or a mix of software and human review under one contract. The nine options below cover voice, text, image and video moderation, and each entry notes what the vendor publishes about price and coverage.",
+  "why_switch": [
+    "GGWP publishes no prices, so every engagement starts with a demo request.",
+    "A studio that only needs voice chat moderation can buy a narrower product.",
+    "Teams that want self-serve API pricing can start with a listed monthly plan elsewhere.",
+    "Some vendors combine software with human moderators under one contract, which changes staffing.",
+    "A team focused on images and video may not need a full community operations suite."
+  ],
+  "picks": [
+    {
+      "slug": "modulate",
+      "name": "Modulate",
+      "site": "https://www.modulate.ai/",
+      "best_for": "Voice moderation with published tiers",
+      "pricing": "ToxMod pricing runs from a $0 Starter tier with 1,500 included voice hours one time to Epic at $5,000, Legendary at $10,000 and Mythic at $20,000 per month, plus Custom.",
+      "free_plan": "Free plan",
+      "note": "Modulate is a voice AI company whose ToxMod product moderates voice chat in games and social platforms, and its pricing page lists concrete tiers, starting at $0 with 1,500 voice hours one time. For a studio whose main risk sits in voice, that is a narrower and more transparent purchase than a full community operations suite. The focus is voice, so text, image and username coverage is not what the page leads with.",
+      "sources": [
+        {
+          "fact": "Modulate describes itself as a frontier voice AI company, offering the Velma API and ToxMod for voice moderation of social and gaming communities.",
+          "url": "https://www.modulate.ai/"
+        },
+        {
+          "fact": "The ToxMod pricing page lists a Starter tier at $0 monthly with 1,500 included voice hours one time, and Epic at $5,000, Legendary at $10,000 and Mythic at $20,000 per month, plus a Custom tier.",
+          "url": "https://www.modulate.ai/toxmod-pricing"
+        },
+        {
+          "fact": "Modulate announced $25 million in new funding led by Future Ventures, as stated on its homepage.",
+          "url": "https://www.modulate.ai/"
+        }
+      ]
+    },
+    {
+      "slug": "bodyguard-ai",
+      "name": "Bodyguard.ai",
+      "site": "https://www.bodyguard.ai/en",
+      "best_for": "Text, image and username moderation API",
+      "pricing": "Bodyguard lists a platform license from EUR 3,000 per month, with usage-based pricing on API request volumes added on top.",
+      "free_plan": "Unknown",
+      "note": "Bodyguard sells a contextual moderation API for text, images and usernames, plus a social media moderation dashboard with integrations for Facebook, Instagram, TikTok, X, LinkedIn, YouTube, Twitch and Discord. It fits a team that moderates public channels as much as in-game chat. The entry point is higher than a self-serve API, with a platform license from EUR 3,000 per month before usage, so it suits an established operation.",
+      "sources": [
+        {
+          "fact": "Bodyguard describes itself as a content moderation and audience intelligence platform, with a text, image and username moderation API and a social media moderation dashboard.",
+          "url": "https://www.bodyguard.ai/en"
+        },
+        {
+          "fact": "The Bodyguard pricing page states a platform license from EUR 3,000 per month, with variable pricing on API request volumes added on top.",
+          "url": "https://www.bodyguard.ai/en/api/pricing"
+        },
+        {
+          "fact": "The Bodyguard homepage lists social integrations for Facebook, Instagram, TikTok, X, LinkedIn, YouTube, Twitch and Discord.",
+          "url": "https://www.bodyguard.ai/en"
+        }
+      ]
+    },
+    {
+      "slug": "tisane",
+      "name": "Tisane",
+      "site": "https://www.tisane.ai",
+      "best_for": "Low-cost text moderation API",
+      "pricing": "Tisane lists a $0 plan with 50,000 requests, then plans at $99, $159, $349 and $899 per month.",
+      "free_plan": "Free plan",
+      "note": "Tisane is an NLP API for user-generated content that detects insults, hate speech, personal attacks and PII, with automatic translation and explainable results. Its subscription page puts a free tier at 50,000 requests and paid plans from $99 per month, which makes it easy to trial on real chat logs. It moderates text, though, so voice and image review need another tool.",
+      "sources": [
+        {
+          "fact": "Tisane describes itself as NLP for user-generated content with a focus on content moderation, detecting insults, hate speech and PII exfiltration.",
+          "url": "https://www.tisane.ai"
+        },
+        {
+          "fact": "The Tisane subscription page lists a $0 per month plan with 50,000 requests and paid plans at $99, $159, $349 and $899 per month.",
+          "url": "https://www.tisane.ai/subscription-plans"
+        },
+        {
+          "fact": "The Tisane homepage lists ready-made integrations for Slack, Webex, Maltego, Minecraft and Zapier.",
+          "url": "https://www.tisane.ai"
+        }
+      ]
+    },
+    {
+      "slug": "sightengine",
+      "name": "Sightengine",
+      "site": "https://sightengine.com",
+      "best_for": "Image and video moderation API",
+      "pricing": "Sightengine has a free tier of 2,000 operations per month, plans at $29 and $99 per month, and additional operations at $0.002 each.",
+      "free_plan": "Free plan",
+      "note": "Sightengine assesses photos, videos and text for nudity, violence and offensive content, and it also offers audio, OCR, QR code and AI-generated content detection. A team that needs to screen player screenshots or uploaded images can start on 2,000 free operations a month. The $29 plan caps videos at 50MB and has no live-stream support, per the pricing page, so check the tier against your upload sizes.",
+      "sources": [
+        {
+          "fact": "Sightengine provides APIs to assess, filter and moderate photos, videos and texts, detecting nudity, violence and offensive content.",
+          "url": "https://sightengine.com"
+        },
+        {
+          "fact": "The Sightengine pricing page lists a free tier of 2,000 operations per month, plans at $29 per month and $99 per month, and a custom plan.",
+          "url": "https://sightengine.com/pricing"
+        },
+        {
+          "fact": "The Sightengine site offers audio moderation, OCR and QR moderation, and AI content detection products.",
+          "url": "https://sightengine.com"
+        }
+      ]
+    },
+    {
+      "slug": "hive-moderation",
+      "name": "Hive Moderation",
+      "site": "https://hivemoderation.com",
+      "best_for": "Broad media models for trust and safety",
+      "pricing": "Hive's pricing link leads to Deploy's page, which describes usage-based plans and an Enterprise option and asks visitors to contact sales.",
+      "free_plan": "Unknown",
+      "note": "Hive Moderation provides automated content moderation across images, video, text and audio, with NSFW, AI-content and IP detection models, and it states partnerships with Thorn and the IWF on child safety. The brand is now called Deploy, and existing Hive customer logins stay the same. It covers more media types than a chat-focused tool, but the pricing page lists no per-moderation rates, so cost still needs a sales call.",
+      "sources": [
+        {
+          "fact": "Hive Moderation describes its products as automated content moderation for trust and safety teams, detecting harmful content across images, video, text and audio.",
+          "url": "https://hivemoderation.com"
+        },
+        {
+          "fact": "The Hive Moderation site states that Hive is now called Deploy and that existing Hive customer logins are unchanged.",
+          "url": "https://hivemoderation.com"
+        },
+        {
+          "fact": "The pricing link on the Hive site leads to Deploy's pricing page, which describes flexible, usage-based plans with an Enterprise option and asks visitors to contact sales.",
+          "url": "https://deploy.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "cleanspeak",
+      "name": "CleanSpeak",
+      "site": "https://www.cleanspeak.com",
+      "best_for": "Word filters plus machine learning",
+      "pricing": "CleanSpeak offers a 30-day free trial, and prices are not published; visitors are asked to contact the company.",
+      "free_plan": "Free trial",
+      "note": "CleanSpeak combines a profanity and word or phrase filter with moderation tools and machine learning models for text, images and video, and it publishes API documentation. Teams with rules they can write down, such as banned terms and their derivatives, get direct control. It runs a 30-day free trial, but no prices are published, so a longer commitment means a quote and a sales conversation.",
+      "sources": [
+        {
+          "fact": "Cleanspeak describes itself as a fully customizable moderation toolset, powered by AI and machine learning, with profanity filtering in multiple languages.",
+          "url": "https://www.cleanspeak.com"
+        },
+        {
+          "fact": "Cleanspeak offers machine learning models that analyze text, images and videos, according to its homepage.",
+          "url": "https://www.cleanspeak.com"
+        },
+        {
+          "fact": "The Cleanspeak contact page states a 30 day free trial.",
+          "url": "https://www.cleanspeak.com/try-cleanspeak"
+        }
+      ]
+    },
+    {
+      "slug": "checkstep",
+      "name": "Checkstep",
+      "site": "https://www.checkstep.com/",
+      "best_for": "Policy enforcement across many languages",
+      "pricing": "Checkstep publishes no prices and asks visitors to book a demo.",
+      "free_plan": "Unknown",
+      "note": "Checkstep scans text, images, video and audio in more than 100 languages and adds policy enforcement with compliance tooling for the DSA and OSA. It claims a 90% reduction in human moderation costs and 99% accuracy, both vendor figures. A team facing European regulation gets a platform built around documented policy. There is no published price, and the claims should be checked against your own content during a trial.",
+      "sources": [
+        {
+          "fact": "Checkstep describes itself as an AI content moderation platform that scans content and helps enforce policies and comply with regulations from one platform.",
+          "url": "https://www.checkstep.com/"
+        },
+        {
+          "fact": "The Checkstep homepage states moderation of text, image, video and audio in 100+ languages, with 98% accuracy in the page meta description.",
+          "url": "https://www.checkstep.com/"
+        },
+        {
+          "fact": "The Checkstep homepage cites a 90% reduction in human moderation costs and a 99% accuracy figure, as vendor claims.",
+          "url": "https://www.checkstep.com/"
+        },
+        {
+          "fact": "Pricing is not published on the Checkstep site; the vendor invites visitors to book a demo.",
+          "url": "https://www.checkstep.com/"
+        }
+      ]
+    },
+    {
+      "slug": "besedo",
+      "name": "Besedo",
+      "site": "https://besedo.com",
+      "best_for": "AI filters with human moderators",
+      "pricing": "Besedo publishes no prices and asks visitors to contact the company for a demo.",
+      "free_plan": "Unknown",
+      "note": "Besedo combines AI filters with human moderators for chat, listings, fraud prevention and user-generated content, and the company lists offices in Sweden, France, Malta, Colombia and Romania. It suits a team that wants review work handled by a partner rather than hired in-house. The trade is less direct control over the queue and no published pricing, so the contract and service levels matter as much as the software.",
+      "sources": [
+        {
+          "fact": "Besedo describes its product as a content moderation platform that combines AI and human expertise, with tailor-made filters and real-time chat moderation.",
+          "url": "https://besedo.com"
+        },
+        {
+          "fact": "The Besedo about page states the company has offices in Sweden, France, Malta, Colombia and Romania.",
+          "url": "https://besedo.com/company/about/"
+        },
+        {
+          "fact": "Besedo offers fraud prevention as a use case alongside chat and content moderation.",
+          "url": "https://besedo.com"
+        }
+      ]
+    },
+    {
+      "slug": "activefence",
+      "name": "ActiveFence",
+      "site": "https://alice.io/",
+      "best_for": "Red teaming and AI guardrails",
+      "pricing": "The ActiveFence site, now presented as Alice, publishes no prices and asks visitors to book a demo.",
+      "free_plan": "Unknown",
+      "note": "ActiveFence now presents as Alice, with Alice Labs Trust and Safety for user-generated and AI-generated content, red teaming, custom guardrails and the WonderSuite platform. It aims at teams building generative features as well as community moderation. That breadth goes beyond chat and voice, and the footer still carries the ActiveFence name. Pricing is quote only, so treat it as a partner for a larger trust and safety program.",
+      "sources": [
+        {
+          "fact": "The site at alice.io, reached from activefence.com, describes Alice Labs Trust and Safety for user-generated and AI-generated content and red teaming and custom guardrails for AI.",
+          "url": "https://alice.io/"
+        },
+        {
+          "fact": "The Alice site footer reads 2026 ActiveFence, linking the product to the ActiveFence company name.",
+          "url": "https://alice.io/"
+        },
+        {
+          "fact": "The site lists WonderSuite as its platform, with red teaming, custom guardrails and the Rabbit Hole intelligence engine.",
+          "url": "https://alice.io/"
+        },
+        {
+          "fact": "Pricing is not published on the site; the vendor invites visitors to book a demo.",
+          "url": "https://alice.io/"
+        }
+      ]
+    }
+  ],
+  "how_to_pick": "Start with the content you actually moderate. Voice chat points to Modulate, whose ToxMod tiers are published. Text at volume points to Tisane or CleanSpeak. Images and video point to Sightengine or Hive. Public social channels point to Bodyguard. If you want reviewers included, Besedo and GGWP itself sell managed human moderation. Regulation-heavy products should look at Checkstep, and generative AI features at Alice, formerly ActiveFence. Then compare published rates with quote-only offers, because only part of this list lets you start without a sales call.",
+  "faqs": [
+    {
+      "q": "Does GGWP publish pricing?",
+      "a": "No. The GGWP site describes its platform and its managed moderation service, and it invites visitors to get a demo, but it does not list prices. Budget talks therefore begin with a sales conversation, and you should ask whether the quote covers software only or includes human review."
+    },
+    {
+      "q": "Which option has the lowest entry cost?",
+      "a": "Modulate's ToxMod Starter tier is $0 per month with 1,500 voice hours included one time, Tisane has a $0 plan with 50,000 requests, and Sightengine offers 2,000 free operations a month. Each tests a different content type, so choose by what you moderate rather than by the headline price."
+    },
+    {
+      "q": "Can I moderate voice chat only?",
+      "a": "Yes. Modulate's ToxMod is built for voice moderation, with paid tiers from $5,000 to $20,000 per month plus Custom. GGWP also lists voice among its channels. Most other tools on this list focus on text, images or video, so voice needs a dedicated product."
+    },
+    {
+      "q": "Which tools cover images and video?",
+      "a": "Sightengine screens photos, videos and text, and adds audio, OCR and AI-content detection. Hive covers images, video, text and audio. Checkstep covers all four media types. The text-first tools such as Tisane and CleanSpeak are not the right fit if most of your risk sits in uploaded media."
+    },
+    {
+      "q": "What changes with a managed moderation service?",
+      "a": "You buy review capacity as well as software. GGWP and Besedo both describe human review alongside AI filters, which shifts work from your team to a vendor. The trade is less direct control over individual decisions, and neither publishes prices, so service levels and escalation rules belong in the contract."
+    }
+  ]
+}

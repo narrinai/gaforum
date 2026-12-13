@@ -1,0 +1,231 @@
+{
+  "slug": "moonlight",
+  "subject": "Moonlight",
+  "subject_site": "https://moonlight-stream.org",
+  "title": "Moonlight Alternatives in 2026",
+  "published": "2026-12-13",
+  "description": "Eight alternatives to Moonlight in 2026, including Sunshine, Parsec, Steam Link, GeForce NOW and business remote access tools, with pricing as stated.",
+  "category": "best-remote-play-and-game-streaming-software",
+  "intro": "Moonlight is an open source game streaming client that plays your PC games on other devices, built as an implementation of NVIDIA's GameStream protocol and able to stream at up to 4K with HDR and up to 120 FPS. Client downloads cover Windows, macOS, Linux, Steam Link, iOS, Android, Amazon FireOS, ChromeOS and Xbox. Because Moonlight is only the client side, teams look elsewhere for a host, a managed service, or remote access with support. The eight options below mix self-hosted hosts, consumer cloud services and commercial remote desktop tools.",
+  "why_switch": [
+    "Moonlight is a client, so a working setup still needs a host such as Sunshine.",
+    "You want a managed service instead of hosting the stream yourself.",
+    "The team needs remote desktop features, not only game streaming.",
+    "Managed cloud streaming avoids owning and maintaining the gaming PC.",
+    "You need vendor support and an annual contract for business use.",
+    "A commercial remote access product covers billing, admin controls and onboarding."
+  ],
+  "picks": [
+    {
+      "slug": "sunshine",
+      "name": "Sunshine",
+      "site": "https://github.com/SunshineStream/Sunshine",
+      "best_for": "Self-hosted host for Moonlight",
+      "pricing": "Open source under the GPL-3.0 license, per the GitHub repository.",
+      "free_plan": "Open source",
+      "note": "Sunshine is the missing server half: a self-hosted game stream host for Moonlight, with the source on GitHub under GPL-3.0 and documentation in the repository. Pairing Sunshine with a Moonlight client gives you a complete self-hosted path and keeps the open source stack. You take on the host machine, network configuration and updates, and the repository text read does not list supported host platforms.",
+      "sources": [
+        {
+          "fact": "Sunshine is a self-hosted game stream host for Moonlight, according to its GitHub repository description.",
+          "url": "https://github.com/SunshineStream/Sunshine"
+        },
+        {
+          "fact": "The Sunshine repository is licensed under GPL-3.0.",
+          "url": "https://github.com/SunshineStream/Sunshine"
+        }
+      ]
+    },
+    {
+      "slug": "parsec",
+      "name": "Parsec",
+      "site": "https://parsec.app/",
+      "best_for": "Low-latency remote desktop and games",
+      "pricing": "Pro at $9.99 monthly or $8.33 annual, Teams at $35 or $30, with a Start Trial button.",
+      "free_plan": "Free trial",
+      "note": "Parsec is a remote desktop for work, games or projects, sold as a subscription with Pro at $9.99 monthly or $8.33 on annual billing and Teams at $35 or $30. It replaces the self-hosted Moonlight model with a managed connection and adds 4:4:4 color mode on the professional plan. You give up the open source client and depend on Parsec's service and pricing, and the page names Teams features without a platform list.",
+      "sources": [
+        {
+          "fact": "Parsec describes itself as a remote desktop for connecting to work, games or projects wherever you are.",
+          "url": "https://parsec.app/"
+        },
+        {
+          "fact": "The pricing page shows $9.99 and $8.33 for the Pro plan, with a toggle between monthly and annual billing.",
+          "url": "https://parsec.app/pricing"
+        },
+        {
+          "fact": "The pricing page lists a Teams plan at $35 and $30 and offers a Start Trial.",
+          "url": "https://parsec.app/pricing"
+        },
+        {
+          "fact": "The pricing page mentions improved colors through 4:4:4 color mode in its professional plan.",
+          "url": "https://parsec.app/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "steam-link",
+      "name": "Steam Link",
+      "site": "https://store.steampowered.com/remoteplay",
+      "best_for": "Remote play inside Steam",
+      "pricing": "No price is shown on the Steam Remote Play page opened.",
+      "free_plan": "Unknown",
+      "note": "Steam Link is Valve's remote play option, presented on the Steam Remote Play page as a way to play your games in new places, with a link to the Steam Mobile App. If the library lives in Steam, this is the shortest route and needs no GameStream host. The page states no price, which may mean it is included with Steam, but the fact pack does not confirm that, so verify before relying on it.",
+      "sources": [
+        {
+          "fact": "The Steam Remote Play page is titled Steam Remote Play and says: Play your games in exciting new ways with Steam Remote Play.",
+          "url": "https://store.steampowered.com/remoteplay"
+        },
+        {
+          "fact": "The Steam Remote Play page is part of the Steam store and is copyright Valve Corporation.",
+          "url": "https://store.steampowered.com/remoteplay"
+        },
+        {
+          "fact": "The Steam Remote Play page links to the Steam Mobile App.",
+          "url": "https://store.steampowered.com/remoteplay"
+        }
+      ]
+    },
+    {
+      "slug": "geforce-now",
+      "name": "GeForce NOW",
+      "site": "https://www.nvidia.com/en-us/geforce-now/",
+      "best_for": "Cloud streaming of owned games",
+      "pricing": "Paid Performance and Ultimate memberships; prices do not appear in the extracted text of the membership page.",
+      "free_plan": "Unknown",
+      "note": "GeForce NOW streams games you own from Steam, Epic, GOG, PC Game Pass and Ubisoft Connect on NVIDIA's servers, so no local gaming PC is needed. Ultimate brings 50-Series servers with up to 5K 120 resolution and 360 FPS, and Install-to-Play is limited to Performance and Ultimate members. The trade is a subscription with prices absent from the page text, and a catalogue that depends on what each store allows.",
+      "sources": [
+        {
+          "fact": "GeForce NOW lets players stream games from connected stores such as Steam, Epic, GOG, PC Game Pass and Ubisoft Connect.",
+          "url": "https://www.nvidia.com/en-us/geforce-now/"
+        },
+        {
+          "fact": "The membership page says the 50-Series servers enable up to 5K 120 resolution and 360 FPS, available with Ultimate.",
+          "url": "https://www.nvidia.com/en-us/geforce-now/memberships/"
+        },
+        {
+          "fact": "Membership prices do not appear in the extracted text of the membership page.",
+          "url": "https://www.nvidia.com/en-us/geforce-now/memberships/"
+        }
+      ]
+    },
+    {
+      "slug": "splashtop",
+      "name": "Splashtop",
+      "site": "https://www.splashtop.com",
+      "best_for": "Remote access with per-user pricing",
+      "pricing": "Plans from $6 per month billed annually at $72, with individual plans at $8.25, $13 and $22 per month depending on the licence.",
+      "free_plan": "Free trial",
+      "note": "Splashtop sells remote access and remote support for individuals, IT teams and enterprises, with SSO, an on-prem option and endpoint management. It is the business-grade swap when the goal is reaching a desktop rather than streaming at high frame rates, and the pricing page starts at $6 per month billed annually. The cost is per user or per technician, and the gaming-specific streaming features Moonlight offers are not part of that pitch.",
+      "sources": [
+        {
+          "fact": "Splashtop offers remote access for individuals and small teams, remote support for IT teams, and enterprise remote access and support with SSO.",
+          "url": "https://www.splashtop.com"
+        },
+        {
+          "fact": "The Splashtop pricing page lists a starting plan at $6 per month, billed annually at $72.",
+          "url": "https://www.splashtop.com/pricing"
+        },
+        {
+          "fact": "The Splashtop pricing page lists $8.25 per user per month for individual users, billed annually at $99 per user, and offers a free trial.",
+          "url": "https://www.splashtop.com/pricing"
+        },
+        {
+          "fact": "The Splashtop pricing page lists $13 per user per month (billed annually at $149 per user) and $22 per month per concurrent tech licence.",
+          "url": "https://www.splashtop.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "anydesk",
+      "name": "AnyDesk",
+      "site": "https://support.anydesk.com",
+      "best_for": "Simple remote desktop access",
+      "pricing": "Licences from Solo to Ultimate, sold as a subscription; licence prices were not in the text read.",
+      "free_plan": "Unknown",
+      "note": "AnyDesk is remote desktop software installed as a client to reach and control another computer, with licences from Solo to Ultimate and a help centre in 10 languages. It suits an admin or support use case where Moonlight's frame rate targets are irrelevant. The pricing pages returned HTTP 403, so plan for a quote; the text read also gives no platform list or free-tier statement for this page.",
+      "sources": [
+        {
+          "fact": "The AnyDesk help center covers getting started, pricing, licence and billing, and user guides for the AnyDesk client.",
+          "url": "https://support.anydesk.com"
+        },
+        {
+          "fact": "The AnyDesk documentation index lists AnyDesk licences from Solo to Ultimate.",
+          "url": "https://support.anydesk.com/llms.txt"
+        },
+        {
+          "fact": "The AnyDesk documentation index includes pages on purchasing a licence, registering it, managing the subscription and upgrading the licence.",
+          "url": "https://support.anydesk.com/llms.txt"
+        }
+      ]
+    },
+    {
+      "slug": "jump-desktop",
+      "name": "Jump Desktop",
+      "site": "https://jumpdesktop.com",
+      "best_for": "Remote desktop for individuals and teams",
+      "pricing": "The pricing link returned HTTP 404, so no prices were read; enterprise licensing goes through business inquiries.",
+      "free_plan": "Unknown",
+      "note": "Jump Desktop describes itself as fast, secure remote desktop for any computer, with separate paths for individuals and teams, plus Teams documentation and a security paper. That split makes it easier to place in a company than a consumer streaming client. No price could be read because jumpdesktop.com/pricing returned HTTP 404, and enterprise licensing runs through business inquiries, so the cost needs a direct request.",
+      "sources": [
+        {
+          "fact": "Jump Desktop describes itself as fast, secure remote desktop for any computer.",
+          "url": "https://jumpdesktop.com"
+        },
+        {
+          "fact": "The Jump Desktop home page offers separate paths For Individuals and For Teams, and lists enterprise licensing.",
+          "url": "https://jumpdesktop.com"
+        },
+        {
+          "fact": "The Jump Desktop home page links to Teams documentation and a Teams security paper.",
+          "url": "https://jumpdesktop.com"
+        }
+      ]
+    },
+    {
+      "slug": "teamviewer",
+      "name": "TeamViewer",
+      "site": "https://www.teamviewer.com/nl/",
+      "best_for": "Remote support and device management",
+      "pricing": "Annual subscriptions paid and renewed yearly, with a free 30-day trial listed for the products on the pricing overview.",
+      "free_plan": "Free trial",
+      "note": "TeamViewer is a digital workplace platform with TeamViewer Remote, Tensor, DEX, Frontline and ONE, which puts it well beyond game streaming into support and device management. The 30-day trial and annual subscriptions fit a business evaluation cycle. What you give up is the lean streaming focus: the Dutch pricing overview lists no figures, and the product set is aimed at IT operations rather than frame rate and HDR.",
+      "sources": [
+        {
+          "fact": "TeamViewer describes itself as a digital workplace platform with products including TeamViewer Remote, Tensor, DEX, Frontline and ONE.",
+          "url": "https://www.teamviewer.com/nl/"
+        },
+        {
+          "fact": "The TeamViewer pricing overview lists a free 30-day trial for its products.",
+          "url": "https://www.teamviewer.com/nl/pricing/overview/"
+        },
+        {
+          "fact": "TeamViewer says it offers annual subscriptions, which are paid and renewed on a yearly basis.",
+          "url": "https://www.teamviewer.com/nl/pricing/overview/"
+        }
+      ]
+    }
+  ],
+  "how_to_pick": "Ask whether you need a client, a host or a managed service. Sunshine is the host that completes a Moonlight setup, and Steam Link covers libraries that already live in Steam. A managed cloud service points to GeForce NOW, while Parsec covers remote desktop and gaming in one subscription. For staff support rather than play, compare Splashtop, AnyDesk, Jump Desktop and TeamViewer on licensing and admin features. Several pages state no price, so request quotes before you compare final totals.",
+  "faqs": [
+    {
+      "q": "Does Moonlight work without a host?",
+      "a": "No. Moonlight is an open source client and an implementation of NVIDIA's GameStream protocol, so it needs a host machine to stream from. Sunshine is described in its repository as a self-hosted game stream host for Moonlight. Without a host or a managed service, the client has nothing to connect to."
+    },
+    {
+      "q": "Which of these options is free?",
+      "a": "Sunshine is open source under GPL-3.0. Moonlight itself is described as an open source client. The Steam Remote Play page states no price, but it does not confirm that Steam Link is free, so check that separately. GeForce NOW, Parsec, Splashtop and TeamViewer are paid products, some with a trial."
+    },
+    {
+      "q": "Can I stream without owning a gaming PC?",
+      "a": "Yes, with GeForce NOW. It lets players stream games from connected stores such as Steam, Epic, GOG, PC Game Pass and Ubisoft Connect on NVIDIA's servers. Membership tiers are Performance and Ultimate, and Ultimate adds 50-Series servers with up to 5K 120 resolution and 360 FPS. Prices are not in the extracted text of the membership page."
+    },
+    {
+      "q": "Which picks are built for business remote access?",
+      "a": "Splashtop sells remote access and support with SSO and an on-prem option, AnyDesk sells licences from Solo to Ultimate, Jump Desktop separates individual and team paths, and TeamViewer bundles remote support with device management products. These fit staff access and support better than game streaming, and most need a quote."
+    },
+    {
+      "q": "What resolution and frame rate does Moonlight claim?",
+      "a": "The Moonlight site says it can stream at up to 4K with HDR and at up to 120 FPS with the PC client. Those figures describe the client's capability, not what every host or network will deliver. Match the host, display and connection before assuming the maximum applies to your setup."
+    }
+  ]
+}

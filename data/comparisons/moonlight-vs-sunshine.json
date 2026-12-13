@@ -1,0 +1,154 @@
+{
+  "slug": "moonlight-vs-sunshine",
+  "a": "moonlight",
+  "b": "sunshine",
+  "a_name": "Moonlight",
+  "b_name": "Sunshine",
+  "a_site": "https://moonlight-stream.org",
+  "b_site": "https://github.com/SunshineStream/Sunshine",
+  "category": "best-remote-play-and-game-streaming-software",
+  "title": "Moonlight vs Sunshine: Two Halves of a Streaming Setup in 2026",
+  "description": "Moonlight is the open source client that plays PC games on other screens and Sunshine is the self-hosted host behind it. Compare platforms, licenses and limits.",
+  "published": "2026-12-13",
+  "intro": "Moonlight and Sunshine appear together in most streaming guides, yet they are not rivals. Moonlight is an open source game streaming client that plays a PC's games on other screens, and it is an open source implementation of NVIDIA's GameStream protocol. Sunshine is a self-hosted game stream host that Moonlight clients connect to, published under GPL-3.0. One piece runs on the screen you watch, the other on the PC that renders. The sections below cover device coverage, license terms and the resolution claims attached to each half.",
+  "verdict": "Choose Moonlight for the screen in your hands and Sunshine for the machine under the desk, because the two are built as a pair. A player whose NVIDIA PC still answers GameStream requests can install Moonlight on its own. Anyone on newer hardware or a different GPU needs Sunshine to act as host. Neither side charges a license fee, so the real checks are device support and how the GPL-3.0 terms affect anything you redistribute.",
+  "pick_a": "Pick Moonlight if the priority is a single client that covers a TV, phone, tablet or console, with a PC client that reaches 4K with HDR and up to 120 FPS.",
+  "pick_b": "Pick Sunshine if the gaming PC needs a self-hosted host that Moonlight clients can reach, and the GPL-3.0 license suits how you install, modify or share the software.",
+  "rows": [
+    {
+      "label": "Company and HQ",
+      "a": "Not stated on the site read",
+      "b": "Not stated in the repository read"
+    },
+    {
+      "label": "Pricing model",
+      "a": "Open source client, no price listed",
+      "b": "Open source under GPL-3.0"
+    },
+    {
+      "label": "Entry price or terms",
+      "a": "No price on the vendor site",
+      "b": "No fee; GPL-3.0 terms apply"
+    },
+    {
+      "label": "Free option",
+      "a": "Open source",
+      "b": "Open source"
+    },
+    {
+      "label": "Platforms",
+      "a": "Windows, macOS, Linux, Steam Link, Raspberry Pi 4, iOS, Apple TV, Android, FireOS, ChromeOS, Xbox One and Series S|X, homebrew consoles and TVs",
+      "b": "Host software for the PC running the games; platforms not listed in the text read"
+    },
+    {
+      "label": "Role in the setup",
+      "a": "Client that plays the game on another screen",
+      "b": "Host that serves the stream to Moonlight"
+    },
+    {
+      "label": "Protocol",
+      "a": "Open source implementation of NVIDIA GameStream",
+      "b": "Works with Moonlight clients"
+    },
+    {
+      "label": "Main strength",
+      "a": "Wide device coverage and 4K HDR up to 120 FPS on the PC client",
+      "b": "Turns a PC into a self-hosted stream host for Moonlight"
+    },
+    {
+      "label": "Main limit",
+      "a": "Needs a host that speaks the protocol",
+      "b": "No platform list in the repository text read"
+    },
+    {
+      "label": "Best for",
+      "a": "Viewers who want one client across many devices",
+      "b": "Owners of the gaming PC who need the host side"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "A pair rather than a contest",
+      "text": [
+        "The two records make the division of labor clear. Moonlight is described as a client that lets users play their PC games remotely on almost any device. Sunshine is described as a self-hosted game stream host for Moonlight. The host runs beside the game on the computer that renders frames, and the client runs on whatever screen the player picks up.",
+        "Moonlight's own feature list already anticipates the pairing, naming a self-hosted cloud gaming server with Sunshine. That is the useful way to read this page: a comparison of two halves of a setup, not a showdown between substitutes."
+      ]
+    },
+    {
+      "h2": "Screens and machines",
+      "text": [
+        "The client download list covers Windows, macOS, Linux, Steam Link, Raspberry Pi 4, iOS, Apple TV, Android, Amazon FireOS, ChromeOS, Xbox One and Xbox Series S|X, plus several homebrew consoles and TVs. That breadth is the reason people choose it over a remote play app tied to one device family.",
+        "Sunshine's repository text read for this page does not list host platforms. The record describes it only as host software for the PC that runs the games. A buyer should open the repository documentation before assuming a particular operating system is supported."
+      ]
+    },
+    {
+      "h2": "The GameStream lineage",
+      "text": [
+        "The record says Moonlight is an open source implementation of NVIDIA's GameStream protocol. That lineage explains why the two projects sit together: the client speaks a protocol, and a host has to answer it. Being an implementation of the protocol is not the same as being NVIDIA's service, and the record makes no claim about the company's current support for it.",
+        "Sunshine fills the host role in a self-hosted arrangement. Its repository describes it as a self-hosted game stream host for Moonlight. A self-hosted setup keeps the streaming server on hardware the user controls, which is the model both records describe."
+      ]
+    },
+    {
+      "h2": "License terms and money",
+      "text": [
+        "The vendor site lists no price for Moonlight and describes it as an open source client. For a home user the software cost is therefore zero, and the budget moves to the gaming PC and the network between host and client.",
+        "Sunshine's repository names GPL-3.0 as its license. That is a copyleft license, so a team that modifies and redistributes the host should read the terms rather than assume they match a permissive license. For private use the license question is mostly about obligations if code leaves the building."
+      ]
+    },
+    {
+      "h2": "Resolution, frame rate and the PC client caveat",
+      "text": [
+        "Moonlight's site says it can stream at up to 4K with HDR and at up to 120 FPS with the PC client. The qualifier matters: the claim is tied to the PC client, so a phone, TV box or console client may not match it. Treat the numbers as a ceiling for one client, not a promise for every device on the list.",
+        "Sunshine's record carries no resolution figure, which fits its role as the host. The client device and the network between the two ends decide what a given session can reach."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do I need to install both Moonlight and Sunshine?",
+      "a": "In most setups, yes. Moonlight is the client and Sunshine is the host that Moonlight connects to, so the PC that runs the games needs the host side. A PC that already answers GameStream requests may work with Moonlight alone, but the records here describe the two projects as a pair."
+    },
+    {
+      "q": "Is Moonlight made by NVIDIA?",
+      "a": "The record does not say so. It says Moonlight is an open source implementation of NVIDIA's GameStream protocol, which describes the protocol rather than ownership. Check the project's own site for its maintainers and current status."
+    },
+    {
+      "q": "What does Sunshine cost?",
+      "a": "Nothing according to its repository, which names GPL-3.0 as the license. There is no price field in the record because no commercial edition is described. Check the repository for release and support terms."
+    },
+    {
+      "q": "Can Moonlight run on an Xbox?",
+      "a": "The download list includes Xbox One and Xbox Series S|X. It also lists Windows, macOS, Linux, Steam Link, Raspberry Pi 4, iOS, Apple TV, Android, Amazon FireOS and ChromeOS, along with several homebrew consoles and TVs."
+    },
+    {
+      "q": "Which side sets the 4K and 120 FPS limits?",
+      "a": "The public claim belongs to Moonlight: up to 4K with HDR and up to 120 FPS with the PC client. Sunshine's record makes no resolution claim. The client device and the network between host and client determine what a session reaches."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Moonlight is an open source game streaming client that lets users play their PC games remotely on almost any device.",
+      "url": "https://moonlight-stream.org"
+    },
+    {
+      "fact": "Moonlight is an open source implementation of NVIDIA's GameStream protocol.",
+      "url": "https://moonlight-stream.org"
+    },
+    {
+      "fact": "The Moonlight site says it can stream at up to 4K with HDR and at up to 120 FPS with the PC client.",
+      "url": "https://moonlight-stream.org"
+    },
+    {
+      "fact": "The Moonlight site lists client downloads for Windows, macOS, Linux, Steam Link, iOS, Android, Amazon FireOS, ChromeOS and Xbox One and Xbox Series S|X.",
+      "url": "https://moonlight-stream.org"
+    },
+    {
+      "fact": "Sunshine is a self-hosted game stream host for Moonlight, according to its GitHub repository description.",
+      "url": "https://github.com/SunshineStream/Sunshine"
+    },
+    {
+      "fact": "The Sunshine repository is licensed under GPL-3.0.",
+      "url": "https://github.com/SunshineStream/Sunshine"
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "slug": "appium-vs-playwright",
+  "a": "appium",
+  "b": "playwright",
+  "a_name": "Appium",
+  "b_name": "Playwright",
+  "a_site": "https://appium.io/",
+  "b_site": "https://playwright.dev/",
+  "category": "best-game-qa-and-test-automation-tools",
+  "title": "Appium vs Playwright: App or Browser Automation in 2026",
+  "description": "Appium automates mobile, desktop, browser and TV apps; Playwright focuses on Chromium, Firefox and WebKit. Platforms, languages and test features compared.",
+  "published": "2026-12-13",
+  "intro": "Appium and Playwright are both free automation frameworks, and they cover different surfaces. Appium describes itself as an open-source project and ecosystem for UI automation across mobile, browser, desktop and TV platforms, from iOS and Android to Roku and Android TV. Playwright is a browser automation framework for testing, scripting and AI agent workflows, with one API across Chromium, Firefox and WebKit. A QA team testing a mobile game client and a team testing the web store around it could end up using both.",
+  "verdict": "Pick Appium when the app under test lives on a phone, a TV or a desktop, and you need one automation approach across those targets. Pick Playwright when the target is a browser and you want its test runner, trace viewer and multi-language bindings. The two are complementary more often than they are rivals: mobile client coverage on one side, web coverage on the other.",
+  "pick_a": "Pick Appium if your test targets include iOS, Android, Tizen, Roku or Android TV apps, and you want an open-source ecosystem of drivers, clients and plugins rather than a browser-only tool.",
+  "pick_b": "Pick Playwright if the product under test runs in Chromium, Firefox or WebKit, and you want TypeScript, Python, .NET or Java bindings with a built-in test runner and trace viewer.",
+  "rows": [
+    {
+      "label": "Company / steward",
+      "a": "Copyright held by the OpenJS Foundation and Appium contributors",
+      "b": "Microsoft, named in the copyright notice"
+    },
+    {
+      "label": "What it is",
+      "a": "Open-source project and ecosystem for UI automation",
+      "b": "Browser automation framework for testing, scripting and AI agents"
+    },
+    {
+      "label": "Pricing model",
+      "a": "Open source; no price stated on the page",
+      "b": "No price stated on the homepage"
+    },
+    {
+      "label": "Free option",
+      "a": "Open source",
+      "b": "Not stated on the page read"
+    },
+    {
+      "label": "Platforms",
+      "a": "iOS, Android, Tizen; Chrome, Firefox, Safari; macOS, Windows; Roku, tvOS, Android TV, Samsung",
+      "b": "Chromium, Firefox and WebKit on Linux, macOS and Windows"
+    },
+    {
+      "label": "Languages",
+      "a": "Through Appium clients and drivers; not itemized on the page read",
+      "b": "TypeScript, Python, .NET and Java"
+    },
+    {
+      "label": "Test tooling",
+      "a": "Drivers, clients and plugins",
+      "b": "Playwright Test, Trace Viewer, auto-wait, parallelism and sharding, test generator, MCP"
+    },
+    {
+      "label": "Scope",
+      "a": "Mobile, browser, desktop and TV app automation",
+      "b": "Browser automation across three engines"
+    },
+    {
+      "label": "Main strength",
+      "a": "Breadth of targets under one automation approach",
+      "b": "Test tooling built around a single browser automation API"
+    },
+    {
+      "label": "Main limit",
+      "a": "The page read does not name a license",
+      "b": "No mobile app or TV targets are listed"
+    },
+    {
+      "label": "Best for",
+      "a": "Teams testing apps on phones, TVs or desktops",
+      "b": "Teams testing browser-based products"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Which surfaces each framework drives",
+      "text": [
+        "Appium's documentation lists a wide set of targets: iOS, Android and Tizen on mobile, Chrome, Firefox and Safari on the web, macOS and Windows on the desktop, and Roku, tvOS, Android TV and Samsung on television. That spread is the reason a studio with a mobile build, a smart TV build and a desktop launcher can consider one framework.",
+        "Playwright is narrower by design. It drives Chromium, Firefox and WebKit on Linux, macOS and Windows through one API. There is no phone, console or TV target in its record. For a browser game, a web store or a launcher's web views, that narrower focus is the whole point."
+      ]
+    },
+    {
+      "h2": "Languages and test code",
+      "text": [
+        "Playwright states support for TypeScript, Python, .NET and Java, so a team can write tests in the language it already uses for tools. One API across three browser engines also means a test written once can run against each engine without a rewrite, which is useful when a web build has to behave in Safari as well as Chrome.",
+        "Appium organizes its world around drivers and clients rather than naming a fixed language list on the page read. In practice a team picks a client library for its language and a driver for each platform, and the ecosystem supplies plugins around them. Confirm the client you need before planning the suite."
+      ]
+    },
+    {
+      "h2": "Support around a test run",
+      "text": [
+        "Playwright ships tooling that surrounds the test itself: Playwright Test as the runner, a Trace Viewer for inspecting a failure, auto-wait with web-first assertions, parallelism and sharding for speed, a test generator and Playwright MCP for AI agent workflows. A team that wants one install to cover writing, running and debugging has most of it in the box.",
+        "Appium's feature list is more modular: drivers, clients and plugins. That modularity is how it reaches so many platforms, because each target is handled by a driver rather than folded into one engine. The trade is that assembling the stack is part of the job, and the pieces come from the wider ecosystem."
+      ]
+    },
+    {
+      "h2": "Licensing and cost, as far as the pages go",
+      "text": [
+        "Neither page states a price. Appium's docs describe an open-source project, and the copyright line names the OpenJS Foundation and Appium contributors, but the license itself is not named on the page read. Playwright's homepage carries a Microsoft copyright notice and no price; its free option is not stated in the record either.",
+        "That gap matters for procurement more than for engineering. Neither page describes a paid tier or a sales process, but a legal review will want the actual license text from the repository. The pages reviewed are documentation and marketing, not license documents, so treat the terms as something to confirm at the source."
+      ]
+    },
+    {
+      "h2": "Fitting either into a game QA stack",
+      "text": [
+        "A mobile game with a companion website or a store page can use both without overlap. Appium covers the client on iOS and Android, including TV targets if the game ships on a smart TV platform. Playwright covers the browser surfaces around the game, such as account management, patch notes or a web store, and its trace tooling helps when a checkout flow fails.",
+        "The decision is therefore about the surface, not the brand. List the targets your QA plan must cover, mark which are apps and which are browser pages, and the split usually falls out. A team with only browser targets has little reason to assemble Appium's drivers; a team with only app targets has no use for WebKit coverage."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is Appium only for mobile apps?",
+      "a": "No. Its documentation lists iOS, Android and Tizen alongside Chrome, Firefox, Safari, macOS, Windows, Roku, tvOS, Android TV and Samsung. The name suggests phones, but the platform list is broader than mobile alone."
+    },
+    {
+      "q": "Does Playwright work with Safari?",
+      "a": "Playwright drives WebKit, the engine behind Safari, on Linux, macOS and Windows. The record lists Chromium, Firefox and WebKit rather than naming Safari as a browser, so the coverage is through the engine."
+    },
+    {
+      "q": "What does Appium cost?",
+      "a": "Pricing is not stated on the opened page, which describes Appium as an open-source project and ecosystem. The page read does not name a license, so confirm the terms in the project repository before relying on them for a commercial product."
+    },
+    {
+      "q": "Can Playwright test a smart TV app?",
+      "a": "No target of that kind appears in its record. Playwright covers Chromium, Firefox and WebKit on Linux, macOS and Windows. Appium is the one in this pair that lists Roku, tvOS and Android TV among its platforms."
+    },
+    {
+      "q": "Which one has a built-in test runner?",
+      "a": "Playwright lists Playwright Test as part of its tooling, along with a Trace Viewer and a test generator. Appium's record lists drivers, clients and plugins, with the test runner coming from the surrounding ecosystem rather than the project page."
+    },
+    {
+      "q": "Do the two overlap on browsers?",
+      "a": "Yes, partly. Appium lists Chrome, Firefox and Safari among its platforms, while Playwright covers Chromium, Firefox and WebKit. A browser-only project can choose either, and the deciding factors are the test tooling and the language support rather than reach."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "The Appium docs describe Appium as an open-source project and ecosystem of related software.",
+      "url": "https://appium.io/docs/en/latest/"
+    },
+    {
+      "fact": "The page lists supported platforms including iOS, Android, Tizen, Chrome, Firefox, Safari, macOS, Windows, Roku, tvOS and Android TV.",
+      "url": "https://appium.io/docs/en/latest/"
+    },
+    {
+      "fact": "The page attributes copyright to 'OpenJS Foundation and Appium contributors' and links the project at github.com/appium/appium.",
+      "url": "https://appium.io/docs/en/latest/"
+    },
+    {
+      "fact": "Pricing is not stated on the opened page.",
+      "url": "https://appium.io/docs/en/latest/"
+    },
+    {
+      "fact": "The Playwright homepage describes it as a browser automation framework for testing, scripting and AI agent workflows.",
+      "url": "https://playwright.dev"
+    },
+    {
+      "fact": "The homepage copyright notice reads 'Copyright © 2026 Microsoft'.",
+      "url": "https://playwright.dev"
+    },
+    {
+      "fact": "The homepage states support for TypeScript, Python, .NET and Java, and for Chromium, Firefox and WebKit.",
+      "url": "https://playwright.dev"
+    },
+    {
+      "fact": "Pricing is not stated on the opened homepage.",
+      "url": "https://playwright.dev"
+    }
+  ]
+}

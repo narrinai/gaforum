@@ -1,0 +1,160 @@
+{
+  "slug": "how-to-choose-a-trust-and-safety-moderation-platform",
+  "title": "How to Choose a Trust and Safety Moderation Platform for Games in 2026",
+  "description": "Choose a moderation platform by the surfaces it covers, its split between automation and human review, the billing unit and the evidence for accuracy claims.",
+  "kind": "Playbook",
+  "topic": "Game development",
+  "published": "2026-12-13",
+  "intro": "A trust and safety moderation platform is the system that watches player behavior, flags what breaks the rules and decides whether software or a person acts. Games need it across several surfaces at once: voice chat, text, images, usernames and player reports. Modulate sells ToxMod for voice moderation plus a speech API, GGWP sells a community operations platform with an optional human review team, and Sightengine sells a content moderation API billed per operation. This guide orders the checks from surfaces to contract.",
+  "key_takeaways": [
+    "Map every surface you moderate before comparing products, because voice, text and images are often sold as separate products.",
+    "Decide which calls the system may make alone and which need a human, then check that the product supports that split.",
+    "Compare the billing unit, whether it is an hour of audio, a moderation operation or a quote.",
+    "Treat accuracy percentages as vendor claims and ask for the test conditions behind them.",
+    "Run the platform in shadow mode before it acts on live players."
+  ],
+  "sections": [
+    {
+      "h2": "Map the surfaces you have to cover",
+      "paras": [
+        "Start with a list of places players can break a rule: text chat, voice chat, usernames, images, video, player reports and any Discord server you run. GGWP describes its platform as covering chat, voice, images, usernames, player reports and Discord. Modulate's ToxMod covers voice, with the Velma API adding speech-to-text, emotion detection, language detection, deepfake and synthetic voice detection, and PII or PHI redaction. Sightengine covers photos, videos and text, with nudity, violence and offensive content detection, audio moderation, OCR and QR moderation, and AI content detection.",
+        "Most studios do not need every surface on day one. Rank them by harm and by volume. Voice is usually the hardest to review after the fact, because there is no text log to search, which is why a voice product sits at the center of the Modulate record. Images and video are the specialty of Sightengine's API. Reports are a workflow problem as much as a detection problem."
+      ]
+    },
+    {
+      "h2": "Split what the software decides from what a person decides",
+      "paras": [
+        "GGWP lists frontline real-time detection, behavior pattern analysis, decision automated enforcement, safeguard high-risk detection, a console dashboard and Managed Moderation with a human review team. That is a product that can act on its own and can also hand work to people. Modulate's ToxMod is voice moderation, with tiers that scale the number of voice hours. Sightengine returns an assessment through an API, and the action is yours to build.",
+        "Write the decision matrix before the demos: which rule triggers an automatic mute, which triggers a queue for review, which only produces a note. Then check that each product can express those three outcomes. A system that only flags leaves your team doing all the work; a system that only acts will eventually ban someone for a false positive, and the appeal is your problem."
+      ]
+    },
+    {
+      "h2": "Check the content types and the languages",
+      "paras": [
+        "Sightengine's record lists nudity and violence detection, offensive content moderation, text moderation, audio moderation, OCR text moderation inside images, QR moderation and AI content detection. Modulate lists speech-to-text, emotion detection, deepfake and synthetic voice detection, language detection and PII or PHI redaction. GGWP's record covers chat, voice, images, usernames, reports and Discord.",
+        "Ask each vendor for the language list and the accent coverage, then test with real clips from your own community. A model trained on one region's slang will read another region's banter differently, and a voice model that misses code words is worse than none because it produces a false sense of coverage."
+      ]
+    },
+    {
+      "h2": "Understand what the invoice is counted in",
+      "paras": [
+        "Modulate's API is self-serve and pay-as-you-go per hour of audio processed, with batch and streaming rates. Its ToxMod tiers are priced monthly by voice hours: Starter at $0 with 1,500 included hours one time and 7.5 cents per additional hour, Epic at $5,000 for 50,000 hours, Legendary at $10,000 for 100,000 hours, Mythic at $20,000 for 200,000 hours, and a Custom tier above that.",
+        "Sightengine prices per operation: a free tier of 2,000 operations per month, plans at $29 and $99 per month, additional operations at $0.002 and a custom plan. Its $29 plan supports videos up to 50MB and does not include live-stream support, which matters if you plan to moderate a stream rather than uploaded clips. GGWP publishes no prices and offers a demo.",
+        "Put your own volume against those units. A voice hour and an image operation are not the same thing, and a monthly tier that includes 50,000 hours is a different commitment from a pay-as-you-go rate. Ask what happens when a month runs over the included volume."
+      ]
+    },
+    {
+      "h2": "Ask for evidence behind the accuracy claims",
+      "paras": [
+        "GGWP's record states 99% AI moderation accuracy, more than 3 billion monthly interactions processed and 91% of scanned content cleared automatically. Those are vendor claims, and they are worth asking about in detail: which data set, which languages, which surfaces, and what counts as an error. Modulate's ToxMod page states that the product reduces churn and increases average engagement per user, which is also a vendor claim rather than an independent measurement.",
+        "You do not need to disbelieve the numbers. You need to know whether they were produced on a community like yours. Ask for the false positive and false negative rates on voice, on text and on images separately, and ask how the vendor measures them in production. A single accuracy figure across all surfaces hides the one that matters to your players."
+      ]
+    },
+    {
+      "h2": "Run a shadow-mode pilot",
+      "paras": [
+        "Shadow mode runs the model on real content and records the decisions without acting on them. It is the only way to see the false positive rate before a player is affected, and it turns a vendor comparison into a test on your own community."
+      ],
+      "list": [
+        "Week 1: choose one surface, usually text chat, and one title, and load a week of historical messages.",
+        "Week 2: run the system in shadow mode, where it records what it would have actioned and takes no action.",
+        "During week 2: have a moderator review a sample of 100 decisions and mark each as correct, wrong or unclear.",
+        "Week 3: turn on the queue for human review only, with automatic action still off, and measure the time to clear the queue.",
+        "Week 4: enable automatic action for one low-risk rule and watch the appeal rate."
+      ],
+      "ordered": true,
+      "after": [
+        "Shadow mode is the cheapest test in the whole purchase. It shows the error rate without exposing a player to a wrong ban, and it tells your moderators whether the queue fits their week."
+      ]
+    },
+    {
+      "h2": "Check data handling, appeals and the human cost",
+      "paras": [
+        "Voice moderation means audio leaves your game and reaches a vendor. Ask where it is processed, how long it is retained and whether it is used to train models. Modulate lists PII and PHI redaction as an API capability, which is relevant if support calls or voice chat carry personal data. GGWP's about page lists eight locations, including San Francisco, London and Barcelona, which matters for where review staff sit.",
+        "Then write the appeal path. Who reads it, how long a player waits, how a ban is lifted and how the decision is recorded. Managed Moderation can fill a gap in coverage, but it does not remove the need for someone inside your studio who owns the rules."
+      ]
+    },
+    {
+      "h2": "Settle the contract questions",
+      "paras": [
+        "The contract should answer these lines in writing before the pilot ends, because each one decides what the invoice will look like in a busy month."
+      ],
+      "list": [
+        "Which surfaces are included at the quoted price, and which are add-ons?",
+        "What is the included volume, the overage rate and the notice period?",
+        "Which languages are supported, and who tests them?",
+        "Where is audio and text processed, and how long is it retained?",
+        "What accuracy figures are written into the contract, if any?",
+        "Who reviews appeals, and what is the response time?",
+        "What happens to the data if the contract ends?"
+      ],
+      "ordered": false
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do we need voice moderation or is text enough?",
+      "a": "It depends on where the harm lands. GGWP covers chat, voice, images, usernames and reports. Modulate's ToxMod is built around voice, and its API adds transcription and redaction. If your community uses voice chat for team play, text-only tools will miss the channel where much of the abuse happens. Start with one surface in shadow mode and expand when the queue is under control."
+    },
+    {
+      "q": "How do per-hour and per-operation prices compare?",
+      "a": "They measure different things. Modulate bills voice by the hour of audio processed, with ToxMod tiers that include a monthly number of hours. Sightengine bills operations, with a free tier of 2,000 per month and additional operations at $0.002. Convert both to your own monthly volume before comparing, and include the overage rate, because that is the number a busy month will use."
+    },
+    {
+      "q": "What is shadow mode and why does it matter?",
+      "a": "Shadow mode runs the model on real content and records the decisions without acting on them. You get a false positive sample before a player is affected. Give a moderator 100 decisions to grade, then repeat after tuning. It is also the fair way to compare two vendors, because both are tested against the same week of your community rather than against their own demo data."
+    },
+    {
+      "q": "Can a vendor's human review team replace our moderators?",
+      "a": "Partly. GGWP offers Managed Moderation alongside its software, which can cover nights and weekends or a language your team does not speak. It does not own your rules. Keep a named person inside the studio for policy, appeals and the final call, and write the escalation path into the contract so the boundary is clear before the first difficult case."
+    },
+    {
+      "q": "How should we test accuracy claims?",
+      "a": "Ask for the rates by surface and language, not one combined figure. GGWP states 99% accuracy on its site; Modulate states that ToxMod reduces churn. Treat both as claims until you have graded 100 decisions of your own. Then ask how the vendor measures accuracy in production and whether you can see that dashboard."
+    }
+  ],
+  "related_categories": [
+    "best-trust-and-safety-moderation-software-for-games",
+    "best-player-support-software-for-games"
+  ],
+  "related_guides": [
+    "how-to-moderate-a-discord-server"
+  ],
+  "sources": [
+    {
+      "title": "Modulate homepage",
+      "url": "https://www.modulate.ai/",
+      "publisher": "Modulate"
+    },
+    {
+      "title": "Modulate API pricing",
+      "url": "https://www.modulate.ai/api-pricing",
+      "publisher": "Modulate"
+    },
+    {
+      "title": "Modulate ToxMod pricing",
+      "url": "https://www.modulate.ai/toxmod-pricing",
+      "publisher": "Modulate"
+    },
+    {
+      "title": "GGWP homepage",
+      "url": "https://www.ggwp.com/",
+      "publisher": "GGWP"
+    },
+    {
+      "title": "GGWP about",
+      "url": "https://www.ggwp.com/about",
+      "publisher": "GGWP"
+    },
+    {
+      "title": "Sightengine homepage",
+      "url": "https://sightengine.com",
+      "publisher": "Sightengine"
+    },
+    {
+      "title": "Sightengine pricing",
+      "url": "https://sightengine.com/pricing",
+      "publisher": "Sightengine"
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "slug": "how-to-choose-a-live-production-switcher",
+  "title": "How to Choose a Live Production Switcher in 2026",
+  "description": "Choose a live production switcher by input count, operating system, show elements and rehearsal plan, with vMix, OBS Studio and Blackmagic ATEM as examples.",
+  "kind": "Playbook",
+  "topic": "Livestreaming",
+  "published": "2026-12-13",
+  "intro": "A live production switcher is the tool that decides which camera, replay or graphic reaches the stream, and the first decision is whether that tool runs as software on a computer or as hardware in a rack. vMix is a Windows software mixer and switcher, OBS Studio is free and open source software for recording and streaming, and Blackmagic ATEM is a line of hardware switchers controlled through ATEM Software Control. This guide takes the checks in the order that rules options out: inputs, machine, show elements, signals, audio and rehearsal.",
+  "key_takeaways": [
+    "Count the inputs and outputs your largest show needs, then add one spare, because a port short is the failure that appears on the day.",
+    "Check the operating system before the feature list, since vMix is Windows software and OBS runs on Windows 10 and 11, macOS 13 or newer and Linux.",
+    "Write down the elements that must be live, such as replay, titles, keying and multi-view, and test each one on the actual machine.",
+    "Rehearse with the real cameras, the real network and the person who will operate the show.",
+    "Price the whole signal path, not only the licence or the box."
+  ],
+  "sections": [
+    {
+      "h2": "Decide between software and a hardware switcher",
+      "paras": [
+        "vMix describes itself as a live streaming and live production software video mixer and switcher for Windows. OBS Studio is free and open source software for video recording and live streaming, and it builds scenes from multiple sources such as window captures, browser windows, webcams and capture cards. Blackmagic ATEM is hardware: the ATEM Constellation line runs from a 1 M/E model with 10 inputs to a 4 M/E 4K Plus model with 80 inputs, and it ships with the free ATEM Software Control, with an optional ATEM Advanced Panel.",
+        "The practical difference is where a failure can happen. Software depends on a computer, its graphics card and its operating system; hardware depends on power, cabling and the rack. A small stream from one laptop leans toward software. A venue with a fixed gallery and a crew leans toward a hardware switcher with a control panel. Many productions use both, with software for graphics and hardware for the main cut."
+      ]
+    },
+    {
+      "h2": "Count inputs, outputs and layers before anything else",
+      "paras": [
+        "Count every source that must be visible at once: cameras, game feeds, a guest on a video call, a replay machine, a title layer and a backup. Then count what leaves the switcher: the program feed, a clean feed for a second language, a recording and a stream. Write the numbers down for your largest show, not the average one.",
+        "The ATEM range shows why the count matters: the smallest Constellation model has 10 inputs and the largest has 80, so the model you pick fixes the ceiling. Software switchers are bounded by the computer instead of the chassis, but every added capture device, NDI source or browser source still costs processing power. A switcher that handles the average show and drops frames on the launch stream has failed at the only moment that mattered."
+      ]
+    },
+    {
+      "h2": "Check the machine and the operating system",
+      "paras": [
+        "vMix runs on Windows. OBS supports Windows 10 and Windows 11, macOS 13.0 or newer, and Linux, which makes it the option for a mixed fleet of laptops and desktops. ATEM is hardware with ATEM Software Control, so the computer requirement is lighter but the rack requirement is real.",
+        "Take the minimum specification from the vendor and double the memory in your own head. A review machine on a clean desk is not the same as a production laptop with a browser, a chat client and a recording running. If the show machine is also someone's work laptop, the answer is usually a dedicated machine for the switcher."
+      ]
+    },
+    {
+      "h2": "List the show elements you cannot do without",
+      "paras": [
+        "vMix lists instant replay, video calls input, NDI and SRT inputs, and a GT Title Designer. The ATEM line lists DVEs, advanced chroma key, media players, multi-views, SuperSource and a built-in audio mixer. OBS builds scenes from captured windows, browser sources, webcams and capture cards, and encodes in H264 and AAC.",
+        "Turn those lists into a script. If the show needs a replay of the last goal, a lower third with the player's name and a picture-in-picture of the caster, then test exactly that sequence, in that order, on the machine and the cameras you will use. Feature lists are written for the demo; the script is written for the show."
+      ]
+    },
+    {
+      "h2": "Plan how signals travel and who joins remotely",
+      "paras": [
+        "Signal transport decides how far the cameras can sit from the switcher. vMix accepts NDI and SRT inputs and can take video calls as a source. OBS takes capture cards and browser sources, which covers a game capture, a remote guest through a browser and a webcam. ATEM takes hardware inputs, so each source needs a cable and a converter.",
+        "For a remote guest, ask what the guest has to install and what the operator has to monitor. A video call input that arrives with one audio path is simpler than a browser source that needs its own routing. Test with the actual guest network, because a home connection on a Friday night behaves differently from the office line used in the demo."
+      ]
+    },
+    {
+      "h2": "Work out the audio path",
+      "paras": [
+        "Audio is where small productions lose the most time. The ATEM Constellation lists a built-in audio mixer, which keeps the mix inside the switcher. vMix accepts video calls as an input, so guest audio arrives with the guest picture and has to be separated. OBS encodes H264 and AAC, and its audio routing lives in the scene rather than in a mixing desk.",
+        "Draw the audio path on one page: microphone, game sound, guest, music and the stream output. Mark where each one is muted, where it is monitored and who owns the fader. If nobody can answer those three questions, the switcher choice will not save the stream."
+      ]
+    },
+    {
+      "h2": "Price the licence, the box and the path",
+      "paras": [
+        "vMix shows a purchase option from $50 per month on its homepage and offers a free 60-day trial. OBS is free and open source, with no licence cost. The ATEM page does not list prices, includes ATEM Software Control and offers an optional ATEM Advanced Panel, so the cost arrives through a reseller quote for the model whose input count you need.",
+        "Add the parts that are not the switcher: capture devices, cables, converters, a control surface, a second monitor and the hours of the person who operates it. A free encoder with a paid capture card can cost more than a bundled software licence, and a hardware switcher without a trained operator is an expensive paperweight."
+      ]
+    },
+    {
+      "h2": "Rehearse with the real show",
+      "paras": [
+        "A rehearsal is not a demo with your own logo in the corner. It is the full chain, from the camera lens to the phone in a viewer's hand, run at the time of day the show will air."
+      ],
+      "list": [
+        "Build the scene or the input list from the run of show, not from the feature tour.",
+        "Connect every camera, capture device and remote guest at least a day before the event.",
+        "Record ten minutes and play it back on a different machine, checking audio sync and title legibility.",
+        "Run the full open, the middle segment and the close, including the moment where a source fails.",
+        "Pull one cable on purpose and time how long the operator needs to restore the picture.",
+        "Watch the stream on a phone and on a television, because graphics that read on a monitor may not read on either."
+      ],
+      "ordered": true,
+      "after": [
+        "A rehearsal that ends without a failure has not tested the recovery path. Schedule the deliberate fault while there is still time to change the setup."
+      ]
+    },
+    {
+      "h2": "Settle the spec sheet questions",
+      "paras": [
+        "Bring these questions to the final call and write the answers into the quote, so the specification and the invoice describe the same system."
+      ],
+      "list": [
+        "How many inputs are live at once, and how many are scaling converters?",
+        "Which codecs and protocols does the unit accept, and which are optional licences?",
+        "What is the minimum computer specification for the software option, and which operating systems are supported?",
+        "Does the price include control software, and what does the panel add?",
+        "What is the warranty and the repair route if the unit fails on a show day?",
+        "Can the operator be trained on the same model before the event?"
+      ],
+      "ordered": false
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can OBS replace a hardware switcher for a two-camera stream?",
+      "a": "For a simple cut between two cameras, often yes. OBS supports Windows 10 and 11, macOS 13 or newer and Linux, and builds scenes from capture cards, webcams and browser sources. What it does not include is a physical control panel or a rack of inputs. A two-camera stream with one operator fits software; a gallery with a crew and a replay operator fits hardware."
+    },
+    {
+      "q": "Do we need instant replay?",
+      "a": "If the show covers competitive play, replay is usually the feature that justifies an upgrade. vMix lists instant replay among its features; the ATEM record lists media players rather than a replay function. Ask for a demonstration of a replay built from your own camera angles, including how long it takes the operator to cue the clip under time pressure."
+    },
+    {
+      "q": "How much does a switcher cost?",
+      "a": "vMix shows purchase from $50 per month and a free 60-day trial. OBS is free and open source. Blackmagic does not list ATEM prices on the page read; the cost comes from a reseller and depends on the model, from a 1 M/E unit with 10 inputs to a 4 M/E 4K Plus with 80. Budget for capture devices and cabling on top."
+    },
+    {
+      "q": "What is the smallest setup that can run a tournament stream?",
+      "a": "One computer with a capture card for the game feed, one camera, a microphone and a switcher that can key a scoreboard. OBS covers that with browser sources and scenes, and it runs on Windows, macOS and Linux. Add a second operator before you add a second effects layer, because the person watching the stream catches more problems than the person pressing the buttons."
+    }
+  ],
+  "related_categories": [
+    "best-live-production-software",
+    "best-esports-broadcast-production-software"
+  ],
+  "related_guides": [
+    "how-to-stream-a-hybrid-event-or-game-showcase"
+  ],
+  "sources": [
+    {
+      "title": "vMix homepage",
+      "url": "https://www.vmix.com/",
+      "publisher": "vMix"
+    },
+    {
+      "title": "OBS Studio homepage",
+      "url": "https://obsproject.com/",
+      "publisher": "OBS Project"
+    },
+    {
+      "title": "ATEM Constellation",
+      "url": "https://www.blackmagicdesign.com/products/atemconstellation",
+      "publisher": "Blackmagic Design"
+    }
+  ]
+}

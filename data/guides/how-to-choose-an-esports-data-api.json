@@ -1,0 +1,136 @@
+{
+  "slug": "how-to-choose-an-esports-data-api",
+  "title": "How to Choose an Esports Data API in 2026",
+  "description": "Pick an esports data API by title coverage, billing unit, the free tier and usage terms, with PandaScore, GRID and Sportradar as three worked examples.",
+  "kind": "Playbook",
+  "topic": "Esports",
+  "published": "2026-12-13",
+  "intro": "An esports data API is the feed that puts schedules, live scores, match stats and odds inside your product, and the right one is the feed whose title coverage, billing unit and usage terms match the competitions you actually cover. Three vendors frame that decision differently. PandaScore sells a self-serve API with a free tier and published stats prices, GRID sells official data through commercial plans by audience, and Sportradar sells sports data through a sales conversation. This playbook turns those differences into questions you can put to every vendor in the same week.",
+  "key_takeaways": [
+    "List the titles and markets you must cover before opening any feature page, because coverage decides most of the shortlist.",
+    "Compare the billing unit as well as the total, since PandaScore prices stats per videogame per month while GRID and Sportradar quote per deal.",
+    "Use the free tier as a test bench for your own fixtures and payloads, not as a production plan.",
+    "Read the acceptable-use terms, because PandaScore bars betting-related usage from its stats plans.",
+    "Ask how a corrected result reaches your database, then test that path on a real match during the trial."
+  ],
+  "sections": [
+    {
+      "h2": "Begin with the competitions you must cover",
+      "paras": [
+        "Title coverage is the fastest way to shrink a shortlist. PandaScore describes its API as covering LoL, CS2, Dota 2 and more. GRID lists CS2, LoL, Dota 2, VALORANT and Rainbow Six Siege for its data feeds and widgets. Sportradar's opened pages describe a sports technology company working at the intersection of sports, media and betting, with API documentation at docs.sportradar.com, and do not name individual esports titles. Write your own list, mark each title as required or optional, and hold every vendor to that list rather than to a headline count.",
+        "Depth matters as much as breadth. PandaScore separates schedules and results, live stats, pre-match data and an odds feed, and it states that stats are available for LoL, CS2 and Dota 2. A vendor can cover your title and still miss the market you need, so ask for the field list per title before the demo. If your product only shows schedules and results, you may be buying a smaller slice of the API than the sales deck assumes."
+      ]
+    },
+    {
+      "h2": "Decide how official the source has to be",
+      "paras": [
+        "GRID calls itself an official esports live data platform for sportsbooks, prediction markets and media, and its record lists official data for five titles. That positioning matters when your product has to defend a result in public. PandaScore positions its data as an API with odds, schedules, results and static game data, and the record does not claim official status for any title. Sportradar sells sports data, odds, streaming and integrity services, which is a different center of gravity.",
+        "Ask each vendor, in writing, which rights holder supplies each title and what happens when those rights change hands. If your product shows a scoreboard to fans, an unofficial feed can be fine. If it settles a fantasy contest or feeds a broadcast lower third, the source of record belongs in the contract. This is also the question that separates a data vendor from a data reseller, and the answer rarely appears on the pricing page."
+      ]
+    },
+    {
+      "h2": "Read the pricing unit, not the headline",
+      "paras": [
+        "PandaScore is the only vendor in this guide with published stats prices. Stats plans start from 400€ and 1,000€ per videogame per month, annual plans carry a 10% discount, and every account begins on a free plan with 1,000 API requests per hour and no credit card required. The unit is per videogame, so the bill scales with the number of titles you cover rather than with the number of users you serve.",
+        "GRID sells commercial plans by audience, with separate tracks for rights holders, sportsbooks, prediction exchanges and media; the plans page shows no prices and access starts with a form. Sportradar does not publish pricing on the pages read and asks prospects to contact sales. Two quote-only vendors are not a problem, but two quotes that cover different scopes are. Send both the same brief: titles, fields, request volume and contract length."
+      ]
+    },
+    {
+      "h2": "Use the free tier as a test bench",
+      "paras": [
+        "PandaScore's free plan covers schedules, results and context data at 1,000 requests per hour. That is enough to build a fixtures page and to see how the payload is shaped, which is the part of an integration that takes the longest to get right. It is not a substitute for a stats plan when your product needs live stats, pre-match data or the odds feed.",
+        "Build a small harness during the trial: fetch tomorrow's fixtures for your two required titles, store the response, and compare it with the official schedule the next morning. Log missing matches, duplicates and fields you cannot map. Those logs are a better buying signal than any feature table, and they give the quote-only vendors something concrete to respond to."
+      ]
+    },
+    {
+      "h2": "Ask how a correction reaches your product",
+      "paras": [
+        "A live match produces more than one version of the truth: a map is paused, a result is overturned, a player is substituted. None of the three records states a correction policy, so the question has to go to the vendor. Ask whether the API exposes revisions, whether corrections arrive by polling or by a push message, and how long after an event the final record settles.",
+        "Then test it. During the trial, pick one match with a delay or a dispute and watch what the feed does. If the vendor cannot explain the path from a corrected result to your database, the gap will appear in production, usually on a weekend. The same question is worth asking about a cancelled match, because a fixture that stays live in your product after it was called off is a support ticket with a timestamp."
+      ]
+    },
+    {
+      "h2": "Check the usage terms against your product",
+      "paras": [
+        "PandaScore's pricing page states that customers with betting-related usage are not permitted to use its stats plans. For a product that touches betting, that line ends the evaluation; for a fantasy or media product, it may not apply at all. GRID and Sportradar both name sportsbooks and prediction markets among the audiences they serve, which makes the question easier to ask there.",
+        "The other half is display rights. Ask whether the data can be shown publicly, whether it can be stored and re-served, and what attribution the vendor requires. Those answers belong in the contract. A sales deck that says yes in a meeting is not a licence, and the difference becomes expensive after launch."
+      ]
+    },
+    {
+      "h2": "Run a two-week trial on one product surface",
+      "paras": [
+        "Pick a single screen that exercises the whole feed, such as a match page with a score, a stats panel and an odds line. Building one screen across three vendors teaches you more than three demos, because the same fields have to be mapped three times."
+      ],
+      "list": [
+        "Days 1 and 2: write the list of required titles and fields, and mark which fields are must-have.",
+        "Day 3: request trial access from every vendor and read the documentation before writing code.",
+        "Days 4 to 6: build the match page against each API.",
+        "Day 7: compare the same live match across the vendors, field by field.",
+        "Days 8 to 11: run the page through a full match week and log gaps, duplicates and corrections.",
+        "Day 12: ask each vendor for a written quote at your expected volume for the required titles.",
+        "Day 14: score coverage, correction handling, terms and total cost, in that order."
+      ],
+      "ordered": true,
+      "after": [
+        "The log is the deliverable. A vendor that answered every question in the meeting but failed a match week has told you more than the meeting did."
+      ]
+    },
+    {
+      "h2": "Match the commercial model to your stage",
+      "paras": [
+        "A self-serve API with a published price and a free tier suits a small team that needs to ship a schedule feature this quarter. A quote-only vendor suits a company that already knows its volume, can wait for a contract and needs the rights conversation that comes with an enterprise deal. Neither model is better in the abstract; they fit different amounts of procurement patience.",
+        "One pragmatic path is to start on the published tier for the features it covers and keep the quote-only vendors for the day a broadcast, betting or rights-holding customer asks for official data. Write that plan down, including the trigger that would move you, so the decision is not remade from scratch at each renewal. The date on the trigger matters as much as the trigger itself."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many esports titles does an API need to cover?",
+      "a": "Only the ones your product shows. PandaScore's record lists LoL, CS2, Dota 2 and more, with stats for LoL, CS2 and Dota 2. GRID lists five titles for its data feeds. Sportradar's opened pages do not name individual esports titles. Write a required list, check the fields per title, and ignore counts that include games your audience never opens."
+    },
+    {
+      "q": "Is the free plan enough to run a live scoreboard?",
+      "a": "For development, usually yes. PandaScore's free plan includes schedules, results and context data at 1,000 requests per hour, which covers building and testing a fixtures or results screen. Live stats, pre-match data and the odds feed sit on the paid plans, which start from 400€ per videogame per month, so a production scoreboard with live numbers needs a quote."
+    },
+    {
+      "q": "How do we compare a published price with a vendor that only quotes?",
+      "a": "Give both vendors the same written scope: the same two titles, the same fields, the same monthly request volume and a one-year term. Ask the quote-only vendor to break the number down per title so it can sit beside PandaScore's per-videogame price. If a vendor will not break it down, treat the total as an unknown rather than as a comparable figure."
+    },
+    {
+      "q": "What should the contract say about data corrections?",
+      "a": "It should say how a corrected result reaches you, how quickly, and whether historical data is revised. Ask for the revision field or message format, the expected settlement window after a match, and a contact for disputes. Test the path during the trial with one delayed match. A vendor that cannot describe its correction process will let errors reach your users first."
+    }
+  ],
+  "related_categories": [
+    "best-esports-data-apis",
+    "best-esports-analytics-and-coaching-software"
+  ],
+  "related_guides": [],
+  "sources": [
+    {
+      "title": "PandaScore homepage",
+      "url": "https://www.pandascore.co/",
+      "publisher": "PandaScore"
+    },
+    {
+      "title": "PandaScore pricing",
+      "url": "https://www.pandascore.co/pricing",
+      "publisher": "PandaScore"
+    },
+    {
+      "title": "GRID plans",
+      "url": "https://grid.gg/plans/",
+      "publisher": "GRID eSports GmbH"
+    },
+    {
+      "title": "GRID about",
+      "url": "https://grid.gg/company/about/",
+      "publisher": "GRID eSports GmbH"
+    },
+    {
+      "title": "Sportradar contact",
+      "url": "https://sportradar.com/contact/",
+      "publisher": "Sportradar AG"
+    }
+  ]
+}

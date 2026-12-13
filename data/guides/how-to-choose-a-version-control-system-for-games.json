@@ -1,0 +1,133 @@
+{
+  "slug": "how-to-choose-a-version-control-system-for-games",
+  "title": "How to Choose a Version Control System for Games in 2026",
+  "description": "Pick a version control system for games by file size, locking, engine integration and cost, with Perforce Helix Core, Unity Version Control and Anchorpoint.",
+  "kind": "Playbook",
+  "topic": "Game development",
+  "published": "2026-12-13",
+  "intro": "A version control system for games is the store that holds every build, asset and code change, plus the rules that decide who may change which file. Game projects stress those rules in ways web projects rarely do: multi-gigabyte binaries, artists and engineers editing the same scene, and build pipelines that pull the whole history. Perforce Helix Core, Unity Version Control and Anchorpoint take different routes through that problem. This guide compares them on the decisions that cause the most pain after migration.",
+  "key_takeaways": [
+    "Count the binary assets in your project first, because file size and locking drive more of the choice than branching style.",
+    "Test locking with two artists on the same asset before you migrate, not after.",
+    "Check that your engine and build pipeline are supported by the vendor's own integration list.",
+    "Compare entry terms on user count and storage, then ask what the bill becomes at twice the team.",
+    "Rehearse the migration on one project and keep the old repository read-only until the new one is proven."
+  ],
+  "sections": [
+    {
+      "h2": "Start from the files you actually commit",
+      "paras": [
+        "The first question is not which system is better. It is what your repository contains. A project with code, configs and a few textures behaves well in any modern system. A project with uncompressed textures, animation caches, audio masters and level files measured in gigabytes needs a store built for large binaries and a transfer method that does not copy the whole file for a small change.",
+        "Each vendor in this guide addresses that differently. Perforce describes P4 as a version control platform for code and large digital assets, with delta transfers among its features. Anchorpoint describes itself as a Git-based version control tool for 3D and real-time production files, with large file support listed on its site. Unity Version Control describes speed working with large files and binaries as one of its features. Count your asset types, note the largest files and the daily change volume, and use that profile as the input to every demo."
+      ]
+    },
+    {
+      "h2": "Choose between a centralized store and a Git-based model",
+      "paras": [
+        "Perforce Helix Core is a centralized system: the server holds the history and clients check out what they need. Its feature list includes streams, which give teams separate lines of development without copying the whole depot. That model suits a studio where a level designer needs one map and an engineer needs the whole code tree, and where nobody wants a full clone on a laptop.",
+        "Anchorpoint keeps Git as the underlying store but adds a desktop layer for 3D files, with selective checkout and file locking. Unity Version Control describes itself as engine-agnostic and says it works with Unity and Unreal, and its page adds that it works with any engine. The practical difference is who administers the system: a centralized server needs someone to run it or a cloud subscription to replace that person, while a Git-based tool leans on hosted Git services such as GitHub, GitLab, Azure DevOps and Gitea, which Anchorpoint lists."
+      ]
+    },
+    {
+      "h2": "Test locking on a real asset",
+      "paras": [
+        "Two people editing the same scene is the classic way to lose a day. Locking prevents it, but only if the lock is enforced and visible. Perforce lists exclusive file locking. Unity Version Control lists Smart Locks. Anchorpoint lists file locking next to selective checkout. The names differ, and the behaviour under a dropped connection or a crashed editor differs too.",
+        "Run a test with two machines and one asset. Lock the file on machine A, open it on machine B and see what the tool says. Then close the editor on A without releasing the lock and check whether B can break it and who is told. Repeat with a file type your artists use every day, not a placeholder. The result tells you more than a feature list, and it takes less than an hour."
+      ]
+    },
+    {
+      "h2": "Check engine and pipeline integrations",
+      "paras": [
+        "A version control system that fights the engine costs time every day. Perforce lists integrations with GitHub, GitLab, Bitbucket, Jenkins, Unity, Unreal Engine, Visual Studio, Jira, Maya and Slack. That is a broad list and it covers the build and art tools most studios already run. Anchorpoint supports Unreal Engine, Unity and Godot, connects to GitHub, GitLab, Azure DevOps and Gitea, and lists Unreal Game Sync for Git among its features.",
+        "Unity Version Control is the narrowest on paper, since it comes from Unity, but its page says it works with Unity and Unreal and adds that it works with any engine. Ask each vendor for the exact version of the integration and the last update date. Then test the one path your team uses most: opening a project, checking out a file and submitting a change from inside the editor. A plugin that exists but lags the engine release is a support ticket waiting to happen."
+      ]
+    },
+    {
+      "h2": "Decide where the repository lives",
+      "paras": [
+        "Hosting location affects latency, control and the security review. Perforce offers P4 Cloud for teams that do not want to run a server, and lists proxy and edge servers for teams that do, which helps when artists sit far from the main data center. Unity Version Control says it can be deployed anywhere, lists on-prem seats and says its management sits in the Unity Hub, which reduces the number of admin consoles a team has to learn.",
+        "Anchorpoint ships desktop apps for Windows and macOS and relies on an external Git server, so the data lives wherever that server lives. For a studio with strict data rules, that can be an advantage because the storage is a service you already control. For a small team, it is one more account to manage. Write down where the master copy sits, who can read it and which region it is in, then check that answer against your publisher or platform requirements."
+      ]
+    },
+    {
+      "h2": "Compare entry terms on the same basis",
+      "paras": [
+        "Perforce says P4 is free for up to 5 users and 20 workspaces, and lists P4 Cloud at 'only $39/user/month' for teams under 100. Those are concrete terms and they make the entry point easy to calculate. Unity Version Control says it includes a free tier with three free seats and 5 GB-hour of storage, and that after the fourth user customers pay monthly per seat. Anchorpoint offers a 14-day free trial download, and its plan names and prices are not stated on the page.",
+        "Put the three on one line: free seats, storage included, price per seat and the team size where the price changes. Then add the costs the pages do not show, such as server administration, storage overage and migration time. A free tier with three seats is generous for a game jam and tight for a studio of eight. The number that matters is the bill at your team size next year, not the headline at sign-up."
+      ]
+    },
+    {
+      "h2": "Migrate in five stages",
+      "paras": [
+        "A migration that starts with the whole studio creates a week of confusion. Move one project first, keep the old repository read-only and give people a place to ask questions."
+      ],
+      "list": [
+        "Inventory the repository: file types, largest files, total size and the folders that change daily.",
+        "Create the new project structure and import code first, then assets, then the build scripts.",
+        "Run the locking test and the editor integration test on the migrated project with two artists and one engineer.",
+        "Freeze the old repository read-only and run one full build from the new one before anyone else moves.",
+        "Set a two-week overlap where the old history stays readable, then archive it and record where it lives."
+      ],
+      "ordered": true,
+      "after": [
+        "Keep the migration inventory. It is the document you will need when a large asset fails to import or when someone asks why a folder was left behind."
+      ]
+    },
+    {
+      "h2": "Final checklist before you commit",
+      "paras": [
+        "Bring these answers to the last meeting and attach them to the contract or the internal decision record."
+      ],
+      "list": [
+        "The locking test passed with the file types your artists use daily.",
+        "The engine integration works on the version you ship, checked inside the editor.",
+        "The price at your current team size and at twice that size is written down.",
+        "The storage allowance and the overage rate are confirmed.",
+        "The location of the master copy and the region it sits in are recorded.",
+        "A named administrator owns accounts, permissions and backups.",
+        "A rollback plan exists for the first month after migration."
+      ],
+      "ordered": false
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is Git enough for a game project with large assets?",
+      "a": "Git can hold large files, but the experience depends on the layer on top. Anchorpoint keeps Git as the store and adds selective checkout, file locking and large file support for 3D and real-time files, which addresses the usual complaints. A plain Git server without those features will struggle when two artists edit the same scene. Test locking and a large file import before you decide, and check which Git host you would use."
+    },
+    {
+      "q": "What does Perforce cost for a small team?",
+      "a": "Perforce says P4 is free for up to 5 users and 20 workspaces, and lists P4 Cloud at 'only $39/user/month' for teams under 100. That gives a clear entry point for a small studio and a per-seat figure once you pass the free limit. Ask what storage is included in P4 Cloud and what the rate becomes above 100 users, since the published line stops at that boundary."
+    },
+    {
+      "q": "Can we keep using Unity if we choose a non-Unity version control system?",
+      "a": "Yes. Perforce lists a Unity integration, and Anchorpoint supports Unity alongside Unreal Engine and Godot. Unity Version Control is engine-agnostic according to its page, which says it works with Unity and Unreal and with any engine. The integration is the part to test: open a project, check out an asset and submit a change from inside the editor on the exact engine version you ship."
+    },
+    {
+      "q": "How long should a migration take?",
+      "a": "Plan for one project and one month, with a read-only overlap afterwards. Import code first, then assets, then build scripts, and run the locking and editor tests before the rest of the team moves. A full studio migration in a single weekend leaves no room for a failed import. Keep the old repository readable for at least two weeks so people can compare history while they learn the new workflow."
+    }
+  ],
+  "related_categories": [
+    "best-version-control-for-game-development",
+    "best-game-ci-cd-and-build-tools"
+  ],
+  "related_guides": [],
+  "sources": [
+    {
+      "title": "Perforce Helix Core",
+      "url": "https://www.perforce.com/products/helix-core",
+      "publisher": "Perforce Software Inc."
+    },
+    {
+      "title": "Unity Version Control",
+      "url": "https://unity.com/solutions/version-control",
+      "publisher": "Unity Technologies"
+    },
+    {
+      "title": "Anchorpoint homepage",
+      "url": "https://anchorpoint.app",
+      "publisher": "Anchorpoint Software GmbH"
+    }
+  ]
+}

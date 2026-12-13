@@ -1,0 +1,295 @@
+{
+  "slug": "capframex",
+  "subject": "CapFrameX",
+  "subject_site": "https://www.capframex.com/",
+  "title": "CapFrameX Alternatives in 2026",
+  "published": "2026-12-13",
+  "description": "Eleven PC benchmarking tools to weigh against CapFrameX, from PresentMon and NVIDIA FrameView to 3DMark, Cinebench, AIDA64 and PCMark 10, with pricing notes.",
+  "category": "best-pc-benchmarking-software",
+  "intro": "CapFrameX is a free Windows tool for capturing and analyzing frametimes, built on Intel's PresentMon and using RivaTuner Statistics Server for its overlay. It records sensor data, plots frame pacing and shares results through the cloud, and the stable release on its download page is 1.9.1. Teams look past it when they need a standardized score they can compare across machines, when they benchmark hardware other than a gaming GPU, or when they want a vendor-run test rather than their own capture. This page lists eleven PC benchmarking tools that cover those gaps and notes what each one measures.",
+  "why_switch": [
+    "CapFrameX captures frametimes on Windows only, so a lab that also tests macOS, Linux, iOS or Android needs other tools.",
+    "It analyzes frames from your own game sessions rather than running a fixed workload, so its output is not a comparable score across machines.",
+    "The installer and the portable build both need the .NET 10.0 Desktop Runtime (x64) on every test rig.",
+    "Results stay in the app's own analysis and cloud sharing, while procurement and press often want a widely cited benchmark score.",
+    "It does not measure storage throughput, CPU render performance or office application speed, so a full system review needs extra tools."
+  ],
+  "picks": [
+    {
+      "slug": "presentmon",
+      "name": "PresentMon",
+      "site": "https://github.com/GameTechDev/PresentMon",
+      "best_for": "Raw frametime capture at the source",
+      "pricing": "Pricing is not stated on the repository page; the source is published on GitHub with a LICENSE.txt file.",
+      "free_plan": "Unknown",
+      "note": "PresentMon is the capture layer underneath CapFrameX, published under the GameTechDev organisation on GitHub. Running it directly yields raw CPU, GPU and display frame durations across DirectX, OpenGL and Vulkan for desktop and UWP apps, with no analysis layer on top. The gain is a smaller footprint and full control over reporting. What you lose is the plotting, sensor recording and cloud sharing that CapFrameX adds around the same data.",
+      "sources": [
+        {
+          "fact": "PresentMon is a set of tools to capture and analyze the high-level performance characteristics of graphics applications on Windows.",
+          "url": "https://raw.githubusercontent.com/GameTechDev/PresentMon/main/README.md"
+        },
+        {
+          "fact": "PresentMon traces CPU, GPU and display frame durations and latencies across DirectX, OpenGL and Vulkan, for desktop and UWP applications.",
+          "url": "https://raw.githubusercontent.com/GameTechDev/PresentMon/main/README.md"
+        },
+        {
+          "fact": "The PresentMon source code is hosted in the GameTechDev GitHub repository, which includes a LICENSE.txt file.",
+          "url": "https://github.com/GameTechDev/PresentMon"
+        }
+      ]
+    },
+    {
+      "slug": "nvidia-frameview",
+      "name": "NVIDIA FrameView",
+      "site": "https://www.nvidia.com/en-us/geforce/technologies/frameview/",
+      "best_for": "Frame metrics plus power efficiency",
+      "pricing": "Free; the vendor describes the FrameView app as free.",
+      "free_plan": "Free",
+      "note": "FrameView is NVIDIA's free app for measuring frame rates, frame times, power draw and performance per watt on a range of GPUs. It covers the frame metrics a capture produces and adds efficiency numbers, which matter on laptops and small-form-factor builds. On an NVIDIA card it is the shortest route from a game session to a shareable figure. The trade-off is vendor-specific tooling in place of an open capture path.",
+      "sources": [
+        {
+          "fact": "NVIDIA FrameView is an application for measuring frame rates, frame times, power and performance-per-watt on a range of GPUs.",
+          "url": "https://www.nvidia.com/en-us/geforce/technologies/frameview/"
+        },
+        {
+          "fact": "The vendor describes the FrameView app as free.",
+          "url": "https://www.nvidia.com/en-us/geforce/technologies/frameview/"
+        },
+        {
+          "fact": "The GeForce pages are published by NVIDIA Corporation, which holds the copyright notice on the site.",
+          "url": "https://www.nvidia.com/en-us/geforce/"
+        }
+      ]
+    },
+    {
+      "slug": "3dmark",
+      "name": "3DMark",
+      "site": "https://www.3dmark.com/",
+      "best_for": "Comparable GPU scores for reviews",
+      "pricing": "3DMark costs $34.99 for Windows, for macOS, or for Windows and macOS.",
+      "free_plan": "Free trial",
+      "note": "3DMark from UL Solutions is the reference point for scores that can be set beside someone else's: fixed scenes, ray tracing tests, an online results comparison and a Hall of Fame. It answers the question a frametime capture cannot, which is how one machine ranks against another on the same workload. The Windows app costs $34.99, mobile apps are free and a demo runs first. Your own game's frame detail is what you leave behind.",
+      "sources": [
+        {
+          "fact": "3DMark is a benchmark suite from UL Solutions for testing and comparing gaming performance.",
+          "url": "https://www.3dmark.com/"
+        },
+        {
+          "fact": "3DMark costs $34.99 for Windows, for macOS, or for Windows and macOS.",
+          "url": "https://www.3dmark.com/"
+        },
+        {
+          "fact": "3DMark for iOS and Android is free, and a demo can be tried before buying.",
+          "url": "https://www.3dmark.com/"
+        }
+      ]
+    },
+    {
+      "slug": "unigine-superposition",
+      "name": "Unigine Superposition",
+      "site": "https://benchmark.unigine.com/superposition",
+      "best_for": "Repeatable scene plus stress testing",
+      "pricing": "Free download; commercial licenses are listed at $19.95, $495 and $7500, tax not included.",
+      "free_plan": "Free",
+      "note": "Superposition pairs a repeatable 3D scene with a stress mode for video cards, power supplies and cooling, on Windows and Linux. Where a frametime capture reflects one game, this gives a fixed load you can run for hours to check stability and temperatures. The download is free, and commercial licenses are listed at $19.95, $495 and $7500 before tax. Game-specific data is the part you exchange for a burn-in test.",
+      "sources": [
+        {
+          "fact": "Superposition is an extreme performance and stability test for PC hardware such as video cards, power supplies and cooling.",
+          "url": "https://benchmark.unigine.com/superposition"
+        },
+        {
+          "fact": "Superposition is a free download for Windows and Linux.",
+          "url": "https://benchmark.unigine.com/superposition"
+        },
+        {
+          "fact": "Commercial licenses are listed at $19.95, $495 and $7500 (tax not included) on the vendor page.",
+          "url": "https://benchmark.unigine.com/superposition"
+        }
+      ]
+    },
+    {
+      "slug": "furmark",
+      "name": "FurMark",
+      "site": "https://geeks3d.com/furmark/",
+      "best_for": "Thermal stress on a graphics card",
+      "pricing": "Free; the vendor says FurMark is simple to use and is free.",
+      "free_plan": "Free",
+      "note": "FurMark 2 is a GPU stress test from Geeks3D that doubles as an OpenGL and Vulkan benchmark with online scores, on Windows and Linux in 32-bit and 64-bit builds. It is built as a stress test rather than a game replay, which makes it useful for cooler and power checks after a frametime run. The vendor says it is free. The load is synthetic, so its numbers do not stand in for captures from real titles.",
+      "sources": [
+        {
+          "fact": "FurMark 2 is a very intensive GPU stress test on Windows and Linux (32-bit and 64-bit) that also works as a quick OpenGL and Vulkan benchmark with online scores.",
+          "url": "https://geeks3d.com/furmark/"
+        },
+        {
+          "fact": "The vendor says FurMark is simple to use and is free.",
+          "url": "https://geeks3d.com/furmark/"
+        },
+        {
+          "fact": "Geeks3D is the publisher of FurMark and describes the site as home of FurMark.",
+          "url": "https://geeks3d.com/about-us/"
+        }
+      ]
+    },
+    {
+      "slug": "cinebench",
+      "name": "Cinebench",
+      "site": "https://www.maxon.net/en/cinebench",
+      "best_for": "CPU and GPU render throughput",
+      "pricing": "Download offered on the vendor page; no price is stated on the opened page.",
+      "free_plan": "Unknown",
+      "note": "Cinebench 2026 uses the Redshift rendering engine to score CPU and GPU performance, and Maxon offers it as a download. It is the CPU counterweight to a GPU frametime tool, because render throughput on asset pipelines and build machines matters as much as frame rate does in play. The opened page states no price, and Maxon is part of the Nemetschek Group. Frame-level data is what you set aside here.",
+      "sources": [
+        {
+          "fact": "Cinebench 2026 uses the Redshift rendering engine to evaluate a computer's CPU and GPU.",
+          "url": "https://www.maxon.net/en/cinebench"
+        },
+        {
+          "fact": "Cinebench is available to download from the Maxon Cinebench page.",
+          "url": "https://www.maxon.net/en/cinebench"
+        },
+        {
+          "fact": "Maxon Computer GmbH is part of the Nemetschek Group, according to the Maxon site footer.",
+          "url": "https://www.maxon.net/en/about-maxon"
+        }
+      ]
+    },
+    {
+      "slug": "aida64",
+      "name": "AIDA64",
+      "site": "https://www.aida64.com",
+      "best_for": "System diagnostics with sensor monitoring",
+      "pricing": "Pricing is not shown on the opened pages; AIDA64 is licensed with a product key, and trial versions exist.",
+      "free_plan": "Free trial",
+      "note": "AIDA64 from FinalWire combines hardware detection, real-time sensor monitoring, diagnostics, stress tests and overclocking support for Windows PCs, licensed with a product key across Extreme, Engineer, Business and Network Audit editions. It covers the sensor and stability side of a review that a frame capture touches only lightly. No price appears on the opened pages, and trials are described on the licensing page. Per-game capture is what you trade away.",
+      "sources": [
+        {
+          "fact": "AIDA64 Extreme is a system information tool that provides detailed information about hardware and installed software, and offers diagnostics and benchmarks.",
+          "url": "https://www.aida64.com/products/aida64-extreme"
+        },
+        {
+          "fact": "AIDA64 is licensed by FinalWire Ltd under a product license with a product key and a license agreement, and maintenance periods can be renewed.",
+          "url": "https://www.aida64.com/licensing"
+        },
+        {
+          "fact": "FinalWire Ltd. is the company behind AIDA64; the vendor's About page says the company was established in 2010 and copyright runs 2010 to 2026.",
+          "url": "https://www.aida64.com/about-finalwire"
+        }
+      ]
+    },
+    {
+      "slug": "pcmark-10",
+      "name": "PCMark 10",
+      "site": "https://benchmarks.ul.com/pcmark10",
+      "best_for": "Office and productivity workloads",
+      "pricing": "Editions include PCMark 10 Express and Professional Edition; exact prices are not shown on the opened page.",
+      "free_plan": "Unknown",
+      "note": "PCMark 10 measures office productivity workloads on Windows and comes in Express and Professional editions, with a commercial license in the Professional edition. It is the pick when the machine under review is a studio workstation rather than a gaming rig, and frame rate says little about it. Exact prices are not on the opened page, and UL is steering new customers to Procyon. Game frametimes are outside its scope.",
+      "sources": [
+        {
+          "fact": "PCMark 10 is a benchmark for the modern office PC, updated for Windows 10.",
+          "url": "https://benchmarks.ul.com/pcmark10"
+        },
+        {
+          "fact": "PCMark 10 is offered in an Express edition and a Professional Edition.",
+          "url": "https://benchmarks.ul.com/pcmark10"
+        },
+        {
+          "fact": "The vendor says PCMark 10 is licensed for commercial use in its Professional Edition.",
+          "url": "https://benchmarks.ul.com/pcmark10"
+        }
+      ]
+    },
+    {
+      "slug": "crystaldiskmark",
+      "name": "CrystalDiskMark",
+      "site": "https://crystalmark.info/en/software/crystaldiskmark/",
+      "best_for": "Quick storage read and write checks",
+      "pricing": "Freeware; the vendor says all of its programs are freeware, with portions under the MIT license.",
+      "free_plan": "Free",
+      "note": "CrystalDiskMark from Crystal Dew World is a freeware disk benchmark for Windows and Windows Server, in Standard, Aoi and Shizuku editions, with version 9.0.3 released on 24 May 2026. A machine review is incomplete without storage numbers, since load times often track the drive more than the GPU. Portions are MIT licensed. Frame analysis is what this swaps out for a read and write check.",
+      "sources": [
+        {
+          "fact": "CrystalDiskMark is a simple disk benchmark software, with a Standard Edition and the Aoi and Shizuku editions.",
+          "url": "https://crystalmark.info/en/software/crystaldiskmark/"
+        },
+        {
+          "fact": "The vendor states that all of its programs are freeware, and that portions are distributed under the MIT license.",
+          "url": "https://crystalmark.info/en/information/about/"
+        },
+        {
+          "fact": "The vendor homepage lists CrystalDiskMark 9.0.3 as released on 24 May 2026.",
+          "url": "https://crystalmark.info/en/"
+        }
+      ]
+    },
+    {
+      "slug": "geekbench",
+      "name": "Geekbench",
+      "site": "https://geekbench.com/",
+      "best_for": "Cross-platform CPU and GPU scores",
+      "pricing": "Not read on the opened pages; the homepage links to a Store.",
+      "free_plan": "Unknown",
+      "note": "Geekbench 7 is a cross-platform benchmark for Android, iOS, macOS, Windows and Linux, with CPU and GPU tests covering OpenCL, Metal, Vulkan and CUDA plus machine learning workloads. Its value here is comparison across device classes, which no single-game capture can give, and results upload to the Geekbench Browser. Pricing was not read on the opened pages. In-game realism is the casualty.",
+      "sources": [
+        {
+          "fact": "The Geekbench homepage introduces Geekbench 7 as a cross-platform benchmark that measures system performance.",
+          "url": "https://geekbench.com/"
+        },
+        {
+          "fact": "The homepage says Geekbench 7 supports Android, iOS, macOS, Windows and Linux.",
+          "url": "https://geekbench.com/"
+        },
+        {
+          "fact": "The homepage says the Geekbench Browser lets users upload results and see Benchmark Charts built from aggregated real-user results.",
+          "url": "https://geekbench.com/"
+        }
+      ]
+    },
+    {
+      "slug": "userbenchmark",
+      "name": "UserBenchmark",
+      "site": "https://www.userbenchmark.com",
+      "best_for": "Fast whole-PC sanity check",
+      "pricing": "Free; the homepage offers a free speed test and a free download.",
+      "free_plan": "Free",
+      "note": "UserBenchmark runs a free speed test in under a minute and ranks CPUs, GPUs, SSDs, HDDs, RAM and USB devices against its user database, with FPS and EFPS estimates plus Compare and Build tools. It is the fastest sanity check before a deeper frametime session, and the site says it declines sponsorship. The trade is breadth of components rather than depth on one title or frame pacing.",
+      "sources": [
+        {
+          "fact": "UserBenchmark is a free speed test and benchmark site where users can test their PC in under a minute, with a free download.",
+          "url": "https://www.userbenchmark.com"
+        },
+        {
+          "fact": "UserBenchmark describes itself as an independent team serving users since 2011 and states that it declines sponsorship.",
+          "url": "https://www.userbenchmark.com/page/about"
+        },
+        {
+          "fact": "The site lists component rankings for CPU, GPU, SSD, HDD, RAM and USB, plus FPS and EFPS pages, Compare and Build tools.",
+          "url": "https://www.userbenchmark.com"
+        }
+      ]
+    }
+  ],
+  "how_to_pick": "Start from the question the test has to answer. If it is how a specific game runs on this machine, stay with frame capture: PresentMon for raw data, FrameView for NVIDIA power numbers. If it is how two machines rank, pick a fixed workload such as 3DMark, Superposition, Cinebench or Geekbench. If it is whether a system is stable or healthy, add FurMark and AIDA64. Storage and office work need CrystalDiskMark and PCMark 10, while UserBenchmark suits a broad first look. Check each license before you publish results.",
+  "faqs": [
+    {
+      "q": "Is CapFrameX free to use?",
+      "a": "Yes. Its download page offers a free installer and a portable .zip, and the homepage links a Donate page for voluntary support. Both downloads need the .NET 10.0 Desktop Runtime (x64) installed. The page states no paid tier, and the stable release listed there is 1.9.1."
+    },
+    {
+      "q": "Which tool reports performance per watt?",
+      "a": "NVIDIA FrameView does. The vendor describes it as a free app that measures frame rates, frame times, power and performance per watt across a range of GPUs. CapFrameX records sensor data during a capture, but its page does not present a performance-per-watt figure. For efficiency comparisons on NVIDIA cards, FrameView is the direct option."
+    },
+    {
+      "q": "Can scores be compared between two computers?",
+      "a": "Only with a fixed workload. 3DMark, Unigine Superposition, Cinebench, PCMark 10 and Geekbench all run defined scenes or tasks, so their scores are meant to be compared. A frametime capture reflects one game, one scene and one set of settings, so it is comparable only when everything matches. PresentMon output is raw data for your own analysis."
+    },
+    {
+      "q": "What covers CPU and storage rather than graphics?",
+      "a": "Cinebench 2026 uses the Redshift engine to measure CPU and GPU rendering, PCMark 10 runs office productivity workloads, and CrystalDiskMark tests disk read and write speed on Windows and Windows Server. AIDA64 adds hardware detection, sensor monitoring and stress tests. Pair one of these with a frame capture for a full machine review."
+    },
+    {
+      "q": "Do any of these run on macOS or Linux?",
+      "a": "Unigine Superposition downloads are listed for Windows and Linux, FurMark 2 runs on Windows and Linux, and Geekbench 7 supports Android, iOS, macOS, Windows and Linux. 3DMark has a macOS app sold as a standalone product. CapFrameX itself is a Windows x64 download, so a mixed lab needs more than one tool."
+    }
+  ]
+}

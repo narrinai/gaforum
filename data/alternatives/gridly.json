@@ -1,0 +1,250 @@
+{
+  "slug": "gridly",
+  "subject": "Gridly",
+  "subject_site": "https://www.gridly.com/",
+  "title": "Gridly Alternatives in 2026",
+  "published": "2026-12-13",
+  "description": "Nine localization platforms to compare with Gridly, from Crowdin, Lokalise, Phrase and Transifex to Smartling, GlobalLink and three games services companies.",
+  "category": "best-game-localization-platforms",
+  "intro": "Gridly is a localization platform tailored to multilingual game development and content projects, built around content management, translation management and computer-assisted translation. Its pricing page lists the CMS from EUR 99 per month with three seats included, extra seats at EUR 29 per month, and a 14-day trial of all modules, with TMS and CAT priced separately. Teams weigh alternatives when they want developer-first Git sync, usage-based billing, or a services partner that owns translation and QA. The nine options below cover those three approaches, and the notes mark where control stays in house and where it moves to a vendor.",
+  "why_switch": [
+    "The content lives in Git repositories and needs automated sync rather than a separate content store.",
+    "Billing by translated words fits better than a per-module subscription plus seats.",
+    "You want a free plan or a no-card trial before a purchase decision.",
+    "Game strings are one part of a wider software and marketing localization program.",
+    "You would rather hand translation, testing and QA to one services company.",
+    "You need a managed program with linguists and quality processes rather than a tool alone."
+  ],
+  "picks": [
+    {
+      "slug": "crowdin",
+      "name": "Crowdin",
+      "site": "https://crowdin.com/",
+      "best_for": "Git sync and 700+ integrations",
+      "pricing": "Free plan available; paid Team and Enterprise plans with a Contact Sales option; organization plans are billed annually only; up to 1M requests and 10GB of data transfer on the CDN add-on are free.",
+      "free_plan": "Free plan",
+      "note": "Crowdin describes itself as an AI-powered localization platform with custom workflows, vendor management and 700+ apps and integrations, including Git sync and in-context preview of translated UI. Its pricing page says a free plan is available, and organization plans are billed annually only. For a game team whose strings sit in a repository, it replaces a content store with a sync-driven workflow. The page states a free plan but no trial, which keeps the entry cost low against Gridly's 14-day trial.",
+      "sources": [
+        {
+          "fact": "Crowdin describes itself as an AI-powered localization platform with custom workflows, vendor management and 700+ apps and integrations.",
+          "url": "https://crowdin.com/"
+        },
+        {
+          "fact": "Crowdin's pricing page says a free plan is available and that organization plans are billed annually only.",
+          "url": "https://crowdin.com/pricing"
+        },
+        {
+          "fact": "Crowdin's about page says Serhiy Dmytryshyn founded the company in 2009 and is still its sole owner.",
+          "url": "https://crowdin.com/about"
+        }
+      ]
+    },
+    {
+      "slug": "lokalise",
+      "name": "Lokalise",
+      "site": "https://lokalise.com/",
+      "best_for": "AI localization wired into the build",
+      "pricing": "Explorer USD 149/mo, Growth USD 379/mo and Advanced USD 1,049/mo billed monthly; Enterprise is quote only via demo; all plans come with a free 14-day trial without a credit card.",
+      "free_plan": "Free trial",
+      "note": "Lokalise presents itself as an AI localization platform that integrates into the development workflow, with custom AI profiles, AI scoring, a translation API and Figma, GitHub, GitLab and Jira integrations. Plans run Explorer at USD 149, Growth at USD 379 and Advanced at USD 1,049 a month billed monthly, with Enterprise quoted by demo. Every plan includes a free 14-day trial with no credit card. It is a stronger fit for continuous software releases than for a content database used by narrative teams.",
+      "sources": [
+        {
+          "fact": "Lokalise describes itself as a world-class AI localization platform that integrates into the development workflow.",
+          "url": "https://lokalise.com/"
+        },
+        {
+          "fact": "Lokalise lists Explorer at USD 149 per month, Growth at USD 379 per month and Advanced at USD 1,049 per month when billed monthly.",
+          "url": "https://lokalise.com/pricing/"
+        },
+        {
+          "fact": "Lokalise says all plans come with a free 14-day trial and no credit card is required.",
+          "url": "https://lokalise.com/pricing/"
+        }
+      ]
+    },
+    {
+      "slug": "phrase",
+      "name": "Phrase",
+      "site": "https://phrase.com/",
+      "best_for": "Enterprise TMS with quality scoring",
+      "pricing": "Business, Developer and designer, and Freelancer and LSP plans; a 14-day free trial of the platform; Premium Success Plan and higher tiers are custom; prices can be shown in EUR, USD, GBP and CZK.",
+      "free_plan": "Free trial",
+      "note": "Phrase describes itself as an AI-powered localization and translation software for global companies, with a TMS, software localization, machine translation, quality evaluation and an MCP server. Its pricing page lists Business, Developer and designer, and Freelancer and LSP plans, shows the Premium Success Plan at custom pricing, and gives every plan a 14-day free trial. That breadth covers software and product content beside game strings. The structure is more enterprise-shaped than a modular CMS, so smaller teams may find the entry point heavier.",
+      "sources": [
+        {
+          "fact": "Phrase describes itself as an AI-powered localization and translation software for global companies.",
+          "url": "https://phrase.com/"
+        },
+        {
+          "fact": "Phrase's pricing page says all pricing plans come with a 14-day free trial of the Phrase Localization Platform.",
+          "url": "https://phrase.com/pricing/"
+        },
+        {
+          "fact": "Phrase's homepage lists an MCP server and a Software Localization use case.",
+          "url": "https://phrase.com/"
+        }
+      ]
+    },
+    {
+      "slug": "transifex",
+      "name": "Transifex",
+      "site": "https://www.transifex.com/",
+      "best_for": "Usage-based billing for AI translation",
+      "pricing": "One plan with every capability included; customers pay for AI-translated words at a rate that improves with volume; human review and post-editing do not count toward usage; sales team for custom fit.",
+      "free_plan": "Unknown",
+      "note": "Transifex packages a TMS and Transifex AI for product, localization, developer and translator teams, with a CLI, SDKs, webhooks and 46+ integrations, and lists game localization as a use case. Its pricing page says every capability sits in one plan and customers pay for AI-translated words, while human review and post-editing do not count toward usage. That model rewards teams that automate. The catch is that the page does not show a free tier or a starting rate, so forecast volume before choosing it.",
+      "sources": [
+        {
+          "fact": "Transifex describes itself through a TMS and Transifex AI, with product teams, localization teams, developer teams and translators as target users.",
+          "url": "https://www.transifex.com/"
+        },
+        {
+          "fact": "Transifex's pricing page says every capability is included in one plan and customers pay for AI-translated words, with human review and post-editing not counted toward usage.",
+          "url": "https://www.transifex.com/pricing"
+        },
+        {
+          "fact": "Transifex's homepage lists Game Localization as one of its use cases and lists 46+ integrations.",
+          "url": "https://www.transifex.com/"
+        }
+      ]
+    },
+    {
+      "slug": "smartling",
+      "name": "Smartling",
+      "site": "https://www.smartling.com/",
+      "best_for": "Translation services with a platform",
+      "pricing": "The plans page shows a 'Free to Start' entry and customizable plans; no price figures appear on the opened page.",
+      "free_plan": "Free",
+      "note": "Smartling combines a translation management system, AI translation options and human translators, and its homepage says it connects to 50+ software platforms and was named a Leader in The Forrester Wave Localization Services, Q3 2026. The plans page lists a 'Free to Start' entry and fully customizable plans without price figures. A studio that wants a vendor to supply linguists as well as software gets one contract. Its opened pages do not describe a game-specific workflow, so ask about one.",
+      "sources": [
+        {
+          "fact": "Smartling describes itself as an end-to-end localization and translation services provider with an all-in-one translation orchestration platform.",
+          "url": "https://www.smartling.com/"
+        },
+        {
+          "fact": "Smartling's plans page lists a 'Free to Start' plan and says its plans are fully customizable for workflows, linguistic packages and reporting.",
+          "url": "https://www.smartling.com/plans"
+        },
+        {
+          "fact": "Smartling's homepage says it connects to 50+ software platforms to automate content flow.",
+          "url": "https://www.smartling.com/"
+        }
+      ]
+    },
+    {
+      "slug": "transperfect-globallink",
+      "name": "TransPerfect GlobalLink",
+      "site": "https://www.transperfect.com/platforms/globallink/",
+      "best_for": "Enterprise content at scale",
+      "pricing": "No pricing published on the opened pages",
+      "free_plan": "Unknown",
+      "note": "TransPerfect GlobalLink is an enterprise localization platform for creating, localizing and managing multilingual content at scale, and its page says it is trusted by 6,000+ organizations worldwide. TransPerfect describes itself as a worldwide tech, consulting and services leader. That scale suits a publisher with several titles, markets and content types to coordinate. No pricing is published on the opened pages, so treat it as an enterprise engagement to scope with the vendor rather than a self-serve tool.",
+      "sources": [
+        {
+          "fact": "The GlobalLink page describes GlobalLink as an enterprise localization platform for creating, localizing and managing multilingual content at scale.",
+          "url": "https://www.transperfect.com/platforms/globallink/"
+        },
+        {
+          "fact": "The GlobalLink page states the platform is trusted by 6,000+ organizations worldwide.",
+          "url": "https://www.transperfect.com/platforms/globallink/"
+        },
+        {
+          "fact": "The TransPerfect about page describes the company as a worldwide tech, consulting, and services leader.",
+          "url": "https://www.transperfect.com/about-us/"
+        }
+      ]
+    },
+    {
+      "slug": "alconost",
+      "name": "Alconost",
+      "site": "https://alconost.com/",
+      "best_for": "Game localization with in-house QA tooling",
+      "pricing": "Rates are listed per 1,000 source characters in US dollars and per hour for proofreading and testing; the page says the prices are approximate and that quotes are given on request.",
+      "free_plan": "Unknown",
+      "note": "Alconost is a localization company offering translation, localization testing and QA, plus a QA platform called QACAT, and it lists game localization as a service across more than 120 languages. It was founded in 2004 by a software engineer and publishes approximate rates in US dollars per 1,000 source characters, with quotes on request. A studio that wants the work done rather than a tool to do it gets a single partner. What it gives up is direct control of the string database.",
+      "sources": [
+        {
+          "fact": "Alconost is a localization company that offers translation, localization testing and QA, and a QA platform called QACAT.",
+          "url": "https://alconost.com/"
+        },
+        {
+          "fact": "Alconost says it was founded in 2004 by a software engineer.",
+          "url": "https://alconost.com/en/about"
+        },
+        {
+          "fact": "Alconost lists game localization as a service and says it translates into more than 120 languages.",
+          "url": "https://alconost.com/en/services/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "keywords-studios",
+      "name": "Keywords Studios",
+      "site": "https://www.keywordsstudios.com/",
+      "best_for": "Outsourced localization and QA at scale",
+      "pricing": "No prices published on the opened pages; the site routes visitors to Contact Us",
+      "free_plan": "Unknown",
+      "note": "Keywords Studios is a services company rather than a software product, providing game development, game localization, QA testing and player engagement to video game companies, with Helpshift under its Engage services. Its homepage calls it the number one technical and creative solutions provider to the global video games industry. For a large project that needs many languages and testers, that breadth is the appeal. No prices are published, and the site routes visitors to Contact Us, so procurement starts with a conversation.",
+      "sources": [
+        {
+          "fact": "The homepage describes Keywords Studios as the number one technical and creative solutions provider to the global video games industry.",
+          "url": "https://www.keywordsstudios.com/"
+        },
+        {
+          "fact": "The corporate page describes Keywords as a growth company trusted by the world's leading video game and entertainment companies.",
+          "url": "https://www.keywordsstudios.com/en/about-us/global-offer/corporate/"
+        },
+        {
+          "fact": "The homepage lists Game Localization Services, QA Testing Services, Marketing Services and Player Engagement under its services.",
+          "url": "https://www.keywordsstudios.com/"
+        }
+      ]
+    },
+    {
+      "slug": "lionbridge",
+      "name": "Lionbridge",
+      "site": "https://www.lionbridge.com/",
+      "best_for": "Games localization with testing",
+      "pricing": "No prices published on the opened pages; the games page offers Contact Us",
+      "free_plan": "Unknown",
+      "note": "Lionbridge is a translation and localization company whose games division offers game localization across 40+ core languages, game audio, player experience, functional testing and localization quality assurance. Its homepage names technology, games, life sciences and e-commerce as client sectors, and its who-we-are page points to a global community of in-market language professionals. A studio needing audio and testing beside translation gets them under one roof. Prices are not published, and the games page asks visitors to contact the company.",
+      "sources": [
+        {
+          "fact": "Lionbridge describes itself as a translation and localization expert whose clients include technology, games, life sciences and e-commerce companies.",
+          "url": "https://www.lionbridge.com/"
+        },
+        {
+          "fact": "The Lionbridge games page offers game localization for 40+ core languages across all genres.",
+          "url": "https://games.lionbridge.com/"
+        },
+        {
+          "fact": "The games page lists Game Audio, Player Experience, Functional Testing and Localization Quality Assurance services.",
+          "url": "https://games.lionbridge.com/"
+        }
+      ]
+    }
+  ],
+  "how_to_pick": "Start with where the strings live. If they sit in Git and ship with every build, Crowdin, Lokalise, Phrase or Transifex keeps sync automatic. If narrative, audio and marketing copy share one database, Gridly's modular model is the comparison point and Smartling or GlobalLink add services. If nobody in house wants to run a tool, Alconost, Keywords Studios and Lionbridge take the work and the QA. Then compare billing: seats and modules, translated words, or a project quote. Ask each vendor for the game-specific workflow in writing.",
+  "faqs": [
+    {
+      "q": "What does Gridly cost?",
+      "a": "The pricing page says the Content Management System starts at EUR 99 per month with three seats included, and extra seats cost EUR 29 per month. TMS and CAT are priced separately, and the pricing page offers a 14-day trial of all modules. Gridly is described as a localization platform tailor-made for multilingual game development and content projects."
+    },
+    {
+      "q": "Which platforms sync with a game repository?",
+      "a": "Crowdin lists Git integrations for automated content sync and in-context preview, and Lokalise lists Figma, GitHub, GitLab and Jira integrations. Transifex offers a CLI, SDKs, webhooks and 46+ integrations. Those three are the natural picks when strings live in version control. Gridly's own pages describe a CMS, TMS and CAT rather than Git sync, so confirm the integration before migrating."
+    },
+    {
+      "q": "Which option bills by usage instead of seats?",
+      "a": "Transifex says every capability is included in one plan and customers pay for AI-translated words, with human review and post-editing excluded from usage. That differs from Gridly's per-module subscription with seats, Lokalise's monthly plan tiers and Phrase's named plans. Smartling says its plans are customizable. Compare a forecast of translated words against a seat count before deciding which model is cheaper for your volume."
+    },
+    {
+      "q": "When should I choose a services company?",
+      "a": "Alconost, Keywords Studios and Lionbridge sell translation and QA as services rather than software. Alconost lists game localization in 120+ languages and a QA platform called QACAT. Keywords Studios offers localization, QA testing and player engagement, and Lionbridge covers game localization in 40+ core languages plus audio and testing. Choose them when the team has no localization producer and wants one partner accountable."
+    },
+    {
+      "q": "Do any alternatives have a free plan?",
+      "a": "Crowdin's pricing page says a free plan is available, and Smartling's plans page lists a 'Free to Start' entry. Lokalise and Phrase give every plan a 14-day free trial, with Lokalise adding that no credit card is required. Transifex, Alconost, Keywords Studios, Lionbridge and TransPerfect GlobalLink do not state a free tier on the pages read, and Gridly itself offers a 14-day trial."
+    }
+  ]
+}

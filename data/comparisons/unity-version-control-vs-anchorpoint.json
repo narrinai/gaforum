@@ -1,0 +1,171 @@
+{
+  "slug": "unity-version-control-vs-anchorpoint",
+  "a": "unity-version-control",
+  "b": "anchorpoint",
+  "a_name": "Unity Version Control",
+  "b_name": "Anchorpoint",
+  "a_site": "https://unity.com/solutions/version-control",
+  "b_site": "https://anchorpoint.app/",
+  "category": "best-version-control-for-game-development",
+  "title": "Unity Version Control vs Anchorpoint: Game Files in 2026",
+  "description": "Unity Version Control gives three free seats with per-seat billing after; Anchorpoint adds Git workflows for 3D files. Engines, servers and trials compared.",
+  "published": "2026-12-13",
+  "intro": "Unity Version Control and Anchorpoint solve the same problem from different directions: keeping large game files and binaries under version control without slowing a team down. Unity Version Control is engine-agnostic, includes a free tier with three seats and 5 GB-hour of storage, and charges monthly per seat after the fourth user. Anchorpoint is Git-based, runs as a Windows and macOS desktop app, and adds file locking and selective checkout on top of Git servers such as GitHub and GitLab. One sells hosted seats; the other sells a Git layer for 3D production.",
+  "verdict": "A studio that wants seats, storage and a vendor relationship in one place, with a free three-seat start, should look at Unity Version Control. A team already committed to Git, or one that needs locking and reviews around Unreal, Unity or Godot assets, should look at Anchorpoint and its 14-day trial. Neither price list is complete in the pages reviewed, so ask both vendors for terms.",
+  "pick_a": "Pick Unity Version Control if you want per-seat billing, a free tier for three seats, and a version control product from Unity Technologies that its page says works with any engine.",
+  "pick_b": "Pick Anchorpoint if your team runs Git already, works with large 3D files in Unreal, Unity or Godot, and wants locking, selective checkout and review steps in a desktop app.",
+  "rows": [
+    {
+      "label": "Company / HQ",
+      "a": "Unity Technologies; HQ not stated on the page",
+      "b": "Anchorpoint Software GmbH, Koblenz, Germany"
+    },
+    {
+      "label": "What it is",
+      "a": "Engine-agnostic version control and source code management tool",
+      "b": "Git-based version control for 3D and real-time production files"
+    },
+    {
+      "label": "Pricing model",
+      "a": "Per user per month after the free tier",
+      "b": "Plan names and prices not stated; pricing page linked"
+    },
+    {
+      "label": "Entry terms",
+      "a": "Free tier with three free seats and 5 GB-hour of storage",
+      "b": "14-day free trial download"
+    },
+    {
+      "label": "Cost after the free tier",
+      "a": "Monthly per-seat charge from the fourth user",
+      "b": "Not stated on the homepage"
+    },
+    {
+      "label": "Free option",
+      "a": "Free plan, three seats",
+      "b": "Free trial, 14 days"
+    },
+    {
+      "label": "Platforms",
+      "a": "Works with Unity and Unreal; the page says any engine",
+      "b": "Windows and macOS desktop apps; Unreal, Unity, Godot"
+    },
+    {
+      "label": "Server model",
+      "a": "Seats with an on-prem option and deploy-anywhere support",
+      "b": "Your Git server: GitHub, GitLab, Azure DevOps, Gitea"
+    },
+    {
+      "label": "Large files and locking",
+      "a": "Speed with large files and binaries; Smart Locks",
+      "b": "Git with binary support, large file support, file locking, selective checkout"
+    },
+    {
+      "label": "Review workflow",
+      "a": "Not stated on the page",
+      "b": "Reviews and approvals; Unreal Game Sync for Git"
+    },
+    {
+      "label": "Best for",
+      "a": "Studios that want seats and storage from one vendor",
+      "b": "Git-based teams handling heavy 3D assets"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Your server or the vendor's",
+      "text": [
+        "The biggest structural difference is where the repository lives. Unity Version Control is a product you buy in seats, with on-prem seats listed as an option and deploy-anywhere support among its features. A studio that wants one vendor to answer for the server, the client and the bill has a simpler arrangement.",
+        "Anchorpoint instead sits in front of Git servers you already run: GitHub, GitLab, Azure DevOps or Gitea. The repository stays in your accounts, and Anchorpoint supplies the desktop client and the workflow around large binary files. Teams with an established Git practice keep their history and their access rules."
+      ]
+    },
+    {
+      "h2": "Reading the free tier correctly",
+      "text": [
+        "Unity Version Control includes a free tier with three free seats and 5 GB-hour of storage, and the page says customers pay monthly per seat after the fourth user. The wording matters: the free allowance is seats and storage together, so a small team can start without a purchase but should watch the storage unit as assets grow.",
+        "Anchorpoint offers a 14-day free trial download. The homepage does not state plan names or prices, and it links a separate pricing page. A trial is a way to test the workflow on real files, not a permanent free tier, so budget for a paid plan after two weeks."
+      ]
+    },
+    {
+      "h2": "Binaries, locks and large files",
+      "text": [
+        "Both products address the reason game teams struggle with plain version control. Unity Version Control lists speed with large files and binaries plus Smart Locks, a locking feature aimed at the same problem: a scene or a texture cannot be merged line by line the way source code can.",
+        "Anchorpoint lists Git with binary support, large file support, file locking and selective checkout, and adds reviews and approvals on top. Those features matter when a project holds more assets than one machine wants to sync at once. The feature list reads like a Git client rebuilt around asset-heavy projects."
+      ]
+    },
+    {
+      "h2": "Engines, plugins and desktop apps",
+      "text": [
+        "Unity Version Control is described as engine-agnostic, and the page says it works with Unity and Unreal as well as any engine. It also mentions easier version control management in the Unity Hub, which is convenient for teams already inside Unity's tooling and irrelevant to teams that are not.",
+        "Anchorpoint supports Unreal Engine, Unity and Godot, and ships as a Windows and macOS desktop app. It also lists Unreal Game Sync for Git among its features, a detail aimed at Unreal teams that want to stay on Git. Godot support widens the appeal beyond the two largest engines."
+      ]
+    },
+    {
+      "h2": "Questions to settle before a trial",
+      "text": [
+        "For Unity Version Control, ask what a GB-hour of storage costs beyond the free allowance and how the per-seat price scales at ten or twenty users. The page gives the unit and the point at which billing starts, but not the rate, so a quote is the only way to model a year.",
+        "For Anchorpoint, ask which plan covers your team size and whether the price depends on seats, storage or both, since the homepage states neither. Then run the trial on a branch with real binaries. A version control tool is judged by how it behaves on the files you actually ship."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many users are free on Unity Version Control?",
+      "a": "The page lists a free tier with three free seats and 5 GB-hour of storage. After the fourth user, customers pay monthly per seat, so a team of four is the point where the free allowance no longer covers everyone."
+    },
+    {
+      "q": "Does Anchorpoint replace GitHub or GitLab?",
+      "a": "No. The record describes Anchorpoint as a Git-based desktop tool that works with Git servers including GitHub, GitLab, Azure DevOps and Gitea. The repository stays on your Git host, and Anchorpoint adds the client and workflow for large 3D files."
+    },
+    {
+      "q": "Which one supports Godot?",
+      "a": "Anchorpoint lists Godot alongside Unreal Engine and Unity. Unity Version Control is described as engine-agnostic and says it works with any engine, so Godot is covered in principle, but the page names only Unity and Unreal explicitly."
+    },
+    {
+      "q": "How long is the Anchorpoint trial?",
+      "a": "The homepage offers a 14-day free trial download. Plan names and prices are not stated there, so the trial is the only free period documented in the record before a paid plan is needed."
+    },
+    {
+      "q": "Is Unity Version Control only for Unity projects?",
+      "a": "No. Its page describes it as engine-agnostic and says it works with Unity and Unreal, and with any engine. The Unity Hub integration is a convenience for Unity teams, not a restriction on the projects it can hold."
+    },
+    {
+      "q": "Can both handle large binary files?",
+      "a": "Yes, on the evidence of each page. Unity Version Control lists speed with large files and binaries plus Smart Locks. Anchorpoint lists Git with binary support, large file support and file locking. Both are built for assets that do not merge like source code."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "The Unity Version Control page describes it as a scalable, engine-agnostic version control and source code management tool for game development studios.",
+      "url": "https://unity.com/solutions/version-control"
+    },
+    {
+      "fact": "The page states the product includes a free tier with three free seats and 5 GB-hour of storage.",
+      "url": "https://unity.com/solutions/version-control"
+    },
+    {
+      "fact": "The page says after the fourth user, customers pay monthly per seat.",
+      "url": "https://unity.com/solutions/version-control"
+    },
+    {
+      "fact": "The page footer copyright names Unity Technologies.",
+      "url": "https://unity.com/solutions/version-control"
+    },
+    {
+      "fact": "Anchorpoint Software GmbH is the company name in the homepage footer copyright line.",
+      "url": "https://anchorpoint.app"
+    },
+    {
+      "fact": "The homepage gives its footer address as Florinsmarkt 14, 56068 Koblenz, Germany.",
+      "url": "https://anchorpoint.app"
+    },
+    {
+      "fact": "The homepage describes Anchorpoint as a Git-based version control tool for 3D and real-time production files.",
+      "url": "https://anchorpoint.app"
+    },
+    {
+      "fact": "The homepage offers a 14-day free trial download; plan names and prices are not stated.",
+      "url": "https://anchorpoint.app"
+    }
+  ]
+}

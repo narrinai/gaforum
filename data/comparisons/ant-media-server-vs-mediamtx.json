@@ -1,0 +1,159 @@
+{
+  "slug": "ant-media-server-vs-mediamtx",
+  "a": "ant-media-server",
+  "b": "mediamtx",
+  "a_name": "Ant Media Server",
+  "b_name": "MediaMTX",
+  "a_site": "https://antmedia.io/",
+  "b_site": "https://github.com/bluenviron/mediamtx",
+  "category": "best-streaming-media-servers",
+  "title": "Ant Media Server vs MediaMTX: Priced Engine or GitHub Server in 2026?",
+  "description": "Ant Media Server sells per-instance streaming with a 14-day trial; MediaMTX ships from GitHub with wide protocol support and no published price. Compare.",
+  "published": "2026-12-13",
+  "intro": "Ant Media Server is a commercial real-time streaming engine for WebRTC, CMAF, HLS, RTMP, RTSP and SRT, sold per instance with published prices. MediaMTX is a live media server and media proxy distributed through a public GitHub repository, with Media-over-QUIC, SRT, WebRTC, RTSP, RTMP, LL-HLS, MPEG-TS and RTP on its protocol list. One comes with a price sheet, a trial and SDKs; the other comes as a repository with no vendor pricing page opened. This page compares what each project documents and where the record is thin.",
+  "verdict": "Pick Ant Media Server when you want published per-instance prices, a 14-day Enterprise trial and SDKs for app and game clients, and you accept a subscription. Pick MediaMTX when a repository project with broad protocol support fits your team and you can run and support it yourselves. MediaMTX has no vendor pricing page in this record, so budget and support terms are open questions, not zeros.",
+  "pick_a": "you need a vendor contract, a published rate per instance and SDKs for Unity, mobile or web clients, and a 14-day trial is enough time to measure latency before signing.",
+  "pick_b": "your team is comfortable running software from a GitHub repository, the protocol list matches your sources, and you do not need a vendor contract, a trial or a published price sheet.",
+  "rows": [
+    {
+      "label": "Company and HQ",
+      "a": "Ant Media; legal entity and HQ not shown on the pages opened",
+      "b": "No company named; the project sits in the bluenviron organization on GitHub"
+    },
+    {
+      "label": "What it is",
+      "a": "Real-time streaming engine",
+      "b": "Live media server and media proxy"
+    },
+    {
+      "label": "Protocols named",
+      "a": "WebRTC, CMAF, HLS, RTMP, RTSP, SRT and more",
+      "b": "Media-over-QUIC, SRT, WebRTC, RTSP, RTMP, LL-HLS, MPEG-TS, RTP"
+    },
+    {
+      "label": "Deployment",
+      "a": "Own infrastructure or any cloud",
+      "b": "Distributed through its GitHub repository"
+    },
+    {
+      "label": "Pricing model",
+      "a": "Subscription, metered per instance",
+      "b": "No vendor pricing page opened"
+    },
+    {
+      "label": "Entry price or terms",
+      "a": "Flex $0.35 per instance-hour; $129 per instance per month; $1,308 per year",
+      "b": "Not stated in the record"
+    },
+    {
+      "label": "Free option",
+      "a": "14-day free trial on Enterprise Edition",
+      "b": "Unknown"
+    },
+    {
+      "label": "Client SDKs",
+      "a": "iOS, Android, Unity, React Native, Flutter, JavaScript",
+      "b": "Not described on the page read"
+    },
+    {
+      "label": "Main strength",
+      "a": "Published rates plus a broad client SDK set",
+      "b": "Wide protocol coverage in a single repository project"
+    },
+    {
+      "label": "Main limit",
+      "a": "Costs scale with instances and the engine is a paid product",
+      "b": "No vendor price, trial or support terms in the record"
+    },
+    {
+      "label": "Best for",
+      "a": "Teams that want a contract and supported SDKs",
+      "b": "Infrastructure teams that can run code from GitHub"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "A price sheet against a repository",
+      "text": [
+        "Ant Media's pricing page prints numbers: Flex at $0.35 per instance-hour, a monthly plan with a regular price of $129 per instance per month and an annual regular price of $1,308 per year. It also offers an own-license option for long-term projects and a 14-day free trial on the Enterprise Edition.",
+        "MediaMTX's record has none of that. The project is hosted in the public GitHub repository bluenviron/mediamtx, and no vendor pricing page was opened. That does not make it free in a commercial sense; it means the cost, license and support terms are not in this record and must be read from the repository itself."
+      ]
+    },
+    {
+      "h2": "What each one reads and serves",
+      "text": [
+        "MediaMTX is described as a ready-to-use live media server and media proxy that reads, publishes, proxies, records and plays back real-time video and audio. Its protocol list runs from Media-over-QUIC through SRT, WebRTC, RTSP, RTMP and LL-HLS to MPEG-TS and RTP.",
+        "Ant Media supports WebRTC, CMAF, HLS, RTMP, RTSP, SRT and more, per its homepage, and its SDKs cover iOS, Android, Unity, React Native, Flutter and JavaScript. For a game studio, the Unity and React Native clients are the practical line items; MediaMTX's repository page read does not describe client SDKs."
+      ]
+    },
+    {
+      "h2": "Deployment and who carries the pager",
+      "text": [
+        "Ant Media runs on your own infrastructure or any cloud. The vendor sells the engine, the trial and the support relationship, so the operational boundary is clearer: you run instances, the vendor answers for the software.",
+        "MediaMTX is distributed through GitHub. A team that adopts it takes on upgrades, configuration and incident response without a vendor contract in this record. That is a fair trade for an infrastructure team and a poor one for a studio with nobody on call at night."
+      ]
+    },
+    {
+      "h2": "Latency and scale claims",
+      "text": [
+        "Ant Media's homepage claims about 300 ms latency and a 99.99% uptime SLA. Both are vendor claims and both deserve a test with your own encoders; the 14-day trial is the window to run one, so prepare the test before the clock starts.",
+        "MediaMTX's repository description makes no latency or uptime claim in the record. Its appeal is protocol coverage rather than a service level. If a publisher or a rights holder asks for an SLA, that conversation has to happen before the architecture is fixed."
+      ]
+    },
+    {
+      "h2": "Choosing by the job in front of you",
+      "text": [
+        "For an interactive game stream or a watch party where viewers react in real time, Ant Media's WebRTC support and client SDKs are the direct fit, at a published per-instance cost. For a relay that has to accept SRT, RTSP and RTP feeds from mixed hardware, MediaMTX's protocol list is the stronger match.",
+        "Write down the protocols at each end of the chain first. Then price the instances you need on Ant Media's sheet and read MediaMTX's repository terms. The [streaming media servers](/software/best-streaming-media-servers) category lists the alternatives."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does MediaMTX publish prices?",
+      "a": "No vendor pricing page was opened. The project is distributed through the public GitHub repository bluenviron/mediamtx, and the record states no price, license or support plan. Read the repository for the current terms rather than assuming it is free."
+    },
+    {
+      "q": "What does Ant Media Server cost?",
+      "a": "The pricing page lists Flex at $0.35 per instance-hour, a monthly plan with a regular price of $129 per instance per month and an annual regular price of $1,308 per year. An own-license option exists for long-term projects. Prices were read on the day of writing."
+    },
+    {
+      "q": "Is there a trial?",
+      "a": "Ant Media offers a 14-day free trial on the Enterprise Edition. MediaMTX's record does not describe a trial, which fits a repository project with no sales page. Prepare encoders and test cases before starting the Ant Media clock."
+    },
+    {
+      "q": "Which protocols does each support?",
+      "a": "Ant Media names WebRTC, CMAF, HLS, RTMP, RTSP, SRT and more. MediaMTX names Media-over-QUIC, SRT, WebRTC, RTSP, RTMP, LL-HLS, MPEG-TS and RTP. Match both lists against your cameras, encoders and players before deciding."
+    },
+    {
+      "q": "Can I get client SDKs for a game?",
+      "a": "Ant Media lists SDKs for iOS, Android, Unity, React Native, Flutter and JavaScript. MediaMTX's repository page read does not describe SDKs. A Unity client is therefore a build task on MediaMTX and a supported path on Ant Media."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Ant Media Server is a real-time streaming engine supporting WebRTC, CMAF, HLS, RTMP, RTSP, SRT and more, deployed on your own infrastructure or any cloud.",
+      "url": "https://antmedia.io/"
+    },
+    {
+      "fact": "The pricing page lists Flex at $0.35 per instance-hour and a monthly plan with a regular price of $129 per instance per month.",
+      "url": "https://antmedia.io/pricing/"
+    },
+    {
+      "fact": "The pricing page offers a 14-day free trial on the Enterprise Edition and an own-license option for long-term projects.",
+      "url": "https://antmedia.io/pricing/"
+    },
+    {
+      "fact": "MediaMTX is a ready-to-use live media server and media proxy that reads, publishes, proxies, records and plays back real-time video and audio streams.",
+      "url": "https://github.com/bluenviron/mediamtx"
+    },
+    {
+      "fact": "The project supports Media-over-QUIC, SRT, WebRTC, RTSP, RTMP, LL-HLS, MPEG-TS and RTP, according to its repository description.",
+      "url": "https://github.com/bluenviron/mediamtx"
+    },
+    {
+      "fact": "The project is hosted in the public GitHub repository bluenviron/mediamtx.",
+      "url": "https://github.com/bluenviron/mediamtx"
+    }
+  ]
+}

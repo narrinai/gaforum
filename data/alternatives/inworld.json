@@ -1,0 +1,308 @@
+{
+  "slug": "inworld",
+  "subject": "Inworld",
+  "subject_site": "https://inworld.ai/",
+  "title": "Inworld Alternatives in 2026",
+  "published": "2026-12-13",
+  "description": "Ten AI character and dialogue tools to weigh against Inworld, from Convai and NVIDIA ACE to Yarn Spinner, ink, articy:draft and ElevenLabs, with pricing notes.",
+  "category": "best-ai-npc-and-dialogue-platforms",
+  "intro": "Inworld supplies realtime voice models and LLM inference for consumer applications, covering text to speech, speech to text, speech to speech and inference. Its pricing page lists an On-Demand plan at USD 0 pay as you go, with TTS-2 at USD 25 per 1M characters and a Creator plan at USD 25 per month. Studios compare alternatives when they need engine plugins, a writer-friendly dialogue format, a narrative database or a one-time asset purchase. The ten tools below range from AI character platforms to open-source scripting languages already used in shipped games.",
+  "why_switch": [
+    "A Unity or Unreal team may want an NPC platform with ready plugins rather than a voice API.",
+    "Writers who do not code often prefer a screenplay-like dialogue format.",
+    "Narrative designers may need a visual database for characters, variables and branches.",
+    "Some projects need generated art and audio assets, not conversational characters.",
+    "Inworld bills per character and per token, so teams with predictable volume may prefer a flat plan or a one-time asset."
+  ],
+  "picks": [
+    {
+      "slug": "convai",
+      "name": "Convai",
+      "site": "https://convai.com/",
+      "best_for": "AI characters with Unity and Unreal plugins",
+      "pricing": "Convai uses credit-based billing, where each conversation turn, connected session and processed file draws from the plan's credit balance; plan amounts could not be read.",
+      "free_plan": "Free",
+      "note": "Convai builds conversational AI characters for 3D simulations, virtual worlds, XR and kiosks, with Unity and Unreal Engine plugins, a playground and an avatar studio. It is the closest direct swap for an engine-integrated character project, because the plugins and documentation ship with it. Credits meter each turn and session, so model your expected conversation volume before comparing it with a per-character voice bill.",
+      "sources": [
+        {
+          "fact": "Convai describes its platform as conversational AI for building interactive AI characters for virtual worlds, with Unity and Unreal Engine plugins.",
+          "url": "https://convai.com/"
+        },
+        {
+          "fact": "Convai's documentation says every turn of a conversation, connected session and processed file draws from the plan's credit balance.",
+          "url": "https://docs.convai.com/api-docs/credits-and-billing/convai-credits"
+        },
+        {
+          "fact": "Convai's pricing page describes plans for building AI-powered characters, from free-tier access for developers to plans for studios and enterprises.",
+          "url": "https://convai.com/pricing"
+        },
+        {
+          "fact": "Convai's documentation lists the Convai Unity SDK and Unreal Engine plugin as its plugins and integrations.",
+          "url": "https://docs.convai.com/api-docs"
+        }
+      ]
+    },
+    {
+      "slug": "nvidia-ace",
+      "name": "NVIDIA ACE",
+      "site": "https://developer.nvidia.com/ace-for-games",
+      "best_for": "On-device and cloud character models",
+      "pricing": "NVIDIA does not show a price for ACE; the page offers Get Started and Notify Me buttons.",
+      "free_plan": "Unknown",
+      "note": "NVIDIA ACE supplies speech, intelligence and animation models for in-game characters, with cloud and on-device inference and NVIGI plugins that schedule inference alongside graphics. The page names partners including Total War: PHARAOH, KRAFTON's PUBG and inZOI, and an Inworld streaming assistant. It suits teams already building on NVIDIA technology. There is no listed price, and the page does not read as a self-serve product.",
+      "sources": [
+        {
+          "fact": "NVIDIA ACE is a suite of AI technologies that helps middleware and game developers build knowledgeable, actionable, conversational in-game characters.",
+          "url": "https://developer.nvidia.com/ace-for-games"
+        },
+        {
+          "fact": "NVIDIA ACE provides cloud and on-device AI models for speech, intelligence and animation.",
+          "url": "https://developer.nvidia.com/ace-for-games"
+        },
+        {
+          "fact": "NVIDIA In-Game Inferencing (NVIGI) plugins schedule AI inference for different models alongside complex graphics workloads.",
+          "url": "https://developer.nvidia.com/ace-for-games"
+        },
+        {
+          "fact": "The ACE for Games page shows no price; it offers Get Started and Notify Me buttons.",
+          "url": "https://developer.nvidia.com/ace-for-games"
+        }
+      ]
+    },
+    {
+      "slug": "elevenlabs",
+      "name": "ElevenLabs",
+      "site": "https://elevenlabs.io/",
+      "best_for": "Voice generation and cloning",
+      "pricing": "ElevenLabs has a free plan with 10k credits per month, Starter at $1 for the first month then $6 per month, and paid plans up to Business at $990 per month.",
+      "free_plan": "Free",
+      "note": "ElevenLabs offers text to speech, speech to text, voice cloning, dubbing, music and sound effects through ElevenCreative, ElevenAgents and ElevenAPI, with a free plan of 10k credits a month. A studio that only needs character voices can skip a full NPC platform and generate audio for import. What it does not supply is dialogue logic, so conversation flow still lives in your game code or narrative tool.",
+      "sources": [
+        {
+          "fact": "ElevenLabs describes itself as an AI research and product company with three platforms: ElevenAgents, ElevenCreative and ElevenAPI.",
+          "url": "https://elevenlabs.io/about"
+        },
+        {
+          "fact": "The ElevenLabs free plan includes 10k credits per month; the Starter plan is $1 for the first month, then $6 per month.",
+          "url": "https://elevenlabs.io/pricing"
+        },
+        {
+          "fact": "ElevenLabs paid plans run from Creator at $22 per month after the first month to Business at $990 per month, with Enterprise on custom pricing.",
+          "url": "https://elevenlabs.io/pricing"
+        },
+        {
+          "fact": "ElevenLabs offers text to speech, speech to text, voice cloning, dubbing and sound effects, and provides APIs and SDKs for developers.",
+          "url": "https://elevenlabs.io/"
+        }
+      ]
+    },
+    {
+      "slug": "pixel-crushers",
+      "name": "Dialogue System for Unity",
+      "site": "https://www.pixelcrushers.com/dialogue-system/",
+      "best_for": "One-time Unity dialogue asset",
+      "pricing": "The price is not shown on the opened pages, and an evaluation version is offered for download.",
+      "free_plan": "Free trial",
+      "note": "Dialogue System for Unity is a Unity asset family with an OpenAI and Ollama addon, a procedural dialogue addon and a quest system, sold through the Unity Asset Store with a downloadable evaluation version. It fits a Unity team that wants to own the dialogue tooling rather than rent an API. The addon requires version 2.2.58 or later and supports models including GPT-5, GPT-4o, Llama 3.2 and 3.3, Deepseek and Gemma.",
+      "sources": [
+        {
+          "fact": "Dialogue System for Unity is available on the Unity Asset Store, and an evaluation version can be downloaded.",
+          "url": "https://www.pixelcrushers.com/dialogue-system/"
+        },
+        {
+          "fact": "The Pixel Crushers site lists addons for OpenAI, procedural dialogue and quests (Quest Machine).",
+          "url": "https://www.pixelcrushers.com/dialogue-system/"
+        },
+        {
+          "fact": "The OpenAI addon requires Dialogue System for Unity 2.2.58 or later and, per its page, supports GPT-5, GPT-4o and models run through Ollama such as Llama 3.2 and 3.3, Deepseek and Gemma.",
+          "url": "https://www.pixelcrushers.com/dialogue-system-addon-for-openai/"
+        }
+      ]
+    },
+    {
+      "slug": "yarn-spinner",
+      "name": "Yarn Spinner",
+      "site": "https://yarnspinner.dev/",
+      "best_for": "Writer-friendly dialogue for Unity, Godot, Unreal",
+      "pricing": "Yarn Spinner offers free and paid versions, and the opened pages show no price figures.",
+      "free_plan": "Free",
+      "note": "Yarn Spinner gives writers a screenplay-like language for branching dialogue, compiled into Unity, Godot or Unreal Engine, with localisation, voice-over support and version control. Games listed on its homepage include A Short Hike, NORCO, DREDGE and Night in the Woods. It is the right layer if your dialogue is authored by writers and reviewed like text. It is not an AI service, so generated lines would still come from somewhere else.",
+      "sources": [
+        {
+          "fact": "Yarn Spinner says it makes tools for planning, writing, managing and delivering a game's dialogue and narrative.",
+          "url": "https://yarnspinner.dev/"
+        },
+        {
+          "fact": "Yarn Spinner runs in Unity, Godot (C# and GDScript) and Unreal Engine, with free and paid versions.",
+          "url": "https://yarnspinner.dev/"
+        },
+        {
+          "fact": "The homepage lists drafting, feedback, version control, localisation, voice-over and porting among the problems it handles.",
+          "url": "https://yarnspinner.dev/"
+        },
+        {
+          "fact": "Games listed as made with Yarn Spinner include A Short Hike, NORCO, DREDGE and Night in the Woods.",
+          "url": "https://yarnspinner.dev/"
+        }
+      ]
+    },
+    {
+      "slug": "ink",
+      "name": "ink",
+      "site": "https://www.inklestudios.com/ink/",
+      "best_for": "Open-source narrative scripting in the engine",
+      "pricing": "ink, Inky and the ink-unity plugin are free under the MIT license.",
+      "free_plan": "Open source",
+      "note": "ink is inkle's open-source narrative scripting language, with the Inky editor for Mac, Windows and Linux, JSON and web export, and a Unity plugin; Unreal support comes from The Chinese Room's Inkpot container. inkle says it has written millions of words of branching narrative in ink for its own games. A team that wants full control and no subscription gets it, at the cost of building any AI generation and voice pipeline around it.",
+      "sources": [
+        {
+          "fact": "ink is inkle's narrative scripting language for games, conceived as middleware that slots into a game engine.",
+          "url": "https://www.inklestudios.com/ink/"
+        },
+        {
+          "fact": "ink, Inky and the ink-unity integration plugin are freely available under the MIT license.",
+          "url": "https://www.inklestudios.com/ink/"
+        },
+        {
+          "fact": "Inky is an editor for Mac, Windows and Linux that plays stories as you write and exports to JSON or the web.",
+          "url": "https://www.inklestudios.com/ink/"
+        },
+        {
+          "fact": "Unreal Engine integration comes from The Chinese Room as a container called Inkpot, not from inkle.",
+          "url": "https://www.inklestudios.com/ink/"
+        }
+      ]
+    },
+    {
+      "slug": "articy-draft",
+      "name": "articy:draft X",
+      "site": "https://www.articy.com/en/",
+      "best_for": "Visual narrative database for teams",
+      "pricing": "articy:draft X has a free version, and single-user and multi-user licenses are sold through a pricing page whose amounts were not readable.",
+      "free_plan": "Free",
+      "note": "articy:draft X is a narrative design tool and visual database for storylines, characters and variables, with a nested flow view, localisation, Unity and Unreal integrations and change history, on Windows and macOS. It suits a narrative team that needs one source of truth before dialogue reaches an engine. It designs and exports content rather than generating it, so pair it with a voice or language model if you want AI dialogue.",
+      "sources": [
+        {
+          "fact": "articy:draft X is described as a professional narrative design tool and a visual database for storylines, characters and variables.",
+          "url": "https://www.articy.com/en/"
+        },
+        {
+          "fact": "articy:draft X is available for Microsoft Windows and macOS, and the page offers a free version.",
+          "url": "https://www.articy.com/en/"
+        },
+        {
+          "fact": "The page lists ready-made integrations for Unity and Unreal, plus localization, flexible exports and an API.",
+          "url": "https://www.articy.com/en/"
+        },
+        {
+          "fact": "The pricing options page splits offers into Multi-User and Single-User, and shows no amounts in the opened text.",
+          "url": "https://www.articy.com/shop/pricing/pricing-options/"
+        }
+      ]
+    },
+    {
+      "slug": "scenario",
+      "name": "Scenario",
+      "site": "https://www.scenario.com/",
+      "best_for": "Trained art models for game teams",
+      "pricing": "Scenario lists Starter at $15, Pro at $45 and Max at $75 per month, with Enterprise custom and annual billing saving 33 percent.",
+      "free_plan": "Free",
+      "note": "Scenario is a creative AI platform that trains models on a team's own art and runs image, video, 3D and audio generation through workflows and agents, with 50 free daily credits. It is not a dialogue product, but a studio building characters may need its visual assets more than another voice API. The split is clear: Scenario makes art and audio, while conversation logic stays with a tool such as Yarn Spinner or the engine.",
+      "sources": [
+        {
+          "fact": "Scenario is a creative AI platform for production teams that trains models on a team's own art and runs image, video, 3D and audio through workflows and agents.",
+          "url": "https://www.scenario.com/"
+        },
+        {
+          "fact": "Scenario's paid plans are Starter at $15 per month, Pro at $45 per month and Max at $75 per month, with Enterprise on custom pricing and annual billing saving 33 percent.",
+          "url": "https://www.scenario.com/pricing"
+        },
+        {
+          "fact": "Scenario offers 50 free daily credits with no credit card required.",
+          "url": "https://www.scenario.com/pricing"
+        },
+        {
+          "fact": "The Scenario about page names Scopely, Epic Games, Supercell and Tripledot Studios as studios whose creative pipelines it powers.",
+          "url": "https://www.scenario.com/about"
+        }
+      ]
+    },
+    {
+      "slug": "layer",
+      "name": "Layer",
+      "site": "https://layer.ai/",
+      "best_for": "Usage-based asset generation for studios",
+      "pricing": "Layer is usage-based with unlimited members at $0 per seat, so customers pay for what they create; tier amounts were not in the opened text.",
+      "free_plan": "Unknown",
+      "note": "Layer generates and edits images, video, 3D, audio and playable assets for game studios, with unlimited members at $0 per seat and payment for what the team creates. It lists 139 image models, 174 video models and 48 3D models on its homepage, plus REST API, SDK and MCP access. A studio that needs production art at volume gets a broad catalogue. It is not a character conversation tool, so it complements rather than replaces Inworld.",
+      "sources": [
+        {
+          "fact": "Layer is a creative AI platform for game studios that generates image, video, 3D, audio and playable assets.",
+          "url": "https://layer.ai/about"
+        },
+        {
+          "fact": "Layer was founded in July 2023 in San Francisco and is used by 400+ studios, according to its about page.",
+          "url": "https://layer.ai/about"
+        },
+        {
+          "fact": "Layer pricing is usage-based with unlimited members at $0 per seat, so customers pay for what they create.",
+          "url": "https://layer.ai/pricing"
+        },
+        {
+          "fact": "Layer lists 139 image models, 174 video models and 48 3D models on its homepage, and offers REST API, SDK and MCP access.",
+          "url": "https://layer.ai/"
+        }
+      ]
+    },
+    {
+      "slug": "ludo-ai",
+      "name": "Ludo.ai",
+      "site": "https://ludo.ai/",
+      "best_for": "Sprite, icon and asset generation",
+      "pricing": "Ludo.ai lists Indie at $15, Pro at $35 and Studio at $300 per month paid annually, with a free start of 30 generation credits.",
+      "free_plan": "Free trial",
+      "note": "Ludo.ai generates sprites, icons, UI, textures, music, 3D and video for games, with an image editor and API, MCP and CLI access, starting free with 30 generation credits. It is the most asset-focused option here, aimed at filling a content pipeline rather than writing dialogue. Credits govern every API call, and unlimited image generation applies only in the web app, so check the plan against your volume.",
+      "sources": [
+        {
+          "fact": "Ludo.ai generates production-ready game assets, including sprites, icons, UI, textures, music, 3D and video, ready to drop into an engine.",
+          "url": "https://ludo.ai/"
+        },
+        {
+          "fact": "Ludo.ai lists an Indie plan at $15 per month paid annually, a Pro plan at $35 per month paid annually and a Studio plan at $300 per month paid annually.",
+          "url": "https://ludo.ai/pricing"
+        },
+        {
+          "fact": "On Ludo.ai, every API, MCP or CLI call, image generation included, draws from the monthly credit balance; unlimited generation applies to the web app only.",
+          "url": "https://ludo.ai/pricing"
+        },
+        {
+          "fact": "Ludo.ai offers a free start with 30 generation credits.",
+          "url": "https://ludo.ai/"
+        }
+      ]
+    }
+  ],
+  "how_to_pick": "Separate the job into three parts: who writes the dialogue, what speaks it, and what draws the character. Writers point to Yarn Spinner or ink, with articy:draft for a visual database. Voice generation points to ElevenLabs or Inworld itself. Engine-integrated AI characters point to Convai or NVIDIA ACE. Art and asset generation point to Scenario, Layer or Ludo.ai. Unity teams that want a one-time asset can evaluate Dialogue System for Unity. Then check billing: credits, characters and tokens behave differently at scale.",
+  "faqs": [
+    {
+      "q": "What does Inworld cost?",
+      "a": "Its pricing page lists an On-Demand plan at USD 0 pay as you go, with TTS-2 at USD 25 per 1M characters and LLM inference from USD 0.07 per 1M tokens on open models. A Creator plan is USD 25 per month, and higher tiers add volume discounts or a contact sales option."
+    },
+    {
+      "q": "Which alternative works inside Unity?",
+      "a": "Convai provides a Unity SDK and Unreal Engine plugin, Dialogue System for Unity is a Unity asset, Yarn Spinner runs in Unity and Godot, ink has a Unity plugin, and articy:draft X integrates with Unity and Unreal. Check the engine version each tool supports before committing."
+    },
+    {
+      "q": "Do any options avoid a subscription?",
+      "a": "ink is free under the MIT license, and Dialogue System for Unity is sold as a one-time asset, though its price was not shown on the opened pages. Yarn Spinner offers free and paid versions. Most other tools here bill monthly or by usage, so a one-time purchase narrows the field."
+    },
+    {
+      "q": "Can I generate voices without an NPC platform?",
+      "a": "Yes. ElevenLabs provides text to speech, voice cloning, dubbing and sound effects with a free plan of 10k credits per month. You would generate audio files and trigger them from your own dialogue logic. NVIDIA ACE also supplies speech models, though its page is aimed at engine and middleware developers."
+    },
+    {
+      "q": "Which tools help with art rather than dialogue?",
+      "a": "Scenario trains models on a team's art and generates image, video, 3D and audio, Layer covers image, video, 3D, audio and playable assets, and Ludo.ai specialises in sprites, icons, UI and textures. They complement a dialogue tool rather than replace one, since none of the three writes branching conversation."
+    }
+  ]
+}

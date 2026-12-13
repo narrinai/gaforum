@@ -1,0 +1,156 @@
+{
+  "slug": "gdevelop-vs-love",
+  "a": "gdevelop",
+  "b": "love",
+  "a_name": "GDevelop",
+  "b_name": "LOVE",
+  "a_site": "https://gdevelop.io/",
+  "b_site": "https://love2d.org/",
+  "category": "best-2d-game-engines",
+  "title": "GDevelop vs LOVE: No-Code Engine or Lua Framework in 2026",
+  "description": "GDevelop offers a no-code event system, one-click exports and Silver and Gold plans; LOVE is a Lua framework under zlib/libpng with builds for five systems.",
+  "published": "2026-12-13",
+  "intro": "GDevelop and LOVE both make 2D games and both cost nothing to start, but they ask for different things from the person at the keyboard. GDevelop is a free, open-source, no-code engine for 2D and 3D games, built around a drag-and-drop interface and an event system instead of a scripting language. LOVE is a free, open-source framework for 2D games written in Lua, with graphics, audio, physics and input libraries and builds for Windows, macOS, Linux, Android and iOS. The choice is less about price than about whether you want an editor or a codebase.",
+  "verdict": "Pick GDevelop when nobody on the team writes code, or when you want an editor that turns events into a playable build and exports it in one click. Pick LOVE when a programmer is driving, Lua is acceptable and you want a small framework with libraries you can read and extend. Both are free, so the real cost is the skill you must hire or learn.",
+  "pick_a": "Pick GDevelop if your designers should be able to build and test a level without waiting for a programmer, and you want ready-made behaviors and an AI tutor inside the editor.",
+  "pick_b": "Pick LOVE if you are comfortable in Lua, prefer to assemble graphics, audio, physics and input yourself, and want a framework whose source you can read from top to bottom.",
+  "rows": [
+    {
+      "label": "Company and HQ",
+      "a": "Not given in the record",
+      "b": "Not given in the record"
+    },
+    {
+      "label": "Type",
+      "a": "No-code game engine for 2D and 3D games",
+      "b": "Framework for 2D games in Lua"
+    },
+    {
+      "label": "License",
+      "a": "Open source; the license name is not given in the page text",
+      "b": "zlib/libpng"
+    },
+    {
+      "label": "Pricing model",
+      "a": "Subscription for Silver and Gold plans; the engine is free and open source",
+      "b": "Open source and free"
+    },
+    {
+      "label": "Entry price or terms",
+      "a": "Silver and Gold plans are listed, prices not shown in the page text",
+      "b": "Costs nothing and can be used commercially without limitations"
+    },
+    {
+      "label": "Free option",
+      "a": "Open source",
+      "b": "Open source"
+    },
+    {
+      "label": "Platforms named",
+      "a": "Desktop, web and mobile export; web, Android, Steam and iOS named for publishing, with iOS on a higher-tier plan",
+      "b": "Windows, macOS, Linux, Android and iOS"
+    },
+    {
+      "label": "Editor",
+      "a": "Drag-and-drop interface with a no-code event system and ready-made behaviors",
+      "b": "No editor in the record; libraries for graphics, audio, physics, input, filesystem, thread and video"
+    },
+    {
+      "label": "Main strength",
+      "a": "Non-programmers can build and ship a game",
+      "b": "A small Lua framework a programmer can read"
+    },
+    {
+      "label": "Main limit",
+      "a": "Some publishing routes, including iOS, sit on a paid plan",
+      "b": "No editor or asset pipeline; the game is code"
+    },
+    {
+      "label": "Best for",
+      "a": "Designers and small teams without a coder",
+      "b": "Programmers who want control at the code level"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Who is expected to write the game",
+      "text": [
+        "GDevelop replaces code with events. A designer picks conditions and actions in a drag-and-drop interface, attaches ready-made behaviors and gets a playable scene. The engine also lists AI-assisted building and an AI tutor, which suggests the vendor expects newcomers to need guidance inside the tool.",
+        "LOVE hands you a framework and a language. Graphics, audio, physics, input including touch, filesystem, thread and video are libraries you call from Lua. That is a short list by engine standards and a deliberate one: the framework does not decide how your game is structured. A programmer who likes small APIs will read it quickly, and a designer will not."
+      ]
+    },
+    {
+      "h2": "Export targets and the iOS note",
+      "text": [
+        "GDevelop's homepage says games can be published to web, Android, Steam and iOS with one-click exporting, and its platform summary names desktop, web and mobile export. The record adds that iOS is listed on the higher-tier plan, so the free route to an iPhone build is not automatic.",
+        "LOVE lists Windows, macOS, Linux, Android and iOS, with installers and zip builds for Windows, a 64-bit macOS zip, an Ubuntu PPA and AppImage, an Android APK, and iOS source and libraries. The iOS entry being source and libraries rather than a signed package means an Apple toolchain is part of the job."
+      ]
+    },
+    {
+      "h2": "Two meanings of free",
+      "text": [
+        "GDevelop is described as a free, open-source, no-code engine, and the homepage lists Silver and Gold paid plans without printing their prices in the page text. The paid tiers appear to carry services around the engine, and the license name for the open-source part is not given in the record, so a legal review should ask for it.",
+        "LOVE is unambiguous. The homepage says it costs nothing, can be used commercially without limitations and is licensed under zlib/libpng, a permissive license that asks little beyond attribution in source distributions. A PayPal donation option exists but is not a condition of use."
+      ]
+    },
+    {
+      "h2": "What shipped on each",
+      "text": [
+        "The GDevelop homepage claims SPECTRUM was played over 5,000,000 times on the web and that one of its games was named the 2021 Brazil Mobile Game of the Year. Those are vendor claims about reach and awards, useful as evidence that web and mobile exports reach players, not as a measure of the tool for your project.",
+        "LOVE's homepage cites Balatro, Arco and Moonring as example games. For a team weighing a framework against an editor, playing those games and reading how they were built is a more useful reference than any feature table, and the list is short enough to check in an afternoon."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is GDevelop really free?",
+      "a": "Its homepage describes a free, open-source, no-code engine and also lists Silver and Gold paid plans. The prices for those plans are not shown in the page text, so the free part is the engine itself and the paid part is a subscription around it. Ask what each tier includes."
+    },
+    {
+      "q": "Do I need to know Lua for LOVE?",
+      "a": "Yes. LOVE is described as a framework for making 2D games in Lua, and its features are libraries you call from that language. There is no visual editor in the record. A team without a Lua programmer should count the learning time before choosing it over an engine with events."
+    },
+    {
+      "q": "Which one can build for iOS?",
+      "a": "Both mention iOS. GDevelop names it among publishing targets and lists it on a higher-tier plan. LOVE provides iOS source and libraries, which means you supply the Apple toolchain and signing. Neither page describes a fully managed iOS pipeline, so plan for the store steps yourself."
+    },
+    {
+      "q": "Can GDevelop make 3D games?",
+      "a": "Its homepage describes a no-code engine for 2D and 3D games, so 3D is in scope according to the vendor. The feature list in our record leans toward 2D workflows such as drag-and-drop events and ready-made behaviors. Test a small 3D scene before committing a project to it."
+    },
+    {
+      "q": "What version is LOVE on?",
+      "a": "The homepage lists the current version as 11.5. It also links builds for Windows, macOS, Linux, Android and iOS. Version numbers matter for a framework because libraries and community examples are often written against a specific release, so match your tutorials to 11.5."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "GDevelop is described on the vendor homepage as a free, open-source, no-code game engine for 2D and 3D games.",
+      "url": "https://gdevelop.io/"
+    },
+    {
+      "fact": "The homepage lists Silver and Gold paid plans, but the prices are not shown in the page text.",
+      "url": "https://gdevelop.io/"
+    },
+    {
+      "fact": "The homepage says games can be published to web, Android, Steam and iOS, with one-click exporting.",
+      "url": "https://gdevelop.io/"
+    },
+    {
+      "fact": "LÖVE is described on the homepage as a free, open-source framework for making 2D games in Lua.",
+      "url": "https://love2d.org/"
+    },
+    {
+      "fact": "The homepage says LÖVE is licensed under the liberal zlib/libpng license and costs nothing, with commercial use without limitations.",
+      "url": "https://love2d.org/"
+    },
+    {
+      "fact": "The homepage lists the current version as 11.5.",
+      "url": "https://love2d.org/"
+    },
+    {
+      "fact": "The homepage lists builds for Windows, macOS, Linux, Android (APK) and iOS (source and libraries).",
+      "url": "https://love2d.org/"
+    }
+  ]
+}

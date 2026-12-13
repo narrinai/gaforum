@@ -1,0 +1,150 @@
+{
+  "slug": "how-to-choose-a-game-anti-cheat-solution",
+  "title": "How to Choose a Game Anti-Cheat Solution in 2026",
+  "description": "Choose a game anti-cheat solution by the threat you face, the platforms you support and the ban policy, with Easy Anti-Cheat, BattlEye and Anybrain as examples.",
+  "kind": "Playbook",
+  "topic": "Game development",
+  "published": "2026-12-13",
+  "intro": "An anti-cheat solution is the part of an online game that decides which client behaviour is legitimate and what happens when it is not. The decision starts with a threat model, not a vendor shortlist: aimbots, wallhacks, duped items and bot farms each call for different detection and different evidence. Easy Anti-Cheat, BattlEye and Anybrain cover the space from different angles, and their published records show where the practical differences sit. This playbook sets out the checks in the order that removes bad fits fastest.",
+  "key_takeaways": [
+    "Name the cheats you actually see before you compare vendors, because client protection and statistical detection catch different things.",
+    "Check platform support against every build you ship, including Mac, Linux, Steam Deck and console crossplay.",
+    "Decide who issues bans, who reviews appeals and what evidence is kept before the first wave of bans goes out.",
+    "Treat the contact form as an unknown price and ask for written terms at your player count.",
+    "Ask whether the vendor is independent, part of a larger platform or a young company, since that shapes the long-term contract."
+  ],
+  "sections": [
+    {
+      "h2": "Write down what cheating looks like in your game",
+      "paras": [
+        "Anti-cheat vendors sell different kinds of protection, and the first job is to say which kind you need. A competitive shooter worries about aimbots and wallhacks, which are client-side manipulations. A trading economy worries about duplicated items and stolen accounts, which are server-side logic and fraud problems. A mobile title worries about emulators, modified clients and bot accounts that farm rewards.",
+        "Sort your evidence into three columns: what players report, what your server logs show and what you can prove. A report of impossible accuracy is a signal, not a proof. Anybrain describes its offer as AI-powered anti-cheat and anti-fraud for gaming, which puts statistical detection of behaviour next to account fraud in one product. Easy Anti-Cheat describes an anti-cheat service for online games with prevention, heuristics and dashboards, and BattlEye describes detection of cheats and permanent bans. Start from the column where your evidence is strongest."
+      ]
+    },
+    {
+      "h2": "Decide where the check runs",
+      "paras": [
+        "Client protection runs on the player's machine and looks at the game process, memory and loaded modules. Server-side detection looks at the event stream: hit rates, movement vectors, trade patterns and account behaviour. Most studios end up with both, because a client tool cannot see a bot that plays within human-looking limits, and a statistical model cannot stop a memory edit that fires before the first event is sent.",
+        "Easy Anti-Cheat is part of Epic Online Services and its home page says integration is self-service through the Epic Online Services SDK. BattlEye describes itself as an independent anti-cheat service that updates protection against new exploits. Anybrain says its anti-cheat works in any game across PC, console and mobile. Those descriptions tell you where each vendor sits, but they do not tell you how much server-side logic you still have to build. Ask that question in the first call."
+      ]
+    },
+    {
+      "h2": "Match protection to the platforms you ship on",
+      "paras": [
+        "Platform support is a hard filter. Easy Anti-Cheat lists support for Windows, Mac, Linux and Steam Deck, and says it is compatible with crossplay on console. That is a broad list, and the Steam Deck line matters if you ship a handheld build. The record used here describes BattlEye as an independent PC game anti-cheat service, so confirm console and mobile coverage directly if you need them. Anybrain states PC, console and mobile coverage on its home page.",
+        "Write your build matrix on one line: every platform, every store and every crossplay path. Then ask each vendor to mark the cells it supports natively, the cells it supports through a partner and the cells it does not cover. A gap in one cell is not fatal, but it has to be filled by your own engineering, and that work belongs in the plan and the budget."
+      ]
+    },
+    {
+      "h2": "Ask how a detection becomes a ban",
+      "paras": [
+        "Detection is only half of an anti-cheat system. The other half is the decision that follows: a warning, a temporary suspension, a permanent ban or a shadow ban. BattlEye says on its site that it permanently bans cheaters, which is a clear policy and an easy one to explain to players. Easy Anti-Cheat lists heuristics and dashboards among its features, which suggests the service surfaces evidence for a team to review, though the page does not describe a ban policy.",
+        "Decide your own policy before the vendor's defaults arrive. Who can issue a ban, what evidence is stored, how long it is kept and how a player appeals. A permanent ban on a false positive costs more than a delayed one, especially in a small community where word travels. Ask what the vendor exposes in a dashboard, whether a ban can be reversed, and whether the record of the detection is available to your support team."
+      ]
+    },
+    {
+      "h2": "Weigh independence, ownership and jurisdiction",
+      "paras": [
+        "Who owns the vendor matters when a contract runs for years. Easy Anti-Cheat is part of Epic Online Services, per its own site. That gives it a large parent, and it also means the roadmap sits inside a platform that sells other services to the same studios. BattlEye describes itself as 100% independent anti-cheat, and its imprint names BattlEye Innovations e.K. at Gerhard-Kindler-Straße 8, 72770 Reutlingen, registered at Amtsgericht Stuttgart under HRA 731472.",
+        "Independence is not a quality score by itself, but it tells you who can change the terms. A small independent vendor may answer support faster and may also have fewer people. A large parent may offer stable contracts and a broader bundle. The Anybrain record used for this guide did not list company registration details, so ask for the legal entity, the registered address and the data processing terms before you sign anything."
+      ]
+    },
+    {
+      "h2": "Read the commercial terms behind the contact form",
+      "paras": [
+        "Anti-cheat pricing is rarely published. Easy Anti-Cheat says basic protection is free with no credit card and no usage limits, and its licensing page lists free service tiers plus paid Core, Fortified and Premier tiers with no prices shown and a contact form for business inquiries. That free tier is a real starting point for a small title, and the paid tiers are where the answer has to come in writing.",
+        "BattlEye does not publish prices on the pages opened for this guide, and the site offers a contact page. Anybrain showed no pricing on its opened page, which is noted in the record. In each case, ask for a quote at your monthly active player count and at three times that count, plus the support level attached to each tier. A per-title fee, a per-player fee and a revenue share produce very different bills at scale."
+      ]
+    },
+    {
+      "h2": "Plan the first ninety days in four stages",
+      "paras": [
+        "A rollout that starts with permanent bans creates appeals before the team has a process. Stage it instead, and keep a written log of every decision."
+      ],
+      "list": [
+        "Days 1 to 14: integrate in a staging build, confirm platform coverage and measure the effect on load time and frame rate.",
+        "Days 15 to 30: run detection in observation mode only, collect detections and compare them with your own server logs.",
+        "Days 31 to 60: publish the ban policy, open an appeal channel and issue temporary suspensions while the evidence is reviewed.",
+        "Days 61 to 90: review every appeal, adjust thresholds and only then move to permanent bans for confirmed cases."
+      ],
+      "ordered": true,
+      "after": [
+        "Keep the observation-mode logs after launch. They are the evidence you will need when a player disputes a ban or a detection rule turns out to be noisy."
+      ]
+    },
+    {
+      "h2": "Measure the result without inventing numbers",
+      "paras": [
+        "Anti-cheat vendors publish big coverage figures. Easy Anti-Cheat states that 200+ games and 35M+ players every month are protected. Those numbers describe the vendor's footprint, not your game. Your own measures have to come from your telemetry: reports per thousand matches, confirmed bans per week, appeal rate and the share of appeals that are upheld.",
+        "Track those four numbers from the first day of the pilot and keep the definitions fixed. A drop in reports can mean the protection works, or it can mean players stopped reporting. Pair the report count with the confirmed-ban count and with a sample of manual reviews. If the numbers move together, the system is doing its job. If they diverge, the detection rules or the reporting path needs attention."
+      ]
+    },
+    {
+      "h2": "Procurement checklist",
+      "paras": [
+        "Use this list on the final call and attach the answers to the contract."
+      ],
+      "list": [
+        "Native support confirmed for every platform and store in your build matrix.",
+        "A written ban and appeal policy that your support team can follow.",
+        "The legal entity, registered address and data processing terms.",
+        "A quote at your current player count and at three times that count.",
+        "The observation-mode period and the evidence the vendor exposes during it.",
+        "The notice period, the exit terms and what happens to detection records if you leave."
+      ],
+      "ordered": false
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a free anti-cheat tier protect a small multiplayer game?",
+      "a": "Easy Anti-Cheat says basic protection is free with no credit card and no usage limits, and integration is self-service through the Epic Online Services SDK. That is a practical start for a small title. The free tier will not design your ban policy, review appeals or cover every platform, so budget engineering time alongside it. Ask which features sit in the paid Core, Fortified and Premier tiers before you depend on the free one."
+    },
+    {
+      "q": "Do we need client software and server-side detection?",
+      "a": "Most competitive games benefit from both. Client protection sees memory edits and injected modules, while server-side analysis sees behaviour that looks human to a local check, such as a bot farming rewards. Anybrain markets AI-driven detection across PC, console and mobile, and Easy Anti-Cheat and BattlEye focus on the client and session. Ask each vendor how much server-side logic you must still build yourself."
+    },
+    {
+      "q": "How should we handle false positives?",
+      "a": "Start with observation mode and temporary suspensions, then publish an appeal channel with a named reviewer. Keep the detection record so support can check it against server logs. BattlEye states that it permanently bans cheaters, which is a clear policy but leaves little room for error, so your own process has to absorb the first weeks of noise. Move to permanent bans only after the appeal data looks clean."
+    },
+    {
+      "q": "What belongs in the contract besides the price?",
+      "a": "The legal entity and registered address, the data processing terms, the support level, the notice period and the exit terms. Ask what happens to detection records and player identifiers if you leave, and whether the vendor can use your game's name in marketing. For a multi-year deal, add a review point each year with the four measures you track: reports, confirmed bans, appeal rate and upheld appeals."
+    }
+  ],
+  "related_categories": [
+    "best-game-anti-cheat-software",
+    "best-trust-and-safety-moderation-software-for-games"
+  ],
+  "related_guides": [
+    "how-to-set-up-anti-cheat-for-a-multiplayer-game"
+  ],
+  "sources": [
+    {
+      "title": "Easy Anti-Cheat homepage",
+      "url": "https://www.easy.ac/",
+      "publisher": "Epic Online Services"
+    },
+    {
+      "title": "Easy Anti-Cheat licensing",
+      "url": "https://www.easy.ac/licensing",
+      "publisher": "Epic Online Services"
+    },
+    {
+      "title": "BattlEye homepage",
+      "url": "https://www.battleye.com",
+      "publisher": "BattlEye Innovations e.K."
+    },
+    {
+      "title": "BattlEye imprint",
+      "url": "https://www.battleye.com/imprint/",
+      "publisher": "BattlEye Innovations e.K."
+    },
+    {
+      "title": "Anybrain homepage",
+      "url": "https://anybrain.gg",
+      "publisher": "Anybrain"
+    }
+  ]
+}

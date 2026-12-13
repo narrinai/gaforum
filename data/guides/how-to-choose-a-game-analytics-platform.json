@@ -1,0 +1,165 @@
+{
+  "slug": "how-to-choose-a-game-analytics-platform",
+  "title": "How to Choose a Game Analytics Platform in 2026",
+  "description": "Choose a game analytics platform by the decisions it must support, the event model, platform coverage and free tier limits, with three vendor examples.",
+  "kind": "Playbook",
+  "topic": "Game development",
+  "published": "2026-12-13",
+  "intro": "A game analytics platform is the system that turns player actions into numbers a team can act on: progression, retention, spend and failures. Choosing one starts with the decisions you need to support and the events you can actually instrument, not with the longest feature list. GameAnalytics, Mixpanel and Amplitude approach the job from different directions, and the records behind this guide show where they diverge on platform coverage, free tier limits and published prices. Work through the checks below in order and you will end up with a shortlist you can test with real data.",
+  "key_takeaways": [
+    "List the questions the data must answer before you book a demo, because telemetry and product analytics answer different ones.",
+    "Write the event dictionary first, with stable names and build, platform and experiment properties on every event.",
+    "Treat a free tier as a monthly allowance, not a permanent price, since a player spike can cross the limit in days.",
+    "Ask for a quote at your projected event volume for four quarters, not just the entry price on the pricing page.",
+    "Pilot with one build, one cohort and your own logging endpoint so you can compare counts side by side."
+  ],
+  "sections": [
+    {
+      "h2": "Begin with the decisions the numbers must settle",
+      "paras": [
+        "Analytics earns its place when someone changes a build, a price or a level because of it. Write down the five questions your team debated most recently, then sort them into groups: how players progress, where they stop, what they buy and which devices fail. That list decides which events you need, and it also tells you whether you are buying game telemetry or general product analytics.",
+        "GameAnalytics frames its offer around game-specific data, with AnalyticsIQ, PipelineIQ and MarketIQ alongside SDKs and integrations, and coverage for mobile, Roblox, VR/AR and PC/console games. Mixpanel describes itself as a product intelligence platform that combines analytics, session replay, experiments, feature flags and AI insights. Amplitude describes a platform that brings AI into product analytics, feedback and code. Those are three different starting points, and the first filter is which one matches the questions on your list."
+      ]
+    },
+    {
+      "h2": "Separate game telemetry from product analytics",
+      "paras": [
+        "Game telemetry is the stream of gameplay events: a level started, a boss defeated, a purchase completed. Product analytics borrows the same stream but adds session replay, experiments and feature flags, which is where Mixpanel and Amplitude sit. A studio that wants to watch a replay of a player stuck in a tutorial is buying product analytics. A studio that wants to know which level fails most often on low-end Android devices is buying telemetry with device properties attached.",
+        "The two can coexist. Many teams send gameplay events to a game analytics tool and send account, funnel and experiment data to a product analytics tool. The cost is a second event schema to maintain and a second bill to justify. Decide up front which system is the source of truth for each question, or you will spend meetings reconciling two dashboards that count differently."
+      ]
+    },
+    {
+      "h2": "Map the event model before any demo",
+      "paras": [
+        "An event model is a naming scheme plus a set of properties. Pick names that survive a content update, such as level_start rather than a level number, and attach properties for build, platform, country and experiment group. Ask each vendor how it handles schema changes, because a renamed event can break a funnel that a designer relies on.",
+        "Tooling helps here. Mixpanel lists metric trees among its features, which lets a team organise related metrics in one place. Amplitude lists data governance, which matters when several studios or external partners send events into the same project. GameAnalytics lists A/B testing and remote configs next to its analytics products, so a test can be set up and read in the same place. None of that replaces a written event dictionary that lives in your repository."
+      ]
+    },
+    {
+      "h2": "Match coverage to the platforms you ship on",
+      "paras": [
+        "GameAnalytics states coverage for mobile, Roblox, VR/AR and PC/console games, which is the broadest platform list in this guide's records. That matters if you ship the same title on phones and on a console, or if you run a Roblox experience next to a standalone build.",
+        "The Mixpanel and Amplitude records used for this guide did not state platform support, so treat that as an open question rather than an assumption. Ask for the SDK list, the minimum engine versions and the supported operating systems in writing. If your build runs on a console, ask early whether the vendor supports it directly or expects you to relay events through your own backend, because that decision shapes the architecture."
+      ]
+    },
+    {
+      "h2": "Compare free tiers on the unit each vendor publishes",
+      "paras": [
+        "Free tiers are not comparable until you look at the meter. Mixpanel's free plan is free forever and includes up to 1M events per month and 10K session replays per month. Amplitude's free plan includes 2M events per month forever, with 10K monthly session replays. Both figures come from the pricing pages opened for this guide, and both are monthly allowances, so a spike in players can push you into a paid tier within the same month.",
+        "GameAnalytics offers an Overview plan and a Startup program for VC-backed studios on its pricing page, but no prices were readable in the opened text, and its free plan is recorded as unknown. Do not fill that gap with a guess. Ask for the volume limits per plan and the overage rule, then compare the answer against the two published free tiers."
+      ]
+    },
+    {
+      "h2": "Price the tier you will need in year two",
+      "paras": [
+        "Entry pricing is a poor guide to a three-year bill. Mixpanel's Growth plan starts at $0 with volume discounts available. Amplitude's Growth plan starts at $0 and its pricing page carries volume-based estimates. Those starting figures describe the entry point, not the cost at scale, so ask for a quote at your projected event volume for the next four quarters.",
+        "Startup programs can change the first year. Amplitude says startups with under $10M in funding and fewer than 20 employees receive one free year on the Growth plan. GameAnalytics offers a Startup pricing program for VC-backed studios, linked from its pricing page. Read the eligibility rules line by line, including what happens in month thirteen, and put the answer next to the renewal terms."
+      ]
+    },
+    {
+      "h2": "Run a two-week pilot with real events",
+      "paras": [
+        "A pilot is the only way to see whether an event model survives contact with a real build. Keep it small enough that one person can review the output."
+      ],
+      "list": [
+        "Choose one build on one platform and one cohort of players, then freeze the event dictionary for the two weeks.",
+        "Instrument ten events that map to the questions from the first step, with build and platform properties on every one.",
+        "Send the same events to your own logging endpoint so you can compare counts line by line.",
+        "After three days, check for missing events, duplicated events and clock skew between client and server.",
+        "Build one funnel and one retention chart, then ask whether the answer would change a decision.",
+        "Export the raw data on the final day and open the file on a machine without the vendor's tooling installed."
+      ],
+      "ordered": true,
+      "after": [
+        "Score the pilot on the discrepancies you found, not on how polished the dashboard looked. A vendor that helps you fix a broken event is worth more than one that shows a chart you cannot reproduce."
+      ]
+    },
+    {
+      "h2": "Questions worth asking every vendor",
+      "paras": [
+        "Put these to sales and to support, and keep the written answers with the contract. The replies tell you more about day-to-day fit than a feature matrix."
+      ],
+      "list": [
+        "How is an event counted, and does a retry count twice?",
+        "Which limits apply to events, users and session replays, and what happens when one is crossed?",
+        "Can raw events be exported, in which format, and how far back?",
+        "Where is the data stored, and which processing terms apply?",
+        "Which SDK versions are supported for our engine and platform?",
+        "How much notice is needed before renewal, and what happens to the archive if we leave?"
+      ],
+      "ordered": false
+    },
+    {
+      "h2": "The final checklist",
+      "paras": [
+        "Bring this list to the last call. A verbal answer is not a term, so ask for each line in the contract or the order form."
+      ],
+      "list": [
+        "A written quote at your current event volume and at three times that volume.",
+        "The name of the tier that includes exports, session replay and governance, plus the cost of moving up.",
+        "A sample export opened on your own machine, with a date on it.",
+        "A named owner inside the team for the event dictionary and the dashboards.",
+        "The hosting region and the data processing terms, checked against the countries your players live in.",
+        "A review date 90 days after launch, with the questions from step one attached."
+      ],
+      "ordered": false
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What separates game analytics from product analytics?",
+      "a": "Game analytics focuses on gameplay events such as level starts, progression and item use, often with device and build properties attached. Product analytics adds session replay, experiments and feature flags on top of the same event stream, which is the ground Mixpanel and Amplitude describe. GameAnalytics positions its products around game data, including mobile, Roblox, VR/AR and PC/console coverage. Pick the one that matches the questions your team actually argues about."
+    },
+    {
+      "q": "Is a free tier enough for a small studio?",
+      "a": "It can carry a prototype, but check the meter. Mixpanel gives up to 1M events per month and 10K session replays on its free plan, and Amplitude gives 2M events per month with 10K monthly session replays. Those are monthly allowances, so a launch spike can cross them quickly. GameAnalytics did not publish readable prices or limits on the page opened for this guide, so ask directly."
+    },
+    {
+      "q": "How many events should we instrument at launch?",
+      "a": "Enough to answer the questions from your list and no more. Ten well-named events with build, platform and experiment properties will usually beat a hundred vague ones. Every event needs an owner and a definition, or two teams will count the same action differently. Add events as questions appear, and retire the ones nobody has opened in a quarter."
+    },
+    {
+      "q": "What should we test before signing a contract?",
+      "a": "A raw export, a schema change and a volume estimate. Export a sample and open it without the vendor's tooling, rename one event and see whether history survives, then ask for a quote at your projected volume for four quarters. Confirm the tier that includes exports and governance, and check the notice period. A pilot with your own logging endpoint alongside the vendor will surface most surprises early."
+    }
+  ],
+  "related_categories": [
+    "best-game-analytics-software",
+    "best-game-market-intelligence-tools"
+  ],
+  "related_guides": [
+    "game-analytics-kpis-explained"
+  ],
+  "sources": [
+    {
+      "title": "GameAnalytics homepage",
+      "url": "https://www.gameanalytics.com/",
+      "publisher": "GameAnalytics"
+    },
+    {
+      "title": "GameAnalytics pricing",
+      "url": "https://www.gameanalytics.com/pricing",
+      "publisher": "GameAnalytics"
+    },
+    {
+      "title": "Mixpanel homepage",
+      "url": "https://mixpanel.com/home/",
+      "publisher": "Mixpanel"
+    },
+    {
+      "title": "Mixpanel pricing",
+      "url": "https://mixpanel.com/pricing/",
+      "publisher": "Mixpanel"
+    },
+    {
+      "title": "Amplitude homepage",
+      "url": "https://amplitude.com",
+      "publisher": "Amplitude"
+    },
+    {
+      "title": "Amplitude pricing",
+      "url": "https://amplitude.com/pricing",
+      "publisher": "Amplitude"
+    }
+  ]
+}

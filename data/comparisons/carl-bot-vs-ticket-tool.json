@@ -1,0 +1,159 @@
+{
+  "slug": "carl-bot-vs-ticket-tool",
+  "a": "carl-bot",
+  "b": "ticket-tool",
+  "a_name": "Carl-bot",
+  "b_name": "Ticket Tool",
+  "a_site": "https://carl.gg",
+  "b_site": "https://tickettool.xyz",
+  "category": "best-discord-moderation-and-community-bots",
+  "title": "Carl-bot vs Ticket Tool: General Bot or Support Queue in 2026?",
+  "description": "Carl-bot bundles reaction roles, automod, logging and custom commands; Ticket Tool is a dedicated Discord ticket bot. Compare jobs, dashboards and pricing.",
+  "published": "2026-12-13",
+  "intro": "Carl-bot and Ticket Tool both live in Discord, and their job lists barely overlap. Carl-bot describes itself as a fully customizable and modular bot with reaction roles, automod, logging and custom commands, and its site is titled Carl-bot Dashboard. Ticket Tool calls itself an advanced, highly customizable ticket bot for community support, and its home page title claims the number one spot for Discord support bots. One is a general automation layer for a server; the other is built around a single queue. This page compares the published details and flags what neither page states.",
+  "verdict": "Pick Carl-bot when a server needs roles, automod, logging and custom commands from one modular bot and no ticketing workflow is on the list. Pick Ticket Tool when support requests need their own queue and the team wants a bot built around that one job. Neither vendor shows prices in the text read, so both require a look at the premium page in a browser. Running the two side by side is a legitimate third option.",
+  "pick_a": "your moderators want reaction roles, message filters, an audit log and a few bespoke commands, all configured from one place, and nobody has asked for a formal support queue yet.",
+  "pick_b": "support requests should land in a dedicated queue rather than a public channel, and you would rather add a small specialist bot than configure tickets inside a general purpose one.",
+  "rows": [
+    {
+      "label": "Company and HQ",
+      "a": "Not named on the page opened",
+      "b": "Not named on the page opened"
+    },
+    {
+      "label": "Primary job",
+      "a": "General Discord automation",
+      "b": "Community support tickets"
+    },
+    {
+      "label": "Features named",
+      "a": "Reaction roles, automod, logging, custom commands",
+      "b": "Support tickets, customizable ticketing"
+    },
+    {
+      "label": "Ticketing",
+      "a": "Not on the page opened",
+      "b": "The core product"
+    },
+    {
+      "label": "Dashboard",
+      "a": "The site is titled Carl-bot Dashboard",
+      "b": "Not described on the page opened"
+    },
+    {
+      "label": "Pricing model and terms",
+      "a": "carl.gg/premium loads with JavaScript; no prices readable",
+      "b": "tickettool.xyz/premium; no prices readable"
+    },
+    {
+      "label": "Free option",
+      "a": "Unknown",
+      "b": "Unknown"
+    },
+    {
+      "label": "Platforms",
+      "a": "Discord",
+      "b": "Discord"
+    },
+    {
+      "label": "Main strength",
+      "a": "One bot covering several moderation jobs",
+      "b": "Depth on a single job: support requests"
+    },
+    {
+      "label": "Main limit",
+      "a": "No ticket queue named on the page opened",
+      "b": "No moderation or role features named on the page opened"
+    },
+    {
+      "label": "Best for",
+      "a": "Servers that want roles, filters and logs in one bot",
+      "b": "Communities that field a steady stream of help requests"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Four jobs against one",
+      "text": [
+        "Carl-bot's description is a list: reaction roles, automod, logging and custom commands, plus the site's catch-all and more. Each item is a chore a server owner would otherwise solve with a separate bot. The word modular suggests the parts can be switched on independently, though the page read does not itemize the settings.",
+        "Ticket Tool narrows the scope. Its description names tickets and customization, and the page title leans on being the number one Discord support bot. For a community that already has moderation covered elsewhere, that focus is the reason to invite it instead of adding another general purpose bot."
+      ]
+    },
+    {
+      "h2": "What a ticket queue changes",
+      "text": [
+        "The useful question for Ticket Tool is how a request is kept away from public channels. Its page says it handles support requests and is highly customizable, but the text read does not describe the mechanics. Ask for a demonstration of opening, assigning and closing a ticket, and of what a member sees while waiting.",
+        "Carl-bot's four jobs do not include tickets. A server can approximate the workflow with custom commands and channel permissions, but that is configuration work and it leaves no purpose-built queue. If a player's account details must stay out of a general channel, the gap is the deciding one."
+      ]
+    },
+    {
+      "h2": "Premium pages that would not load",
+      "text": [
+        "Both premium pages exist and both defeated our fetch. Carl-bot's page at carl.gg/premium loads its content with JavaScript, and Ticket Tool's equivalent returns no readable text. The result for a buyer is the same: no price and no feature split from the pages as read.",
+        "That does not mean the paid tiers are empty. It means the terms sit behind a browser session. Open both pages, note the monthly figure and which of the features above move behind payment, then judge whether your server touches those features often enough to care."
+      ]
+    },
+    {
+      "h2": "Two bots on one server",
+      "text": [
+        "The products are complementary rather than exclusive. A server can keep Carl-bot for roles and automod and add Ticket Tool for support, provided permissions are scoped. Two bots that both read message content need a review, because overlapping moderation is where conflicts start.",
+        "Write down which bot owns which channel before inviting either. Support channels go to Ticket Tool, rules and role menus stay with Carl-bot, and logs from both land in a staff-only channel so the trail sits in one place. Review permissions again after a month, when the first round of changes has settled."
+      ]
+    },
+    {
+      "h2": "A test you can finish in a week",
+      "text": [
+        "Set up a spare server, invite both bots and run one support scenario and one role scenario. Time how long a moderator takes to configure each, and count how many settings needed the documentation. That is a better signal than a feature list.",
+        "Then open both premium pages in a normal browser and write the amounts into the same note. That note, not the marketing pages, is what the decision should rest on. The wider field is in the [Discord moderation and community bots](/software/best-discord-moderation-and-community-bots) ranking."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Carl-bot handle support tickets?",
+      "a": "Its description lists reaction roles, automod, logging and custom commands, and does not name a ticket system. The page read gives no ticket feature, so a server that needs a request queue should look at a dedicated bot or ask the Carl-bot team directly."
+    },
+    {
+      "q": "How much does Ticket Tool cost?",
+      "a": "The premium page exists at tickettool.xyz/premium but returned no readable text, so no amount could be confirmed. Open it in a browser to see the current price and which features sit behind payment. The free plan is also unknown from the pages read."
+    },
+    {
+      "q": "Can I use Carl-bot and Ticket Tool together?",
+      "a": "Nothing in either description prevents it. Give each bot a clear channel and permission scope, and check that only one of them acts on the same message. Many servers run several bots with separate jobs, and these two split cleanly between moderation and support."
+    },
+    {
+      "q": "Which bot has automod?",
+      "a": "Carl-bot names automod in its own description, alongside reaction roles, logging and custom commands. Ticket Tool's page describes ticketing and does not list automod, so message filtering would stay with another bot in a Ticket Tool setup."
+    },
+    {
+      "q": "Is Ticket Tool free?",
+      "a": "Unknown from the page read. The site has a premium page, which shows a paid tier exists, but the free plan field could not be confirmed and no price was readable. Check inside Discord or on the premium page before you plan around it."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Carl-bot describes itself as a fully customizable and modular Discord bot with reaction roles, automod, logging, custom commands and more.",
+      "url": "https://carl.gg"
+    },
+    {
+      "fact": "The Carl-bot site is titled Carl-bot Dashboard.",
+      "url": "https://carl.gg"
+    },
+    {
+      "fact": "The Carl-bot premium page on carl.gg loads its content with JavaScript, so no prices were readable.",
+      "url": "https://carl.gg/premium"
+    },
+    {
+      "fact": "Ticket Tool describes itself as an advanced, highly customizable ticket bot for handling community support.",
+      "url": "https://tickettool.xyz"
+    },
+    {
+      "fact": "The Ticket Tool home page is titled Ticket Tool - The #1 Discord support bot.",
+      "url": "https://tickettool.xyz"
+    },
+    {
+      "fact": "The Ticket Tool premium page loads without readable text, so no prices could be read.",
+      "url": "https://tickettool.xyz/premium"
+    }
+  ]
+}
