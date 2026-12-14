@@ -1162,13 +1162,13 @@ def build_about():
 <li><a href="/forum">Forum boards</a>: {N(st["boards"])}</li>
 </ul>
 <p>Each ranking names the reader it is written for. It puts the products in order. It says what every product does badly. Each ranking links to its own forum thread, where readers can push back on the order.</p>
-<h2 id="glance">Site at a glance</h2>
-<div class="table-wrap"><table><thead><tr><th>Fact</th><th>Value</th></tr></thead><tbody>{rows}</tbody></table></div>
 <h2 id="coverage">Coverage by topic</h2>
 <p>The rankings sit in three topic areas. Each area has its own hub page.</p>
 <div class="table-wrap"><table><thead><tr><th>Topic area</th><th>Rankings</th><th>Distinct products</th><th>Alternatives pages</th><th>Comparisons</th></tr></thead><tbody>{hub_rows}</tbody></table></div>
 <p>Rankings per group within each area:</p>
 <div class="table-wrap"><table><thead><tr><th>Group</th><th>Topic area</th><th>Rankings</th></tr></thead><tbody>{group_rows}</tbody></table></div>
+<h2 id="glance">Site at a glance</h2>
+<div class="table-wrap"><table><thead><tr><th>Fact</th><th>Value</th></tr></thead><tbody>{rows}</tbody></table></div>
 <h2 id="vendors">Vendors</h2>
 <ul>
 <li>Distinct products listed: {N(st["products"])}</li>
