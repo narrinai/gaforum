@@ -807,15 +807,6 @@ def build_home():
 # ---------------------------------------------------------------- core pages
 
 def build_core():
-    simple('/about', 'About GA Forum', 'GA Forum is an independent software review site and forum. It started with software for game development, livestreaming and esports.', f'''
-<p class="lede">GA Forum is an independent research site and discussion forum about the software used to make games, run livestreams and organize esports.</p>
-<p>We publish rankings of 10 to 14 products per niche, head-to-head comparisons, alternatives pages, practical guides and data pages built from published sources. Each ranking names the reader it is written for, puts the products in order, and says what every product does badly. Next to the research sits a <a href="/forum">forum</a> with boards for game development tools, livestreaming and esports, where readers can push back on our order.</p>
-<h2>Who it is for</h2><p>Indie and mid-size studio leads, technical directors and producers; streamers, editors and the people who build their setups; tournament organizers, team managers and broadcast crews; and company event teams who need live video that holds up.</p>
-<h2>Who runs it</h2><p>GA Forum is published by {e(SITE['company'])} in Utrecht, the Netherlands. The <a href="/authors/editorial-team">editorial team</a> researches and writes the pages, with AI assistance; <a href="/authors/{EDITOR['slug']}">{e(EDITOR['name'])}</a> is the editor responsible for what appears.</p>
-<h2>The domain</h2><p>ga-forum.com has a long past. From 2004 it hosted the Gaming-Age Forums, the board that grew into NeoGAF before moving to neogaf.com. GA Forum continues on the domain as a software research site and is not connected to those communities or their operators. The details, with archive links, are on the <a href="/history">history page</a>.</p>
-<h2>Money</h2><p>{DISCLOSURE_LINE} Details are on the <a href="/disclosure">disclosure page</a>.</p>
-<h2>Contact</h2><p>Corrections, tips and questions: <a href="/contact">contact form</a> or {e(SITE['email'])}. Vendors who want to be considered: <a href="/get-listed">get listed</a>. Sister sites from the same publisher: <a href="/partners">partners</a>.</p>''', '/about', ld=[{'@context': 'https://schema.org', '@type': 'AboutPage', 'url': DOMAIN + '/about', 'publisher': ORG}])
-
     A = 'https://web.archive.org/web/'
     simple('/history', 'History of ga-forum.com', 'The story of ga-forum.com: the Gaming-Age Forums from 2004, NeoGAF, the redirect years, and GA Forum today.', f'''
 <p class="lede">ga-forum.com was the original home of the Gaming-Age Forums, the vBulletin board that grew into NeoGAF. Today GA Forum continues on the domain as an independent software research site with its own forum.</p>
@@ -1008,6 +999,235 @@ def build_forum_export():
         PAGES.append({'url': f'/forum/{b["slug"]}', 'title': b['name'], 'description': b['description'], 'type': 'Forum', 'nosearch': True})
 
 
+# ---------------------------------------------------------------- about page: fact sheet computed from data (Seb, 14 Dec 2026)
+# Every number on /about and in the llms.txt "About this site in numbers" block is counted here from data/ and from
+# the pages this build wrote, so it is true on every rebuild. Never type a figure into the about copy by hand.
+
+STATS = {}
+NOT_PUBLIC_PRICE = {'', 'Quote only', 'Not published', 'Not stated'}
+
+
+def pct(n, d):
+    return f'{round(100 * n / d)}%' if d else '0%'
+
+
+def site_stats():
+    from collections import Counter
+    st = {}
+    st['rankings'] = len(CATS)
+    st['alternatives'] = len(ALTS)
+    st['comparisons'] = len(COMPARES)
+    st['guides'] = len(GUIDES)
+    st['research'] = len(RESEARCH)
+    st['news'] = len(NEWS)
+    st['glossary'] = len(GLOSSARY)
+    st['threads'] = len(SEEDS) + len(CATS)
+    st['boards'] = len(BOARDS)
+    entries = [t for c in CATS for t in c['tools']]
+    prods = {}
+    for t in entries:
+        prods.setdefault(t['slug'], t)
+    st['entries'] = len(entries)
+    st['products'] = len(prods)
+    sizes = [len(c['tools']) for c in CATS] or [0]
+    st['avg_tools'] = f'{sum(sizes) / len(sizes):.1f}'
+    st['max_tools'] = max(sizes)
+    st['min_tools'] = min(sizes)
+    st['multi'] = sum(1 for s, n in Counter(t['slug'] for t in entries).items() if n > 1)
+    st['facts'] = sum(len(t.get('sources', [])) for t in entries)
+    urls = {s['url'] for t in entries for s in t.get('sources', []) if s.get('url')}
+    st['rank_sources'] = len(urls)
+    for cp in COMPARES:
+        urls |= {x.get('url') for x in cp.get('sources', []) if isinstance(x, dict) and x.get('url')}
+    for g in GUIDES:
+        urls |= {x.get('url') for x in g.get('sources', []) if isinstance(x, dict) and x.get('url')}
+    rfacts = [f for r in RESEARCH for sec in r.get('sections', []) for f in sec.get('facts', [])]
+    st['research_facts'] = len(rfacts)
+    urls |= {f.get('source_url') for f in rfacts if f.get('source_url')}
+    for n in NEWS:
+        for x in [n.get('source')] + list(n.get('extra_sources', [])):
+            if isinstance(x, dict) and x.get('url'):
+                urls.add(x['url'])
+    urls.discard(None)
+    st['sources_all'] = len(urls)
+    st['source_domains'] = len({re.sub(r'^www\.', '', u.split('/')[2]) for u in urls if u.count('/') >= 2})
+    countries = Counter(t.get('country', '').strip() for t in prods.values())
+    known = {k: v for k, v in countries.items() if k and k.lower() not in ('unknown', 'not stated')}
+    st['countries'] = sorted(known.items(), key=lambda kv: (-kv[1], kv[0]))
+    st['country_known'] = sum(known.values())
+    models = Counter((t.get('pricing_model') or '').strip() for t in prods.values())
+    st['pricing_models'] = sorted(((k or 'Not recorded'), v) for k, v in models.items())
+    st['pricing_models'].sort(key=lambda kv: -kv[1])
+    st['price_public'] = sum(v for k, v in models.items() if k not in NOT_PUBLIC_PRICE)
+    free = Counter((t.get('free_plan') or 'Unknown').strip() for t in prods.values())
+    st['free_any'] = sum(v for k, v in free.items() if k in ('Free', 'Free plan', 'Open source'))
+    st['free_trial'] = free.get('Free trial', 0)
+    hubs = []
+    for h, v in HUBS.items():
+        cs = [c for c in CATS if c['hub'] == h]
+        slugs = {c['slug'] for c in cs}
+        hubs.append({'key': h, 'name': v['name'], 'rankings': len(cs),
+                     'products': len({t['slug'] for c in cs for t in c['tools']}),
+                     'alternatives': sum(1 for a in ALTS if a.get('category') in slugs),
+                     'comparisons': sum(1 for cp in COMPARES if cp.get('category') in slugs),
+                     'groups': Counter(c.get('group', '') for c in cs)})
+    st['hubs'] = hubs
+    dates = [c.get('published', '') for c in CATS] + [x.get('published', '') for x in ALTS + COMPARES + GUIDES + RESEARCH]
+    # news dates are left out: a news item carries the date of the event it covers, not a publication date
+    dates = [d for d in dates if re.match(r'\d{4}-\d{2}-\d{2}$', str(d))]
+    st['first'] = min(dates) if dates else ''
+    upd = dates + [c.get('reviewed', '') for c in CATS if c.get('reviewed')]
+    st['latest'] = max(upd) if upd else ''
+    st['latest_review'] = max((c.get('reviewed', c['published']) for c in CATS), default='')
+    st['rereviewed'] = sum(1 for c in CATS if c.get('reviewed') and c['reviewed'] != c.get('published'))
+    sm = [p for p in PAGES if p['url'] != '/search' and not p['url'].startswith('/forum/t/')]
+    st['sitemap_en'] = len(sm) + (0 if any(p['url'] == '/about' for p in sm) else 1)
+    drip = load('i18n-drip.json', {}) or {}
+    st['twins_plan'] = len(I18N_PLAN)
+    st['sitemap_nl'] = len([u for u in drip.get('nl', {}).get('revealed', []) if u in I18N_PLAN]) if drip else len(I18N_PLAN)
+    st['sitemap_de'] = len([u for u in drip.get('de', {}).get('revealed', []) if u in I18N_PLAN]) if drip else len(I18N_PLAN)
+    st['sitemap_all'] = st['sitemap_en'] + st['sitemap_nl'] + st['sitemap_de']
+    st['languages'] = 3 if I18N_PLAN else 1
+    return st
+
+
+def build_about():
+    global STATS
+    st = STATS = site_stats()
+    N = lambda v: f'<strong>{v}</strong>'
+    glance = [
+        ('Software rankings', st['rankings'], '/software'),
+        ('Product entries across all rankings', st['entries'], '/software'),
+        ('Distinct products listed', st['products'], '/software'),
+        ('Average products per ranking', st['avg_tools'], None),
+        ('Largest ranking (products)', st['max_tools'], None),
+        ('Smallest ranking (products)', st['min_tools'], None),
+        ('Alternatives pages', st['alternatives'], '/alternatives'),
+        ('Head-to-head comparisons', st['comparisons'], '/compare'),
+        ('Guides', st['guides'], '/guides'),
+        ('Research and statistics pages', st['research'], '/research'),
+        ('News and analysis pages', st['news'], '/news'),
+        ('Glossary terms', st['glossary'], '/glossary'),
+        ('Forum boards', st['boards'], '/forum'),
+        ('Forum starter threads', st['threads'], '/forum'),
+        ('Sourced facts under ranking entries', st['facts'], '/editorial-process'),
+        ('Distinct source URLs cited site-wide', st['sources_all'], None),
+        ('Languages', st['languages'], None),
+        ('English URLs in sitemap.xml', st['sitemap_en'], None),
+        ('Dutch URLs in sitemap-nl.xml', st['sitemap_nl'], None),
+        ('German URLs in sitemap-de.xml', st['sitemap_de'], None),
+        ('First page published', st['first'], None),
+        ('Latest update', st['latest'], None),
+    ]
+    rows = ''.join(f'<tr><th scope="row">{f"<a href=\"{u}\">{e(k)}</a>" if u else e(k)}</th><td>{e(v)}</td></tr>' for k, v, u in glance)
+    hub_rows = ''.join(f'<tr><th scope="row"><a href="/software/{h["key"]}">{e(h["name"])}</a></th><td>{h["rankings"]}</td><td>{h["products"]}</td>'
+                       f'<td>{h["alternatives"]}</td><td>{h["comparisons"]}</td></tr>' for h in st['hubs'])
+    group_rows = ''.join(f'<tr><th scope="row">{e(g)}</th><td><a href="/software/{h["key"]}">{e(h["name"])}</a></td><td>{n}</td></tr>'
+                         for h in st['hubs'] for g, n in sorted(h['groups'].items(), key=lambda kv: -kv[1]) if g)
+    country_rows = ''.join(f'<tr><th scope="row">{e(k)}</th><td>{v}</td></tr>' for k, v in st['countries'][:12])
+    price_rows = ''.join(f'<tr><th scope="row">{e(k)}</th><td>{v}</td></tr>' for k, v in st['pricing_models'])
+    faqs = [
+        ('How many software rankings does GA Forum publish?',
+         f'Rankings: {N(st["rankings"])}. Products per ranking: {N(st["min_tools"])} to {N(st["max_tools"])}. Average: {N(st["avg_tools"])}.'),
+        ('How many products are listed?',
+         f'Distinct products: {N(st["products"])}. Entries across all rankings: {N(st["entries"])}. Products that appear in more than one ranking: {N(st["multi"])}.'),
+        ('Where do the facts come from?',
+         f'Every fact under a ranking entry links to the vendor page it came from. Sourced facts in rankings: {N(st["facts"])}. Distinct vendor URLs behind them: {N(st["rank_sources"])}.'),
+        ('Which topics are covered?',
+         'Topic areas: ' + ', '.join(f'{e(h["name"])} ({N(h["rankings"])} rankings)' for h in st['hubs']) + '.'),
+        ('Can vendors pay to be ranked?', DISCLOSURE_LINE),
+        ('In which languages is GA Forum available?',
+         f'English is the source language. Dutch and German twins are planned for {N(st["twins_plan"])} pages. Live in the Dutch sitemap: {N(st["sitemap_nl"])}. Live in the German sitemap: {N(st["sitemap_de"])}.'),
+        ('When was the site last updated?',
+         f'First page published: {N(st["first"])}. Latest update: {N(st["latest"])}. Latest ranking review: {N(st["latest_review"])}.'),
+    ]
+    faq_html = ''.join(f'<details><summary>{e(q)}</summary><p>{a}</p></details>' for q, a in faqs)
+    faq_ld = {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [
+        {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': html.unescape(re.sub('<[^>]+>', '', a))}} for q, a in faqs]}
+    about_ld = {'@context': 'https://schema.org', '@type': 'AboutPage', 'url': DOMAIN + '/about', 'name': 'About GA Forum', 'publisher': ORG,
+                'dateModified': st['latest'], 'inLanguage': 'en',
+                'mainEntity': {'@type': 'ItemList', 'name': 'GA Forum software rankings', 'numberOfItems': st['rankings'], 'url': DOMAIN + '/software'}}
+    inner = f'''
+<p class="lede">GA Forum is an independent research site and discussion forum about software. The first focus is the software used to make games, run livestreams and organize esports.</p>
+<p>This page lists what the site contains, in numbers. Every figure below is counted from the site's own data each time the site is built.</p>
+<h2 id="what">What you find here</h2>
+<ul>
+<li><a href="/software">Software rankings</a>: {N(st["rankings"])}</li>
+<li><a href="/alternatives">Alternatives pages</a>: {N(st["alternatives"])}</li>
+<li><a href="/compare">Head-to-head comparisons</a>: {N(st["comparisons"])}</li>
+<li><a href="/guides">Guides</a>: {N(st["guides"])}</li>
+<li><a href="/research">Research and statistics pages</a>: {N(st["research"])}</li>
+<li><a href="/news">News and analysis pages</a>: {N(st["news"])}</li>
+<li><a href="/glossary">Glossary terms</a>: {N(st["glossary"])}</li>
+<li><a href="/forum">Forum boards</a>: {N(st["boards"])}</li>
+</ul>
+<p>Each ranking names the reader it is written for. It puts the products in order. It says what every product does badly. Each ranking links to its own forum thread, where readers can push back on the order.</p>
+<h2 id="glance">Site at a glance</h2>
+<div class="table-wrap"><table><thead><tr><th>Fact</th><th>Value</th></tr></thead><tbody>{rows}</tbody></table></div>
+<h2 id="coverage">Coverage by topic</h2>
+<p>The rankings sit in three topic areas. Each area has its own hub page.</p>
+<div class="table-wrap"><table><thead><tr><th>Topic area</th><th>Rankings</th><th>Distinct products</th><th>Alternatives pages</th><th>Comparisons</th></tr></thead><tbody>{hub_rows}</tbody></table></div>
+<p>Rankings per group within each area:</p>
+<div class="table-wrap"><table><thead><tr><th>Group</th><th>Topic area</th><th>Rankings</th></tr></thead><tbody>{group_rows}</tbody></table></div>
+<h2 id="vendors">Vendors</h2>
+<ul>
+<li>Distinct products listed: {N(st["products"])}</li>
+<li>Products listed in more than one ranking: {N(st["multi"])}</li>
+<li>Products with a free plan, free product or open-source license recorded: {N(st["free_any"])} ({N(pct(st["free_any"], st["products"]))})</li>
+<li>Products with a free trial recorded: {N(st["free_trial"])}</li>
+<li>Products whose pricing model is recorded as something other than quote only or not published: {N(st["price_public"])} ({N(pct(st["price_public"], st["products"]))})</li>
+<li>Products with a vendor country recorded: {N(st["country_known"])}</li>
+<li>Countries among those: {N(len(st["countries"]))}</li>
+</ul>
+<p>GA Forum covers vendors from any country. A vendor's country is recorded only when its legal or about page states it.</p>
+<div class="table-wrap"><table><thead><tr><th>Vendor country (where stated)</th><th>Products</th></tr></thead><tbody>{country_rows}</tbody></table></div>
+<p>Pricing model as recorded from each vendor's own pages:</p>
+<div class="table-wrap"><table><thead><tr><th>Pricing model</th><th>Products</th></tr></thead><tbody>{price_rows}</tbody></table></div>
+<h2 id="method">How rankings are made</h2>
+<ul>
+<li>Every product is checked on its own website, pricing page, license terms or documentation.</li>
+<li>The pages we opened are listed under each entry as sources. Sourced facts in rankings: {N(st["facts"])}.</li>
+<li>Distinct source URLs cited across rankings, comparisons, guides, research and news: {N(st["sources_all"])}, on {N(st["source_domains"])} domains.</li>
+<li>Facts on research pages, each with its source: {N(st["research_facts"])}.</li>
+<li>A ranking goes live only with at least 10 verified products that each have a real logo.</li>
+<li>The order is an editorial verdict. There are no scores out of ten. Every product gets a written weakness.</li>
+<li>Every ranking shows a last-reviewed date. Rankings reviewed again after first publication: {N(st["rereviewed"])}. Latest ranking review: {N(st["latest_review"])}.</li>
+</ul>
+<p>The full method is on the <a href="/editorial-process">methodology page</a>.</p>
+<h2 id="who">Who runs it</h2>
+<p>GA Forum is published by {e(SITE['company'])} in Utrecht, the Netherlands. The <a href="/authors/editorial-team">editorial team</a> researches and writes the pages, with AI assistance. <a href="/authors/{EDITOR['slug']}">{e(EDITOR['name'])}</a> is the editor responsible for what appears.</p>
+<h2 id="domain">The domain</h2>
+<p>ga-forum.com has a long past. From 2004 it hosted the Gaming-Age Forums, the board that grew into NeoGAF before moving to neogaf.com. GA Forum continues on the domain as a software research site and is not connected to those communities or their operators. The details, with archive links, are on the <a href="/history">history page</a>.</p>
+<h2 id="money">Ownership and money</h2>
+<p>{DISCLOSURE_LINE} Details are on the <a href="/disclosure">disclosure page</a>.</p>
+<h2 id="contact">Corrections and contact</h2>
+<p>Corrections, tips and questions: <a href="/contact">contact form</a> or {e(SITE['email'])}. Vendors who want to be considered: <a href="/get-listed">get listed</a>. Sister sites from the same publisher: <a href="/partners">partners</a>.</p>
+<section class="faq"><h2 id="faq">Frequently asked questions</h2>{faq_html}</section>'''
+    simple('/about', 'About GA Forum', f'GA Forum in numbers: {st["rankings"]} software rankings, {st["products"]} products, {st["comparisons"]} comparisons, {st["alternatives"]} alternatives pages and {st["guides"]} guides, each fact linked to its source.',
+           inner, '/about', ld=[about_ld, faq_ld])
+
+
+def about_llms_block():
+    st = STATS
+    if not st:
+        return []
+    L = ['## About this site in numbers', '',
+         f'Counted from the site data at build time ({TODAY}). Details: {DOMAIN}/about', '',
+         f'- Software rankings: {st["rankings"]}', f'- Product entries across all rankings: {st["entries"]}',
+         f'- Distinct products listed: {st["products"]}', f'- Products per ranking: {st["min_tools"]} to {st["max_tools"]} (average {st["avg_tools"]})',
+         f'- Alternatives pages: {st["alternatives"]}', f'- Head-to-head comparisons: {st["comparisons"]}', f'- Guides: {st["guides"]}',
+         f'- Research and statistics pages: {st["research"]}', f'- News and analysis pages: {st["news"]}', f'- Glossary terms: {st["glossary"]}',
+         f'- Forum boards: {st["boards"]}; forum starter threads: {st["threads"]}',
+         f'- Sourced facts under ranking entries: {st["facts"]}', f'- Distinct source URLs cited site-wide: {st["sources_all"]} on {st["source_domains"]} domains',
+         f'- Products with a free plan, free product or open-source license recorded: {st["free_any"]} ({pct(st["free_any"], st["products"])})',
+         f'- Products with a vendor country recorded: {st["country_known"]}, in {len(st["countries"])} countries; vendors from any country are covered',
+         '- Topic areas: ' + '; '.join(f'{h["name"]}: {h["rankings"]} rankings, {h["products"]} products' for h in st['hubs']),
+         f'- Languages: English, Dutch, German ({st["twins_plan"]} pages planned per translation)' if st['languages'] == 3 else '- Languages: English',
+         f'- URLs in sitemaps: {st["sitemap_en"]} English, {st["sitemap_nl"]} Dutch, {st["sitemap_de"]} German',
+         f'- First page published: {st["first"]}; latest update: {st["latest"]}', '']
+    return L
+
+
 # ---------------------------------------------------------------- site files
 
 LEGACY_REDIRECTS = open(os.path.join(D, 'legacy-redirects.txt'), encoding='utf-8').read() if os.path.exists(os.path.join(D, 'legacy-redirects.txt')) else ''
@@ -1046,6 +1266,7 @@ def build_site_files():
         L += ['## Research and statistics', ''] + [f'- [{r["title"]}]({DOMAIN}/research/{r["slug"]}): {r["description"]}' for r in RESEARCH] + ['']
     if NEWS:
         L += ['## News and analysis', ''] + [f'- [{n["title"]}]({DOMAIN}/news/{n["slug"]})' for n in NEWS] + ['']
+    L += about_llms_block()
     L += ['## About', '', f'- [Methodology]({DOMAIN}/editorial-process)', f'- [Disclosure]({DOMAIN}/disclosure)', f'- [History of the domain]({DOMAIN}/history)',
           f'- [Forum]({DOMAIN}/forum)', f'- [llms-full.txt]({DOMAIN}/llms-full.txt): every ranking as plain text', '']
     open(os.path.join(ROOT, 'llms.txt'), 'w').write('\n'.join(L))
@@ -1105,6 +1326,7 @@ def main():
     build_glossary()
     build_core()
     build_forum_export()
+    build_about()
     build_site_files()
     clean_stale()
     for w in WARN:
