@@ -307,11 +307,15 @@ def header_html(active=None):
 <main id="main">'''
 
 
+HOME_FOOT_LINE = '<p>Every ranking follows our <a href="/editorial-process">editorial process</a>.</p>'
 NETWORK_LINE = '<p><a href="https://freevector.co/">FreeVector - Independent rankings of vector, design and AI image tools</a></p>\n'
 
 
 def footer_html(url=None):
     hubs = ''.join(f'<li><a href="/software/{h}">{e(v["short"])}</a></li>' for h, v in HUBS.items())
+    # Home only (Seb, 15 Dec 2026): the footer names the editorial process, nothing about paid visibility or money.
+    home = url == '/'
+    legal = HOME_FOOT_LINE if home else f'<p>{DISCLOSURE_LINE}</p>'
     return f'''</main>
 <footer class="site-foot">
 <div class="wrap">
@@ -323,8 +327,8 @@ def footer_html(url=None):
 <div><h2>GA Forum</h2><ul><li><a href="/about">About</a></li><li><a href="/history">History of the domain</a></li><li><a href="/editorial-process">Methodology</a></li><li><a href="/authors">Authors</a></li><li><a href="/get-listed">Get listed</a></li><li><a href="/contact">Contact</a></li></ul></div>
 </div>
 <div class="foot-legal">
-<p>{DISCLOSURE_LINE}</p>
-{NETWORK_LINE if url == '/' else ''}<p>&copy; {YEAR} GA Forum · {e(SITE['company'])} · {e(SITE['address'])} · KvK {e(SITE['kvk'])} · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/disclosure">Disclosure</a> · <a href="/llms.txt">llms.txt</a></p>
+{legal}
+{NETWORK_LINE if home else ''}<p>&copy; {YEAR} GA Forum · {e(SITE['company'])} · {e(SITE['address'])} · KvK {e(SITE['kvk'])} · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · {'' if home else '<a href="/disclosure">Disclosure</a> · '}<a href="/llms.txt">llms.txt</a></p>
 </div>
 </div>
 </footer>
@@ -935,7 +939,7 @@ def build_home():
 <section class="sec"><div class="wrap split"><div><div class="sec__head"><h2>Guides</h2><a href="/guides">All guides</a></div><div class="cards cards--1">{guides}</div></div>
 <div><div class="sec__head"><h2>Head-to-head</h2><a href="/compare">All comparisons</a></div><ul class="linklist">{cmps}</ul>
 <div class="sec__head"><h2>In the forum</h2><a href="/forum">Forum</a></div><ul class="linklist">{threads}</ul></div></div></section>
-<section class="sec sec--ink"><div class="wrap narrow"><h2>How we work</h2><p>Every product on a ranking was checked on its own website, documentation or pricing page on the date shown, and those pages are listed under the entry. The order is our verdict, each product gets a written weakness, and there are no scores out of ten. {DISCLOSURE_LINE}</p><p><a href="/editorial-process">Read the methodology</a></p></div></section>'''
+<section class="sec sec--ink"><div class="wrap narrow"><h2>How we work</h2><p>Every product on a ranking was checked on its own website, documentation or pricing page on the date shown, and those pages are listed under the entry. The order is our verdict, each product gets a written weakness, and there are no scores out of ten.</p><p><a href="/editorial-process">Read the methodology</a></p></div></section>'''
     page('/', 'GA Forum: independent software reviews, comparisons and forum', SITE['description'], body, None, ld, 'Home')
 
 
