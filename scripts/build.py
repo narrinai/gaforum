@@ -762,6 +762,140 @@ def build_glossary():
 
 # ---------------------------------------------------------------- home
 
+# ---------------------------------------------------------------- tool finder (home quiz)
+# Seb, 15 Dec 2026: a five-question "which tool fits you" quiz on the home page, directly under the featured-in
+# logo strip. Answers map to our own rankings; results are the top tools of those rankings, re-ordered by the
+# plan and feature data in each entry, with links to the ranking entry, the full ranking, matching guides and
+# head-to-head comparisons. Data in data/quiz-en.json (NL/DE: data/quiz-<lang>.json, written by build_i18n.py);
+# logic in js/quiz.js. A goal lists categories by slug; a slug that is not (yet) a live ranking is skipped, and
+# a live ranking that sits in no goal fails the build (so new categories are always placed).
+QUIZ_GOALS = [
+    ('build', 'Build the game', 'Engines, art, audio, version control, builds',
+     ['best-2d-game-engines', 'best-3d-game-engines-for-small-studios', 'best-game-engines-for-mobile-games', 'best-open-source-game-engines',
+      'best-game-art-and-animation-software', 'best-audio-editing-and-sound-design-software-for-games', 'best-game-audio-middleware',
+      'best-ai-npc-and-dialogue-platforms', 'best-version-control-for-game-development', 'best-game-ci-cd-and-build-tools',
+      'best-cloud-workstations-for-game-artists', 'best-game-jam-tools']),
+    ('online', 'Run an online game', 'Backends, servers, netcode, anti-cheat, LiveOps',
+     ['best-game-backend-platforms', 'best-game-server-hosting-providers', 'best-dedicated-game-server-orchestration-platforms',
+      'best-multiplayer-networking-sdks', 'best-ddos-protection-for-game-servers', 'best-game-anti-cheat-software',
+      'best-game-liveops-platforms', 'best-pixel-streaming-and-cloud-game-streaming-platforms']),
+    ('quality', 'Test, measure and support', 'QA, playtests, analytics, localization, player care',
+     ['best-game-qa-and-test-automation-tools', 'best-game-testing-and-qa-services', 'best-playtesting-platforms',
+      'best-game-analytics-software', 'best-game-localization-platforms', 'best-player-support-software-for-games',
+      'best-trust-and-safety-moderation-software-for-games']),
+    ('grow', 'Publish, market and earn', 'Publishing, user acquisition, ads, web shops',
+     ['best-game-publishing-platforms', 'best-app-store-optimization-tools-for-games', 'best-user-acquisition-platforms-for-mobile-games',
+      'best-mobile-attribution-tools-for-games', 'best-mobile-game-ad-networks-and-mediation', 'best-in-game-advertising-platforms',
+      'best-influencer-marketing-tools-for-games', 'best-game-market-intelligence-tools', 'best-game-payment-and-web-shop-platforms']),
+    ('players', 'Players, mods and community', 'Discord, modding, launchers, cloud play, PC tuning',
+     ['best-community-chat-platforms-for-gaming-communities', 'best-community-management-tools-for-game-studios',
+      'best-community-platforms-for-game-studios', 'best-discord-moderation-and-community-bots', 'best-ugc-and-modding-platforms',
+      'best-mod-managers-for-pc-games', 'best-game-launchers-and-library-managers', 'best-cloud-gaming-services',
+      'best-remote-play-and-game-streaming-software', 'best-cloud-pc-and-remote-desktop-services',
+      'best-hardware-monitoring-and-overclocking-software', 'best-pc-benchmarking-software']),
+    ('stream', 'Stream as a creator', 'Broadcast software, overlays, bots, VTubing, tips',
+     ['best-streaming-software-for-gamers', 'best-live-streaming-software-for-creators', 'best-multistreaming-platforms',
+      'best-stream-overlay-and-alert-tools', 'best-twitch-chat-bots', 'best-vtuber-software', 'best-voice-changer-and-streaming-audio-software',
+      'best-stream-deck-and-stream-automation-software', 'best-clip-and-highlight-editors-for-streamers', 'best-game-capture-and-recording-software',
+      'best-donation-and-monetization-tools-for-streamers', 'best-creator-membership-and-tipping-platforms', 'best-livestream-analytics-tools',
+      'best-live-captioning-and-translation-for-livestreams']),
+    ('business', 'Company video and events', 'Enterprise streams, webinars, hosting, live production',
+     ['best-enterprise-live-streaming-platforms', 'best-video-hosting-platforms-for-business', 'best-virtual-event-streaming-platforms-for-hybrid-events',
+      'best-webinar-platforms-for-product-launches', 'best-live-production-software', 'best-streaming-media-servers', 'best-live-streaming-apis-and-sdks']),
+    ('esports', 'Run esports', 'Tournaments, teams, coaching, data, broadcasts',
+     ['best-esports-tournament-management-software', 'best-tournament-bracket-makers', 'best-esports-team-management-software',
+      'best-esports-analytics-and-coaching-software', 'best-esports-data-apis', 'best-esports-broadcast-production-software',
+      'best-aim-trainers-and-fps-practice-tools']),
+]
+_QK = {
+    'solo': re.compile(r'\bsolo\b|individual|hobby|beginner|indie|personal|single creator|small creators?|newcomer|first stream'),
+    'team': re.compile(r'\bteams?\b|small studios?|collaborat|shared|\bseats?\b|workspace|\bcrew'),
+    'big': re.compile(r'enterprise|\baaa\b|large|publishers?\b|\bleagues?\b|organi[sz]ations?|companies|corporate|at scale|global|\bsso\b'),
+    'ease': re.compile(r'\beasy|beginner|simple|no-code|no code|drag|one-click|quick|template|in the browser|browser-based|plug-and-play|intuitive|guided'),
+    'depth': re.compile(r'advanced|\bapis?\b|\bsdks?\b|custom|scripting|plugins?\b|professional|full control|self-host|source code|extensib|modular|node'),
+    'scale': re.compile(r'scal|enterprise|global|latency|\bcdn\b|uptime|\bsla\b|security|compliance|millions?|reliab|soc 2|gdpr|redundan'),
+}
+# Rival rule (CLAUDE.md): never show a protected brand and one of its rivals in one result set.
+QUIZ_RIVALS = {'treams': ['lattice', 'leapsome', 'dialog', 'welder', 'learned'],
+               'speakap': ['flip', 'staffbase', 'blink', 'beekeeper', 'microsoft viva']}
+QUIZ_FREE = {'Free', 'Free plan', 'Open source'}
+
+
+def quiz_flags(t):
+    fp, pm = str(t.get('free_plan', '')), str(t.get('pricing_model', ''))
+    oss = fp == 'Open source' or pm == 'Open source' or bool(re.search(r'open[- ]source', str(t.get('tagline', '')), re.I))
+    free = fp in QUIZ_FREE or pm in ('Free', 'Open source') or oss
+    return free, fp == 'Free trial', oss
+
+
+def build_quiz_data():
+    """Writes data/quiz-en.json for js/quiz.js and returns the data."""
+    placed = {s for _, _, _, slugs in QUIZ_GOALS for s in slugs}
+    missing = [c['slug'] for c in CATS if c['slug'] not in placed]
+    if missing:
+        sys.exit('QUIZ: rankings in no QUIZ_GOALS group (add them in scripts/build.py): ' + ', '.join(missing))
+    goals = []
+    for key, label, sub, slugs in QUIZ_GOALS:
+        cats = []
+        for slug in slugs:
+            c = CAT_BY.get(slug)
+            if not c:
+                continue
+            tools = []
+            for i, t in enumerate(c['tools'][:8]):
+                txt = ' '.join(str(x) for x in [t.get('tagline', ''), t.get('best_for', ''), t.get('summary', ''), ' '.join(t.get('features', []))]).lower()
+                free, trial, oss = quiz_flags(t)
+                cmp = sorted([cp for cp in COMPARES if t['slug'] in (cp['a'], cp['b'])], key=lambda cp: (cp.get('category') != slug, cp['slug']))[:1]
+                tools.append({'s': t['slug'], 'n': t['name'], 'tg': t.get('tagline', ''), 'r': i + 1, 'u': f'/software/{slug}#{t["slug"]}',
+                              'l': logo_path(t['slug']), 'f': int(free), 't': int(trial), 'o': int(oss),
+                              **{k: len(_QK[k].findall(txt)) for k in _QK},
+                              'c': [{'t': f'{cp["a_name"]} vs {cp["b_name"]}', 'u': f'/compare/{cp["slug"]}'} for cp in cmp]})
+            guides = [{'t': g['title'], 'u': f'/guides/{g["slug"]}'} for g in GUIDES if slug in g.get('related_categories', [])][:2]
+            cats.append({'s': slug, 'n': cap1(c['name']), 'tt': c['title'].replace(' in 2026', ''), 'u': f'/software/{slug}', 'g': guides, 'tools': tools})
+        # "Not sure yet" mixes the goal's rankings: flag rivals of a protected brand that also appears in this goal
+        names = {t['n'].lower(): t for c in cats for t in c['tools']}
+        for brand, rivals in QUIZ_RIVALS.items():
+            if brand in names:
+                for c in cats:
+                    for t in c['tools']:
+                        if t['n'].lower() in rivals:
+                            t['x'] = 1
+        if cats:
+            goals.append({'k': key, 'n': label, 'd': sub, 'cats': cats})
+    data = {
+        'q': ['What are you working on?', 'Which job comes closest?', 'Who will use it?', 'What is your budget?', 'What matters most to you?'],
+        'step': 'Question {i} of {n}',
+        'any': ['Not sure yet', 'Show the best tools across this whole area'],
+        'exp': [['Just me', 'A solo developer, creator or organizer'], ['A small team', 'An indie studio, a small crew or a club'],
+                ['A studio, league or company', 'More people, more players or more viewers']],
+        'bud': [['Free only', 'A free plan or open source'], ['Free to try, then pay', 'A free plan or a free trial first'],
+                ['Budget is not the issue', 'Paid plans are fine']],
+        'pri': [['Quick to set up', 'Good results without a long learning curve'], ['Depth and control', 'APIs, SDKs, scripting and custom setups'],
+                ['Scale and reliability', 'Uptime, latency, security and growth'], ['Open source', 'Own the code and self-host if needed']],
+        'res': 'Your best matches',
+        'resd': 'Picked from our rankings for your answers. The order follows each ranking and the plan and feature data the vendor documents.',
+        'rank': '#{r} in {c}', 'free': 'Free plan', 'trial': 'Free trial', 'oss': 'Open source',
+        'view': 'View the tool', 'full': 'Full ranking', 'guides': 'Guides for this job',
+        'back': 'Back', 'again': 'Start again', 'none': 'No free option fits every answer, so the closest matches are shown.',
+        'goals': goals,
+    }
+    json.dump(data, open(os.path.join(D, 'quiz-en.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    return data
+
+
+def quiz_section():
+    data = build_quiz_data()
+    opts = ''.join(f'<li><a class="quiz__opt" href="{e(g["cats"][0]["u"])}" data-goal="{g["k"]}"><strong>{e(g["n"])}</strong><span>{e(g["d"])}</span></a></li>'
+                   for g in data['goals'])
+    bar = ''.join('<li class="is-on"></li>' if i == 0 else '<li></li>' for i in range(5))
+    return (f'<section class="quiz-band" aria-labelledby="quiz-h"><div class="wrap quiz" data-src="/data/quiz-en.json">'
+            f'<div class="quiz__intro"><h2 id="quiz-h">Which tool fits your game, stream or event?</h2>'
+            f'<p>Five short questions. You get the tools that fit your situation, not simply the highest scores, with links to the reviews, rankings, guides and comparisons.</p>'
+            f'<ol class="quiz__bar" aria-hidden="true">{bar}</ol></div>'
+            f'<div class="quiz__panel" aria-live="polite"><p class="quiz__step">Question 1 of 5</p><h3 class="quiz__q">{e(data["q"][0])}</h3>'
+            f'<ul class="quiz__opts">{opts}</ul></div></div></section><script src="/js/quiz.js" defer></script>')
+
+
 def featured_strip():
     if not FEATURED:
         return ''
@@ -795,6 +929,7 @@ def build_home():
 <div class="btn-row"><a class="btn" href="/software">Browse the rankings</a><a class="btn btn--ghost" href="/forum">Visit the forum</a></div>
 </div><div class="hero__art" aria-hidden="true">{MARK.format(s=220)}</div></div></section>
 {featured_strip()}
+{quiz_section()}
 <section class="sec"><div class="wrap"><h2>Three areas, one standard</h2><div class="hub-cards">{hub_cards}</div></div></section>
 <section class="sec sec--tint"><div class="wrap"><div class="sec__head"><h2>Recently reviewed rankings</h2><a href="/software">All rankings</a></div><div class="cards">{rankings}</div></div></section>
 <section class="sec"><div class="wrap split"><div><div class="sec__head"><h2>Guides</h2><a href="/guides">All guides</a></div><div class="cards cards--1">{guides}</div></div>

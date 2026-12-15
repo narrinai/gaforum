@@ -261,6 +261,7 @@ def localize(en, lang, links):
     alts += f'<meta property="og:locale" content="{LOCALE[lang]}">' + ''.join(
         f'<meta property="og:locale:alternate" content="{LOCALE[l]}">' for l in ('en', 'nl', 'de') if l != lang)
     h = h.replace('</head>', alts + '\n</head>', 1)
+    h = h.replace('data-src="/data/quiz-en.json"', f'data-src="/data/quiz-{lang}.json"')
     p = Localizer(lang, en, links)
     p.feed(h)
     h = p.result()
@@ -269,6 +270,138 @@ def localize(en, lang, links):
     h = re.sub(r'(<nav class="nav"[^>]*>.*?)(</nav>)', lambda m: m.group(1) + switcher + m.group(2), h, count=1, flags=re.S)
     h = re.sub(r'(<nav class="mobile-nav"[^>]*>.*?)(</nav>)', lambda m: m.group(1) + switcher + m.group(2), h, count=1, flags=re.S)
     return h
+
+
+# Tool finder on the home page (Seb, 15 Dec 2026): hand-written NL (je/jij) and DE (Sie) strings for the quiz UI.
+# Only the strings in the quiz HTML on the home page go into the translation store; the rest is used for
+# data/quiz-<lang>.json only, so short shared strings ("Free plan", "Open source") keep their page translations.
+QUIZ_UI = {
+    'nl': {
+        'Which tool fits your game, stream or event?': 'Welke tool past bij je game, stream of event?',
+        'Five short questions. You get the tools that fit your situation, not simply the highest scores, with links to the reviews, rankings, guides and comparisons.':
+            'Vijf korte vragen. Je krijgt de tools die bij jouw situatie passen, niet simpelweg de hoogste scores, met links naar de reviews, rankings, gidsen en vergelijkingen.',
+        'Question 1 of 5': 'Vraag 1 van 5', 'Question {i} of {n}': 'Vraag {i} van {n}',
+        'What are you working on?': 'Waar werk je aan?', 'Which job comes closest?': 'Welke taak komt het dichtst in de buurt?',
+        'Who will use it?': 'Wie gaat het gebruiken?', 'What is your budget?': 'Wat is je budget?', 'What matters most to you?': 'Wat vind je het belangrijkst?',
+        'Build the game': 'De game bouwen', 'Engines, art, audio, version control, builds': 'Engines, art, audio, versiebeheer, builds',
+        'Run an online game': 'Een online game draaien', 'Backends, servers, netcode, anti-cheat, LiveOps': 'Backends, servers, netcode, anti-cheat, LiveOps',
+        'Test, measure and support': 'Testen, meten en ondersteunen', 'QA, playtests, analytics, localization, player care': 'QA, playtests, analytics, lokalisatie, spelerssupport',
+        'Publish, market and earn': 'Uitgeven, promoten en verdienen', 'Publishing, user acquisition, ads, web shops': 'Publishing, user acquisition, advertenties, webshops',
+        'Players, mods and community': 'Spelers, mods en community', 'Discord, modding, launchers, cloud play, PC tuning': 'Discord, modding, launchers, cloudgaming, pc-tuning',
+        'Stream as a creator': 'Streamen als creator', 'Broadcast software, overlays, bots, VTubing, tips': 'Streamingsoftware, overlays, bots, VTubing, donaties',
+        'Company video and events': 'Bedrijfsvideo en events', 'Enterprise streams, webinars, hosting, live production': 'Zakelijke streams, webinars, hosting, liveproductie',
+        'Run esports': 'Esports organiseren', 'Tournaments, teams, coaching, data, broadcasts': 'Toernooien, teams, coaching, data, uitzendingen',
+        'Not sure yet': 'Weet ik nog niet', 'Show the best tools across this whole area': 'Toon de beste tools uit dit hele gebied',
+        'Just me': 'Alleen ik', 'A solo developer, creator or organizer': 'Een solo-ontwikkelaar, creator of organisator',
+        'A small team': 'Een klein team', 'An indie studio, a small crew or a club': 'Een indiestudio, een kleine crew of een club',
+        'A studio, league or company': 'Een studio, competitie of bedrijf', 'More people, more players or more viewers': 'Meer mensen, meer spelers of meer kijkers',
+        'Free only': 'Alleen gratis', 'A free plan or open source': 'Een gratis plan of open source',
+        'Free to try, then pay': 'Eerst proberen, dan betalen', 'A free plan or a free trial first': 'Eerst een gratis plan of proefperiode',
+        'Budget is not the issue': 'Budget is geen probleem', 'Paid plans are fine': 'Betaalde plannen zijn prima',
+        'Quick to set up': 'Snel opgezet', 'Good results without a long learning curve': 'Goede resultaten zonder lange leercurve',
+        'Depth and control': 'Diepgang en controle', 'APIs, SDKs, scripting and custom setups': "API's, SDK's, scripting en maatwerk",
+        'Scale and reliability': 'Schaal en betrouwbaarheid', 'Uptime, latency, security and growth': 'Uptime, latency, beveiliging en groei',
+        'Open source': 'Open source', 'Own the code and self-host if needed': 'De code in eigen hand, zelf hosten als het moet',
+        'Your best matches': 'Jouw beste matches',
+        'Picked from our rankings for your answers. The order follows each ranking and the plan and feature data the vendor documents.':
+            'Gekozen uit onze rankings op basis van je antwoorden. De volgorde volgt elke ranking en de plan- en functiegegevens die de leverancier documenteert.',
+        '#{r} in {c}': '#{r} in {c}', 'Free plan': 'Gratis plan', 'Free trial': 'Gratis proefperiode',
+        'View the tool': 'Bekijk de tool', 'Full ranking': 'Volledige ranking', 'Guides for this job': 'Gidsen voor deze taak',
+        'Back': 'Terug', 'Start again': 'Opnieuw beginnen',
+        'No free option fits every answer, so the closest matches are shown.': 'Geen gratis optie past bij al je antwoorden, daarom zie je de beste benaderingen.',
+    },
+    'de': {
+        'Which tool fits your game, stream or event?': 'Welches Tool passt zu Ihrem Spiel, Stream oder Event?',
+        'Five short questions. You get the tools that fit your situation, not simply the highest scores, with links to the reviews, rankings, guides and comparisons.':
+            'Fünf kurze Fragen. Sie erhalten die Tools, die zu Ihrer Situation passen, nicht einfach die höchsten Punktzahlen, mit Links zu Testberichten, Rankings, Ratgebern und Vergleichen.',
+        'Question 1 of 5': 'Frage 1 von 5', 'Question {i} of {n}': 'Frage {i} von {n}',
+        'What are you working on?': 'Woran arbeiten Sie?', 'Which job comes closest?': 'Welche Aufgabe passt am besten?',
+        'Who will use it?': 'Wer wird es nutzen?', 'What is your budget?': 'Wie hoch ist Ihr Budget?', 'What matters most to you?': 'Was ist Ihnen am wichtigsten?',
+        'Build the game': 'Das Spiel entwickeln', 'Engines, art, audio, version control, builds': 'Engines, Grafik, Audio, Versionskontrolle, Builds',
+        'Run an online game': 'Ein Online-Spiel betreiben', 'Backends, servers, netcode, anti-cheat, LiveOps': 'Backends, Server, Netcode, Anti-Cheat, LiveOps',
+        'Test, measure and support': 'Testen, messen und betreuen', 'QA, playtests, analytics, localization, player care': 'QA, Playtests, Analytics, Lokalisierung, Spielersupport',
+        'Publish, market and earn': 'Veröffentlichen, vermarkten und verdienen', 'Publishing, user acquisition, ads, web shops': 'Publishing, Nutzerakquise, Werbung, Webshops',
+        'Players, mods and community': 'Spieler, Mods und Community', 'Discord, modding, launchers, cloud play, PC tuning': 'Discord, Modding, Launcher, Cloud-Gaming, PC-Tuning',
+        'Stream as a creator': 'Als Creator streamen', 'Broadcast software, overlays, bots, VTubing, tips': 'Streaming-Software, Overlays, Bots, VTubing, Spenden',
+        'Company video and events': 'Unternehmensvideo und Events', 'Enterprise streams, webinars, hosting, live production': 'Business-Streams, Webinare, Hosting, Live-Produktion',
+        'Run esports': 'Esports organisieren', 'Tournaments, teams, coaching, data, broadcasts': 'Turniere, Teams, Coaching, Daten, Übertragungen',
+        'Not sure yet': 'Noch unsicher', 'Show the best tools across this whole area': 'Die besten Tools aus dem ganzen Bereich zeigen',
+        'Just me': 'Nur ich', 'A solo developer, creator or organizer': 'Solo-Entwickler, Creator oder Veranstalter',
+        'A small team': 'Ein kleines Team', 'An indie studio, a small crew or a club': 'Ein Indie-Studio, eine kleine Crew oder ein Verein',
+        'A studio, league or company': 'Ein Studio, eine Liga oder ein Unternehmen', 'More people, more players or more viewers': 'Mehr Personen, mehr Spieler oder mehr Zuschauer',
+        'Free only': 'Nur kostenlos', 'A free plan or open source': 'Ein Gratis-Tarif oder Open Source',
+        'Free to try, then pay': 'Erst testen, dann zahlen', 'A free plan or a free trial first': 'Erst ein Gratis-Tarif oder eine Testphase',
+        'Budget is not the issue': 'Das Budget ist nicht entscheidend', 'Paid plans are fine': 'Bezahlte Tarife sind in Ordnung',
+        'Quick to set up': 'Schnell eingerichtet', 'Good results without a long learning curve': 'Gute Ergebnisse ohne lange Einarbeitung',
+        'Depth and control': 'Tiefe und Kontrolle', 'APIs, SDKs, scripting and custom setups': 'APIs, SDKs, Scripting und individuelle Setups',
+        'Scale and reliability': 'Skalierung und Zuverlässigkeit', 'Uptime, latency, security and growth': 'Verfügbarkeit, Latenz, Sicherheit und Wachstum',
+        'Open source': 'Open Source', 'Own the code and self-host if needed': 'Code in eigener Hand, bei Bedarf selbst hosten',
+        'Your best matches': 'Ihre besten Treffer',
+        'Picked from our rankings for your answers. The order follows each ranking and the plan and feature data the vendor documents.':
+            'Aus unseren Rankings passend zu Ihren Antworten ausgewählt. Die Reihenfolge folgt dem jeweiligen Ranking und den Tarif- und Funktionsangaben des Anbieters.',
+        '#{r} in {c}': 'Platz {r} in {c}', 'Free plan': 'Gratis-Tarif', 'Free trial': 'Kostenlose Testphase',
+        'View the tool': 'Zum Tool', 'Full ranking': 'Vollständiges Ranking', 'Guides for this job': 'Ratgeber zu dieser Aufgabe',
+        'Back': 'Zurück', 'Start again': 'Neu starten',
+        'No free option fits every answer, so the closest matches are shown.': 'Keine kostenlose Option passt zu allen Antworten, daher zeigen wir die nächstbesten Treffer.',
+    },
+}
+QUIZ_HTML_KEYS = ['Which tool fits your game, stream or event?',
+                  'Five short questions. You get the tools that fit your situation, not simply the highest scores, with links to the reviews, rankings, guides and comparisons.',
+                  'Question 1 of 5', 'What are you working on?', 'Build the game', 'Engines, art, audio, version control, builds', 'Run an online game',
+                  'Backends, servers, netcode, anti-cheat, LiveOps', 'Test, measure and support', 'QA, playtests, analytics, localization, player care',
+                  'Publish, market and earn', 'Publishing, user acquisition, ads, web shops', 'Players, mods and community',
+                  'Discord, modding, launchers, cloud play, PC tuning', 'Stream as a creator', 'Broadcast software, overlays, bots, VTubing, tips',
+                  'Company video and events', 'Enterprise streams, webinars, hosting, live production', 'Run esports', 'Tournaments, teams, coaching, data, broadcasts']
+QUIZ_EN = os.path.join(D, 'quiz-en.json')
+
+
+def quiz_en():
+    return json.load(open(QUIZ_EN, encoding='utf-8')) if os.path.exists(QUIZ_EN) else None
+
+
+def quiz_strings(q):
+    """Data strings in the quiz (ranking titles, taglines, guide titles) that go through the translation store."""
+    out = []
+    for g in q['goals']:
+        for c in g['cats']:
+            out.append(c['tt'])
+            out += [gd['t'] for gd in c['g']]
+            out += [t['tg'] for t in c['tools'] if t.get('tg')]
+    return list(dict.fromkeys(out))
+
+
+def write_quiz(lang, q):
+    ui = QUIZ_UI[lang]
+    links = {en: local_url(en, lang) for en in PLAN}
+
+    def u(x):
+        base, _, frag = x.partition('#')
+        return links.get(base, base) + ('#' + frag if frag else '')
+
+    def s(x):
+        if isinstance(x, list):
+            return [s(y) for y in x]
+        missing = x not in ui
+        if missing:
+            sys.exit(f'QUIZ: no {lang} string for {x!r} (add it to QUIZ_UI in scripts/build_i18n.py)')
+        return ui[x]
+
+    def cat_label(c):
+        t = tr(c['tt'], lang)
+        if t == c['tt']:
+            return c['n']
+        t = re.sub(r'^(Beste|Best)\s+', '', t)
+        return t[:1].upper() + t[1:]
+
+    out = {k: s(v) for k, v in q.items() if k != 'goals'}
+    out['goals'] = []
+    for g in q['goals']:
+        cats = []
+        for c in g['cats']:
+            tools = [{**t, 'tg': tr(t.get('tg', ''), lang), 'u': u(t['u']), 'c': [{'t': cp['t'], 'u': u(cp['u'])} for cp in t['c']]} for t in c['tools']]
+            cats.append({**c, 'n': cat_label(c), 'u': u(c['u']), 'g': [{'t': tr(gd['t'], lang), 'u': u(gd['u'])} for gd in c['g']], 'tools': tools})
+        out['goals'].append({**g, 'n': s(g['n']), 'd': s(g['d']), 'cats': cats})
+    json.dump(out, open(os.path.join(D, f'quiz-{lang}.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 
 
 def write_pages(lang):
@@ -333,13 +466,18 @@ def main():
     for en in PLAN:
         allv += collect_page(en, with_segments=True)
     allv = list(dict.fromkeys(allv))
+    quiz = quiz_en()
     for lang in LANGS:
         STORE = load_store(lang)
-        print(lang, 'strings', len(allv), 'missing', len([s for s in allv if s not in STORE]), flush=True)
-        translate_many(allv, lang)
+        STORE.update({k: QUIZ_UI[lang][k] for k in QUIZ_HTML_KEYS})
+        todo = allv + [x for x in (quiz_strings(quiz) if quiz else []) if x not in allv]
+        print(lang, 'strings', len(todo), 'missing', len([s for s in todo if s not in STORE]), flush=True)
+        translate_many(todo, lang)
         STORE.update(OVERRIDE.get(lang, {}))
         save_store(lang)
         write_pages(lang)
+        if quiz:
+            write_quiz(lang, quiz)
     sitemaps()
     print('done: 50 pages per language, sitemaps written')
 
