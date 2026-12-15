@@ -2,7 +2,9 @@
 # Netlify only bundles the functions (forum, form auto-reply).
 [build]
   publish = "."
-  command = ""
+  command = "echo static site, no build step"
+  # Seb, 15 Dec 2026: git pushes do not deploy (15 credits each); see scripts/netlify-ignore.sh
+  ignore = "bash scripts/netlify-ignore.sh"
 
 [functions]
   directory = "netlify/functions"

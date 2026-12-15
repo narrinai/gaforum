@@ -2,6 +2,9 @@
 
 Independent software research site plus a forum, for game developers, streamers, esports organizers and corporate live-video teams. Global (no European-ownership rule), American English on every page. Published by G-Cas B.V. (Utrecht); editor Sebastiaan Smits. Lead mail and the wider workflow live in ~/Documents/europeanpurpose/CLAUDE.md. Repo: https://github.com/narrinai/gaforum (branch main). Netlify and DNS are set up by the owner.
 
+## Deploy (Seb, 15 Dec 2026: deploys bundled, Netlify cost)
+A git push does NOT deploy (scripts/netlify-ignore.sh). After the LAST push of a job, deploy once and wait until live with `python3 ~/.pages-batch-lock/deploy_check/deploy_check.py --wait gaf`; otherwise the launchd job deploys changed sites every two hours (06:40-22:40). Never `netlify deploy --prod` or `netlify api createSiteBuild`. Details: europeanpurpose/scripts/netlify/README.md.
+
 ## Before any page work, read
 - data/CATEGORY_BRIEF.md (ranking file contract, rules, overlap gate)
 - data/CONTENT_BRIEF.md (alternatives, comparisons, guides, research, news, glossary, forum seed threads)
