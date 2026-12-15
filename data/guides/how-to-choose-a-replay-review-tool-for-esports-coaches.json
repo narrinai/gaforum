@@ -1,0 +1,207 @@
+{
+  "slug": "how-to-choose-a-replay-review-tool-for-esports-coaches",
+  "title": "How to Choose a Replay Review Tool for Esports Coaches in 2026",
+  "description": "Choose an esports replay review tool by game support, team dashboards, demo viewing, player stats, aim training links, pricing and human coaching workflow.",
+  "kind": "Playbook",
+  "topic": "Esports",
+  "published": "2026-12-15",
+  "intro": "A replay review tool records and analyses matches so a coach can show players what went wrong and what to practice next. For Counter-Strike 2 coaches the choices include Skybox Edge, Refrag, Scope.gg and Leetify; for Dota 2 there are Dotabuff, STRATZ and OpenDota; Blitz and Mobalytics cover League of Legends and other titles, while Aimlabs and KovaaK's train aim and Metafy connects teams with human coaches. Match the tool to the game, the review level and the budget per player.",
+  "key_takeaways": [
+    "Start with the game title, because most deep review tools specialize in one game or a small list.",
+    "Separate team-level review from personal statistics: coaches need shared dashboards and voice comm context, players need personal improvement metrics.",
+    "Check whether a 2D demo viewer, map filters and match reports are included or sit in a higher tier.",
+    "Price per seat or per roster, noting that some plans are listed for a fixed number of player slots.",
+    "Link review to practice by confirming that a training tool or routine builder is part of the workflow."
+  ],
+  "sections": [
+    {
+      "h2": "Identify the game and the level of review you need",
+      "paras": [
+        "Replay tools are tightly shaped by the game they support. Skybox Edge is a CS2 analytics, replay and team preparation platform sold to teams, with broadcast tools sold separately; its footer names Skybox Technologies ApS in Copenhagen, Denmark, and says it is licensed by Valve Corporation. Refrag is a Counter-Strike 2 training and review platform with an AI coach, aim and utility trainers, scrims and a 2D demo viewer. Scope.gg provides CS2 stats, analytics and match tracking that evaluates player skill beyond the in-game scoreboard, and Leetify offers detailed match reports with aim and utility ratings, highlights and friend comparison.",
+        "For Dota 2, Dotabuff provides hero, item, player, match and esports pages, STRATZ is a Dota 2 stats and analytics website with personalized visualizations, AI-powered match predictions and an API, and OpenDota is an open-source Dota 2 match data and player statistics platform with automated replay parsing. For League of Legends and other titles, Blitz offers in-game overlays, personalized stats, meta stats and tier lists for games including League of Legends, TFT, VALORANT, CS2, Deadlock, Fortnite, Apex Legends and Marvel Rivals, while Mobalytics describes itself as an all-in-one companion with in-game overlays, tier lists and match tools covering League of Legends, TFT, PoE2, Diablo 4, Borderlands 4, Nightreign, Deadlock and MH Wilds."
+      ]
+    },
+    {
+      "h2": "Separate team review from individual improvement",
+      "paras": [
+        "A coach reviewing a scrim needs the team view: rounds, roles, utility usage, voice communication and repeating mistakes. Skybox Edge lists a 2D replayer, team statistics, voice comm integration, role detection AI, tactic-spotter AI and match reports, with tactic-spotter, tactic filters and match reports listed as Tier 1 additions. That set is aimed at a coaching staff preparing a team rather than at a solo player climbing a ladder.",
+        "Individual tools often surface personal metrics and comparisons. Leetify gives detailed match reports, aim ratings, utility ratings, highlights and friend comparison. Scope.gg lists performance analysis, map performance, clips, aim stats, Faceit stats, demo viewer and match history, with sign-up free and a public API listed in its navigation. Refrag says it explains why a player loses CS2 rounds, recommends training and builds routines from gameplay, with Refrag Coach in beta.",
+        "Map your weekly coaching tasks to those features before choosing. If your staff reviews scrims together, prioritize a shared replayer and team statistics. If five players each need personal homework, prioritize individual ratings and routine tools. Some programs buy both and connect them, for example using a team platform for scrims and a player-facing trainer for daily practice."
+      ]
+    },
+    {
+      "h2": "Check the demo viewer and data exports",
+      "paras": [
+        "The replay viewer is where most coaching hours are spent. Skybox Edge and Refrag both list a 2D demo viewer; Scope.gg also lists a demo viewer alongside match history and clips. Ask whether the viewer supports the maps and patch versions your team plays, whether coaches can annotate or share a timestamped link and whether clips can be exported for a team meeting.",
+        "Data access matters for analysts. Scope.gg lists a public API, STRATZ offers a GraphQL API, and OpenDota publishes its source code on GitHub at odota/core, which lets an analyst query or host the data directly. Airtight API documentation becomes valuable if you build dashboards or combine match data with scheduling and scrim records. For Dota 2, Dotabuff's Plus membership adds advanced match analysis and personal improvement tools, and the Plus page says subscribers have a greatly increased chance of being featured in Hero Guides."
+      ]
+    },
+    {
+      "h2": "Compare published prices at roster level",
+      "paras": [
+        "CS2 team platforms publish the clearest tier structure. Skybox lists Tier 2 at EUR 350 per month or EUR 3,570 per year and Tier 1 at EUR 1,299 per month or EUR 11,400 per year, with Tier 1 adding Tactic-spotter AI, tactic filters and match reports. It also says it offers licenses for schools and clubs running non-profit gaming programs, available on request.",
+        "Refrag lists Core at $5.83 per month billed annually or $8.50 monthly, Prime at $11.5 per month billed annually or $15 monthly, and Team at $60 per month annually or $79 monthly for seven player slots. Prime adds coach feedback after every match, scrims, Restrat, the Utility Hub, detailed aim stats, the 2D demo viewer and Academy, which the Core plan lacks. On-demand practice servers are listed in 26 locations.",
+        "Elsewhere, pricing is less visible. Scope.gg offers free sign-up with no paid price shown on the opened pages. Leetify's pricing page could not be read because the pages render with JavaScript. Dotabuff lists an ad-supported Basic account with no price stated and Plus at $6 per month or $56 per year, saving 22% on annual billing. STRATZ says the website is free to use and offers a paid STRATZ+ tier without a price on the opened pages. Aimlabs can be played free with a paid Become PRO membership without a listed price, and Blitz offers a free account plus a Get Premium option with prices not on the opened pages. Mobalytics says the Windows desktop app is free, other plan prices were not read, and KovaaK's pricing was not readable on the opened pages.",
+        "Convert every plan to a cost per player per month for a six-player roster. A tool that looks cheap per individual can become expensive across a team, while a team plan with a player cap such as Refrag's seven slots needs a clear rule for substitutes."
+      ]
+    },
+    {
+      "h2": "Connect review to training routines",
+      "paras": [
+        "Review only helps if it turns into practice. Refrag combines review with aim trainers, a Utility Hub, scrims and Restrat and on-demand servers in 26 listed locations, so a coach can move from a demo mistake to a drill in the same product. Aimlabs lists 50K+ tasks and playlists, an AI coach, 500 FPS game profiles, aim analysis, multiplayer and leaderboards, and says it has more than 40 million players and is a Valorant and Rainbow Six Siege official partner. KovaaK's lists over 175,000 player-created scenarios, shareable playlists, an in-game map editor and cloned game physics; its site notes it earns from qualifying Amazon purchases.",
+        "General companions lean toward live in-game guidance and meta content. Blitz lists in-game overlays, personalized stats, meta stats and tier lists, and says it has 240M+ players and 3B+ matches analyzed. Mobalytics lists a League of Legends in-game overlay, tier lists, match history, summoner search and champion pages, and its homepage says join over 10 million gamers. Those are useful before and during a match, while a demo review tool is stronger after the match. Many teams use both."
+      ]
+    },
+    {
+      "h2": "Decide when to add a human coach",
+      "paras": [
+        "Software cannot replace a coach who watches the same mistake in five scrims. Metafy is a marketplace where creators and coaches share guides, coaching and events, organized in a hub for each game, with Discord communities and a creator program where creators can join as Pro or Core Creator. Creators set their own prices for guides, coaching and events, and no platform price list appears on the opened pages.",
+        "A small organization without a full-time analyst can pair Metafy sessions with a free data source such as Scope.gg or OpenDota. Check credentials, session format and whether the coach will review your own demos rather than offer generic lessons. For school and club programs, Skybox mentions education licenses for non-profit gaming programs, which may fit a structured coaching curriculum."
+      ]
+    },
+    {
+      "h2": "Check language, roles and team access",
+      "paras": [
+        "Coaches, analysts and players often need different views of the same match. Ask whether the plan supports multiple seats, separate roles for coach and player and a read-only view for management. Scope.gg says it is available in several languages, which matters for mixed-language rosters. For Dota 2 sites, STRATZ lists guilds, leaderboards and a Discord community, while Dotabuff requires Steam sign-in to show a Dota 2 profile.",
+        "Confirm how long match data is retained and whether the team can export demos and reports when a subscription ends. OpenDota's open-source code and STRATZ's API offer stronger data portability than a closed dashboard, but they require technical work to maintain. Decide whether your analyst has time for that work or would rather rely on a vendor-hosted dashboard."
+      ]
+    },
+    {
+      "h2": "Run a two-week coaching trial",
+      "paras": [
+        "Review tools are best judged on real scrims. Choose one match and one training block, and include the players in the feedback loop."
+      ],
+      "list": [
+        "Import two recent scrim demos and confirm the viewer loads them correctly.",
+        "Open one round with a coach and one player, and record how long it takes to find the key mistake.",
+        "Pull aim, utility or role statistics for each player and compare them with what the coach observed.",
+        "Set one training routine from the findings and run it for a week with at least three players.",
+        "Review the next scrim and check whether the routine changed the metric it was meant to improve, using the tool's own report as your evidence only.",
+        "Create a read-only view or report for a substitute player and confirm the permissions work as expected.",
+        "Export a match report and check that it can be shared with players outside the platform."
+      ],
+      "ordered": true,
+      "after": [
+        "Choose the product that shortens the path from demo to drill. If a free data tool already gives your analyst the numbers and the team only needs a training plan, spend the budget on the trainer or a human coach instead of a second dashboard."
+      ]
+    },
+    {
+      "h2": "Ask the vendor these questions before buying seats",
+      "paras": [
+        "The public pages leave several terms open. Send the same list to every shortlisted vendor and ask for a short written response."
+      ],
+      "list": [
+        "Which games and patch versions are supported, and how quickly are new patches added?",
+        "How many coach and player seats are included, and what happens with substitutes?",
+        "Which features are in the base tier and which require an upgrade?",
+        "What are the annual and monthly prices, and is there a non-profit or school license?",
+        "Can match data, demos and reports be exported, and in what format?",
+        "How is player data handled, and who can see it inside the organization?"
+      ],
+      "ordered": false
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the best replay review tool for a Counter-Strike 2 team?",
+      "a": "It depends on the coaching level. Skybox Edge is built for team review with a 2D replayer, team statistics, voice comm integration, role detection AI and Tier 1 features including Tactic-spotter AI and match reports, priced at EUR 350 per month for Tier 2 or EUR 1,299 per month for Tier 1. Refrag combines a 2D demo viewer with aim and utility trainers and routine building, from $5.83 per month billed annually for Core to $60 per month for a Team plan with seven player slots."
+    },
+    {
+      "q": "Are the free CS2 stats tools enough for coaching?",
+      "a": "They can be for individual players. Scope.gg offers free sign-up with performance analysis, map performance, clips, aim stats, Faceit stats, a demo viewer and match history, and lists a public API. Leetify gives detailed match reports, aim and utility ratings and highlights, though its pricing page could not be read. Free tools rarely include shared team dashboards or voice comm context, so a team coaching staff may still need a paid team platform."
+    },
+    {
+      "q": "How do Dotabuff, STRATZ and OpenDota compare?",
+      "a": "Dotabuff is a Dota 2 statistics site with a free ad-supported Basic account and Plus at $6 per month or $56 per year, adding advanced match analysis and personal improvement tools. STRATZ is a Dota 2 stats and analytics site with personalized visualizations, AI-powered match predictions and a GraphQL API; the website is free and a paid STRATZ+ tier exists without a price on the opened pages. OpenDota is an open-source Dota 2 match data platform with automated replay parsing, with code published on GitHub."
+    },
+    {
+      "q": "Should we choose Aimlabs or KovaaK's for aim training?",
+      "a": "Both focus on aim, with different structures. Aimlabs offers personalized tasks, real-time analytics, an AI coach, 50K+ tasks and playlists, 500 FPS game profiles, multiplayer and leaderboards, with a free game and a paid Become PRO membership without a listed price. KovaaK's offers over 175,000 player-created scenarios, shareable playlists, an in-game map editor and cloned game physics, and its pricing was not readable on the opened pages. Try both with your team and keep the one players will practice on daily."
+    },
+    {
+      "q": "How does Metafy fit into a coaching program?",
+      "a": "Metafy is a marketplace where creators and coaches share guides, coaching and events, with a hub for each game and a creator program with Pro and Core Creator roles. Creators set their own prices for guides, coaching and events, and no platform price list appears on the opened pages. It suits a team that wants human sessions or specialist help between tournaments, not as a replacement for match data or demo review."
+    },
+    {
+      "q": "Can we export the data if we change tools?",
+      "a": "It varies by tool. OpenDota publishes its source code on GitHub, STRATZ offers a GraphQL API, and Scope.gg lists a public API. Skybox Edge, Refrag and Leetify offer viewers and reports, but the opened pages do not describe bulk export, so ask before signing. Coaches should confirm that demo files and reports can be downloaded and shared with players who do not have a seat."
+    }
+  ],
+  "related_categories": [
+    "best-esports-analytics-and-coaching-software",
+    "best-aim-trainers-and-fps-practice-tools",
+    "best-esports-data-apis"
+  ],
+  "related_guides": [
+    "how-to-choose-an-esports-data-api",
+    "how-to-run-an-online-esports-tournament",
+    "how-to-choose-an-esports-tournament-platform"
+  ],
+  "sources": [
+    {
+      "title": "Skybox Edge homepage",
+      "url": "https://skybox.gg/",
+      "publisher": "Skybox Technologies ApS"
+    },
+    {
+      "title": "Skybox Edge pricing",
+      "url": "https://skybox.gg/pricing/",
+      "publisher": "Skybox Technologies ApS"
+    },
+    {
+      "title": "Refrag homepage",
+      "url": "https://refrag.gg/",
+      "publisher": "Refrag"
+    },
+    {
+      "title": "Scope.gg homepage",
+      "url": "https://scope.gg",
+      "publisher": "Scope.gg"
+    },
+    {
+      "title": "Leetify homepage",
+      "url": "https://leetify.com",
+      "publisher": "Leetify"
+    },
+    {
+      "title": "Blitz homepage",
+      "url": "https://blitz.gg",
+      "publisher": "Blitz"
+    },
+    {
+      "title": "Aimlabs homepage",
+      "url": "https://aimlabs.com/",
+      "publisher": "Aimlabs"
+    },
+    {
+      "title": "KovaaK's main page",
+      "url": "https://kovaaks.com/kovaaks/main",
+      "publisher": "KovaaK Games"
+    },
+    {
+      "title": "Mobalytics pricing",
+      "url": "https://mobalytics.gg/pricing",
+      "publisher": "Mobalytics"
+    },
+    {
+      "title": "Metafy discover",
+      "url": "https://metafy.gg/discover",
+      "publisher": "Metafy"
+    },
+    {
+      "title": "Dotabuff Plus",
+      "url": "https://dotabuff.com/plus",
+      "publisher": "Dotabuff"
+    },
+    {
+      "title": "STRATZ API page",
+      "url": "https://stratz.com/api",
+      "publisher": "STRATZ, LLC"
+    },
+    {
+      "title": "OpenDota homepage",
+      "url": "https://www.opendota.com/",
+      "publisher": "OpenDota"
+    }
+  ]
+}

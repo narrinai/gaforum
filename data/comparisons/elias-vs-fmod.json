@@ -1,0 +1,160 @@
+{
+  "slug": "elias-vs-fmod",
+  "a": "elias",
+  "b": "fmod",
+  "a_name": "Elias",
+  "b_name": "FMOD",
+  "a_site": "https://elias.audio/",
+  "b_site": "https://fmod.com/",
+  "category": "best-game-audio-middleware",
+  "title": "Elias vs FMOD: Adaptive Game Audio Licensing in 2026",
+  "description": "Elias prices per game by budget in euros with per-platform console fees; FMOD offers a free Indie tier and fixed USD game licenses. Compare tiers and workflow.",
+  "published": "2026-12-15",
+  "intro": "Elias is adaptive game audio and music middleware for Unity, Godot, Unreal and custom engines, built around visual scripting and no sound banks. FMOD is Firelight Technologies' audio middleware, described as the solution for adaptive audio, with FMOD Studio, FMOD for Unity, FMOD Core and FMOD.io. Both sell one-time per-game licenses, but the budget bands, currencies and console charges differ enough to change the total for a studio shipping on multiple platforms.",
+  "verdict": "Choose Elias when your production budget falls in the lower bands, you want the EUR 0 to EUR 1,500 Scout license with a free evaluation, and your team prefers visual scripting without sound banks. Choose FMOD when you want a free Indie tier for developers under $200k revenue per year with a development budget under $600k, or fixed USD game licenses at $6,000 and $18,000 for larger budgets. Model console fees carefully, because Elias charges them separately per platform while FMOD's licensing page lists all platforms for each tier.",
+  "pick_a": "Pick Elias if you want adaptive music and audio through visual scripting without sound banks, a free evaluation, and per-game pricing tied to budget bands from EUR 0 to EUR 15,000 plus console fees where needed.",
+  "pick_b": "Pick FMOD if you want the FMOD Studio workflow, a free Indie License for smaller developers, or fixed per-game fees of $6,000 or $18,000 priced in USD.",
+  "rows": [
+    {
+      "label": "Company and HQ",
+      "a": "Not stated in the pages checked",
+      "b": "Firelight Technologies Pty Ltd; the footer reads Made in Melbourne"
+    },
+    {
+      "label": "Product type",
+      "a": "Adaptive game audio and music middleware with visual scripting and no sound banks",
+      "b": "Audio middleware for games, including FMOD Studio, FMOD for Unity, FMOD Core and FMOD.io"
+    },
+    {
+      "label": "Pricing model",
+      "a": "One-time license per game by production budget",
+      "b": "One-time license per game by budget and revenue tier"
+    },
+    {
+      "label": "Free option",
+      "a": "Free trial via a free evaluation",
+      "b": "Free Indie License for developers with under $200k revenue per year and a development budget under $600k"
+    },
+    {
+      "label": "Entry tier",
+      "a": "Scout, production budget below EUR 300k: EUR 0 to EUR 1,500 per game, no console support",
+      "b": "Indie: free for developers under $200k revenue per year and development budget under $600k; the licensing table note also references $2,000 for Indie"
+    },
+    {
+      "label": "Mid tier",
+      "a": "Explorer, budget EUR 300k to EUR 1.5M: EUR 5,850 per game; console licenses EUR 5,000 per platform",
+      "b": "Basic: $6,000 per game for development budgets from $600k to $1.8M"
+    },
+    {
+      "label": "Top tier",
+      "a": "Colonizer, budget over EUR 1.5M: EUR 15,000 per game; console licenses EUR 15,000 per platform",
+      "b": "Premium: $18,000 per game for budgets over $1.8M"
+    },
+    {
+      "label": "Extras",
+      "a": "Logo waiver EUR 3,000 on Explorer or EUR 4,000 on Colonizer; premium support starts at EUR 9,000; source code under a separate agreement",
+      "b": "Level 1 email support for 1 year with Basic and 2 years with Premium, per the licensing table"
+    },
+    {
+      "label": "Engines and platforms",
+      "a": "Unity, Godot, Unreal and custom engines; PC, Mac and mobile included; consoles licensed per platform",
+      "b": "Licensing page lists All platforms for each tier; FMOD for Unity and other integrations are named products"
+    },
+    {
+      "label": "Workflow highlight",
+      "a": "Visual scripting, real-time design without sound banks, adaptive music with segments, transitions and stingers",
+      "b": "FMOD Studio, FMOD for Unity, FMOD Core and FMOD.io form the authoring and runtime set"
+    },
+    {
+      "label": "Best for",
+      "a": "Teams with smaller or mid budgets that want visual scripting and per-platform console pricing",
+      "b": "Teams that want a free indie tier or fixed USD game licenses with FMOD's established toolset"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Reading the budget bands side by side",
+      "text": [
+        "Elias publishes three bands by production budget. Scout applies below EUR 300k and costs EUR 0 to EUR 1,500 per game, without console support. Explorer applies from EUR 300k to EUR 1.5M and costs EUR 5,850 per game, with console licenses at EUR 5,000 per platform. Colonizer applies above EUR 1.5M and costs EUR 15,000 per game, with console licenses at EUR 15,000 per platform.",
+        "FMOD uses budget and revenue gates. The Free Indie License is for developers with less than $200k revenue per year and a development budget under $600k. Basic costs $6,000 per game for development budgets from $600k to $1.8M, and Premium costs $18,000 for budgets over $1.8M. All pricing is in USD, and the licensing note also says the Indie tier is free or $2,000, so confirm which applies to your studio."
+      ]
+    },
+    {
+      "h2": "Console costs change the total",
+      "text": [
+        "Elias lists console support as an add-on per platform in the Explorer and Colonizer bands, at EUR 5,000 and EUR 15,000 respectively. Scout has no console support. A studio shipping on two consoles should add those figures to the per-game license before comparing with another vendor.",
+        "FMOD's licensing page lists all platforms for each tier, so the published per-game fee is not split into a separate console line on that page. The record does not list separate console fees, which makes the published number easier to compare, but confirm platform coverage for your target consoles in the license terms."
+      ]
+    },
+    {
+      "h2": "Authoring approach without sound banks",
+      "text": [
+        "Elias is designed around visual scripting and no sound banks, with real-time design in the engine. It lists adaptive music with segments, transitions and stingers, spatialized audio, an API, a Python wrapper and source code access. Standard and premium support tiers are offered, and source code is available under a separate agreement.",
+        "FMOD's product family is organized around FMOD Studio, FMOD for Unity, FMOD Core and FMOD.io, all presented under adaptive audio for games. The opened pages do not describe its authoring workflow in detail, so a team comparing editing models should request a demo of both rather than rely on feature names alone."
+      ]
+    },
+    {
+      "h2": "Support, branding and trials",
+      "text": [
+        "Elias offers a free evaluation through a Start free evaluation button on its pricing page. It also sells a logo waiver that removes the Powered by Elias mark for EUR 3,000 on Explorer or EUR 4,000 on Colonizer, and premium support starts at EUR 9,000.",
+        "FMOD's licensing table gives Level 1 email support for 1 year with Basic and 2 years with Premium. The vendor footer names Firelight Technologies Pty Ltd and carries a Made in Melbourne line. Neither record shows a free trial button for FMOD, so ask sales what evaluation access is available."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What does Elias cost for a small game?",
+      "a": "Elias Scout covers a production budget below EUR 300k at EUR 0 to EUR 1,500 per game and does not include console support. Explorer, for budgets from EUR 300k to EUR 1.5M, costs EUR 5,850 per game plus EUR 5,000 per console platform. Colonizer, above EUR 1.5M, costs EUR 15,000 per game plus EUR 15,000 per console platform."
+    },
+    {
+      "q": "When is FMOD free?",
+      "a": "FMOD offers a Free Indie License for developers with less than $200k revenue per year and a development budget under $600k. The licensing table also carries a note that the Indie tier is free or $2,000, so confirm which condition applies. Basic is $6,000 per game for budgets from $600k to $1.8M, and Premium is $18,000 above $1.8M."
+    },
+    {
+      "q": "Do I need to pay extra for consoles with Elias?",
+      "a": "Yes, if you move beyond Scout. Elias charges console licenses per platform at EUR 5,000 for Explorer and EUR 15,000 for Colonizer, and Scout includes no console support. Budget those fees per console when comparing Elias with a vendor whose per-game license lists all platforms."
+    },
+    {
+      "q": "What is the difference between Elias and FMOD Studio?",
+      "a": "Elias describes itself as adaptive game audio middleware with visual scripting and no sound banks, offering real-time design and adaptive music with segments, transitions and stingers. FMOD is described as audio middleware for games with FMOD Studio, FMOD for Unity, FMOD Core and FMOD.io. The workflow difference is authoring model; test both against your sound team's habits."
+    },
+    {
+      "q": "Can I try Elias before buying?",
+      "a": "Elias's pricing page includes a Start free evaluation button, so an evaluation route is listed. FMOD's opened pages do not mention a free trial in the record, only the Free Indie License and paid tiers. Qualify for the Indie License with your revenue and development budget figures if you plan to start there."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Elias is adaptive game audio and music middleware for Unity, Godot, Unreal and custom engines, designed with visual scripting and no sound banks.",
+      "url": "https://elias.audio/"
+    },
+    {
+      "fact": "Elias licenses are priced per game by production budget: EUR 0 to EUR 1,500 below EUR 300k, EUR 5,850 between EUR 300k and EUR 1.5M, and EUR 15,000 above EUR 1.5M.",
+      "url": "https://elias.audio/pricing/"
+    },
+    {
+      "fact": "Elias console licenses are charged per platform, at EUR 5,000 for Explorer and EUR 15,000 for Colonizer.",
+      "url": "https://elias.audio/pricing/"
+    },
+    {
+      "fact": "Elias offers a free evaluation through a Start free evaluation button on its pricing page.",
+      "url": "https://elias.audio/pricing/"
+    },
+    {
+      "fact": "The FMOD homepage describes FMOD as 'Made for games' and 'the solution for adaptive audio'.",
+      "url": "https://fmod.com/"
+    },
+    {
+      "fact": "The FMOD site footer names Firelight Technologies Pty Ltd and reads 'Made in Melbourne'.",
+      "url": "https://fmod.com/"
+    },
+    {
+      "fact": "The licensing page offers a Free Indie License for developers with less than $200k revenue per year and a development budget under $600k.",
+      "url": "https://fmod.com/licensing"
+    },
+    {
+      "fact": "The licensing page lists a Basic fee of $6,000 per game for development budgets between $600k and $1.8M, and a Premium fee of $18,000 for budgets over $1.8M.",
+      "url": "https://fmod.com/licensing"
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "slug": "solar2d-vs-kaplay",
+  "a": "solar2d",
+  "b": "kaplay",
+  "a_name": "Solar2D",
+  "b_name": "KAPLAY",
+  "a_site": "https://solar2d.com/",
+  "b_site": "https://kaplayjs.com/",
+  "category": "best-2d-game-engines",
+  "title": "Solar2D vs KAPLAY: Lua or JavaScript for a 2D Game in 2026?",
+  "description": "Solar2D ships a Lua engine for native and HTML5 builds; KAPLAY is a JavaScript and TypeScript library for web games. Compare licenses, targets and workflow.",
+  "published": "2026-12-15",
+  "intro": "Solar2D is a Lua-based, open-source 2D game engine forked from the Corona SDK and released under the MIT license with no hidden fees, charges or royalties. KAPLAY is a JavaScript and TypeScript game library for web games, described on its homepage as open source, free and always will be. One project targets a list of native stores and HTML5, the other stays inside the browser, so the choice depends on distribution and the language your team already writes.",
+  "verdict": "Choose Solar2D when the game needs native builds across mobile, desktop and TV targets, and the team is happy writing Lua. Choose KAPLAY when the game is a web-first release and the developers work in JavaScript or TypeScript with strong typing. Check the license file of each project if your legal team wants the exact terms, because only Solar2D names MIT in its record.",
+  "pick_a": "Pick Solar2D if you want one Lua codebase that builds for iOS, Android, macOS, Windows, Linux, tvOS, Android TV and HTML5 under an MIT license with no royalties.",
+  "pick_b": "Pick KAPLAY if your distribution plan is the web and your developers want a TypeScript-friendly library with built-in physics helpers, an online playground and a small API for 2D games.",
+  "rows": [
+    {
+      "label": "Company and HQ",
+      "a": "Solar2D LLC, 30 N Gould St Ste R, Sheridan, WY 82801, United States",
+      "b": "Not stated in the pages checked"
+    },
+    {
+      "label": "Language and runtime",
+      "a": "Lua-based engine forked from the Corona SDK",
+      "b": "JavaScript and TypeScript library for the web"
+    },
+    {
+      "label": "Pricing model",
+      "a": "Open source under the MIT license",
+      "b": "Open source"
+    },
+    {
+      "label": "Entry price or terms",
+      "a": "Free under MIT; the homepage states no hidden fees, charges or royalties",
+      "b": "Free; homepage says open source, free and always will be, with optional donations"
+    },
+    {
+      "label": "Free option",
+      "a": "Open source",
+      "b": "Open source"
+    },
+    {
+      "label": "Build targets",
+      "a": "iOS, tvOS, Android, Android TV, macOS, Windows, Linux and HTML5",
+      "b": "HTML5 games and the web"
+    },
+    {
+      "label": "Workflow features",
+      "a": "Build Fast simulator, live builds, plugins, ability to call native libraries",
+      "b": "KAPLAYGROUND online playground, examples and assets, strong TypeScript support"
+    },
+    {
+      "label": "Game helpers",
+      "a": "Plugins and native library access; the homepage highlights fast iteration",
+      "b": "Physics and collision helpers plus effects such as shake() and flash()"
+    },
+    {
+      "label": "Main limit",
+      "a": "The Corona SDK it forked from is no longer commercially supported",
+      "b": "Web-only target; no native mobile or desktop builds are listed"
+    },
+    {
+      "label": "Best for",
+      "a": "Lua teams shipping native apps and HTML5 from one codebase",
+      "b": "Web teams building browser games in JavaScript or TypeScript"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Distribution decides more than the API",
+      "text": [
+        "Solar2D lists iOS, tvOS, Android, Android TV, macOS, Windows, Linux and HTML5 as build targets on its homepage. A studio that needs an App Store and Google Play release, plus a desktop build and a browser demo, can use one Lua codebase on that target list.",
+        "KAPLAY describes itself as a JavaScript and TypeScript game library for creating games for the web, and its platforms line reads HTML5 games and the web. If the release plan is a browser game or a web portal title, that focus is enough. If you need native store builds, KAPLAY's record does not claim them."
+      ]
+    },
+    {
+      "h2": "Licensing and how the projects are funded",
+      "text": [
+        "Solar2D is released under the MIT license, and the homepage states there are no hidden fees, charges or royalties. The company behind it, Solar2D LLC, lists an address in Sheridan, Wyoming. The homepage also says the Corona SDK it forked from is no longer commercially supported, which explains why the project positions itself as the continuation for existing Corona codebases.",
+        "KAPLAY's homepage says it is open source, free and always will be, and offers optional donations through Open Collective and Cafecito. It does not name a license in the page text, so confirm the repository license before shipping a commercial title. Development is supported by sponsors listed as Colyseus, Wavedash and RD Consultance, and the homepage links to a GitHub repository."
+      ]
+    },
+    {
+      "h2": "Everyday workflow and tooling",
+      "text": [
+        "Solar2D's feature list includes Build Fast simulator and live builds, plugins, the ability to call any native library, and privacy-aware design. For teams with existing Lua skills or native plugins in mind, calling native code from Lua is the practical bridge to platform services.",
+        "KAPLAY emphasizes a friendly, easy-to-learn API, strong TypeScript support, built-in physics and collision helpers, effects such as shake() and flash(), a KAPLAYGROUND online playground, and examples and assets. A small web team can test ideas in the browser playground and keep types across the project. The site footer shows website version 1.5.12 and a banner promotes a next version, so pin the library version you test."
+      ]
+    },
+    {
+      "h2": "Fit for a small studio or solo developer",
+      "text": [
+        "A solo developer fluent in JavaScript will move faster in KAPLAY than in Lua, and a Lua developer with Corona experience will find Solar2D familiar by design. That skill match usually outweighs minor feature comparisons in small teams.",
+        "Check the platform list against your launch plan before writing code. Solar2D offers native and HTML5 outputs, while KAPLAY stays on the web. Budget time for the learning curve in the language you do not use today, and confirm the license terms for whichever project you choose."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is Solar2D free for commercial games?",
+      "a": "The Solar2D homepage says it is released under the MIT license with no hidden fees, charges or royalties. That covers commercial titles according to the vendor page. The homepage also notes that the Corona SDK it forked from is no longer commercially supported, so treat Solar2D as the maintained path for that Lua toolchain."
+    },
+    {
+      "q": "Can KAPLAY build native mobile apps?",
+      "a": "KAPLAY's record lists HTML5 games and the web as its platforms and describes it as a JavaScript and TypeScript game library for games for the web. Native iOS or Android builds are not listed on the pages checked. If you need app store packages, Solar2D lists iOS, Android and more among its build targets."
+    },
+    {
+      "q": "Does KAPLAY name an open-source license?",
+      "a": "The homepage says KAPLAY is open source, free and always will be, and links to a GitHub repository, but the page text does not name the license. Ask your legal reviewer to check the repository license file. Solar2D, by contrast, names the MIT license directly on its homepage."
+    },
+    {
+      "q": "Which is easier for a web developer?",
+      "a": "KAPLAY is written for JavaScript and TypeScript developers, with strong TypeScript support, physics and collision helpers and an online playground called KAPLAYGROUND. Solar2D uses Lua. A web developer with no Lua experience will usually have less to learn in KAPLAY, provided the project does not need native builds."
+    },
+    {
+      "q": "What does Solar2D provide for native device features?",
+      "a": "Solar2D's homepage lists plugins and the ability to call any native library as features, along with a Build Fast simulator and live builds. That gives Lua code a route to platform APIs. Confirm the specific plugin or native call you need on current targets before committing a release schedule."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Solar2D is described on the homepage as a Lua-based, open source 2D game engine, forked from the Corona SDK.",
+      "url": "https://solar2d.com/"
+    },
+    {
+      "fact": "The homepage states Solar2D is released under the MIT license with no hidden fees, charges or royalties.",
+      "url": "https://solar2d.com/"
+    },
+    {
+      "fact": "The homepage lists Solar2D LLC at 30 N Gould St Ste R, Sheridan, WY 82801.",
+      "url": "https://solar2d.com/"
+    },
+    {
+      "fact": "The homepage lists iOS, tvOS, Android, Android TV, macOS, Windows, Linux and HTML5 as build targets.",
+      "url": "https://solar2d.com/"
+    },
+    {
+      "fact": "KAPLAY is described on its homepage as a JavaScript and TypeScript game library for creating games for the web.",
+      "url": "https://kaplayjs.com/"
+    },
+    {
+      "fact": "The homepage says KAPLAY is open source, free and always will be, with optional donations through Open Collective and Cafecito.",
+      "url": "https://kaplayjs.com/"
+    },
+    {
+      "fact": "The homepage lists Colyseus, Wavedash and RD Consultance as sponsors.",
+      "url": "https://kaplayjs.com/"
+    },
+    {
+      "fact": "The homepage links to the project's GitHub repository at github.com/kaplayjs/kaplay.",
+      "url": "https://kaplayjs.com/"
+    }
+  ]
+}

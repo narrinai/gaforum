@@ -1,0 +1,194 @@
+{
+  "slug": "how-to-choose-a-game-ci-cd-pipeline",
+  "title": "How to Choose a Game CI/CD Pipeline in 2026",
+  "description": "Choose a game CI/CD pipeline by engine support, build targets, signing, caching, hosting model and the billing unit you will actually be invoiced for.",
+  "kind": "Playbook",
+  "topic": "Game development",
+  "published": "2026-12-15",
+  "intro": "A game CI/CD pipeline is the automated path that turns a committed change into signed, testable builds for each platform you ship. Studios compare hosted services such as Codemagic, Bitrise and Appcircle with engine-native tools such as Unity Build Automation, open-source options such as GameCI and Jenkins, and build accelerators such as FASTBuild. The right pick depends on which engine and store targets you ship, who owns the build machines and how the vendor counts usage.",
+  "key_takeaways": [
+    "List the engines, target platforms and storefronts first, because a pipeline that only covers mobile builds will not serve a PC and console roadmap.",
+    "Separate the automation service from the build accelerator: a hosted CI runs your jobs, while caching and distributed compilation tools shorten them.",
+    "Check code signing and store publishing as named features rather than assuming every service handles certificates and uploads.",
+    "Compare how each vendor bills, whether by usage, a seat, a free tier or an open-source license.",
+    "Ask for the compliance documents and the price list the vendor does not print on its homepage."
+  ],
+  "sections": [
+    {
+      "h2": "Define the build outputs before you compare vendors",
+      "paras": [
+        "Write down every artifact the team needs each day: development builds for QA, release candidates for each store, dedicated server binaries and any demo or press build. A studio shipping on iOS, Android and WebGL has a different pipeline from one shipping a Windows title through Steam, even if both use the same engine.",
+        "The output list immediately narrows the field. GameCI lists Unity as its supported engine with build targets for iOS, Android, Windows, macOS, Linux and WebGL, and it runs on GitHub Actions, GitLab CI or CircleCI. Codemagic supports Flutter, React Native, native iOS and Android, Ionic, Unity and MAUI, and targets iOS, Android, web and desktop. Appcircle covers iOS, Android, React Native and Flutter with publishing to the App Store, Google Play and Huawei AppGallery."
+      ]
+    },
+    {
+      "h2": "Match the service to your engine",
+      "paras": [
+        "Unity teams have three distinct routes. Build Automation is Unity's own continuous integration service for multiplatform cloud builds; its documentation says it connects to your version control system to automate new builds and includes build configuration, artifact retention rules and artifact signing. GameCI is a free, MIT-licensed alternative that runs the Unity build inside your existing CI provider. Codemagic also lists Unity among its supported frameworks, which lets a team keep mobile app builds and Unity builds on one service.",
+        "Teams on other engines need to confirm support directly. Codemagic lists Flutter, React Native, Ionic and MAUI alongside Unity, while the mobile-focused services state broad framework support rather than a per-engine matrix. For source-level C++ or custom build systems, FASTBuild handles compilation rather than the whole pipeline: it caches objects and distributes work across a network on Windows, Linux and OS X. That makes it a complement to a CI server, not a replacement for one."
+      ]
+    },
+    {
+      "h2": "Decide who owns the build machines",
+      "paras": [
+        "Hosted services promise managed infrastructure. Bitrise says it offers a free tier with fully managed cloud build infrastructure and lists Apple silicon and Linux build machines. Codemagic describes fully hosted cloud infrastructure and a configuration-as-code file named codemagic.yaml, while Appcircle can be deployed in the cloud or self-hosted.",
+        "Self-hosting changes the trade-off. Jenkins is an open-source automation server that runs on Windows, Linux, macOS and other Unix-like systems, with more than 2,300 community-contributed plugins. It gives a team full control of agents and network access, but the team also owns upgrades, plugin compatibility and machine capacity. Azure DevOps pipelines run in parallel on Linux, macOS and Windows and can deploy to any cloud or on-premises environment, which suits studios already using Azure Boards, Azure Repos or Azure Artifacts."
+      ]
+    },
+    {
+      "h2": "Check signing, packaging and store delivery",
+      "paras": [
+        "Code signing breaks more release pipelines than any other step. Codemagic lists automated code signing and app uploads plus iOS code signing identity management among its features. Appcircle lists Signing Identities, Testing Distribution, Publish to Stores and an Enterprise App Store alongside its build service. Unity Build Automation documents signing of build artifacts and artifact retention rules, so the team can keep the exact binary that was signed for a release.",
+        "Store delivery is worth confirming in writing. Codemagic promotes automated app uploads across its supported platforms, Bitrise lists Release Management and CodePush, and Appcircle names the App Store, Google Play and Huawei AppGallery as publishing targets. A PC or console studio will have less use for these mobile store steps and should instead check that custom scripts, command-line tools and binary upload targets can run in the job."
+      ]
+    },
+    {
+      "h2": "Compare caching and compile speed",
+      "paras": [
+        "Build time is a cost in both money and developer patience. Bitrise lists a Build Cache and flaky test auto-quarantine among its features, and its CI comes with more than 400 pre-built steps. Codemagic supports configuration as code, which keeps build steps reviewable in the repository. Unity Build Automation includes build configuration and details on concurrent builds and consumption costs in its documentation.",
+        "For large native codebases, distributed compilation is its own decision. FASTBuild is an open-source compilation tool with caching and network distribution, and the latest release noted on its documentation page is version 1.20. The page names no license, so legal review is a sensible step before making it a dependency. Whatever the tool, measure clean build time and incremental build time separately; a cache that only helps incremental builds will not shorten a fresh machine setup."
+      ]
+    },
+    {
+      "h2": "Read the pricing model behind the headline",
+      "paras": [
+        "The billing units differ across these services. Codemagic says it offers usage-based or unlimited usage, with figures on a separate pricing page that was not opened. Bitrise lists a free tier and says CodePush is free up to 100K monthly active users, but the rest of the rates sit on a pricing page that was not opened. TeamCity's buy page is titled around pricing, licensing and build agents and offers a Try free download, with no figures in the captured text.",
+        "Others publish nothing on the pages checked. Appcircle's homepage shows only a Start for Free button. Azure DevOps mentions flexible licensing options for bundles and individual services and pay as you go, with no plan prices stated. Unity Build Automation documentation is pricing-neutral and points to a page on concurrent builds and consumption costs. GameCI is free under the MIT license, maintained by volunteers and funded through optional OpenCollective sponsorship.",
+        "Put your monthly build volume into every model that lacks a public price: number of builds, average build minutes, concurrency needed during release week and testers who download builds. Then ask each vendor to price those numbers rather than comparing a list rate with a free tier. Budget separately for any accelerator such as FASTBuild, which runs on your own hardware."
+      ]
+    },
+    {
+      "h2": "Check integration and access requirements",
+      "paras": [
+        "Codemagic lists integrations with Azure DevOps, GitHub, GitLab and Bitbucket, and its codemagic.yaml keeps configuration in source control. Unity Build Automation connects to the project's version control system according to its documentation. Jenkins reaches other systems through more than 2,300 community-contributed plugins, which is broad coverage but also a maintenance surface. Azure DevOps combines repos, pipelines, boards, test plans and artifacts in one set of services and integrates with tools such as GitHub, Slack, Docker and Sentry.",
+        "Ask who needs access to build secrets and signing keys. A hosted vendor may hold certificates in its own identity store, as Codemagic's iOS code signing identity management implies. A self-hosted Appcircle installation or a Jenkins controller keeps that material on infrastructure you control. Both models can be valid, but the security review should know where certificates and store API keys live."
+      ]
+    },
+    {
+      "h2": "Audit compliance and support before you sign",
+      "paras": [
+        "Codemagic lists SOC 2 Type 2 and ISO 27001 certifications for its data center partners, and says it is trusted by more than 150,000 developers. Appcircle says it has more than 500 enterprise clients and lists ISO 27001 and SOC 2 Type 2 certifications; the homepage names Accenture, Coca-Cola, American Express Global Business Travel, Renault and Orange as customers. Bitrise lists SOC 2 Type 2 and PCI-DSS compliance, claims over 8,500 mobile teams and names Shopify, BuzzFeed, Hyatt, Redfin, Affirm, N26 and Substack as users.",
+        "These are vendor claims and certification statements, so request the certificates and the scope statement directly. An open-source tool such as GameCI comes with a different support model: the page says it is maintained entirely by volunteers and funded through optional sponsorship, so your team needs an internal owner who can patch a broken build step. Jenkins is also open source, and its page does not name a license; confirm the license and your internal maintenance plan."
+      ]
+    },
+    {
+      "h2": "Run a two-week pipeline pilot",
+      "paras": [
+        "Choose one game project and one target platform, then move its build into the candidate service without deleting the old process. The pilot should test the failure cases as well as the happy path: a signing certificate change, a failed test, a full artifact store and a hotfix built by someone outside the build team.",
+        "Use the following checklist to record what happens during the pilot:"
+      ],
+      "list": [
+        "Build the project from a clean checkout on a fresh machine or runner and record the total time.",
+        "Trigger the same build from a branch and from a pull or merge request, including status reporting.",
+        "Sign the build, upload it to a test channel and verify the store accepts the package.",
+        "Change a signing certificate or store credential and confirm the documented rotation path works.",
+        "Fill the cache or artifact store past its limit and check what gets evicted and what triggers a warning.",
+        "Run the full build with two concurrent jobs to see queueing and the effect on the monthly bill.",
+        "Export build logs, artifacts and configuration, then confirm the team can leave with its data."
+      ],
+      "ordered": true,
+      "after": [
+        "At the end of the pilot, score each service on build time, failure recovery, cost at your volume and the amount of internal maintenance it needs. A tool that is free to license can still be expensive if an engineer spends a day each week repairing it, and a hosted service can be cheap if it removes that work."
+      ]
+    },
+    {
+      "h2": "Put the decision in a short contract checklist",
+      "paras": [
+        "Before signing, collect the answers to the commercial and operational questions that the homepages leave open. This is also where you find out whether the vendor's sales process is ready for a studio of your size."
+      ],
+      "list": [
+        "Which billing unit applies, what is included and what happens at overage?",
+        "Which build machines are available, including Apple silicon or Linux, and is concurrency limited?",
+        "Which code signing, store upload and distribution features are included?",
+        "How long are build artifacts and logs retained, and can they be exported?",
+        "Which compliance reports, certifications and data processing terms are available?",
+        "What is the support channel and response time during a release window?",
+        "What is the exit path for configuration, artifacts and certificates?"
+      ],
+      "ordered": false
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do we need a dedicated game CI service or is GitHub Actions with GameCI enough?",
+      "a": "For a Unity project, GameCI runs on GitHub Actions, GitLab CI or CircleCI and is free under the MIT license, with build targets including iOS, Android, Windows, macOS, Linux and WebGL. A hosted service earns its price when you want managed build machines, signing identity management and store publishing handled for you. Start with the free route if your team already runs one of those CI providers and has someone to maintain the workflow."
+    },
+    {
+      "q": "How do Codemagic, Bitrise and Appcircle differ on platforms?",
+      "a": "All three list mobile frameworks and native apps, with different emphasis. Codemagic names Flutter, React Native, native iOS and Android, Ionic, Unity and MAUI, targeting iOS, Android, web and desktop. Bitrise lists iOS and Android with React Native, Expo, Flutter, Kotlin Multiplatform and Ionic, on Apple silicon and Linux build machines. Appcircle lists iOS, Android, React Native and Flutter, with publishing to the App Store, Google Play and Huawei AppGallery and an option to self-host."
+    },
+    {
+      "q": "Is FASTBuild a replacement for Jenkins or Unity Build Automation?",
+      "a": "No. FASTBuild is an open-source compilation tool that caches and distributes compile work across a network on Windows, Linux and OS X. Jenkins is an automation server with more than 2,300 plugins, and Unity Build Automation is a managed cloud build service for Unity projects. FASTBuild can sit inside a Jenkins job or another CI system to cut compile time, but something still has to schedule the pipeline and handle results."
+    },
+    {
+      "q": "What should we ask about pricing when no price is published?",
+      "a": "Give the vendor your real numbers: builds per week, average build minutes, peak concurrent builds and test users. Ask for a written quote at that volume and at twice that volume. Codemagic mentions usage-based or unlimited usage, Azure DevOps mentions flexible licensing and pay as you go, and TeamCity's buy page offers a Try free download, but none of the pages opened showed enough figures to compare directly."
+    },
+    {
+      "q": "Which compliance certifications should a studio check?",
+      "a": "Start with the vendor's own statements. Codemagic lists SOC 2 Type 2 and ISO 27001 for its data center partners, Bitrise lists SOC 2 Type 2 and PCI-DSS, and Appcircle lists ISO 27001 and SOC 2 Type 2. Request the current certificates and ask whether they cover the build infrastructure and regions you will use. For self-hosted tools such as Jenkins or a self-hosted Appcircle install, compliance is your own responsibility."
+    },
+    {
+      "q": "How do we handle version control across these services?",
+      "a": "Confirm direct integration before committing. Codemagic lists integrations with Azure DevOps, GitHub, GitLab and Bitbucket. Unity Build Automation connects to your version control system to automate builds. Azure DevOps includes Azure Repos alongside pipelines, boards, test plans and artifacts. Jenkins relies on plugins, including source control plugins from its community collection. Check whether your provider supports the branch and merge request triggers your team uses."
+    }
+  ],
+  "related_categories": [
+    "best-game-ci-cd-and-build-tools",
+    "best-version-control-for-game-development",
+    "best-game-qa-and-test-automation-tools"
+  ],
+  "related_guides": [
+    "how-to-choose-a-version-control-system-for-games",
+    "how-to-choose-a-game-engine",
+    "how-to-run-a-closed-beta-on-mobile"
+  ],
+  "sources": [
+    {
+      "title": "Codemagic homepage",
+      "url": "https://codemagic.io/",
+      "publisher": "Nevercode Ltd"
+    },
+    {
+      "title": "Bitrise homepage",
+      "url": "https://bitrise.io/",
+      "publisher": "Bitrise Inc"
+    },
+    {
+      "title": "Appcircle homepage",
+      "url": "https://appcircle.io/",
+      "publisher": "Appcircle Inc"
+    },
+    {
+      "title": "GameCI homepage",
+      "url": "https://game.ci",
+      "publisher": "GameCI"
+    },
+    {
+      "title": "Unity Build Automation documentation",
+      "url": "https://docs.unity.com/en-us/build-automation",
+      "publisher": "Unity"
+    },
+    {
+      "title": "FASTBuild documentation homepage",
+      "url": "https://www.fastbuild.org/docs/home.html",
+      "publisher": "FASTBuild"
+    },
+    {
+      "title": "Jenkins homepage",
+      "url": "https://www.jenkins.io",
+      "publisher": "Jenkins"
+    },
+    {
+      "title": "Azure DevOps product page",
+      "url": "https://azure.microsoft.com/en-us/products/devops/",
+      "publisher": "Microsoft"
+    },
+    {
+      "title": "TeamCity buy page",
+      "url": "https://www.jetbrains.com/teamcity/buy/",
+      "publisher": "JetBrains"
+    }
+  ]
+}

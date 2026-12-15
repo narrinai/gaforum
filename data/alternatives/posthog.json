@@ -1,0 +1,312 @@
+{
+  "slug": "posthog",
+  "subject": "PostHog",
+  "subject_site": "https://posthog.com",
+  "title": "PostHog Alternatives in 2026",
+  "published": "2026-12-15",
+  "description": "PostHog alternatives for game studios in 2026: product analytics, session replay, experimentation, game telemetry and attribution, with free tiers compared.",
+  "category": "best-game-analytics-software",
+  "intro": "PostHog is a product context platform that ingests analytics, errors, session replays and business data so teams and AI agents can query it. Its pricing model uses free monthly allowances on every product followed by usage-based billing; the free tier includes 1M rows of sources with free historical data and 100K AI observability events per month. The homepage says more than 500,000 teams use it, and the pricing page says 97% of companies use PostHog for free. Studios look at other tools when they need game-specific telemetry, attribution, player research or a different free-tier meter.",
+  "why_switch": [
+    "A studio tracking levels, retention cohorts and LiveOps may prefer telemetry built for games over a general product suite.",
+    "Mobile teams often need ad attribution and campaign cost data joined to in-game analytics.",
+    "Free tiers meter different units, from events and session replays to data rows and AI credits.",
+    "Some teams want experiments and feature flags sold together with analytics in one platform.",
+    "Games user research and player segmentation call for consumer insight tools rather than raw event streams."
+  ],
+  "picks": [
+    {
+      "slug": "mixpanel",
+      "name": "Mixpanel",
+      "site": "https://mixpanel.com",
+      "best_for": "Product analytics with replay and flags",
+      "pricing": "Free plan: free forever, unlimited seats, up to 1M events per month, 10K session replays per month, up to 1k MEU per month for experiments, up to 10 active feature flags. Growth plan starts at $0 with volume discounts. Enterprise is by sales.",
+      "free_plan": "Free plan",
+      "note": "Mixpanel combines product analytics, session replay, heatmaps, experiments, feature flags, Mixpanel AI and metric trees. Its free plan is free forever with unlimited seats, up to 1M events per month, 10K session replays per month, up to 1k MEU for experiments and up to 10 active feature flags. The Growth plan starts at $0 with volume discounts and Enterprise is sold by sales, and the pricing page says 29,000+ companies use it.",
+      "sources": [
+        {
+          "fact": "Mixpanel describes itself as a product intelligence platform for the AI era, combining analytics, session replay, experiments, feature flags and AI insights.",
+          "url": "https://mixpanel.com/home/"
+        },
+        {
+          "fact": "Mixpanel's free plan is free forever and includes up to 1M events per month and 10K session replays per month.",
+          "url": "https://mixpanel.com/pricing/"
+        },
+        {
+          "fact": "Mixpanel's Growth plan starts at $0, with volume discounts available.",
+          "url": "https://mixpanel.com/pricing/"
+        },
+        {
+          "fact": "The Mixpanel pricing page says the company is trusted by 29,000+ companies.",
+          "url": "https://mixpanel.com/pricing/"
+        }
+      ]
+    },
+    {
+      "slug": "amplitude",
+      "name": "Amplitude",
+      "site": "https://amplitude.com",
+      "best_for": "Analytics plus experimentation platform",
+      "pricing": "Free plan: 2M events per month forever, with 10K monthly session replays. Growth plan starts at $0 and adds more events and session replays. Enterprise is by sales.",
+      "free_plan": "Free plan",
+      "note": "Amplitude brings AI into product analytics, feedback and code, covering session replay, heatmaps, feature experimentation, web experimentation, feature management, data governance and AI agents. The free plan includes 2M events per month forever and 10K monthly session replays, while Growth starts at $0 and Enterprise is by sales. Startups under $10M in funding with fewer than 20 employees get one free year on Growth, which makes it popular with small studios.",
+      "sources": [
+        {
+          "fact": "Amplitude describes itself as a platform that brings AI into product analytics, feedback and code.",
+          "url": "https://amplitude.com"
+        },
+        {
+          "fact": "Amplitude's free plan includes 2M events per month forever.",
+          "url": "https://amplitude.com/pricing"
+        },
+        {
+          "fact": "Amplitude's Growth plan starts at $0 and has volume-based estimates on its pricing page.",
+          "url": "https://amplitude.com/pricing"
+        },
+        {
+          "fact": "Startups with under $10M in funding and fewer than 20 employees receive one free year on Amplitude's Growth plan.",
+          "url": "https://amplitude.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "hotjar",
+      "name": "Hotjar",
+      "site": "https://www.hotjar.com/",
+      "best_for": "Replay, heatmaps and surveys",
+      "pricing": "Hotjar page offers sign-up for free and links to Contentsquare pricing; the pricing page lists plans from Free to Enterprise (Contentsquare plans, Hotjar-specific prices not shown on the opened pages)",
+      "free_plan": "Free plan",
+      "note": "Hotjar provides session replay, heatmaps and zoning, surveys, funnels and conversation intelligence, and it is now part of Contentsquare. The Hotjar page invites visitors to sign up for free and lists Session Replay, Heatmaps and Surveys among its capabilities. Contentsquare publishes Free and Growth plans up to Pro and Enterprise, but Hotjar-specific prices were not shown on the opened pages, and the brand targets midsize and SMB customers.",
+      "sources": [
+        {
+          "fact": "Contentsquare has joined forces with Hotjar, which the page describes as the leading behavior insights platform in the midsize and SMB market.",
+          "url": "https://contentsquare.com/hotjar/?utm_campaign=exp__hj_hp_redirection"
+        },
+        {
+          "fact": "The Hotjar page is titled Official Hotjar Site and invites visitors to sign up for free.",
+          "url": "https://contentsquare.com/hotjar/?utm_campaign=exp__hj_hp_redirection"
+        },
+        {
+          "fact": "The Contentsquare pricing page describes plans from Free or Growth with Experience Analytics up to Pro or Enterprise.",
+          "url": "https://contentsquare.com/pricing/"
+        },
+        {
+          "fact": "The Hotjar page lists Session Replay, Heatmaps and Zoning, and Surveys among its platform capabilities.",
+          "url": "https://contentsquare.com/hotjar/?utm_campaign=exp__hj_hp_redirection"
+        }
+      ]
+    },
+    {
+      "slug": "gameanalytics",
+      "name": "GameAnalytics",
+      "site": "https://www.gameanalytics.com",
+      "best_for": "Analytics built for games",
+      "pricing": "The pricing page offers an Overview plan and a Startup program for VC-backed studios. No prices were readable in the opened text.",
+      "free_plan": "Unknown",
+      "note": "GameAnalytics covers mobile, Roblox, VR/AR and PC/console games with AnalyticsIQ, A/B testing and remote configs, PipelineIQ, data export, a data warehouse, MarketIQ, Ad Insights, SDKs and integrations. Its pricing page offers an Overview plan and a Startup program for VC-backed studios, though no prices were readable in the opened text. For studios whose telemetry is tied to game progression and ad monetization, its product names line up with that work.",
+      "sources": [
+        {
+          "fact": "GameAnalytics offers analytics for mobile, Roblox, VR/AR and PC/console games, according to its solutions menu.",
+          "url": "https://www.gameanalytics.com/"
+        },
+        {
+          "fact": "GameAnalytics' product set includes AnalyticsIQ, PipelineIQ and MarketIQ, along with SDKs and integrations.",
+          "url": "https://www.gameanalytics.com/"
+        },
+        {
+          "fact": "GameAnalytics offers a Startup pricing program for VC-backed studios, linked from its pricing page.",
+          "url": "https://www.gameanalytics.com/pricing"
+        },
+        {
+          "fact": "Prices were not readable on the opened GameAnalytics pricing page.",
+          "url": "https://www.gameanalytics.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "statsig",
+      "name": "Statsig",
+      "site": "https://statsig.com",
+      "best_for": "Experiments, flags and analytics",
+      "pricing": "Developer free tier: 2M events per month, unlimited flag and config checks, 50,000 session replays per month. A $150 tier includes 5M events, then $0.05 per 1K events, and 100,000 session replays per month. Enterprise is by sales.",
+      "free_plan": "Free plan",
+      "note": "Statsig combines experimentation, feature flags, product analytics, session replay, web analytics and infrastructure analytics, and its homepage states it is part of the Amplitude family. The Developer tier is free with 2M events per month, unlimited flag and config checks and 50,000 session replays per month. A $150 tier includes 5M events, then $0.05 per 1K events, and 100,000 session replays per month, with Enterprise by sales.",
+      "sources": [
+        {
+          "fact": "Statsig describes itself as a modern product development platform with experimentation, feature management, product analytics and session replay.",
+          "url": "https://statsig.com"
+        },
+        {
+          "fact": "Statsig's homepage says it is part of the Amplitude family.",
+          "url": "https://statsig.com"
+        },
+        {
+          "fact": "Statsig's Developer tier is free and includes 2M events per month and 50,000 session replays per month.",
+          "url": "https://www.statsig.com/pricing"
+        },
+        {
+          "fact": "A $150 Statsig tier includes 5M events, then $0.05 per 1K events, and 100,000 session replays per month.",
+          "url": "https://www.statsig.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "firebase",
+      "name": "Firebase",
+      "site": "https://firebase.google.com/",
+      "best_for": "Google app platform with analytics",
+      "pricing": "The homepage offers $300 in credit when you create a Billing Account, for services such as hosting and storage. No Spark or Blaze plan or free-tier figures are shown.",
+      "free_plan": "Free trial",
+      "note": "Firebase is Google's platform of services for building and running apps, with hosting, SQL Connect, Firebase AI Logic, App Distribution, Crashlytics, Remote Config, Genkit and extensions, plus SDKs for Apple, Android, Web, Flutter, Unity and C++. The homepage offers $300 in credit when a Billing Account is created, and it does not show Spark or Blaze plan figures in the record. Studios already on Google Cloud can keep data and billing in one place.",
+      "sources": [
+        {
+          "fact": "Firebase is described on the homepage as a platform of services for building and running intelligent apps.",
+          "url": "https://firebase.google.com/"
+        },
+        {
+          "fact": "The homepage says Firebase is backed by Google and its managed infrastructure is powered by Google Cloud.",
+          "url": "https://firebase.google.com/"
+        },
+        {
+          "fact": "The homepage offers $300 in credit when you create a Billing Account, with no Spark or Blaze plan figures shown.",
+          "url": "https://firebase.google.com/"
+        },
+        {
+          "fact": "The homepage lists SDK platforms including Apple, Android, Web, Flutter, Unity and C++.",
+          "url": "https://firebase.google.com/"
+        }
+      ]
+    },
+    {
+      "slug": "metaplay",
+      "name": "Metaplay",
+      "site": "https://metaplay.io/",
+      "best_for": "Backend for live service games",
+      "pricing": "Free: build with Metaplay and run your game locally (Start Free). Pro: deploy to the cloud and publish to players (Choose Plan), no price listed. Enterprise: self-hosting at scale (Contact Us).",
+      "free_plan": "Free plan",
+      "note": "Metaplay is a backend platform for building and operating live service games, with server-authoritative C#, full source code, built-in LiveOps such as A/B testing, over-the-air configs, segments and offers, a LiveOps dashboard, Metaplay AI and Agent, and Portal MCP. Its homepage lists a free tier for running locally, a Pro tier for cloud deployment with no price shown and an Enterprise self-hosting tier. It replaces backend and LiveOps plumbing rather than just analytics.",
+      "sources": [
+        {
+          "fact": "Metaplay describes itself on its homepage as a complete backend platform for building and operating live service games.",
+          "url": "https://metaplay.io/"
+        },
+        {
+          "fact": "The homepage lists a Free tier for building and running a game locally, a Pro tier for cloud deployment with no price shown, and an Enterprise tier for self-hosting.",
+          "url": "https://metaplay.io/"
+        },
+        {
+          "fact": "The homepage says the platform is production-proven by Supercell, Metacore, Trailmix and Lessmore.",
+          "url": "https://metaplay.io/"
+        },
+        {
+          "fact": "The homepage says Metaplay ships as full source code.",
+          "url": "https://metaplay.io/"
+        }
+      ]
+    },
+    {
+      "slug": "solsten",
+      "name": "Solsten",
+      "site": "https://solsten.io",
+      "best_for": "Player insights and user research",
+      "pricing": "Not published on the opened pages; the site offers a Request demo call to action.",
+      "free_plan": "Unknown",
+      "note": "Solsten is an AI consumer insights platform with Elaris, Traits and Navigator, and it offers a Games User Research solution alongside gaming among its served industries. It does not publish prices on the opened pages and uses a Request demo call to action. Its about page names Joe Schaeppi and Bastian Bergmann as founders. Studios needing segmentation and player research can use it beside an event analytics tool rather than as a direct replacement.",
+      "sources": [
+        {
+          "fact": "Solsten describes itself as an AI consumer insights platform, with products Elaris, Traits and Navigator.",
+          "url": "https://solsten.io"
+        },
+        {
+          "fact": "Solsten lists Games User Research among its solutions and gaming among the industries it serves.",
+          "url": "https://solsten.io"
+        },
+        {
+          "fact": "Solsten does not publish prices on the opened pages; the site offers a Request demo option.",
+          "url": "https://solsten.io"
+        },
+        {
+          "fact": "Solsten's About page names Joe Schaeppi and Bastian Bergmann as the founders.",
+          "url": "https://solsten.io/about"
+        }
+      ]
+    },
+    {
+      "slug": "appsflyer",
+      "name": "AppsFlyer",
+      "site": "https://www.appsflyer.com",
+      "best_for": "Attribution across mobile and console",
+      "pricing": "Zero plan (free) includes core marketing analytics and a Welcome Package with 12K free conversions for the first year. Growth plan: after the Welcome Package, conversions cost $0.07 each. Other plans are compared on the pricing page.",
+      "free_plan": "Free plan",
+      "note": "AppsFlyer offers measurement, deep linking, attribution and marketing analytics across mobile, web, CTV, PC and console, with ROI measurement and fraud protection. Its free Zero plan includes a Welcome Package with 12K free conversions in the first year, Growth plan conversions cost $0.07 each after that, and users can start without a credit card. It suits mobile and multi-platform studios that need acquisition data connected to in-game metrics.",
+      "sources": [
+        {
+          "fact": "AppsFlyer describes itself as a Modern Marketing Cloud for measurement, deep linking and marketing analytics across mobile, web, CTV and console.",
+          "url": "https://www.appsflyer.com"
+        },
+        {
+          "fact": "AppsFlyer's free Zero plan includes a Welcome Package with 12K free conversions for the first year.",
+          "url": "https://www.appsflyer.com/pricing/"
+        },
+        {
+          "fact": "After the Welcome Package, Growth plan conversions are priced at $0.07 each.",
+          "url": "https://www.appsflyer.com/pricing/"
+        },
+        {
+          "fact": "AppsFlyer's pricing page says users can start for free with no credit card required.",
+          "url": "https://www.appsflyer.com/pricing/"
+        }
+      ]
+    },
+    {
+      "slug": "tenjin",
+      "name": "Tenjin",
+      "site": "https://tenjin.com",
+      "best_for": "Mobile attribution from $200 a month",
+      "pricing": "Flexible plans from $200/month, according to the homepage. Free to start with pay-as-you-grow attribution.",
+      "free_plan": "Free",
+      "note": "Tenjin provides mobile attribution, cost aggregation, partner integrations, ROI measurement, an ad monetization suite, LTV prediction, fraud prevention, data pipelines and an MCP server. The homepage says plans start from $200 per month and that the service is free to start with pay-as-you-grow attribution. Smaller mobile teams get a published entry price and analytics tooling in one package, though the record does not detail free-tier limits.",
+      "sources": [
+        {
+          "fact": "Tenjin describes itself as a mobile marketing analytics and attribution platform.",
+          "url": "https://tenjin.com"
+        },
+        {
+          "fact": "Tenjin's plans start from $200 per month, according to its homepage.",
+          "url": "https://tenjin.com"
+        },
+        {
+          "fact": "Tenjin's product menu includes fraud prevention and LTV prediction.",
+          "url": "https://tenjin.com"
+        },
+        {
+          "fact": "The Tenjin homepage says the service is free to start, with pay-as-you-grow attribution.",
+          "url": "https://tenjin.com"
+        }
+      ]
+    }
+  ],
+  "how_to_pick": "Start from the question the studio asks each week. If it is product usage across a web or app funnel, Mixpanel, Amplitude and Statsig cover analytics, replays and experiments with published free tiers. If the game runs on mobile or PC and needs event tracking built for games, GameAnalytics and Metaplay speak that language, while Solsten addresses player research. For user acquisition, AppsFlyer and Tenjin add attribution and cost data. Compare what each free tier includes, how overage is billed and whether LiveOps or backend services come in the same contract.",
+  "faqs": [
+    {
+      "q": "Is PostHog free?",
+      "a": "PostHog has free monthly allowances on every product and usage-based pricing after that. The free tier includes 1M rows of sources with free historical data, 100K AI observability events per month and PostHog AI credits, and allowances reset monthly. The pricing page states that 97% of companies use PostHog for free, which suggests many stay inside those limits."
+    },
+    {
+      "q": "Which alternatives have a free tier?",
+      "a": "Mixpanel's free plan is free forever with up to 1M events per month and 10K session replays per month. Amplitude offers 2M events per month forever and 10K monthly session replays on its free plan. Statsig's Developer tier is free with 2M events per month, unlimited flag and config checks, and 50,000 session replays per month. Tenjin is free to start on pay-as-you-grow attribution."
+    },
+    {
+      "q": "Which tools are built specifically for games?",
+      "a": "GameAnalytics offers analytics for mobile, Roblox, VR/AR and PC/console games with AnalyticsIQ, PipelineIQ and MarketIQ, plus a Startup program for VC-backed studios; prices were not readable on its opened pricing page. Metaplay is a backend platform for live service games with built-in LiveOps and a free local tier. Solsten provides AI consumer insights and a Games User Research solution without published prices."
+    },
+    {
+      "q": "How do the alternatives handle attribution?",
+      "a": "AppsFlyer covers measurement and attribution across mobile, web, CTV, PC and console. Its free Zero plan includes 12K free conversions in the first year via a Welcome Package, and Growth plan conversions cost $0.07 each afterward. Tenjin lists mobile attribution, cost aggregation, LTV prediction and fraud prevention, with plans starting at $200 per month according to its homepage and a free start option."
+    },
+    {
+      "q": "What separates Mixpanel from Amplitude?",
+      "a": "Both publish free plans and start their Growth plans at $0. Mixpanel allows up to 1M events per month and 10K session replays on the free plan. Amplitude allows 2M events per month forever plus 10K monthly session replays, and it grants startups under $10M in funding and fewer than 20 employees one free year on the Growth plan."
+    }
+  ]
+}

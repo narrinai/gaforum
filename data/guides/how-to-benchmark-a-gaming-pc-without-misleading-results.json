@@ -1,0 +1,211 @@
+{
+  "slug": "how-to-benchmark-a-gaming-pc-without-misleading-results",
+  "title": "How to Benchmark a Gaming PC Without Misleading Results in 2026",
+  "description": "Benchmark a gaming PC correctly by choosing the right test, logging sensors, reading frametimes, controlling variables and respecting software licenses.",
+  "kind": "Field guide",
+  "topic": "Game development",
+  "published": "2026-12-15",
+  "intro": "A useful gaming PC benchmark answers one question with a repeatable result: how this hardware, driver and game build performs under a defined workload. Synthetic suites such as 3DMark, PCMark 10, Cinebench, Geekbench and Unigine Superposition sit beside stress tools such as FurMark and OCCT, sensor monitors such as HWiNFO, HWMonitor, AIDA64 and CPU-Z, and frametime capture tools such as CapFrameX and PresentMon. Good results come from method, not from the biggest score on an online chart.",
+  "key_takeaways": [
+    "Choose the benchmark that matches the question: game performance, CPU rendering, system responsiveness, thermals or real frame pacing.",
+    "Record hardware, driver version, game build, resolution, settings and ambient conditions with every run.",
+    "Use sensor logs from HWiNFO, HWMonitor or AIDA64 to show whether clock speeds dropped during the test.",
+    "Read frame times and frame latency, not only average FPS, because smoothness is what players feel.",
+    "Check commercial licensing before publishing scores from paid or limited editions."
+  ],
+  "sections": [
+    {
+      "h2": "State the question before opening any benchmark",
+      "paras": [
+        "Benchmarks mislead when the question is vague. A studio testing a new build wants to know whether frame times regressed on a reference machine. A hardware reviewer wants comparable scores across graphics cards. A QA team wants to know whether a laptop throttles during a long session. Each question points to a different tool and a different output.",
+        "Write the question in one sentence and the decision it informs. If the decision is whether to approve a patch, the test must run on the same hardware, driver and settings as the baseline. If the decision is which graphics card to buy, a suite such as 3DMark, described by UL Solutions as a benchmark for testing and comparing gaming performance of PCs, handhelds, tablets and phones, gives common workloads, while real game captures show what your own title does."
+      ]
+    },
+    {
+      "h2": "Pick the test type that matches the workload",
+      "paras": [
+        "3DMark lists gaming benchmarks, ray tracing tests, online results comparison, a Hall of Fame, mobile benchmarks and a demo, and is sold at $34.99 for Windows, for macOS or for both, with free iOS and Android apps. Unigine Superposition is described as an extreme performance and stability test for PC hardware such as video cards, power supplies and cooling, with a free download for Windows and Linux and a VR mode that supports Oculus and SteamVR.",
+        "CPU-focused tests use different workloads. Cinebench 2026 uses the Redshift rendering engine to evaluate a computer's CPU and GPU, and is available to download from Maxon, which is part of the Nemetschek Group. Geekbench 7 is a cross-platform benchmark for Android, iOS, macOS, Windows and Linux with CPU and GPU tests using OpenCL, Metal, Vulkan and CUDA, plus machine learning tests; results can be uploaded to the Geekbench Browser, which builds Benchmark Charts from aggregated real-user results. PCMark 10 is aimed at the modern office PC with productivity workloads and is offered in Express and Professional editions; the vendor says it is encouraging new customers to choose Procyon, its newer benchmark suite."
+      ]
+    },
+    {
+      "h2": "Capture frametimes for real games",
+      "paras": [
+        "Synthetic scores do not show stutter. PresentMon is a set of tools that capture and analyze the high-level performance characteristics of graphics applications on Windows, tracing CPU, GPU and display frame durations and frame latency metrics across DirectX, OpenGL and Vulkan for desktop and UWP applications. Its source code is hosted in the GameTechDev GitHub repository, which includes a LICENSE.txt file, and pricing is not stated on the repository page.",
+        "CapFrameX builds on presentmon style capture for benchmarking: it is a frametimes capture and analysis tool based on Intel PresentMon, with an overlay provided by RivaTuner Statistics Server. It lists frametime capture, FPS and frametime analysis and plots, sensor recording, cloud sharing of results, an RTSS overlay and a portable version. The installer and portable .zip require the .NET 10.0 Desktop Runtime on x64 Windows, the latest stable release on the download page is 1.9.1,."
+      ]
+    },
+    {
+      "h2": "Log sensors so you can explain the result",
+      "paras": [
+        "A lower score is often a thermal or power limit rather than a hardware fault. HWiNFO is a hardware analysis, monitoring and reporting tool for Windows and DOS, free for personal and non-commercial use, with real-time sensor monitoring, reporting and command-line logging, remote monitoring and a stress test in the Pro version. Its licenses page lists Pro initial prices from $29 and $199 with a renewal price from $14.50, and commercial use of HWiNFO 64 or ARM64 requires the Pro license; the publisher is REALiX s.r.o.",
+        "HWMonitor from CPUID reads PC health sensors including voltages, temperatures, powers, currents, fan speeds, utilizations and clock speeds, with CPU and GPU monitoring, Super I/O chip data, memory thermal sensors, SSD and hard disk S.M.A.R.T. data and battery monitoring. A standard version is free, and an extended HWMonitor PRO version is offered without a price on the opened page. AIDA64 from FinalWire adds system information, diagnostics, real-time sensor monitoring, stress and benchmark tests and overclocking support, licensed with a product key across Extreme, Engineer, Business and Network Audit editions; the licensing page describes support and maintenance periods, renewals and trials. CPU-Z is a freeware system information tool from CPUID that reports processor name, codename and cache levels, mainboard and chipset details, memory type, timings and SPD, and real-time core and memory frequency.",
+        "Log at least core clock, GPU clock, temperature, power draw and any throttling flags during the run. Keep the raw CSV or log with the result so another person can check whether the run was limited by heat, power or background activity."
+      ]
+    },
+    {
+      "h2": "Use stress tests for stability, not for scores",
+      "paras": [
+        "FurMark is a GPU stress test and graphics card benchmark by Geeks3D with OpenGL and Vulkan tests and online scores, available for Windows and Linux (FurMark 2, 32-bit and 64-bit) with FurMark 1 for Windows 32-bit still maintained; the vendor says FurMark is simple to use and is free. OCCT is a free all-in-one stability, stress test, benchmark and monitoring tool for Windows and Linux, though OCCT Personal cannot be used in a commercial or business environment, where a Pro, Enterprise or Enterprise+ license is required. The OCCT team works from Douai in France to Taipei in Taiwan, and the download page mentions a Patreon subscription to support development.",
+        "Run stability tests long enough to reach steady temperatures, then watch sensor logs rather than the test's pass message alone. A crash or driver reset is a clear fail, but a run that finishes while clocks drop by a third still tells you something important about cooling. Record how long the system sustained its clocks and at what temperature."
+      ]
+    },
+    {
+      "h2": "Control the variables that change scores",
+      "paras": [
+        "Small setup differences can move results more than the hardware change you are testing. Update to a documented driver version, note the operating system build, close background sync and recording tools and set the same power plan or performance profile. For laptop tests, record whether the device was plugged in and the ambient temperature if you can measure it.",
+        "Use the same benchmark version for every run. Cinebench's latest version on its page is Cinebench 2026; 3DMark has separate Windows and macOS products and mobile apps; Geekbench 7 adds a focus on machine learning and support for NVIDIA CUDA. Comparing Geekbench 7 with an older version or an online chart built from different settings produces a number that looks precise but answers no useful question. AIDA64 8.40 was released in September 2026 with AMD Verano and Zen 7 server support, which illustrates how hardware detection and benchmark suites evolve over time."
+      ]
+    },
+    {
+      "h2": "Respect licenses and commercial use limits",
+      "paras": [
+        "Publishing or using benchmark results commercially can require a paid edition. OCCT Personal is limited to non-commercial use, with Pro, Enterprise and Enterprise+ licenses for business use. HWiNFO requires the Pro license for commercial use of the 64-bit or ARM64 versions. PCMark 10 is licensed for commercial use in its Professional Edition, and the page describes approved drivers and benchmark rules. Unigine Superposition is a free download, while commercial licenses are listed at $19.95, $495 and $7500 before tax for license types covering VR users, hardware manufacturers and commercial companies, with licensing@unigine.com as the contact.",
+        "Free tools also carry terms. CapFrameX is a free download, PresentMon's repository includes a LICENSE.txt file, and Geekbench links to a Store on its homepage, though pricing was not read on the opened pages. 3DMark for iOS and Android is free while desktop versions cost $34.99, and a demo can be tried before buying. If your benchmark results appear in marketing, a review program or a store listing for a game studio, check the license terms for each tool you used."
+      ]
+    },
+    {
+      "h2": "Watch out for community databases that mix setups",
+      "paras": [
+        "Online comparison features are useful for context but not for controlled testing. 3DMark lists online results comparison and a Hall of Fame; Geekbench Browser lets users upload results and shows Benchmark Charts built from aggregated real-user results; UserBenchmark is a free PC speed test and user-driven benchmark database ranking CPUs, GPUs, SSDs, HDDs, RAM and USB devices, with FPS and EFPS estimates, Compare and Build tools and SkillBench. UserBenchmark describes itself as an independent team serving users since 2011 and says it declines sponsorship.",
+        "User-submitted results vary in driver version, memory configuration, cooling, background software and even thermal paste. Use them to sanity-check whether a result is in a plausible range, not as proof that one configuration beats another. For a purchase or patch decision, run your own controlled comparison on hardware you can observe."
+      ]
+    },
+    {
+      "h2": "Follow a repeatable test checklist",
+      "paras": [
+        "Write the method down once and use the same sequence for every candidate system or build. The checklist below works for a hardware review, a studio performance regression test or a laptop evaluation."
+      ],
+      "list": [
+        "Record the full hardware and software inventory with CPU-Z, including CPU, mainboard, memory timings and BIOS where visible, and note driver and operating system versions.",
+        "Set power mode, screen resolution, refresh rate, game settings and background processes to a documented baseline.",
+        "Start the sensor logger in HWiNFO, HWMonitor or AIDA64 and confirm it records clocks, temperatures, power and fan speeds.",
+        "Run a short idle check and record idle temperatures and clocks.",
+        "Run the synthetic or rendered workload at least three times and keep every result, not only the best one.",
+        "Run a real game capture with CapFrameX or PresentMon and export the frametime trace and a screenshot of the plot.",
+        "Run a 30 to 60 minute stability or stress test if thermals or overclocking are part of the question, and inspect the sensor log for throttling.",
+        "Save the raw logs, benchmark result files and a short note of anything unusual, including crashes, driver resets or background updates.",
+        "Compare median and worst-case frame times between configurations before looking at average FPS."
+      ],
+      "ordered": true,
+      "after": [
+        "A colleague should be able to repeat your method and land within a small margin. If they cannot, the missing detail is usually in the notes about drivers, settings or background software, so add it before publishing the result."
+      ]
+    },
+    {
+      "h2": "Report the result honestly",
+      "paras": [
+        "State what was tested, how many runs were made, which version of each tool was used and what changed between configurations. Show the distribution of frame times and mention outliers rather than smoothing them away. If a test only ran once, say so.",
+        "Separate measured facts from vendor claims. A benchmark score is your measurement; a claim on a product page is the vendor's. Keep the two apart in your notes, and avoid judging a game's performance from a synthetic test alone. That discipline makes internal regression reports credible to engineers and external reviews useful to readers."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which benchmark should I use for a gaming PC?",
+      "a": "Use a mix. 3DMark provides gaming and ray tracing benchmarks and comparison tools, while CapFrameX and PresentMon capture real frametimes from games. For CPU render work, Cinebench 2026 uses the Redshift rendering engine, and Geekbench 7 provides cross-platform CPU, GPU and machine learning tests. PCMark 10 targets office productivity workloads rather than gaming. Pick tests that mirror what you actually do on the machine."
+    },
+    {
+      "q": "Why do average FPS numbers hide stutter?",
+      "a": "An average can stay high while occasional frames take much longer and feel like stutter. PresentMon traces CPU, GPU and display frame durations and latency across DirectX, OpenGL and Vulkan, and CapFrameX provides frametime analysis and plots, sensor recording and an RTSS overlay. Look at median and worst-case frame times alongside averages, and keep the exported trace as evidence."
+    },
+    {
+      "q": "Can I use free versions of these tools at work?",
+      "a": "Check each license. OCCT Personal is free for personal use but cannot be used in a commercial or business environment, where a Pro, Enterprise or Enterprise+ license is required. HWiNFO is free for personal and non-commercial use, and commercial use of HWiNFO 64 or ARM64 requires the Pro license. PCMark 10 says its Professional Edition is licensed for commercial use. CapFrameX is a free download, and PresentMon's repository includes a LICENSE.txt file."
+    },
+    {
+      "q": "What monitoring software should I run during a benchmark?",
+      "a": "HWiNFO, HWMonitor and AIDA64 all read sensors. HWiNFO offers real-time sensor monitoring, reporting and command-line logging, with Pro licenses from $29 and $199 and renewal from $14.50. HWMonitor from CPUID reads voltages, temperatures, powers, currents, fan speeds, utilizations and clock speeds and has a standard free version and a PRO edition. AIDA64 adds stress tests, benchmarks and hardware detection in several editions. CPU-Z is a freeware reference for processor, mainboard and memory details."
+    },
+    {
+      "q": "Is UserBenchmark reliable for comparing my PC?",
+      "a": "UserBenchmark is a free speed test and user-driven benchmark database with component rankings, FPS and EFPS estimates and Compare and Build tools; its About page says the team has served users since 2011 and declines sponsorship. Because results come from users with varied hardware, drivers and settings, treat them as a rough range check. For a purchase or patch decision, run the same benchmark yourself on the machines you are comparing."
+    },
+    {
+      "q": "Do I need a paid license for commercial benchmarking?",
+      "a": "Sometimes. Unigine Superposition lists commercial licenses at $19.95, $495 and $7500 before tax for different license types, and OCCT requires a Pro or higher license for business use. HWiNFO requires a Pro license for commercial use of HWiNFO 64 or ARM64. 3DMark costs $34.99 for Windows, macOS or both, with free mobile apps and a demo, while PCMark 10 has an Express edition and a Professional Edition licensed for commercial use. Read the terms for any tool whose results you publish."
+    }
+  ],
+  "related_categories": [
+    "best-pc-benchmarking-software",
+    "best-hardware-monitoring-and-overclocking-software",
+    "best-game-capture-and-recording-software"
+  ],
+  "related_guides": [
+    "how-to-record-gameplay-without-fps-loss",
+    "how-to-set-up-a-cloud-workstation-for-game-art",
+    "how-to-run-a-game-playtest"
+  ],
+  "sources": [
+    {
+      "title": "3DMark homepage",
+      "url": "https://www.3dmark.com/",
+      "publisher": "UL Solutions"
+    },
+    {
+      "title": "PCMark 10 page",
+      "url": "https://benchmarks.ul.com/pcmark10",
+      "publisher": "UL Solutions"
+    },
+    {
+      "title": "Cinebench page",
+      "url": "https://www.maxon.net/en/cinebench",
+      "publisher": "Maxon Computer GmbH"
+    },
+    {
+      "title": "Geekbench homepage",
+      "url": "https://geekbench.com/",
+      "publisher": "Geekbench"
+    },
+    {
+      "title": "Unigine Superposition",
+      "url": "https://benchmark.unigine.com/superposition",
+      "publisher": "UNIGINE"
+    },
+    {
+      "title": "FurMark page",
+      "url": "https://geeks3d.com/furmark/",
+      "publisher": "Geeks3D"
+    },
+    {
+      "title": "OCCT personal download",
+      "url": "https://www.ocbase.com/download-personal",
+      "publisher": "OCCT"
+    },
+    {
+      "title": "HWiNFO licenses",
+      "url": "https://www.hwinfo.com/licenses/",
+      "publisher": "REALiX s.r.o."
+    },
+    {
+      "title": "HWMonitor page",
+      "url": "https://www.cpuid.com/softwares/hwmonitor.html",
+      "publisher": "CPUID"
+    },
+    {
+      "title": "AIDA64 licensing",
+      "url": "https://www.aida64.com/licensing",
+      "publisher": "FinalWire Ltd"
+    },
+    {
+      "title": "CPU-Z page",
+      "url": "https://www.cpuid.com/softwares/cpu-z.html",
+      "publisher": "CPUID"
+    },
+    {
+      "title": "CapFrameX homepage",
+      "url": "https://www.capframex.com/",
+      "publisher": "CapFrameX"
+    },
+    {
+      "title": "PresentMon repository",
+      "url": "https://github.com/GameTechDev/PresentMon",
+      "publisher": "GameTechDev"
+    },
+    {
+      "title": "UserBenchmark About",
+      "url": "https://www.userbenchmark.com/page/about",
+      "publisher": "UserBenchmark"
+    }
+  ]
+}

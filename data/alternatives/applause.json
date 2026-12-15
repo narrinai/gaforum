@@ -1,0 +1,272 @@
+{
+  "slug": "applause",
+  "subject": "Applause",
+  "subject_site": "https://applause.com/",
+  "title": "Applause Alternatives in 2026",
+  "published": "2026-12-15",
+  "description": "Ten software testing, crowdtesting and playtest tools compared with Applause in 2026, including Testlio, PlaytestCloud, BrowserStack, Kobiton and Sauce Labs.",
+  "category": "best-game-testing-and-qa-services",
+  "intro": "Applause is a managed software testing and digital quality provider operated by Applause App Quality, Inc., combining real-world testing, AI and automation for enterprise clients. Its homepage lists functional testing, test automation, accessibility, localization, AI evaluation and benchmarking, and crowdtesting, with contracts tailored to complexity, solution mix and scale; no free plan is stated. The opened homepage does not describe a playtesting product. Teams compare other providers when they need published entry pricing, a game-specific playtest panel, self-serve device clouds, or a narrower testing platform they can run in-house.",
+  "why_switch": [
+    "Applause sells tailored contracts rather than published rates, which slows down teams that need a list price before a pilot.",
+    "Its homepage does not describe a playtesting product, so studios that want recorded game sessions look at specialist panels.",
+    "Managed testing bundles human services, while some teams prefer self-serve access to real devices and browser grids.",
+    "Accessibility, localization and AI evaluation are separate lines at Applause, and a buyer may need only one of them.",
+    "Engineering-led teams often want to script tests in their own CI pipeline instead of handing the whole function to a vendor."
+  ],
+  "picks": [
+    {
+      "slug": "testlio",
+      "name": "Testlio",
+      "site": "https://www.testlio.com/",
+      "best_for": "Managed crowdtesting with an AI copilot",
+      "pricing": "Not published on the opened pricing page, which links to Contact sales.",
+      "free_plan": "Unknown",
+      "note": "Testlio combines a managed testing model, a curated community of testers and a testing platform, covering mobile apps, web, voice, conversational AI, streaming and location testing. The homepage lists AI agent testing and announces LeoSuccess, an AI copilot for managing test cases, plans and issues in plain language. Payment testing is also listed. Like Applause, the pricing page shows no rates and sends buyers to sales, so the switch is about fit and service model rather than transparent cost. It is the nearest managed-service peer among the picks and is worth a direct pilot comparison.",
+      "sources": [
+        {
+          "fact": "Testlio describes itself as a software testing partner with a managed model and a curated community of expert testers.",
+          "url": "https://www.testlio.com/"
+        },
+        {
+          "fact": "The homepage announces LeoSuccess, an AI copilot for managing test cases, plans and issues in plain language.",
+          "url": "https://www.testlio.com/"
+        },
+        {
+          "fact": "The opened pricing page shows no prices and links to Contact sales.",
+          "url": "https://www.testlio.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "playtestcloud",
+      "name": "PlaytestCloud",
+      "site": "https://playtestcloud.com/",
+      "best_for": "Game playtests with recorded player sessions",
+      "pricing": "No plan prices or per-tester rates on the page; a free trial lets you watch two players for up to 30 minutes, and special pricing exists for small studios.",
+      "free_plan": "Free trial",
+      "note": "PlaytestCloud is a Player Insights Platform from PlaytestCloud GmbH for recruiting, recording and analyzing playtests, with PC browser and Steam plus Android and iOS listed. Features include AI Analysis, video, audio and touch recording, transcripts and surveys, a Player Panel, PlaytestCloud MCP, and single-session, multi-session, longitudinal or moderated studies. The free trial covers two players for up to 30 minutes, and the page claims recruitment, recording and analysis in about 48 hours, naming Bethesda, Zynga, Supercell, Rovio, PlayStation and others. It is the game-specific option when Applause's broader QA services are not framed around playtest recordings.",
+      "sources": [
+        {
+          "fact": "PlaytestCloud describes itself on its home page as a Player Insights Platform.",
+          "url": "https://playtestcloud.com/"
+        },
+        {
+          "fact": "The home page offers a free trial in which you can watch two players play your game for up to 30 minutes.",
+          "url": "https://playtestcloud.com/"
+        },
+        {
+          "fact": "The home page says there is special pricing for small studios and gives no plan prices.",
+          "url": "https://playtestcloud.com/"
+        }
+      ]
+    },
+    {
+      "slug": "userlytics",
+      "name": "Userlytics",
+      "site": "https://www.userlytics.com/",
+      "best_for": "Remote usability testing and UX research",
+      "pricing": "Pay-per-session or subscription options across Project-based, Enterprise, Self-recruitment, Limitless and Custom plans; the pricing page shows no amounts in the text opened.",
+      "free_plan": "Unknown",
+      "note": "Userlytics is an all-in-one user testing and UX research platform for moderated, unmoderated and AI-moderated studies on websites, apps and prototypes. Buyers choose pay-per-session or subscription across Project-based, Enterprise, Self-recruitment, Limitless and Custom plans, though no amounts appeared in the opened text. Features include AI Moderation, AI Study Designer, branching logic, sentiment and video analysis, System Usability Scale and a Global Participant Panel. For a studio testing onboarding flows or store pages rather than deep functional QA, it swaps Applause's managed testing for continuous UX feedback with a panel or your own users.",
+      "sources": [
+        {
+          "fact": "Userlytics describes itself as an all-in-one user testing and UX research platform for websites, apps and digital experiences.",
+          "url": "https://www.userlytics.com/"
+        },
+        {
+          "fact": "The pricing page says customers can pay per session or choose a subscription.",
+          "url": "https://www.userlytics.com/user-experience-research/pricing-and-plans/"
+        },
+        {
+          "fact": "The pricing page lists Project-based, Enterprise, Self-recruitment, Limitless and Custom plans.",
+          "url": "https://www.userlytics.com/user-experience-research/pricing-and-plans/"
+        }
+      ]
+    },
+    {
+      "slug": "usertesting",
+      "name": "UserTesting",
+      "site": "https://www.usertesting.com/",
+      "best_for": "Human insight platform for product teams",
+      "pricing": "Pricing is not published on the plans page; it offers Request pricing and Book a demo.",
+      "free_plan": "Unknown",
+      "note": "UserTesting is a human insight platform for customer experience, product and digital teams to gather feedback from real users. The plans page lists no prices and offers Request pricing and Book a demo. Features named on the homepage include an MCP Server, Advanced Targeting, AI Moderation, UserTesting AI, Insights Hub, Embedded Insights and a Figma plugin. The homepage also states Forrester names it a Leader in the Experience Research Platforms Wave and lists Canva, Adobe Photoshop, Burberry, Costa Coffee and Panera Bread. It fits teams that run frequent concept and prototype tests rather than device-lab automation.",
+      "sources": [
+        {
+          "fact": "UserTesting describes itself as a Human Insight Platform for customer experience insights.",
+          "url": "https://www.usertesting.com/"
+        },
+        {
+          "fact": "The plans page offers Request pricing and Book a demo instead of published prices.",
+          "url": "https://www.usertesting.com/plans"
+        },
+        {
+          "fact": "The homepage lists popular features including an MCP Server, Advanced Targeting, UserTesting AI, AI Moderation and Insights Hub.",
+          "url": "https://www.usertesting.com/"
+        }
+      ]
+    },
+    {
+      "slug": "dscout",
+      "name": "dscout",
+      "site": "https://www.dscout.com/",
+      "best_for": "Diary, field and interview research studies",
+      "pricing": "Pricing is not published on the opened pricing page; the homepage offers a demo request.",
+      "free_plan": "Unknown",
+      "note": "dscout is an AI-powered experience research and feedback platform that recruits participants called Scouts or lets customers invite their own users. Study methods include usability testing, website intercepts, field studies, diary studies, media-rich surveys, interviews and AI-moderated studies. Pricing is not published, and the homepage offers a demo request. Where Applause focuses on managed QA across devices and accessibility, dscout leans toward longer qualitative research, such as diary studies with players over days or field studies around a launch. Pick it when the question is why players behave a certain way, not whether a build passes.",
+      "sources": [
+        {
+          "fact": "dscout describes itself as an AI-powered feedback and testing platform.",
+          "url": "https://www.dscout.com/"
+        },
+        {
+          "fact": "The homepage lists methods including usability testing, website intercepts, field studies, diary studies, media-rich surveys, interviews and AI-moderated studies.",
+          "url": "https://www.dscout.com/"
+        },
+        {
+          "fact": "The pricing page does not show published prices and the homepage offers a demo request.",
+          "url": "https://www.dscout.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "kobiton",
+      "name": "Kobiton",
+      "site": "https://kobiton.com/",
+      "best_for": "Real-device mobile testing with published plans",
+      "pricing": "Self-serve plans start at $83 per month, with a higher plan starting at $399 per month; larger needs go through a contact page.",
+      "free_plan": "Unknown",
+      "note": "Kobiton is a mobile device testing platform for testing mobile apps on real iOS and Android devices, through a device cloud and device lab management. Self-serve plans start at $83 per month and a higher tier starts at $399 per month, with quotes for larger needs. Features include Appium Script Generation, Appium Self-Healing, visual and performance testing and no-code validations, and the homepage lists mobile gaming among its industry solutions. Unlike Applause's tailored contracts, Kobiton publishes entry rates, which helps a small studio budget a device matrix before a sales conversation.",
+      "sources": [
+        {
+          "fact": "Kobiton is a mobile device testing platform for testing mobile apps on real devices, according to its homepage.",
+          "url": "https://kobiton.com/"
+        },
+        {
+          "fact": "The pricing page lists self-serve plans starting at $83 per month and plans starting at $399 per month.",
+          "url": "https://kobiton.com/pricing/"
+        },
+        {
+          "fact": "The homepage lists Appium Script Generation and Appium Self-Healing among its capabilities.",
+          "url": "https://kobiton.com/"
+        }
+      ]
+    },
+    {
+      "slug": "browserstack",
+      "name": "BrowserStack",
+      "site": "https://www.browserstack.com/",
+      "best_for": "Cross-browser and real-device test cloud",
+      "pricing": "Plans start at $12.50 a month according to the pricing page title, with monthly and annual plans for freelancers, teams and enterprises; a free trial is offered.",
+      "free_plan": "Free trial",
+      "note": "BrowserStack provides cloud cross-browser testing and real iOS and Android device testing, with Live, App Live, Automate, App Automate, Test Management, Percy visual testing and accessibility testing. The pricing page title says plans start at $12.50 a month with monthly and annual options, and a free trial is offered. The homepage claims instant access to 3500+ browsers and real iOS and Android devices. For teams leaving Applause that want engineers to run and automate their own tests on demand, BrowserStack replaces managed services with a self-serve lab at a listed entry price, though test authoring stays in-house.",
+      "sources": [
+        {
+          "fact": "BrowserStack offers cross-browser and real-device mobile app testing in the cloud, according to its homepage.",
+          "url": "https://www.browserstack.com/"
+        },
+        {
+          "fact": "The pricing page title states plans start at $12.50 a month, with monthly and annual plans.",
+          "url": "https://www.browserstack.com/pricing"
+        },
+        {
+          "fact": "The homepage claims instant access to 3500+ browsers and real iOS and Android devices.",
+          "url": "https://www.browserstack.com/"
+        }
+      ]
+    },
+    {
+      "slug": "sauce-labs",
+      "name": "Sauce Labs",
+      "site": "https://saucelabs.com/",
+      "best_for": "Enterprise test automation with AI analysis",
+      "pricing": "The homepage shows a Try Sauce AI for Free button; no other pricing details are stated.",
+      "free_plan": "Free trial",
+      "note": "Sauce Labs sells AURA, described as an AI platform that automates test authoring, execution and analysis for enterprise software releases, with Sauce AI for Authoring and Insights, a Real Device Cloud, a Virtual Device Cloud and Sauce Visual. The homepage shows a Try Sauce AI for Free button and no other pricing details. The footer reads 2026 Sauce Labs Inc., and the homepage names Bank of America, Microsoft, Walmart, Splunk and Indeed as customers, and says it has operated for nearly two decades. It suits engineering organizations replacing a managed QA vendor with automation and analytics across web and mobile.",
+      "sources": [
+        {
+          "fact": "The homepage describes AURA as an AI platform that automates test authoring, execution and analysis for enterprise software releases.",
+          "url": "https://saucelabs.com"
+        },
+        {
+          "fact": "The homepage shows a 'Try Sauce AI FOR FREE' button; no other pricing is stated.",
+          "url": "https://saucelabs.com"
+        },
+        {
+          "fact": "The homepage names Bank of America, Microsoft, Walmart, Splunk, Indeed and Domino's among its customers.",
+          "url": "https://saucelabs.com"
+        }
+      ]
+    },
+    {
+      "slug": "lambdatest",
+      "name": "LambdaTest",
+      "site": "https://www.testmuai.com/",
+      "best_for": "Agentic AI quality engineering platform",
+      "pricing": "The page shows free sign-up options and routes enterprise pricing through Book a Demo and Contact Sales, with no amounts stated.",
+      "free_plan": "Free",
+      "note": "LambdaTest, now branded TestMu AI, is an agentic AI quality engineering platform for testing web, mobile, chat, voice and other AI agents. The page says LambdaTest rebranded to TestMu AI on 12 January 2026 and lists Kane AI, HyperExecute, Real Device Cloud, Cross Browser Testing, SmartUI visual testing and an MCP Server. Free sign-up options appear, while enterprise pricing goes through Contact Sales. The Organization schema names LambdaTest, Inc. For game studios building AI-powered customer support or chat inside a title, its coverage of chat and voice agents goes beyond classic browser and device QA offered by Applause.",
+      "sources": [
+        {
+          "fact": "The testmuai.com page says LambdaTest rebranded to TestMu AI on 12 January 2026.",
+          "url": "https://www.testmuai.com/"
+        },
+        {
+          "fact": "The page describes TestMu AI as an agentic AI quality engineering platform for testing web, mobile, chat, voice and other AI agents.",
+          "url": "https://www.testmuai.com/"
+        },
+        {
+          "fact": "The page offers 'Start free with Email' and 'Start free with Google'; enterprise pricing is via 'Contact Sales'.",
+          "url": "https://www.testmuai.com/"
+        }
+      ]
+    },
+    {
+      "slug": "perfecto",
+      "name": "Perfecto",
+      "site": "https://www.perforce.com/products/perfecto",
+      "best_for": "Web, mobile and desktop test automation via Perforce",
+      "pricing": "No price is shown on the opened product page; it links to Contact Us.",
+      "free_plan": "Unknown",
+      "note": "Perforce Perfecto is an AI-powered web, mobile and desktop testing platform sold by Perforce Software under its Quality product line. Capabilities listed include cross-browser testing, real device testing, accessibility validation and AI-powered test automation. No price is shown on the product page and it links to Contact Us; the perfecto.io domain returned HTTP 403 during research. A Perforce customer already using its DevOps tools may find procurement simpler, but the lack of published pricing and the blocked direct domain make it a quote-first evaluation rather than a self-serve replacement.",
+      "sources": [
+        {
+          "fact": "Perforce Perfecto is an AI-powered web, mobile and desktop testing platform, according to the Perforce product page.",
+          "url": "https://www.perforce.com/products/perfecto"
+        },
+        {
+          "fact": "The Perforce site lists Perfecto Enterprise Mobile and Web Testing under its Quality products.",
+          "url": "https://www.perforce.com/products/perfecto"
+        },
+        {
+          "fact": "The product page shows no price and links to a Contact Us page.",
+          "url": "https://www.perforce.com/products/perfecto"
+        }
+      ]
+    }
+  ],
+  "how_to_pick": "Separate functional QA from player research before comparing vendors. If the job is managed crowdtesting across apps and devices, put Testlio beside Applause and ask each for a fixed-scope pilot quote. If engineers will run their own automated and manual tests on real devices, compare BrowserStack at $12.50 per month entry, Kobiton from $83 per month, LambdaTest's free start and Sauce Labs' free AI trial. Game playtests belong with PlaytestCloud, whose free trial covers two players for 30 minutes. Qualitative research over time points to dscout or Userlytics, and Perforce Perfecto only makes sense as a Perforce-wide procurement conversation.",
+  "faqs": [
+    {
+      "q": "Which Applause alternative publishes entry pricing?",
+      "a": "BrowserStack's pricing page title says plans start at $12.50 a month, Kobiton lists self-serve plans from $83 per month and a tier from $399 per month, and Sauce Labs shows a Try Sauce AI for Free button. LambdaTest offers free sign-up. Applause, Testlio, Userlytics, UserTesting, dscout, PlaytestCloud and Perforce Perfecto do not publish plan amounts on the pages checked."
+    },
+    {
+      "q": "What is the best option for playtesting a game specifically?",
+      "a": "PlaytestCloud describes itself as a Player Insights Platform with a Player Panel, video, audio and touch recording, transcripts, surveys, AI Analysis and support for PC browser, Steam, Android and iOS. It offers a free trial where you can watch two players for up to 30 minutes and says there is special pricing for small studios. Applause's opened homepage does not describe a playtesting product."
+    },
+    {
+      "q": "Can I test mobile apps on real devices without a managed service?",
+      "a": "BrowserStack offers App Live and App Automate on real iOS and Android devices and claims access to 3500+ browsers and devices. Kobiton focuses on real-device testing with device lab management, Appium script generation and self-healing. LambdaTest and Sauce Labs also list real device clouds, while Perforce Perfecto covers mobile alongside web and desktop."
+    },
+    {
+      "q": "Which tool fits UX research rather than QA?",
+      "a": "Userlytics runs moderated, unmoderated and AI-moderated studies on websites, apps and prototypes with pay-per-session or subscription plans. UserTesting offers a human insight platform with AI Moderation and an Insights Hub. dscout adds diary, field and interview studies with recruited Scouts or your own users. These platforms gather feedback on experience, which is different from finding functional bugs on devices."
+    },
+    {
+      "q": "Does any pick cover accessibility testing like Applause?",
+      "a": "Applause lists Accessibility Testing among its services. Among the alternatives, Perforce Perfecto lists accessibility validation on its product page, and BrowserStack includes accessibility testing in its product list. Sauce Labs lists Sauce Visual for visual testing. For formal accessibility audits, ask each vendor whether automated checks are backed by manual review and which standards they test against."
+    }
+  ]
+}

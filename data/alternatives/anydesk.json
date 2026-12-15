@@ -1,0 +1,272 @@
+{
+  "slug": "anydesk",
+  "subject": "AnyDesk",
+  "subject_site": "https://support.anydesk.com",
+  "title": "AnyDesk Alternatives in 2026",
+  "published": "2026-12-15",
+  "description": "Ten remote desktop, remote play and cloud PC services compared with AnyDesk in 2026, including TeamViewer, Splashtop, Parsec, Chrome Remote Desktop and Vagon.",
+  "category": "best-cloud-pc-and-remote-desktop-services",
+  "intro": "AnyDesk is remote desktop software that users install as a client to access and control other computers, with licenses sold per plan as a subscription. The vendor help center covers installation, pricing, license and billing, and the documentation index lists license tiers from Solo to Ultimate with pages on purchasing, registering, managing and upgrading a subscription. License prices were not readable in the text checked because the pricing pages returned HTTP 403, and the help center is available in 10 languages. Teams look at alternatives for clearer rate cards, a free route for occasional access, low-latency game streaming or a cloud PC that needs no host machine on site.",
+  "why_switch": [
+    "AnyDesk license prices were not readable on the vendor pages checked, so buyers must request a quote for budget approval.",
+    "The subscription runs from Solo to Ultimate, and a team that only needs occasional support may prefer a free or trial-first tool.",
+    "Game studios and streamers often need low-latency 3D streaming with color accuracy, which is a different category from office remote support.",
+    "Some teams want managed device access for IT alongside remote sessions, while others want a browser-only connection.",
+    "Cloud workstation users may prefer a hosted machine billed by the minute instead of connecting to a physical office PC."
+  ],
+  "picks": [
+    {
+      "slug": "teamviewer",
+      "name": "TeamViewer",
+      "site": "https://www.teamviewer.com/nl/",
+      "best_for": "Remote support and device management platform",
+      "pricing": "Annual subscriptions paid and renewed yearly; a free 30-day trial is listed for the products on the pricing overview, with no amounts read.",
+      "free_plan": "Free trial",
+      "note": "TeamViewer is a digital workplace platform with products including TeamViewer Remote, Tensor, DEX, Frontline and ONE. The pricing overview lists a free 30-day trial and annual subscriptions that are paid and renewed yearly, without readable amounts in the page checked. Beyond person-to-person remote sessions, it adds device monitoring and management, remote support and digital employee experience tooling. That makes it the closest enterprise peer to AnyDesk for IT teams that support many machines, though the annual-only licence structure and quote-based pricing need confirming before a switch.",
+      "sources": [
+        {
+          "fact": "TeamViewer describes itself as a digital workplace platform with products including TeamViewer Remote, Tensor, DEX, Frontline and ONE.",
+          "url": "https://www.teamviewer.com/nl/"
+        },
+        {
+          "fact": "The TeamViewer pricing overview lists a free 30-day trial for its products.",
+          "url": "https://www.teamviewer.com/nl/pricing/overview/"
+        },
+        {
+          "fact": "TeamViewer says it offers annual subscriptions, which are paid and renewed on a yearly basis.",
+          "url": "https://www.teamviewer.com/nl/pricing/overview/"
+        }
+      ]
+    },
+    {
+      "slug": "splashtop",
+      "name": "Splashtop",
+      "site": "https://www.splashtop.com",
+      "best_for": "Remote access with published per-user rates",
+      "pricing": "Plans from $6 per month billed annually at $72; $8.25 per user per month billed annually at $99; $13 per user per month billed annually at $149; $22 per month per concurrent tech license billed annually, with a free trial.",
+      "free_plan": "Free trial",
+      "note": "Splashtop provides remote access and remote support for individuals, IT teams and enterprises, plus endpoint management. Unlike AnyDesk's hidden licence amounts, Splashtop lists a starting plan at $6 per month billed annually at $72, individual user pricing at $8.25 per user per month billed annually at $99, higher tiers at $13 per user per month and $22 per month per concurrent tech licence, and some quote-only options. It offers a free trial, enterprise SSO, an on-prem option and real-time patch management as an add-on. That mix suits a studio that wants remote workstation access and helpdesk sessions under one account.",
+      "sources": [
+        {
+          "fact": "Splashtop offers remote access for individuals and small teams, remote support for IT teams, and enterprise remote access and support with SSO.",
+          "url": "https://www.splashtop.com"
+        },
+        {
+          "fact": "The Splashtop pricing page lists a starting plan at $6 per month, billed annually at $72.",
+          "url": "https://www.splashtop.com/pricing"
+        },
+        {
+          "fact": "The Splashtop pricing page lists $8.25 per user per month for individual users, billed annually at $99 per user, and offers a free trial.",
+          "url": "https://www.splashtop.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "chrome-remote-desktop",
+      "name": "Chrome Remote Desktop",
+      "site": "https://remotedesktop.google.com",
+      "best_for": "Free browser-connected remote access",
+      "pricing": "No price is shown on the page opened.",
+      "free_plan": "Unknown",
+      "note": "Chrome Remote Desktop is Google's remote access service for connecting to your own computer or sharing your screen with others, used from a phone, tablet or another computer. The page describes real-time screen sharing for collaboration and remote support and shows no price, though whether free tiers carry limits is not stated in the opened text. For an indie studio that occasionally needs to reach a PC back at the office or help a colleague, it removes licence procurement entirely. It is a basic session tool without the licence management, device reporting or 3D streaming focus of the commercial picks.",
+      "sources": [
+        {
+          "fact": "Chrome Remote Desktop lets users access their home or work computer remotely or share their screen with others.",
+          "url": "https://remotedesktop.google.com"
+        },
+        {
+          "fact": "The Chrome Remote Desktop page says it can be used from a phone, tablet or another computer.",
+          "url": "https://remotedesktop.google.com"
+        },
+        {
+          "fact": "The Chrome Remote Desktop page describes real-time screen sharing for collaboration and remote support.",
+          "url": "https://remotedesktop.google.com"
+        }
+      ]
+    },
+    {
+      "slug": "jump-desktop",
+      "name": "Jump Desktop",
+      "site": "https://jumpdesktop.com",
+      "best_for": "Simple cross-computer remote desktop app",
+      "pricing": "The home page links to a Pricing page, but jumpdesktop.com/pricing returned HTTP 404 and no prices were read; enterprise licensing uses business inquiries.",
+      "free_plan": "Unknown",
+      "note": "Jump Desktop is a remote desktop app for connecting to any computer, with separate paths for individuals and teams and automatic setup. The homepage links to Teams documentation and a Teams security paper, and enterprise licensing runs through business inquiries. The pricing URL returned HTTP 404 during research, so no rates are recorded here. It is a lighter-weight alternative for users who want an installable client on personal devices and a clean team licensing route rather than a full remote-support suite. Price and platform coverage should be confirmed directly because the vendor pages opened were limited.",
+      "sources": [
+        {
+          "fact": "Jump Desktop describes itself as fast, secure remote desktop for any computer.",
+          "url": "https://jumpdesktop.com"
+        },
+        {
+          "fact": "The Jump Desktop home page offers separate paths For Individuals and For Teams, and lists enterprise licensing.",
+          "url": "https://jumpdesktop.com"
+        },
+        {
+          "fact": "The Jump Desktop home page links to Teams documentation and a Teams security paper.",
+          "url": "https://jumpdesktop.com"
+        }
+      ]
+    },
+    {
+      "slug": "parsec",
+      "name": "Parsec",
+      "site": "https://parsec.app/",
+      "best_for": "Low-latency remote desktop and game streaming",
+      "pricing": "Pro plan shown at $9.99 and $8.33 on a monthly and annual toggle, Teams at $35 and $30, with a Start Trial button.",
+      "free_plan": "Free trial",
+      "note": "Parsec is a remote desktop and streaming app for connecting to work, games or projects from another location. The pricing page shows Pro at $9.99 or $8.33 depending on the monthly or annual toggle, Teams at $35 or $30, and a Start Trial button; the professional plan mentions 4:4:4 color mode for improved colors. That color mode and low-latency streaming matter to artists, editors and players who need to see accurate footage over the link. Compared with AnyDesk, Parsec is aimed more at creative and gaming desktops than at helpdesk fleet management, and list prices are visible.",
+      "sources": [
+        {
+          "fact": "Parsec describes itself as a remote desktop for connecting to work, games or projects wherever you are.",
+          "url": "https://parsec.app/"
+        },
+        {
+          "fact": "The pricing page shows $9.99 and $8.33 for the Pro plan, with a toggle between monthly and annual billing.",
+          "url": "https://parsec.app/pricing"
+        },
+        {
+          "fact": "The pricing page lists a Teams plan at $35 and $30 and offers a Start Trial.",
+          "url": "https://parsec.app/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "moonlight",
+      "name": "Moonlight",
+      "site": "https://moonlight-stream.org",
+      "best_for": "Open source game streaming client",
+      "pricing": "The vendor site lists no price; Moonlight is described as an open source client.",
+      "free_plan": "Open source",
+      "note": "Moonlight is an open source game streaming client and an open source implementation of NVIDIA's GameStream protocol, letting users play PC games remotely on many devices. The site lists clients for Windows, macOS, Linux, Steam Link, Raspberry Pi 4, iOS, Apple TV, Android, Amazon FireOS, ChromeOS, Xbox One and Xbox Series S|X,, and says streaming reaches up to 4K with HDR and up to 120 FPS with the PC client. It is free and needs a host such as Sunshine on the gaming PC, so it suits a player or tester who wants remote play without a subscription.",
+      "sources": [
+        {
+          "fact": "Moonlight is an open source game streaming client that lets users play their PC games remotely on almost any device.",
+          "url": "https://moonlight-stream.org"
+        },
+        {
+          "fact": "Moonlight is an open source implementation of NVIDIA's GameStream protocol.",
+          "url": "https://moonlight-stream.org"
+        },
+        {
+          "fact": "The Moonlight site says it can stream at up to 4K with HDR and at up to 120 FPS with the PC client.",
+          "url": "https://moonlight-stream.org"
+        }
+      ]
+    },
+    {
+      "slug": "sunshine",
+      "name": "Sunshine",
+      "site": "https://github.com/SunshineStream/Sunshine",
+      "best_for": "Self-hosted stream host for Moonlight",
+      "pricing": "Open source under the GPL-3.0 license, per the GitHub repository.",
+      "free_plan": "Open source",
+      "note": "Sunshine is a self-hosted game stream host for Moonlight, installed on the PC that runs the games so Moonlight clients can connect to it. The GitHub repository licenses it under GPL-3.0, and the LizardByte site describes its projects as self-hosted cloud gaming software. There is no account or per-seat fee, and the setup is entirely in the user's hands. A studio that already uses Moonlight needs Sunshine on the host machine, so the pair replaces AnyDesk for remote play while leaving office desktop support to another tool. Configuration and updates are the team's responsibility.",
+      "sources": [
+        {
+          "fact": "Sunshine is a self-hosted game stream host for Moonlight, according to its GitHub repository description.",
+          "url": "https://github.com/SunshineStream/Sunshine"
+        },
+        {
+          "fact": "The Sunshine repository is licensed under GPL-3.0.",
+          "url": "https://github.com/SunshineStream/Sunshine"
+        },
+        {
+          "fact": "The LizardByte site describes its projects as self-hosted cloud gaming software, under the heading Discover the world of self-hosted cloud gaming!",
+          "url": "https://app.lizardbyte.dev"
+        }
+      ]
+    },
+    {
+      "slug": "steam-link",
+      "name": "Steam Link",
+      "site": "https://store.steampowered.com/remoteplay",
+      "best_for": "Valve remote play for Steam libraries",
+      "pricing": "No price is shown on the Remote Play page opened.",
+      "free_plan": "Unknown",
+      "note": "Steam Link is Valve's remote play option presented on the Steam Remote Play page, letting players stream Steam games to other devices. The page is part of the Steam store, carries a Valve Corporation copyright and links to the Steam Mobile App; no price appears on the page. For users whose library is already on Steam, Remote Play is the lowest-friction way to play away from the main PC. It is tied to Steam games and lacks general office remote desktop or device management, a narrow substitute for AnyDesk.",
+      "sources": [
+        {
+          "fact": "The Steam Remote Play page is titled Steam Remote Play and says: Play your games in exciting new ways with Steam Remote Play.",
+          "url": "https://store.steampowered.com/remoteplay"
+        },
+        {
+          "fact": "The Steam Remote Play page is part of the Steam store and is copyright Valve Corporation.",
+          "url": "https://store.steampowered.com/remoteplay"
+        },
+        {
+          "fact": "The Steam Remote Play page links to the Steam Mobile App.",
+          "url": "https://store.steampowered.com/remoteplay"
+        }
+      ]
+    },
+    {
+      "slug": "vagon",
+      "name": "Vagon",
+      "site": "https://vagon.io/",
+      "best_for": "Browser cloud computer billed per minute",
+      "pricing": "Billed by the minute from $0.25/hr, with a $7.99 per month fee listed and a one-hour trial at $0.99.",
+      "free_plan": "Free trial",
+      "note": "Vagon offers cloud computers for creators in any browser, plus app streaming and secure cloud computers for teams. The pricing page lists billing by the minute with $0.25 per hour for a performance tier, a $7.99 monthly fee and a one-hour trial for $0.99. Instead of connecting to a machine in another office, users rent a high-performance workstation hosted in the cloud and open it from a laptop or tablet. That suits contractors and artists who need short bursts of GPU or workstation power, and there is no eCDN, remote support or device fleet management to configure, just cloud capacity.",
+      "sources": [
+        {
+          "fact": "Vagon offers cloud computers for creators in any browser, plus app streaming and secure cloud computers for teams.",
+          "url": "https://vagon.io/"
+        },
+        {
+          "fact": "The pricing page says Vagon bills by the minute, with $0.25/hr listed for a performance tier.",
+          "url": "https://vagon.io/pricing"
+        },
+        {
+          "fact": "The pricing page lists a $7.99/mo monthly fee and a trial with 1 hour for $0.99.",
+          "url": "https://vagon.io/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "paperspace",
+      "name": "Paperspace",
+      "site": "https://paperspace.com",
+      "best_for": "Cloud GPU workstations with per-second billing",
+      "pricing": "Exact prices are not shown on the homepage; it states low-cost GPUs with per-second billing and savings up to 70% on compute costs, with a free sign-up and free GPUs on hosted Notebooks.",
+      "free_plan": "Free",
+      "note": "Paperspace, legally Paperspace dba DigitalOcean, is a cloud GPU platform for developing, training and deploying AI applications. Products include Gradient Notebooks, Gradient Machines, Gradient Deployments, Workflows in beta, CORE and Workstream cloud desktops, with per-second billing and a claim of up to 70% savings on compute costs. A free sign-up is offered and hosted Notebooks come with free GPUs. For teams that need remote GPU desktops for art, rendering or ML work rather than remote control of an existing Windows machine, it replaces the host PC entirely. Exact prices sit behind the account or sales flow.",
+      "sources": [
+        {
+          "fact": "Paperspace is a cloud GPU platform for developing, training and deploying AI applications, according to its homepage.",
+          "url": "https://paperspace.com"
+        },
+        {
+          "fact": "The homepage footer names the legal entity as Paperspace dba DigitalOcean.",
+          "url": "https://paperspace.com"
+        },
+        {
+          "fact": "The homepage offers low-cost GPUs with per-second billing and says users can save up to 70% on compute costs.",
+          "url": "https://paperspace.com"
+        }
+      ]
+    }
+  ],
+  "how_to_pick": "Decide whether you are reaching an existing computer or renting a new one. For office and support sessions, compare TeamViewer's 30-day trial and annual plans, Splashtop's published rates from $6 per month billed annually, and Chrome Remote Desktop for occasional uncosted access. Creative and gaming remote access points to Parsec at $9.99 monthly for Pro or the free Moonlight and Sunshine pair, with Steam Link for Steam libraries. If no physical machine should be maintained, Vagon's per-minute cloud computers from $0.25 per hour and Paperspace's per-second GPU desktops change the model from remote desktop to hosted workstation. Test colour, input latency and file transfer on a real project before cancelling AnyDesk.",
+  "faqs": [
+    {
+      "q": "Which AnyDesk alternative lists its prices?",
+      "a": "Splashtop publishes a starting plan at $6 per month billed annually at $72 and individual user pricing at $8.25 per user per month billed annually at $99, plus higher tiers. Parsec shows Pro at $9.99 or $8.33 and Teams at $35 or $30 depending on billing. Vagon lists $0.25 per hour for a performance tier and a $7.99 monthly fee. AnyDesk licence amounts were not readable on the vendor pages checked because they returned HTTP 403."
+    },
+    {
+      "q": "What is the best free option for remote desktop?",
+      "a": "Chrome Remote Desktop shows no price and works from a phone, tablet or another computer for remote access and screen sharing. Moonlight is an open source game streaming client, and Sunshine is an open source stream host for Moonlight under GPL-3.0. TeamViewer, Splashtop and Parsec offer trials. Confirm free-tier limits with each vendor because the opened pages did not state them."
+    },
+    {
+      "q": "Can I use these tools to stream games from my own PC?",
+      "a": "Moonlight streams from a PC running Sunshine to clients on Windows, macOS, Linux, Steam Link, Raspberry Pi, iOS, Android and Xbox among others, with up to 4K HDR and 120 FPS on the PC client. Parsec also targets game streaming and work with 4:4:4 color mode on its professional plan. Steam Link handles Steam Remote Play for games in a Steam library."
+    },
+    {
+      "q": "Which pick replaces a workstation instead of connecting to one?",
+      "a": "Vagon rents cloud computers in the browser billed by the minute from $0.25 per hour, with a $7.99 monthly fee and a one-hour trial for $0.99. Paperspace provides cloud GPU machines and Workstream cloud desktops with per-second billing and free GPUs on hosted Notebooks. Both remove the need for a local machine on site, which is different from remote-controlling an office PC."
+    },
+    {
+      "q": "Does any alternative manage a fleet of devices?",
+      "a": "TeamViewer combines remote access with device monitoring and management and products such as Tensor and DEX, sold as annual subscriptions with a 30-day trial. Splashtop adds endpoint management and real-time patch management as an add-on, plus enterprise SSO and an on-prem option. Jump Desktop has separate Teams and enterprise licensing paths, though its pricing URL returned HTTP 404 and rates were not read."
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "slug": "how-to-choose-a-feature-flag-and-liveops-tool",
+  "title": "How to Choose a Feature Flag and LiveOps Tool for Games in 2026",
+  "description": "Compare feature flag and LiveOps tools by flag delivery, remote configuration, events, experimentation, SDK coverage and how each vendor prices usage.",
+  "kind": "Playbook",
+  "topic": "Game development",
+  "published": "2026-12-15",
+  "intro": "A feature flag and LiveOps tool lets a studio change a live game without shipping a new build: turning features on or off, tuning configuration, scheduling events and running tests. General software platforms such as LaunchDarkly, Statsig and Firebase sit beside game-specific systems such as Unity Live Services, PlayFab, Metaplay, Beamable, Satori and Balancy. The useful comparison is not the feature list alone but which decisions you need to make each week and how each vendor charges for them.",
+  "key_takeaways": [
+    "Separate software release flags from game operations: the first gates code paths, the second changes events, offers and progression for live players.",
+    "Check whether the product is a flag service with an SDK, a full game backend or a LiveOps layer on top of an existing backend.",
+    "List the platforms and engines your game ships on, then confirm native SDK support and server-side evaluation options.",
+    "Model cost on the vendor's own unit, whether client-side monthly active users, events, API calls or a monthly cloud plan.",
+    "Ask where game state and player data live, and what happens to flags and configuration if you leave."
+  ],
+  "sections": [
+    {
+      "h2": "Start by separating release control from game operations",
+      "paras": [
+        "Feature flags were built for software releases: you wrap a code path in a flag, ship the build and enable the path for a segment of users. LaunchDarkly describes itself as runtime control for software with feature flags, progressive delivery, automated rollback and AI agent control, and lists release and experiment tooling alongside session replays. Statsig combines feature flags with experimentation, product analytics, session replay and warehouse-native analytics.",
+        "LiveOps goes further into the operation of the game itself. Satori is Heroic Labs' LiveOps platform, covering event capture, dynamic event calendars, remote configuration, experimentation, feature flags, analytics and personalized player messaging. Unity's page presents its Live Services for post-launch insights and live game operations, including Game Overrides, A/B Testing, Cloud Content Delivery and Push Notifications. Balancy focuses on the in-game side: offers and items, inventory, purchases, game events, battle passes, daily bonuses and A/B tests, documented as a plugin with visual scripting."
+      ]
+    },
+    {
+      "h2": "Confirm which engines and platforms each option covers",
+      "paras": [
+        "SDK coverage decides how much work the integration costs. Firebase lists SDK platforms for Apple, Android, Web, Flutter, Unity and C++. PlayFab lists Unreal and Unity SDKs plus language support for custom engines, and targets PC, console, mobile and streaming. Beamable offers native Unity and Unreal SDKs with Web3 integration mentioned. Metaplay writes its server-side code in C# and links to an SDK download, with a testimonial referencing Unity.",
+        "Some products live mostly on the server. Satori runs as a LiveOps service from Heroic Labs, the company that also sells Nakama as an open source game backend, and it can be deployed on Heroic Cloud as a managed or private cloud option. Metaplay is described as a complete backend platform for building and operating live service games, with built-in LiveOps for A/B testing, over-the-air configuration, segments and offers. Balancy's documentation includes a Steam platform guide; other platforms were not confirmed on the pages checked."
+      ]
+    },
+    {
+      "h2": "Decide between a flag service and a game backend",
+      "paras": [
+        "A pure flag service can sit beside whatever backend you already run. That is the appeal of LaunchDarkly for teams that only need progressive delivery, targeting and rollback, or Statsig when experimentation and product analytics belong in the same tool as flags. Both are horizontal products that serve software teams beyond games.",
+        "A game backend bundles LiveOps with player systems. PlayFab is part of Microsoft's Gaming ecosystem and lists community, identity, multiplayer, player progression, game data streams, economy and monetization, and live service management. Unity Live Services include achievements, player sign-in, leaderboards, in-app purchases, Cloud Code, Cloud Save, Authentication, Analytics, Diagnostics, Cloud Content Delivery, Game Overrides and Push Notifications. Metaplay ships as full source code and includes its LiveOps dashboard plus Metaplay AI and Agent. Beamable describes itself as a game server and LiveOps platform for Web2 and Web3 games that replaces custom backend work with hosted services, with serverless game APIs, Private Cloud and co-development services."
+      ]
+    },
+    {
+      "h2": "Check remote configuration and targeting depth",
+      "paras": [
+        "Every candidate needs to answer a simple question: can a designer change balance values, event timing or offers for one region or player cohort without a client update? Metaplay lists over-the-air configurations, segments and offers inside its built-in LiveOps. Unity lists Game Overrides and A/B Testing next to Cloud Content Delivery. Satori lists remote configuration, dynamic event calendars and personalized player messaging. Firebase lists Remote Config among its platform services.",
+        "Ask how targeting is defined. A horizontal flag platform typically targets by user ID, attributes or percentage rollout, while a game backend can target by in-game state such as progression, spend or purchase history. Write three real examples from your game, then have each vendor show the rule in its own console. If the rule needs data the tool does not hold, the integration work may be larger than the feature list suggests."
+      ]
+    },
+    {
+      "h2": "Understand the billing unit before the pilot",
+      "paras": [
+        "Pricing structures vary more than feature lists. LaunchDarkly lists a free Developer plan at $0 per month forever with unlimited seats, Foundation pay-as-you-go usage pricing and custom Enterprise pricing. After five free service connections, additional connections cost $10 each billed yearly, or $12 billed monthly. Client-side monthly active users start at 1,000 free, then $8.33 per 1,000 billed yearly, or $10 per 1,000 billed monthly, and annual billing saves 17% on usage rates.",
+        "Statsig's free Developer tier includes 2 million events per month, unlimited flag and config checks and 50,000 session replays per month. A $150 tier includes 5 million events, then $0.05 per 1,000 events, and 100,000 session replays per month; Enterprise is sold by sales. Statsig says it is part of the Amplitude family.",
+        "Game backends price differently. PlayFab offers a free-to-start tier at no additional cost with pay-as-you-go pricing as games scale, and limits Development Mode to 1,000 lifetime player account creations per title and 10 titles per account. Unity shows a Get started for free button and a View Pricing link without figures on the page checked. Metaplay offers a Free tier for building and running the game locally, a Pro tier for cloud deployment without a listed price and an Enterprise tier for self-hosting. Beamable links Start for Free to a pricing page with no plan prices shown, describes trial usage as up to 1,000,000 free API calls (printed on the page as 1000,000) and lists LaunchPad as a $2,500 credit program.",
+        "Satori's price appears through Heroic Cloud, whose pricing page lists plans starting from $600 per month with bespoke pricing through sales; no separate Satori price is shown. Firebase offers $300 in credit when a Billing Account is created and shows no Spark or Blaze plan figures on the homepage checked. No Balancy pricing could be read; the homepage renders with JavaScript and the www host reported a certificate error."
+      ]
+    },
+    {
+      "h2": "Test the rollout and rollback path, not only the flag toggle",
+      "paras": [
+        "A flag that cannot be rolled back quickly is a liability. LaunchDarkly lists progressive delivery, automated rollback and observability among its features. Statsig pairs flags and config checks with experimentation and session replay, so a team can see behavior alongside a rollout. In games, rollback often means restoring the previous live configuration, disabling an event or reverting an offer, which makes version history and approval flow important.",
+        "Ask each vendor to demonstrate four operations in the console: turning a feature off for everyone, enabling it for a small segment, restoring a previous configuration and proving from logs who changed what and when. If a vendor also ships release controls such as LaunchDarkly's Release Autopilot or AgentControl, ask whether those features apply to game server and client SDKs or only to specific environments."
+      ]
+    },
+    {
+      "h2": "Check experimentation and analytics together",
+      "paras": [
+        "If the team plans to test monetization or retention changes, the experiment tool and the analytics data should line up. Statsig combines experimentation with product analytics, web analytics, infra analytics and warehouse-native analytics. LaunchDarkly lists experimentation and session replays beside flags. Satori lists experimentation and analytics with event capture. Unity lists Analytics and A/B Testing, and Metaplay lists A/B testing and its LiveOps dashboard. Firebase lists Crashlytics and Remote Config, and its page is backed by Google with infrastructure powered by Google Cloud; the homepage names NPR, Halfbrick, Duolingo and Venmo as users.",
+        "Ask whether results stay in the vendor warehouse or can be exported to your own store, and which statistical test the product reports. These are questions for the trial, since the opened pages describe capabilities but rarely document the analysis pipeline in detail."
+      ]
+    },
+    {
+      "h2": "Review data ownership and where game state lives",
+      "paras": [
+        "With a game backend, player accounts, progression and purchases may live at the vendor. Metaplay says it ships as full source code, which places the code in your repository, while Beamable offers hosted services, Private Cloud and co-development services. PlayFab runs inside Microsoft's gaming ecosystem, and Firebase runs on Google Cloud infrastructure. Satori can be deployed on Heroic Cloud as a managed or private cloud option. Those choices affect latency, data residency and how easily you can move to another provider later.",
+        "Note also the difference between moving feature flags and moving a player database. A standalone flag service is usually easy to replace because flags are configuration. A LiveOps platform tied to inventory, purchases or battle passes can hold state that is costly to recreate. Map which data would leave with you and which would stay behind before the first integration sprint."
+      ]
+    },
+    {
+      "h2": "Run a scoped pilot and score it",
+      "paras": [
+        "Pick one live feature, one event and one offer, and implement all three in two candidates. Use a partner or test environment with real player data shapes, and include a non-engineer in the exercise because designers and product managers will operate the tool after launch.",
+        "Use this checklist to compare the candidates:"
+      ],
+      "list": [
+        "Define five real decisions you need to control after launch and show how each tool represents them.",
+        "Connect the game client and server SDKs in a test build and verify flag evaluation latency and caching.",
+        "Create a rollout for 1% of players, widen it and then revert it while recording the time taken.",
+        "Schedule a live event or offer with a start and end time, then edit it after launch.",
+        "Run one A/B test and inspect the results view, including how it reports confidence and segments.",
+        "Export flags, configuration and event data and estimate the effort to import them into another tool.",
+        "Calculate the monthly bill at 10x and 100x your current test volume using the vendor's billing unit."
+      ],
+      "ordered": true,
+      "after": [
+        "A pilot that tests editing, rollback and export will reveal more than a feature matrix. If two products tie on capability, choose the one whose billing unit maps predictably to your player activity and whose data you can take with you."
+      ]
+    },
+    {
+      "h2": "Ask for the missing commercial details in writing",
+      "paras": [
+        "Several vendors in this category do not publish full pricing on the pages checked. Send the same list of questions to every candidate and compare written answers rather than sales decks."
+      ],
+      "list": [
+        "Which unit is billed, what is included at each tier and what is the overage rate?",
+        "Which SDKs, engines and server environments are officially supported?",
+        "Which LiveOps features are included and which are separate products or add-ons?",
+        "How are configuration changes versioned, approved and rolled back?",
+        "Where is player and configuration data stored, and can it be exported?",
+        "What uptime or support commitment applies during a live event?",
+        "What happens to flags, events and player state at the end of the contract?"
+      ],
+      "ordered": false
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between a feature flag tool and a LiveOps platform?",
+      "a": "A feature flag tool controls whether a code path or configuration value is active for a set of users. LaunchDarkly and Statsig focus on flags, progressive delivery and experimentation for software teams. A LiveOps platform such as Satori, Unity Live Services or Metaplay also manages game operations: events, calendars, offers, segments, player messaging and sometimes the backend itself. Some studios use both, with flags for code releases and a game backend for live operations."
+    },
+    {
+      "q": "Can a studio use PlayFab only for LiveOps without moving its backend?",
+      "a": "PlayFab is described as backend services for live games and includes community, identity, multiplayer, player progression, game data streams, economy and live service management. Its free-to-start tier and pay-as-you-go model make evaluation possible, though Development Mode is limited to 1,000 lifetime player account creations per title and 10 titles per account. Whether it can run alongside an existing backend depends on which services you adopt, so ask about partial adoption and data integration."
+    },
+    {
+      "q": "Which tools offer a free tier we can test before paying?",
+      "a": "Several do. LaunchDarkly lists a free Developer plan at $0 per month with unlimited seats, five free service connections and 1,000 free client-side monthly active users. Statsig's Developer tier includes 2 million events per month, unlimited flag and config checks and 50,000 session replays per month. Metaplay offers a free tier for building and running locally. Beamable describes trial usage of up to 1,000,000 free API calls, and Firebase offers $300 in credit when a Billing Account is created."
+    },
+    {
+      "q": "How is Satori priced?",
+      "a": "Heroic Labs does not show a separate Satori price on the pages checked. The Heroic Cloud pricing page, which covers Nakama and Satori, lists plans starting from $600 per month with bespoke pricing available through sales. Satori can be deployed on Heroic Cloud as a managed or private cloud option, so ask for a quote that names which parts of the platform you need."
+    },
+    {
+      "q": "What should we check if we use Unity Live Services?",
+      "a": "Unity's page describes Live Services for post-launch insights and live game operations, including Cloud Code, Cloud Save, Diagnostics, Game Overrides, A/B Testing, Cloud Content Delivery, Push Notifications, Authentication, Analytics, achievements, leaderboards and in-app purchases. The page offers Get started for free and links to View Pricing without showing figures, and it does not mention Multiplay or Matchmaker, so confirm the full service list and price in a scoped conversation."
+    },
+    {
+      "q": "Does Metaplay give us the source code?",
+      "a": "Yes, the Metaplay homepage says the platform ships as full source code, with server-side code written in C#. The homepage lists a Free tier for local development, a Pro tier for cloud deployment without a price and an Enterprise tier for self-hosting. Metaplay also lists built-in LiveOps features such as A/B testing, over-the-air configurations, segments and offers, and claims use by Supercell, Metacore, Trailmix and Lessmore."
+    }
+  ],
+  "related_categories": [
+    "best-game-liveops-platforms",
+    "best-game-backend-platforms",
+    "best-game-analytics-software"
+  ],
+  "related_guides": [
+    "how-to-plan-a-game-liveops-calendar",
+    "how-to-choose-a-game-backend-platform",
+    "how-to-build-a-multiplayer-game-backend"
+  ],
+  "sources": [
+    {
+      "title": "LaunchDarkly pricing",
+      "url": "https://launchdarkly.com/pricing/",
+      "publisher": "LaunchDarkly"
+    },
+    {
+      "title": "LaunchDarkly homepage",
+      "url": "https://launchdarkly.com",
+      "publisher": "LaunchDarkly"
+    },
+    {
+      "title": "Statsig pricing",
+      "url": "https://www.statsig.com/pricing",
+      "publisher": "Statsig"
+    },
+    {
+      "title": "Statsig homepage",
+      "url": "https://statsig.com",
+      "publisher": "Statsig"
+    },
+    {
+      "title": "Balancy documentation",
+      "url": "https://en.docs.balancy.dev/",
+      "publisher": "Balancy"
+    },
+    {
+      "title": "Satori product page",
+      "url": "https://heroiclabs.com/satori/index.html",
+      "publisher": "Heroic Labs"
+    },
+    {
+      "title": "Heroic Cloud pricing",
+      "url": "https://heroiclabs.com/pricing/index.html",
+      "publisher": "Heroic Labs"
+    },
+    {
+      "title": "Unity Live Services page",
+      "url": "https://unity.com/solutions/gaming-services",
+      "publisher": "Unity"
+    },
+    {
+      "title": "Metaplay homepage",
+      "url": "https://metaplay.io/",
+      "publisher": "Metaplay"
+    },
+    {
+      "title": "PlayFab product page",
+      "url": "https://developer.microsoft.com/en-us/games/products/playfab/",
+      "publisher": "Microsoft"
+    },
+    {
+      "title": "Firebase homepage",
+      "url": "https://firebase.google.com/",
+      "publisher": "Google"
+    },
+    {
+      "title": "Beamable homepage",
+      "url": "https://beamable.com/",
+      "publisher": "Beamable"
+    }
+  ]
+}

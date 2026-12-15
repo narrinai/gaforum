@@ -1,0 +1,151 @@
+{
+  "slug": "unreal-engine-vs-godot",
+  "a": "unreal-engine",
+  "b": "godot",
+  "a_name": "Unreal Engine",
+  "b_name": "Godot",
+  "a_site": "https://unrealengine.com/",
+  "b_site": "https://godotengine.org/",
+  "category": "best-3d-game-engines-for-small-studios",
+  "title": "Unreal Engine vs Godot: Which 3D Engine Fits a Small Studio in 2026?",
+  "description": "Unreal Engine charges royalties after $1 million in revenue while Godot is free and open source. Compare licensing, export options and fit for small studios.",
+  "published": "2026-12-15",
+  "intro": "Unreal Engine is a real-time 3D creation tool whose license turns free for game developers below $1 million USD in gross product revenue, with royalties applied above that line. Godot is a free, open-source 2D and 3D game engine hosted by the Godot Foundation. The choice between them starts with a licensing question, then moves to export targets, workflow and what a small team can maintain without a large engine staff.",
+  "verdict": "Pick Unreal Engine when the project is a 3D title expected to clear $1 million USD in gross product revenue and the team wants its real-time creation toolset and licensing tiers. Pick Godot when open-source terms, a dedicated 2D engine and no revenue threshold matter more than Unreal's 3D presentation stack. Studios that never cross the revenue line should still check the export and console path on both sides.",
+  "pick_a": "Pick Unreal Engine if you are building a 3D game, accept a revenue-share license that starts charging royalties after $1 million USD in gross product revenue, and can work within its real-time 3D creation environment.",
+  "pick_b": "Pick Godot if you want a free, open-source 2D and 3D engine without a revenue share, and you are comfortable exporting to desktop, mobile and the web, or arranging console publishing through a third party.",
+  "rows": [
+    {
+      "label": "Company and HQ",
+      "a": "Not stated in the pages checked",
+      "b": "Not stated; the homepage names Juan Linietsky and Ariel Manzur as creators and the Godot Foundation as host"
+    },
+    {
+      "label": "Product type",
+      "a": "Real-time 3D creation tool for game development",
+      "b": "Free, open-source 2D and 3D game engine"
+    },
+    {
+      "label": "Pricing model",
+      "a": "Revenue share",
+      "b": "Open source"
+    },
+    {
+      "label": "Entry price or terms",
+      "a": "Free for game developers under $1 million USD in gross product revenue; royalties after that threshold",
+      "b": "Free and open source; the homepage makes no pricing statement beyond calling it free"
+    },
+    {
+      "label": "Free option",
+      "a": "Free",
+      "b": "Open source"
+    },
+    {
+      "label": "Platforms and exports",
+      "a": "Not read on the opened pages",
+      "b": "The only editor download link on the homepage is for Windows; exports to desktop, mobile and web; consoles through third-party publishers"
+    },
+    {
+      "label": "Scripting languages",
+      "a": "Not stated in the pages checked",
+      "b": "GDScript, C#, C++ or GDExtension"
+    },
+    {
+      "label": "Main strength",
+      "a": "Real-time 3D creation with license tiers that stay free below the revenue line",
+      "b": "Dedicated 2D engine and 3D tooling under open-source terms, with no revenue threshold"
+    },
+    {
+      "label": "Main limit",
+      "a": "Royalties apply once gross product revenue passes $1 million USD",
+      "b": "Console exports rely on third-party publishers; C# on the web needs Godot 3, per the homepage"
+    },
+    {
+      "label": "Best for",
+      "a": "3D teams planning a commercial release that can afford a revenue-share license",
+      "b": "Small teams that want open-source 2D and 3D tools without royalty tracking"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "How the licensing lines are drawn",
+      "text": [
+        "Unreal Engine's license page sets a revenue threshold of $1 million USD for game developers. Below that gross product revenue, the engine is free; once the threshold is passed, royalties apply. The same license page lists individuals and small businesses with less than $1 million USD in annual gross revenue as a free category, which gives a small studio a clear boundary to track.",
+        "Godot's homepage calls itself a free, open-source game engine and makes no other pricing statement. The page text does not name the license, so a studio with legal review in its process should check the repository terms directly. What the homepage does confirm is the governance: Juan Linietsky and Ariel Manzur are named as creators and the project is hosted by the Godot Foundation."
+      ]
+    },
+    {
+      "h2": "Export targets and console access",
+      "text": [
+        "Godot's homepage lists exports to desktop, mobile and the web, and says consoles are supported through third-party publishers. The only editor download link on the homepage is for Windows, so Mac and Linux editor availability is not confirmed by that page. It also notes that C# on the web needs Godot 3, a detail worth checking if your browser build depends on C#.",
+        "For Unreal Engine, the pages opened in this check do not list platforms or exports. A team comparing console plans should open Unreal's platform documentation before relying on this page for either engine's console route. The practical takeaway is narrow: Godot's console path is explicitly third-party, while Unreal's platform list was not captured here."
+      ]
+    },
+    {
+      "h2": "What each tool is built to do",
+      "text": [
+        "Unreal Engine is presented as a real-time 3D creation tool aimed at game development, with licensing tiers listed as a feature. Godot lists a node and scene system, GDScript, C#, C++ or GDExtension, a dedicated 2D engine, 3D features, OpenXR and WebXR support, and export to desktop, mobile and the web among its key features.",
+        "That split matters for scope. A 2D-first team gets explicit 2D tooling from Godot, while an Unreal project is positioned around real-time 3D work. Neither record contains benchmark results, so decisions on rendering quality, load times or team familiarity should come from a prototype."
+      ]
+    },
+    {
+      "h2": "Ecosystem signals on the vendor pages",
+      "text": [
+        "Godot's homepage lists patron and corporate sponsors including Scorewarrior, W4 Games, JetBrains and Mega Crit, and shows Godot 4.7.2 as the latest download listed there. That gives a small studio evidence of an active project and a named foundation behind it.",
+        "Unreal Engine's license page handles the commercial terms, but the pages opened did not name a company or HQ. Buyers who need a contracting entity or support structure should confirm those details with the vendor rather than infer them from the engine's reputation."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is Unreal Engine really free for small studios?",
+      "a": "The license page says game developers are free under $1 million USD in gross product revenue, and it lists individuals and small businesses below $1 million USD in annual gross revenue as a free category. Royalties apply above $1 million USD gross product revenue. Keep revenue records that match the license definition before you pass the threshold."
+    },
+    {
+      "q": "Does Godot charge royalties or a license fee?",
+      "a": "The Godot homepage describes it as free and open source and makes no pricing statement beyond that. It does not name the license in the page text, and the record shows no revenue threshold or royalty clause. Check the repository license file for the exact terms your legal team needs."
+    },
+    {
+      "q": "Can Godot ship to consoles?",
+      "a": "According to the homepage, Godot exports to desktop, mobile and the web, while consoles are supported through third-party publishers. That means a console release runs through an external partner rather than a first-party export listed on the homepage. Confirm current console coverage with the publisher you plan to use."
+    },
+    {
+      "q": "Which engine is better for 2D games?",
+      "a": "Godot lists a dedicated 2D engine among its key features, alongside a node and scene system and several scripting options. Unreal Engine is described as a real-time 3D creation tool. For a 2D project, Godot's feature list matches the job more directly, while an Unreal team would need to justify using a 3D-first toolset."
+    },
+    {
+      "q": "What should a small studio verify before choosing?",
+      "a": "Check the Unreal license definition of gross product revenue, the Godot license name and terms, console export routes for your target hardware, and editor availability on your team's operating systems. The Godot homepage lists only a Windows editor download, and the opened Unreal pages did not list platforms."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "The Unreal Engine homepage title describes it as a real-time 3D creation tool.",
+      "url": "https://unrealengine.com/"
+    },
+    {
+      "fact": "The license page says game developers are free under $1 million USD in revenue, and royalties apply after $1 million USD gross product revenue.",
+      "url": "https://unrealengine.com/en-US/license"
+    },
+    {
+      "fact": "The license page lists individuals and small businesses with less than $1 million USD in annual gross revenue as a free category.",
+      "url": "https://unrealengine.com/en-US/license"
+    },
+    {
+      "fact": "Godot is described on the vendor homepage as a free, open-source 2D and 3D game engine.",
+      "url": "https://godotengine.org/"
+    },
+    {
+      "fact": "The homepage makes no pricing statement beyond calling Godot a free, open-source game engine.",
+      "url": "https://godotengine.org/"
+    },
+    {
+      "fact": "The latest download listed on the homepage is Godot 4.7.2.",
+      "url": "https://godotengine.org/"
+    },
+    {
+      "fact": "The homepage names Juan Linietsky and Ariel Manzur as creators and says the project is hosted by the Godot Foundation.",
+      "url": "https://godotengine.org/"
+    }
+  ]
+}

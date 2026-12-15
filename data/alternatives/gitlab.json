@@ -1,0 +1,339 @@
+{
+  "slug": "gitlab",
+  "subject": "GitLab",
+  "subject_site": "https://gitlab.com/",
+  "title": "GitLab Alternatives in 2026",
+  "published": "2026-12-15",
+  "description": "GitLab alternatives in 2026 for game studios: GitHub, Bitbucket, Azure DevOps, Perforce, Anchorpoint, Diversion and Git tools compared with pricing notes.",
+  "category": "best-version-control-for-game-development",
+  "intro": "GitLab is described on its pricing page as an intelligent orchestration platform for DevSecOps, combining development, security and operations in one application. Hosted and managed by GitLab, Inc., it lists a Free tier at $0 per user per month with no credit card, Premium at $29 per user per month billed annually and custom Ultimate pricing. The free tier includes five users per top-level group, 400 compute minutes per month and 10 GiB of storage. Game studios look at other tools when large binaries, engine integration, cheaper seats or a different hosting model matter more than an all-in-one DevSecOps suite.",
+  "why_switch": [
+    "Game projects accumulate large art and audio binaries that Git repositories handle poorly without extensions or a specialist tool.",
+    "Some teams prefer a desktop version control workflow with file locking built for Unreal, Unity or Godot assets.",
+    "Studios migrating from Perforce want a path that converts depots or offers similar locking without a hard annual licence.",
+    "Teams on tight budgets compare free seat limits, per-user prices and self-hosted options.",
+    "Developers often want a Git hosting platform with CI/CD, code review and project tracking that matches the tools they already use."
+  ],
+  "picks": [
+    {
+      "slug": "github",
+      "name": "GitHub",
+      "site": "https://github.com/",
+      "best_for": "Repository hosting with Actions and Copilot",
+      "pricing": "The page links 'See plans and pricing' and 'Pricing' and offers 'Start Enterprise free trial'; plan prices are not stated.",
+      "free_plan": "Free trial",
+      "note": "GitHub from GitHub, Inc. offers repository hosting, code review and collaboration, with Copilot, Actions, code security, Codespaces, a CLI and GitHub Advanced Security. The homepage offers an Enterprise free trial and links to plans and pricing, but plan prices are not stated in the record. Named customers include Duolingo, FedEx, American Airlines, Postmates and Mercado Libre. It is the most direct general-purpose swap for teams whose pipelines and issue tracking already center on Git hosting.",
+      "sources": [
+        {
+          "fact": "The GitHub homepage copyright line reads '© 2026 GitHub, Inc.'.",
+          "url": "https://github.com"
+        },
+        {
+          "fact": "The homepage describes its GitHub product as repository hosting, code review and collaboration.",
+          "url": "https://github.com"
+        },
+        {
+          "fact": "The homepage offers 'Start Enterprise free trial' and links 'See plans and pricing'; plan prices are not stated.",
+          "url": "https://github.com"
+        },
+        {
+          "fact": "The homepage names Duolingo, FedEx, American Airlines, Postmates and Mercado Libre among its customers.",
+          "url": "https://github.com"
+        }
+      ]
+    },
+    {
+      "slug": "bitbucket",
+      "name": "Bitbucket",
+      "site": "https://bitbucket.org",
+      "best_for": "Git hosting with Jira integration",
+      "pricing": "Free for up to 5 users with unlimited public and private repositories; paid cloud plans at $3.65 and $8 per user per month; Bitbucket Server starts at $10 for ten users.",
+      "free_plan": "Free",
+      "note": "Bitbucket from Atlassian provides Git repository hosting, code review, CI/CD pipelines, packages, cloud security and Jira integration, with a self-hosted Bitbucket Server option. Its cloud service is free for up to 5 users with unlimited public and private repositories, paid cloud plans cost $3.65 and $8 per user per month, and Bitbucket Server starts at $10 for ten users. Studios already using Jira get a tight planning-to-code handoff and published entry prices.",
+      "sources": [
+        {
+          "fact": "Bitbucket's homepage describes CI/CD, packages, cloud security, code review and Jira integrations as features.",
+          "url": "https://bitbucket.org"
+        },
+        {
+          "fact": "Bitbucket's pricing page says Bitbucket Cloud is free for teams of 5 and that Bitbucket Server starts at $10 for ten users.",
+          "url": "https://bitbucket.org/product/pricing"
+        },
+        {
+          "fact": "Bitbucket's pricing page lists a free plan for up to 5 users, and paid plans at $3.65 and $8 per user per month.",
+          "url": "https://bitbucket.org/product/pricing"
+        },
+        {
+          "fact": "Bitbucket's homepage footer states copyright 2026 Atlassian.",
+          "url": "https://bitbucket.org"
+        }
+      ]
+    },
+    {
+      "slug": "azure-devops",
+      "name": "Azure DevOps",
+      "site": "https://azure.microsoft.com/en-us/products/devops/",
+      "best_for": "Microsoft planning, repos and pipelines",
+      "pricing": "Plan prices are not stated; the page mentions 'flexible licensing options for bundles and individual services' and 'Pay as you go'. No free tier user limits are stated.",
+      "free_plan": "Unknown",
+      "note": "Azure DevOps is a set of cloud development services for planning, collaborating on and shipping software, covering Azure Boards, Azure Pipelines, Azure Test Plans, Azure Repos, Azure Artifacts and Managed DevOps Pools. Pipelines run in parallel on Linux, macOS and Windows and can deploy to any cloud or on-premises environment, with integrations including GitHub, Slack, Docker and Sentry. Plan prices are not stated, though the page mentions flexible licensing for bundles and individual services and pay-as-you-go.",
+      "sources": [
+        {
+          "fact": "The Azure DevOps product page describes it as a set of cloud development services for planning, collaborating and shipping software.",
+          "url": "https://azure.microsoft.com/en-us/products/devops/"
+        },
+        {
+          "fact": "The page lists Azure Boards, Azure Pipelines, Azure Test Plans, Azure Repos and Azure Artifacts among its services.",
+          "url": "https://azure.microsoft.com/en-us/products/devops/"
+        },
+        {
+          "fact": "The page says plan prices are not stated and mentions flexible licensing options for bundles and individual services.",
+          "url": "https://azure.microsoft.com/en-us/products/devops/"
+        },
+        {
+          "fact": "The page names Novo Nordisk, Visma, Vodafone and Lumen among its customers.",
+          "url": "https://azure.microsoft.com/en-us/products/devops/"
+        }
+      ]
+    },
+    {
+      "slug": "perforce-helix-core",
+      "name": "Perforce Helix Core",
+      "site": "https://www.perforce.com/products/helix-core",
+      "best_for": "Version control for large game assets",
+      "pricing": "P4 is free for up to 5 users and 20 workspaces; P4 Cloud is listed at 'only $39/user/month' for teams under 100.",
+      "free_plan": "Free",
+      "note": "Perforce Helix Core, also called P4, is a version control platform for code and large digital assets, with exclusive file locking, delta transfers, streams, proxy and edge servers, P4 Code Review and the P4V visual client. P4 is free for up to 5 users and 20 workspaces, and P4 Cloud is listed at only $39 per user per month for teams under 100. Integrations include GitHub, GitLab, Bitbucket, Jenkins, Unity, Unreal Engine, Visual Studio, Jira, Maya and Slack, and the page says it is trusted by 19 of the top 20 AAA game studios.",
+      "sources": [
+        {
+          "fact": "The Perforce product page copyright line reads '© 2026 Perforce Software Inc.'.",
+          "url": "https://www.perforce.com/products/helix-core"
+        },
+        {
+          "fact": "The page describes P4 as a version control platform for code and large digital assets.",
+          "url": "https://www.perforce.com/products/helix-core"
+        },
+        {
+          "fact": "The page says P4 is free for up to 5 users and 20 workspaces, and lists P4 Cloud at 'only $39/user/month' for teams under 100.",
+          "url": "https://www.perforce.com/products/helix-core"
+        },
+        {
+          "fact": "The page names DNEG and Halon Entertainment as customers.",
+          "url": "https://www.perforce.com/products/helix-core"
+        }
+      ]
+    },
+    {
+      "slug": "unity-version-control",
+      "name": "Unity Version Control",
+      "site": "https://unity.com/solutions/version-control",
+      "best_for": "Engine-agnostic VCS with Smart Locks",
+      "pricing": "'Start free, then pay as you go'. The page says it includes a free tier with three free seats and 5 GB-hour of storage; after the fourth user, you pay monthly per seat.",
+      "free_plan": "Free plan",
+      "note": "Unity Version Control is a scalable, engine-agnostic version control and source code management tool for game studios, working with Unity, Unreal and any engine. Features include Smart Locks, easier VCS management in the Hub, speed with large files and binaries, deploy-anywhere support and on-premises seats. Pricing starts free with three free seats and 5 GB-hour of storage, then pay-as-you-go per seat per month after the fourth user. It suits studios that want locking and large-file handling without leaving the Unity tooling ecosystem.",
+      "sources": [
+        {
+          "fact": "The Unity Version Control page describes it as a scalable, engine-agnostic version control and source code management tool for game development studios.",
+          "url": "https://unity.com/solutions/version-control"
+        },
+        {
+          "fact": "The page states the product includes a free tier with three free seats and 5 GB-hour of storage.",
+          "url": "https://unity.com/solutions/version-control"
+        },
+        {
+          "fact": "The page says after the fourth user, customers pay monthly per seat.",
+          "url": "https://unity.com/solutions/version-control"
+        },
+        {
+          "fact": "The page footer copyright names Unity Technologies.",
+          "url": "https://unity.com/solutions/version-control"
+        }
+      ]
+    },
+    {
+      "slug": "anchorpoint",
+      "name": "Anchorpoint",
+      "site": "https://anchorpoint.app/",
+      "best_for": "Git-based version control for 3D files",
+      "pricing": "'Create an account to download your 14-day free trial'; plan names and prices are not stated; a Pricing page is linked.",
+      "free_plan": "Free trial",
+      "note": "Anchorpoint Software GmbH of Koblenz, Germany builds Anchorpoint, a Git-based version control tool for 3D and real-time production files on Windows and macOS. It supports Unreal Engine, Unity and Godot and works with GitHub, GitLab, Azure DevOps and Gitea servers, adding binary support, selective checkout, file locking, large file support, reviews and approvals and Unreal Game Sync for Git. A 14-day free trial is offered and plan prices are not stated; customers named include Supercell, InnoGames and Cipsoft.",
+      "sources": [
+        {
+          "fact": "Anchorpoint Software GmbH is the company name in the homepage footer copyright line.",
+          "url": "https://anchorpoint.app"
+        },
+        {
+          "fact": "The homepage gives its footer address as Florinsmarkt 14, 56068 Koblenz, Germany.",
+          "url": "https://anchorpoint.app"
+        },
+        {
+          "fact": "The homepage describes Anchorpoint as a Git-based version control tool for 3D and real-time production files.",
+          "url": "https://anchorpoint.app"
+        },
+        {
+          "fact": "The homepage offers a 14-day free trial download; plan names and prices are not stated.",
+          "url": "https://anchorpoint.app"
+        }
+      ]
+    },
+    {
+      "slug": "diversion",
+      "name": "Diversion",
+      "site": "https://diversion.dev/",
+      "best_for": "Very large repositories and Perforce migration",
+      "pricing": "No plan prices listed. The homepage says 'Scale up or down as projects change - no annual licensing traps' and offers a 'Free Unreal Engine integration'; the Pricing page was not opened.",
+      "free_plan": "Unknown",
+      "note": "Diversion from Diversion Company, Inc. is a version control and collaboration platform for very large repositories and demanding workflows, with partial and shallow checkouts, smart branching and merging, real-time synchronization, depot-to-repo conversion, GitHub mirroring and a desktop app. It supports Unreal Engine with UGS and Horde, Unity and Perforce migration, plus IDE plugins, CLI and API. No plan prices are listed; the homepage claims costs can be cut by up to 70% versus Perforce as a vendor claim and mentions no annual licensing traps.",
+      "sources": [
+        {
+          "fact": "The Diversion homepage copyright notice reads '(C) 2026 Diversion Company, Inc.'.",
+          "url": "https://diversion.dev"
+        },
+        {
+          "fact": "The homepage describes Diversion as a version control and collaboration platform for very large repositories.",
+          "url": "https://diversion.dev"
+        },
+        {
+          "fact": "The homepage offers a 'Free Unreal Engine integration, officially recommended by Epic' and says 'no annual licensing traps'; no plan prices are listed.",
+          "url": "https://diversion.dev"
+        },
+        {
+          "fact": "The homepage supports Unreal Engine, Unity and Perforce migration, and offers a desktop app, IDE plugins, CLI and API.",
+          "url": "https://diversion.dev"
+        }
+      ]
+    },
+    {
+      "slug": "git-lfs",
+      "name": "Git LFS",
+      "site": "https://git-lfs.com/",
+      "best_for": "Open source large-file extension for Git",
+      "pricing": "Not stated; described as an open source project.",
+      "free_plan": "Open source",
+      "note": "Git LFS is an open source Git extension that keeps large files on a remote server and stores lightweight text pointers in the repository. It runs on Windows, macOS with Intel and Apple Silicon, and Linux x86-64, installable through Homebrew, MacPorts and PackageCloud. Teams keep the same Git workflow, access controls and permissions while gaining more repository space and faster cloning and fetching. Pricing is not stated on the opened page, and it is an extension to pair with a Git host rather than a replacement hosting service.",
+      "sources": [
+        {
+          "fact": "The Git LFS homepage describes it as an open source Git extension for keeping large files on a remote server.",
+          "url": "https://git-lfs.com"
+        },
+        {
+          "fact": "The page lists support for Windows, macOS (Intel and Apple Silicon) and Linux (x86-64).",
+          "url": "https://git-lfs.com"
+        },
+        {
+          "fact": "The page says Git LFS keeps the same Git workflow and access controls while adding more repository space and faster cloning.",
+          "url": "https://git-lfs.com"
+        },
+        {
+          "fact": "Pricing is not stated on the opened page.",
+          "url": "https://git-lfs.com"
+        }
+      ]
+    },
+    {
+      "slug": "fork",
+      "name": "Fork",
+      "site": "https://git-fork.com/",
+      "best_for": "Desktop Git client for Mac and Windows",
+      "pricing": "$59.99 for each platform, with a 'free evaluation' option.",
+      "free_plan": "Free trial",
+      "note": "Fork is a Git client for Mac OS X 10.11 and later and Windows 7 and later, with interactive rebase, merge conflict tools, image diffs, GitHub notifications, Git LFS and submodule support. It costs $59.99 for each platform and offers a free evaluation option. Studios whose developers prefer a graphical client over the command line can add it on top of GitHub, GitLab or Bitbucket, especially when designers and artists need to inspect branches and review visual changes.",
+      "sources": [
+        {
+          "fact": "The Fork homepage describes it as a fast and friendly Git client for Mac and Windows.",
+          "url": "https://git-fork.com"
+        },
+        {
+          "fact": "The homepage shows a price of $59.99 for each platform, with a 'free evaluation' option.",
+          "url": "https://git-fork.com"
+        },
+        {
+          "fact": "The homepage lists Mac (OS X 10.11+) and Windows (Windows 7+) as supported platforms.",
+          "url": "https://git-fork.com"
+        },
+        {
+          "fact": "The homepage features Interactive Rebase, Merge Conflicts, Image Diffs and GitHub Notifications.",
+          "url": "https://git-fork.com"
+        }
+      ]
+    },
+    {
+      "slug": "sourcetree",
+      "name": "Sourcetree",
+      "site": "https://www.sourcetreeapp.com/",
+      "best_for": "Free Atlassian Git client",
+      "pricing": "Homepage: 'Download Sourcetree for free'; no paid tiers are described on the opened page.",
+      "free_plan": "Free",
+      "note": "Sourcetree from Atlassian is a free Git graphical client for Windows and Mac that also works with Mercurial, with Git Large File Support, git-flow, submodules, interactive rebase, local commit search and a remote repository manager. Its homepage says Download Sourcetree for free, and no paid tiers are described there, though Sourcetree for Windows Enterprise is listed as a product. A studio can give every developer a free client at no per-seat cost and pair it with any Git host.",
+      "sources": [
+        {
+          "fact": "The Sourcetree homepage describes it as a free Git graphical client for Windows and Mac.",
+          "url": "https://www.sourcetreeapp.com"
+        },
+        {
+          "fact": "The footer copyright reads '© 2026 Atlassian'.",
+          "url": "https://www.sourcetreeapp.com"
+        },
+        {
+          "fact": "The homepage says 'Download Sourcetree for free'.",
+          "url": "https://www.sourcetreeapp.com"
+        },
+        {
+          "fact": "The homepage lists Git Large File Support, Git-flow and submodule support among its features.",
+          "url": "https://www.sourcetreeapp.com"
+        }
+      ]
+    },
+    {
+      "slug": "subversion",
+      "name": "Subversion",
+      "site": "https://subversion.apache.org/",
+      "best_for": "Apache open source version control",
+      "pricing": "Not stated; Subversion is an open source project.",
+      "free_plan": "Open source",
+      "note": "Apache Subversion is an open source version control system developed as a project of the Apache Software Foundation and licensed under the Apache License, Version 2.0. The homepage links to a features section but does not list features in the opened record, and pricing is not stated because it is open source. It fits teams with an existing Subversion history or a preference for a centralized version control model, though the record provides little detail to compare its current capabilities.",
+      "sources": [
+        {
+          "fact": "The Subversion homepage describes it as an open source version control system.",
+          "url": "https://subversion.apache.org"
+        },
+        {
+          "fact": "The page says Subversion is developed as a project of the Apache Software Foundation.",
+          "url": "https://subversion.apache.org"
+        },
+        {
+          "fact": "The footer states the Apache License, Version 2.0.",
+          "url": "https://subversion.apache.org"
+        },
+        {
+          "fact": "Pricing is not stated on the opened page.",
+          "url": "https://subversion.apache.org"
+        }
+      ]
+    }
+  ],
+  "how_to_pick": "Begin with what you store: code, or code plus large art assets. For code and CI/CD, GitHub, Bitbucket and Azure DevOps are the closest general-purpose alternatives, with Bitbucket publishing per-user prices and a five-user free tier. For large binaries and engine workflows, compare Perforce Helix Core, Unity Version Control, Anchorpoint and Diversion on locking, hosting and migration. Git LFS adds large-file handling to any Git host, while Fork and Sourcetree are desktop clients and Subversion is a different version control system. Check migration cost and engine compatibility before moving a project.",
+  "faqs": [
+    {
+      "q": "Is GitLab free?",
+      "a": "GitLab lists a Free tier at $0 per user per month with no credit card required. The free tier includes five users per top-level group, 400 compute minutes per month and 10 GiB of storage. Premium is $29 per user per month billed annually and Ultimate has custom pricing with a Contact us option. Teams needing more seats or compute should calculate the paid tier before committing."
+    },
+    {
+      "q": "Which alternatives publish per-user prices?",
+      "a": "Bitbucket Cloud is free for up to 5 users with unlimited public and private repositories, paid plans are $3.65 and $8 per user per month, and Bitbucket Server starts at $10 for ten users. Perforce P4 is free for up to 5 users and 20 workspaces, with P4 Cloud listed at $39 per user per month for teams under 100. Fork costs $59.99 for each platform, and Unity Version Control offers three free seats and 5 GB-hour of storage."
+    },
+    {
+      "q": "Which tools suit large game assets and 3D files?",
+      "a": "Perforce Helix Core is a version control platform for code and large digital assets with exclusive file locking, delta transfers, streams and proxy servers, and integrations covering GitHub, GitLab, Bitbucket, Jenkins, Unity, Unreal Engine, Visual Studio, Jira, Maya and Slack. Anchorpoint is a Git-based tool for 3D and real-time production files on Windows and macOS supporting Unreal Engine, Unity and Godot. Diversion targets very large repositories with partial and shallow checkouts and Perforce migration."
+    },
+    {
+      "q": "What does Anchorpoint cost?",
+      "a": "Anchorpoint offers a 14-day free trial download, and plan names and prices are not stated on the opened page, though a Pricing page is linked. It is developed by Anchorpoint Software GmbH in Koblenz, Germany, and works with GitHub, GitLab, Azure DevOps and Gitea as Git servers. Customers named on the homepage include Supercell, InnoGames and Cipsoft. Request a quote or check the pricing page for current seat costs."
+    },
+    {
+      "q": "Is there a free Git client for game developers?",
+      "a": "Sourcetree from Atlassian is a free Git graphical client for Windows and Mac with Git Large File Support, git-flow, submodules, interactive rebase, local commit search and a remote repository manager. Fork is another client for Mac and Windows with interactive rebase, merge conflict tools, image diffs and Git LFS, priced at $59.99 per platform with a free evaluation. Git LFS itself is an open source Git extension that keeps large files on a remote server."
+    }
+  ]
+}

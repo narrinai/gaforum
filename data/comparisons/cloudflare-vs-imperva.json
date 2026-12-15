@@ -1,0 +1,167 @@
+{
+  "slug": "cloudflare-vs-imperva",
+  "a": "cloudflare",
+  "b": "imperva",
+  "a_name": "Cloudflare",
+  "b_name": "Imperva",
+  "a_site": "https://cloudflare.com/",
+  "b_site": "https://imperva.com/",
+  "category": "best-ddos-protection-for-game-servers",
+  "title": "Cloudflare vs Imperva: Network Security for Game Servers in 2026",
+  "description": "Cloudflare pairs its global network and Workers billing with WAF, bot mitigation and CDN; Imperva sells DDoS, WAF and API security with free trial buttons.",
+  "published": "2026-12-15",
+  "intro": "Cloudflare and Imperva both sit in front of web traffic and can absorb or filter attacks, but the opened pages read differently. Cloudflare's homepage leads with Workers and a global network, then lists DNS, CDN, WAF, load balancing, rate limiting and bot mitigation. Imperva identifies itself as a cybersecurity company offering application, API and data security products, with DDoS protection named first among its security tools. Neither page publishes plan prices.",
+  "verdict": "Cloudflare is the natural fit when you want edge security and delivery on the same network as serverless code and other developer services, billed by usage with CPU-time pricing for Workers. Imperva is worth a quote when the requirement is a security-focused vendor with DDoS, WAF, bot protection and API security in one portfolio. Since both hide rates, run the same attack and latency test against a quote from each.",
+  "pick_a": "Pick Cloudflare if you want one global network for DNS, CDN, WAF, rate limiting and bot mitigation, plus the option to run serverless code in Workers and pay by consumption as you grow.",
+  "pick_b": "Pick Imperva if you want a dedicated security vendor covering application, API and data protection, with DDoS, DNS and WAF products and a free trial or free start option to evaluate.",
+  "rows": [
+    {
+      "label": "Company and HQ",
+      "a": "Not stated in the pages checked",
+      "b": "Imperva, Inc.; location not given in the pages checked"
+    },
+    {
+      "label": "Positioning",
+      "a": "Global network platform featuring Workers serverless, with network security and delivery services",
+      "b": "Cybersecurity company offering application, API and data security products"
+    },
+    {
+      "label": "Pricing model",
+      "a": "Usage-based, pay for what you use",
+      "b": "Not stated in the pages checked"
+    },
+    {
+      "label": "Entry price or terms",
+      "a": "CPU-time billing for Workers rather than wall-clock time; plan prices not on the opened home page",
+      "b": "Start for Free and Free Trial buttons shown; no prices stated"
+    },
+    {
+      "label": "Free option",
+      "a": "Unknown from the opened home page",
+      "b": "Free trial"
+    },
+    {
+      "label": "Security products named",
+      "a": "WAF, bot mitigation, rate limiting",
+      "b": "DDoS Protection, DNS Protection, Web Application Firewall, Advanced Bot Protection, Unified API Security Platform"
+    },
+    {
+      "label": "Delivery and network",
+      "a": "DNS, CDN, Load Balancing on a global network of data centers",
+      "b": "Content Delivery Network listed alongside security products"
+    },
+    {
+      "label": "Developer services",
+      "a": "Workers, Containers, Durable Objects, R2, D1, KV, Workers AI",
+      "b": "Not named on the opened home page"
+    },
+    {
+      "label": "Main strength",
+      "a": "Security and delivery integrated with a developer platform",
+      "b": "Dedicated application, API and data security portfolio"
+    },
+    {
+      "label": "Main limit",
+      "a": "No plan prices on the opened page; billing depends on usage",
+      "b": "No published prices or package tiers on the opened page"
+    },
+    {
+      "label": "Best for",
+      "a": "Teams wanting edge security next to serverless tooling",
+      "b": "Security-led buyers wanting DDoS and API protection"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "What the home pages lead with",
+      "text": [
+        "Cloudflare's homepage opens on Workers, a serverless platform that runs code across its global network of data centers, and lists languages including JavaScript, TypeScript, Python, Rust and WASM. The same page lists network services such as DNS, CDN, WAF, Load Balancing, Rate Limiting and Bot Mitigation.",
+        "Imperva's homepage title identifies Imperva, Inc. as a cybersecurity company offering application, API and data security products. Its product list names DDoS Protection, DNS Protection and Web Application Firewall. Put simply, one page sells a network that includes security, and the other sells security products that include network delivery."
+      ]
+    },
+    {
+      "h2": "Price visibility",
+      "text": [
+        "Cloudflare states that pricing is pay for what you use and that Workers billing is based on CPU time rather than wall-clock time. That is a meaningful detail for long-lived connections that spend time waiting, because the meter follows compute. The opened homepage does not show plan prices and points to a See what it costs link on a plans page.",
+        "Imperva shows Start for Free and Free Trial buttons but states no prices on its homepage. The record does not explain what either button includes. When comparing quotes, ask both vendors to price the same floor: a base volume of clean traffic, a peak event, and one sustained layer 4 or layer 7 attack."
+      ]
+    },
+    {
+      "h2": "Matching products to game threats",
+      "text": [
+        "For game servers, the attack surface usually combines a web login or storefront with API endpoints and real-time traffic. Cloudflare's listed tools cover WAF, rate limiting and bot mitigation in front of the network, and its developer products can host API logic close to players. Imperva lists a Unified API Security Platform, Advanced Bot Protection and DDoS Protection, which maps directly to an API-heavy game backend.",
+        "Neither record provides attack capacity figures, scrubbing center counts or latency measurements, so do not infer them from product names. Ask for published network details, the mitigation time commitment in the contract and the escalation path during a live incident."
+      ]
+    },
+    {
+      "h2": "Trial setup and exit terms",
+      "text": [
+        "Imperva offers Start for Free and Free Trial buttons. Cloudflare's opened page does not state a free plan, which does not prove none exists but means the trial terms have to be confirmed. Before routing production DNS or game traffic through either provider, test a staging domain and measure how quickly rules propagate.",
+        "Also agree on what happens if you leave. DNS records, WAF rulesets and rate-limit policies should be exportable in a documented format, and the contract should state how traffic moves back to origin. Ask both vendors for a sample incident report and for the customer references closest to your game genre and region."
+      ]
+    },
+    {
+      "h2": "Which vendor fits which team",
+      "text": [
+        "A studio already using Cloudflare for DNS or a CDN gains little from adding a second edge vendor; consolidating WAF, bot mitigation and rate limiting there keeps rules and logs together. A studio running serverless workloads can also keep code and protection on one bill, with CPU-time pricing for Workers.",
+        "A studio whose security team already manages application and API security tools may prefer Imperva's focused portfolio and named enterprise customers. The records show no game-specific customers for either vendor, so ask for references from game or real-time service operators before treating either as proven for multiplayer workloads."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do Cloudflare or Imperva publish DDoS pricing?",
+      "a": "Neither opened page states prices. Cloudflare says pricing is pay for what you use with CPU-time billing for Workers, and points to a plans page not opened in this check. Imperva shows Start for Free and Free Trial buttons without amounts. Request a written quote for the same traffic profile from both."
+    },
+    {
+      "q": "Does Cloudflare include a WAF?",
+      "a": "Yes. Cloudflare's homepage lists WAF, Bot Mitigation, Rate Limiting, DNS, CDN and Load Balancing among its network services. It also leads with Workers, Containers, Durable Objects, R2, D1, KV and Workers AI as products on the same platform. Which features belong to which plan is not shown on the opened page."
+    },
+    {
+      "q": "What does Imperva offer for APIs?",
+      "a": "Imperva's homepage lists a Unified API Security Platform alongside DDoS Protection, DNS Protection, Web Application Firewall and Advanced Bot Protection. Its title describes application, API and data security products. The page does not detail schema discovery, rate limiting or authentication controls, so ask for technical documentation."
+    },
+    {
+      "q": "Can I start Imperva for free?",
+      "a": "Imperva's homepage displays Start for Free and Free Trial buttons. It does not state what the free tier includes, how long a trial lasts or whether it covers DDoS protection rather than web application firewall. Confirm those terms with sales before planning a test."
+    },
+    {
+      "q": "Which one is better for a multiplayer game backend?",
+      "a": "Cloudflare brings edge delivery, DNS, rate limiting and bot mitigation plus serverless Workers on one network. Imperva brings a dedicated security portfolio with DDoS protection and API security. The better fit depends on whether you want one platform for delivery and security or a specialist security vendor, and on the quote each returns."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Cloudflare's homepage describes Cloudflare Workers as a serverless platform that runs code across Cloudflare's global network of data centers.",
+      "url": "https://cloudflare.com"
+    },
+    {
+      "fact": "The homepage lists network services including DNS, CDN, WAF, Load Balancing, Rate Limiting and Bot Mitigation.",
+      "url": "https://cloudflare.com"
+    },
+    {
+      "fact": "The homepage states pricing is 'Pay for What You Use', with CPU-time based billing rather than wall-clock time.",
+      "url": "https://cloudflare.com"
+    },
+    {
+      "fact": "Plan prices are not shown on the opened homepage; a 'See what it costs' link points to a plans page.",
+      "url": "https://cloudflare.com"
+    },
+    {
+      "fact": "Imperva's homepage title identifies the company as Imperva, Inc., a cybersecurity company offering application, API and data security products.",
+      "url": "https://imperva.com"
+    },
+    {
+      "fact": "The homepage lists DDoS Protection, DNS Protection and Web Application Firewall among its products.",
+      "url": "https://imperva.com"
+    },
+    {
+      "fact": "The homepage shows 'Start for Free' and 'Free Trial' buttons; no prices are stated.",
+      "url": "https://imperva.com"
+    },
+    {
+      "fact": "The homepage names Tower, Smallpdf, Discovery Inc. and Banco Popular Dominicano among its customers.",
+      "url": "https://imperva.com"
+    }
+  ]
+}

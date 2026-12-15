@@ -1,0 +1,201 @@
+{
+  "slug": "how-to-choose-a-game-web-shop-and-payment-provider",
+  "title": "How to Choose a Game Web Shop and Payment Provider in 2026",
+  "description": "Choose a game web shop and payment provider by merchant-of-record role, payment coverage, checkout features, pricing model and refund and fraud terms.",
+  "kind": "Playbook",
+  "topic": "Game development",
+  "published": "2026-12-15",
+  "intro": "A game web shop and payment provider lets a studio sell games, currency or in-game items directly to players and collect the money. The market includes game commerce platforms such as Xsolla, Tebex and Appcharge, merchant-of-record services such as Paddle, FastSpring and Coda, and payment providers such as Adyen, Nuvei, Paymentwall, Boku and Stripe. They differ in who is merchant of record, which payment methods are covered, what checkout features ship with the service and how the fees are quoted.",
+  "key_takeaways": [
+    "Decide first whether you want a merchant of record that takes on tax and compliance or a payment provider that leaves those duties with your company.",
+    "Match the provider to the games and platforms you sell: mobile in-game items, PC web stores and downloadable games need different checkout features.",
+    "List the regions and payment methods your players actually use, then request a coverage document rather than relying on headline counts.",
+    "Ask for the full fee schedule, including payment method fees, currency conversion, refunds and chargebacks.",
+    "Check who handles fraud, chargebacks, tax and customer support before you compare headline rates."
+  ],
+  "sections": [
+    {
+      "h2": "Understand the role each provider plays",
+      "paras": [
+        "The first question is who stands between your studio and the payment networks. A merchant of record sells to the customer on its own account and handles tax and compliance. Paddle describes itself as a merchant of record platform for SaaS and apps covering billing, checkout, subscriptions, tax and compliance. FastSpring describes itself as a full-stack digital commerce platform operating as merchant of record, and its merchant-of-record model covers global payments, tax and compliance. Appcharge is a direct-to-consumer payments platform for mobile games with merchant of record named among its features, and Coda lists Merchant of Record among its capabilities.",
+        "The other group provides payment processing and infrastructure while your company remains merchant of record. Adyen calls itself a fintech platform for enterprises running payments, data and financial products on one platform. Nuvei is a global payments infrastructure provider covering pay-ins, payouts, acquiring, bank transfers and payment orchestration. Stripe is a financial services platform that helps businesses accept payments, build billing models and move money. Paymentwall provides credit card processing and local payment methods, and Boku runs a network of local payment methods plus subscription bundling."
+      ]
+    },
+    {
+      "h2": "Match the commerce product to your game platform",
+      "paras": [
+        "Mobile games usually need branded web stores and direct-to-consumer checkout. Appcharge helps mobile game publishers sell in-game items directly to players through branded web stores, global payments and gamified offers, with personalized web stores, in-app payment links, a self-optimized checkout, a mobile payments SDK and subscriptions. Xsolla lists Web Shop, Xsolla Pay, Publishing Suite, Xsolla SDK, LiveOps and Offerwall among its products, and says its Web Shop lets studios keep up to 95% of each sale. Tebex lists Webstores, Checkout, Store Protection, D2C, server monetization and operations for game monetization.",
+        "PC and community game stores need different details, especially if you sell in-game items on servers or bundles and subscriptions. FastSpring lists a Video Games use case for selling video games or in-game items direct to consumers. Paddle says its product is purpose-built for SaaS and apps and lists customer stories including Nexus Mods and HubX. Stripe lists Checkout, Billing, Subscriptions, Tax, Invoicing and Payouts. Coda offers Codapay payments, Coda Links, Coda Webstore, Coda Distribution and consumer platforms, with a distribution network that reaches more than 380 million consumers according to its homepage."
+      ]
+    },
+    {
+      "h2": "Compare payment coverage by the markets you sell in",
+      "paras": [
+        "Headline coverage numbers are vendor statements and count different things. Xsolla's About page says its solutions work in 200+ geographies with 1000+ payment methods and 130+ currencies. Tebex states 130+ payment methods and 70+ countries on its homepage. Appcharge states 500+ payment methods and 100+ currencies, and also names merchant of record on its homepage. Adyen states 150+ currencies and 200+ local payment methods. Nuvei says it offers over 720 payment options. Paymentwall describes credit card processing and local payment methods in 200 countries and territories, and says more than 150 local payment methods are available through one API.",
+        "Boku focuses on local payment methods and carrier billing, stating 200+ local payment methods in 40+ markets and live payment methods in 60+ countries, with 7B+ consumer accounts reachable according to its homepage. It also lists Bundling as a product, which pairs subscriptions with distribution partners. Stripe states 135+ currencies and payment methods and US$1.9tn in payments volume processed in 2025 on its homepage. Turn these figures into a matrix of your own top ten markets and ask each provider to confirm card, wallet and local method support, settlement currency and payout timing."
+      ]
+    },
+    {
+      "h2": "Check checkout, subscriptions and store protection features",
+      "paras": [
+        "Payment coverage alone will not run a store. Tebex lists Checkout and Store Protection alongside webstores and operations, which matters if you sell digital items in communities where fraud and chargebacks are common. Paddle lists Checkout, Subscriptions, Payments, Invoicing, Fraud protection and Retention tools. FastSpring lists Merchant of Record, global online payments, subscription management, checkout, tax compliance, digital invoicing and affiliate marketing. Stripe lists online payments, Checkout, Billing, Subscriptions, Tax, Invoicing and Payouts.",
+        "Nuvei lists fraud and risk management, chargeback resolution and payment orchestration alongside pay-ins, payouts and global acquiring. Adyen lists accepting payments, sending payouts globally, in-person payments, Adyen for Platforms and intelligent money movement. Boku lists online payments and bundling, plus wallets and direct carrier billing through a single API. Ask for a sandbox and road-test a purchase, subscription renewal, refund and failed payment. A smooth checkout in a demo can hide weak subscription handling or a manual dispute process."
+      ]
+    },
+    {
+      "h2": "Put the pricing into one comparable schedule",
+      "paras": [
+        "Only a few vendors show enough on their opened pages to compare directly. Adyen prices per transaction with a fixed processing fee plus a fee set by the payment method, and the pricing page says there are no setup or monthly fees, with other products priced separately. Coda's pricing page lists standard transaction rates starting from 1% per transaction, 5% per transaction and a flat 15% per transaction, with custom pricing and volume discounts for companies expecting at least $100K USD of volume per month. FastSpring's pricing page headline says one flat rate with no hidden fees, without a figure in the captured text.",
+        "Several others require a quote. Xsolla's pricing URL does not show a price list and leads to a contact form, though its homepage says its tools launch with no upfront costs. Tebex offers Talk to sales and Open Account, with no price stated. Appcharge does not state pricing on the opened pages; its pricing URL returned 404 and the site uses contact forms. Paddle's pricing page says it shows fees and offers a custom enterprise quote, but the fee figures were not in the captured text. Nuvei, Paymentwall and Boku direct visitors to sales or an expert, and Stripe's Pricing and Fees page lists card processing fees, pricing models and pay-as-you-go fees without figures in the captured text.",
+        "When quotes arrive, normalize them to the same model: revenue share or processing percentage, fixed fee per transaction, currency conversion mark-up, payout fee, refund fee, chargeback fee, monthly minimum and any platform fee for the web store. Also ask who receives the money and when, and whether the quote assumes a minimum monthly volume."
+      ]
+    },
+    {
+      "h2": "Settle merchant-of-record duties and tax",
+      "paras": [
+        "If a provider acts as merchant of record, it usually takes responsibility for sales tax and compliance. Paddle, FastSpring, Appcharge and Coda all name merchant of record or tax and compliance among their offerings. That reduces the tax registrations your studio handles, but it also means the customer relationship and refund policy follow the provider's rules. Stripe lists Tax as a feature and Paddle lists tax and compliance, so ask exactly which jurisdictions are covered and who files returns.",
+        "Coda's pricing page also shows that rates can vary by service level, with a standard rate starting from 1%, another at 5% and a flat 15% rate. Ask which product maps to which rate. For a studio selling in several currencies, confirm conversion costs and whether the player is charged in local currency. Do not assume a lower headline rate is cheaper until refunds, chargebacks and conversions are included."
+      ]
+    },
+    {
+      "h2": "Review fraud, chargebacks and customer support",
+      "paras": [
+        "Digital goods are exposed to friendly fraud and stolen payment methods. Nuvei lists fraud and risk management and chargeback resolution among its features, while Tebex names Store Protection as a product. Paddle and FastSpring include fraud protection and tax compliance in their merchant-of-record stacks. Ask who investigates a disputed transaction, who responds to the player and how a studio can see the evidence and the outcome.",
+        "Support during launches matters as much as day-to-day support. Xsolla says its solutions work across 200+ geographies; Paymentwall lists a Global HQ in San Francisco and plugins for Shopify, WooCommerce and Magento; Boku's homepage notes a July 2026 press item describing it as listed on AIM under the ticker BOKU. These are vendor facts, not guarantees of support quality, so ask for named escalation contacts and hours that cover your live regions."
+      ]
+    },
+    {
+      "h2": "Run a test purchase before signing",
+      "paras": [
+        "Use a sandbox or test account in your own storefront and exercise the flows your players will use. If the vendor only offers a contract after a sales call, ask for a pilot period or a limited test environment in writing."
+      ],
+      "list": [
+        "Buy one item in each of your top three currencies and confirm the price, tax display and receipt.",
+        "Start a subscription, renew it once and cancel it from both the player side and the studio dashboard.",
+        "Issue a full and a partial refund and check how the transaction appears in reports and payouts.",
+        "Force a failed payment and verify retry messages and dunning behavior.",
+        "Trigger a chargeback or dispute in the test environment and record who handles the response.",
+        "Check the web store on a phone browser, including the payment method list shown in each target country.",
+        "Export transactions, refunds and payout reports in a format your finance team can reconcile."
+      ],
+      "ordered": true,
+      "after": [
+        "A pilot that includes refunds and disputes tells you more than a checkout demo. Compare the effort your team spends on exceptions with the fee schedule, and confirm the provider can support your launch calendar."
+      ]
+    },
+    {
+      "h2": "Ask for these contract details in writing",
+      "paras": [
+        "Because several vendors publish no rates, the written quote and contract are the main comparison documents. Send the same questions to every shortlisted provider."
+      ],
+      "list": [
+        "Who is merchant of record, and which taxes and filings does the provider handle?",
+        "What is the full fee schedule per payment method, currency and product?",
+        "Which geographies, currencies and payment methods are supported at launch, and what is the settlement cycle?",
+        "Who owns the player account and purchase data, and how do you export it?",
+        "What are the refund, chargeback and dispute policies, and who pays for losses?",
+        "What uptime or support commitment applies during a launch, and what is the escalation path?",
+        "What happens to subscriptions, stored payment tokens and downloadable content if the contract ends?"
+      ],
+      "ordered": false
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between a merchant of record and a payment provider?",
+      "a": "A merchant of record sells to the customer and takes on tax, compliance and often fraud and support duties. Paddle, FastSpring, Appcharge and Coda name merchant of record among their offerings. A payment provider processes the payment while your company remains merchant of record; Adyen, Nuvei, Paymentwall, Stripe and Boku sit closer to that model. The choice affects how much tax administration and dispute work your studio keeps in-house."
+    },
+    {
+      "q": "Which providers publish their fees?",
+      "a": "Adyen publishes a per-transaction model with a fixed processing fee plus a fee set by the payment method, and says there are no setup or monthly fees. Coda lists standard transaction rates starting from 1% per transaction, 5% per transaction and a flat 15% per transaction, with custom pricing for at least $100K USD monthly volume. FastSpring says it charges one flat rate with no hidden fees. Xsolla, Tebex, Appcharge, Nuvei, Paymentwall and Boku mostly direct buyers to sales."
+    },
+    {
+      "q": "Which platform handles mobile game web stores?",
+      "a": "Appcharge is built for mobile game publishers selling in-game items through branded web stores, with in-app payment links, a mobile payments SDK, subscriptions and merchant of record. Xsolla names Web Shop, Xsolla Pay and Xsolla SDK among its products and says Web Shop lets studios keep up to 95% of each sale. Tebex provides webstores, checkout and store protection. Compare how each handles mobile checkout, local payments and the rules of the app stores you publish on."
+    },
+    {
+      "q": "What coverage do payment providers claim?",
+      "a": "Figures are vendor statements and count different things. Xsolla states 200+ geographies, 1000+ payment methods and 130+ currencies. Tebex states 130+ payment methods and 70+ countries. Appcharge states 500+ payment methods and 100+ currencies. Adyen states 150+ currencies and 200+ local payment methods. Nuvei says over 720 payment options. Paymentwall states 200 countries and territories and more than 150 local payment methods. Boku states 200+ local payment methods in 40+ markets. Stripe states 135+ currencies and payment methods. Validate against your own top markets."
+    },
+    {
+      "q": "How should a PC game studio choose between Paddle, FastSpring and Stripe?",
+      "a": "Paddle and FastSpring describe themselves as merchant of record, which shifts tax and compliance duties to the provider, and Paddle lists fraud protection and retention tools while FastSpring lists a Video Games use case and affiliate marketing. Stripe lists Checkout, Billing, Subscriptions, Tax, Invoicing and Payouts as a financial services platform, with processing fees on its pricing page. If your team has tax and compliance capacity, a payment platform may fit; if not, a merchant-of-record model reduces that workload."
+    },
+    {
+      "q": "What data and reporting questions should we ask?",
+      "a": "Ask who owns the player account and purchase records, whether transaction and payout data can be exported, and how refunds and chargebacks appear in reports. For subscriptions, confirm how stored payment methods can be migrated if you change providers. Because several vendors offer web stores and merchant-of-record services, the split between your game account system, the web store and the payment provider should be drawn on paper before launch."
+    }
+  ],
+  "related_categories": [
+    "best-game-payment-and-web-shop-platforms",
+    "best-game-publishing-platforms",
+    "best-mobile-game-ad-networks-and-mediation"
+  ],
+  "related_guides": [
+    "how-to-price-and-publish-a-game-on-multiple-stores",
+    "how-to-pick-a-game-monetization-stack",
+    "how-to-plan-a-game-liveops-calendar"
+  ],
+  "sources": [
+    {
+      "title": "Xsolla homepage",
+      "url": "https://www.xsolla.com/",
+      "publisher": "Xsolla"
+    },
+    {
+      "title": "Xsolla About",
+      "url": "https://xsolla.com/about-us",
+      "publisher": "Xsolla"
+    },
+    {
+      "title": "Tebex homepage",
+      "url": "https://www.tebex.io/",
+      "publisher": "Tebex"
+    },
+    {
+      "title": "Paddle homepage",
+      "url": "https://www.paddle.com/",
+      "publisher": "Paddle.com Market Limited"
+    },
+    {
+      "title": "Appcharge homepage",
+      "url": "https://www.appcharge.com/",
+      "publisher": "Appcharge"
+    },
+    {
+      "title": "Adyen pricing",
+      "url": "https://www.adyen.com/pricing",
+      "publisher": "Adyen"
+    },
+    {
+      "title": "Nuvei homepage",
+      "url": "https://www.nuvei.com/",
+      "publisher": "Nuvei"
+    },
+    {
+      "title": "Paymentwall homepage",
+      "url": "https://www.paymentwall.com/",
+      "publisher": "Paymentwall"
+    },
+    {
+      "title": "Boku homepage",
+      "url": "https://www.boku.com/",
+      "publisher": "Boku"
+    },
+    {
+      "title": "Coda pricing",
+      "url": "https://www.coda.co/pricing/",
+      "publisher": "Coda"
+    },
+    {
+      "title": "FastSpring pricing",
+      "url": "https://fastspring.com/pricing/",
+      "publisher": "FastSpring"
+    },
+    {
+      "title": "Stripe pricing",
+      "url": "https://stripe.com/en-nl/pricing",
+      "publisher": "Stripe"
+    }
+  ]
+}

@@ -331,7 +331,7 @@ def main():
         sitemaps(); print('sitemaps written'); return
     allv = []
     for en in PLAN:
-        allv += collect_page(en, with_segments=False)
+        allv += collect_page(en, with_segments=True)
     allv = list(dict.fromkeys(allv))
     for lang in LANGS:
         STORE = load_store(lang)

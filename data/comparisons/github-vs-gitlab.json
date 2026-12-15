@@ -1,0 +1,167 @@
+{
+  "slug": "github-vs-gitlab",
+  "a": "github",
+  "b": "gitlab",
+  "a_name": "GitHub",
+  "b_name": "GitLab",
+  "a_site": "https://github.com/",
+  "b_site": "https://gitlab.com/",
+  "category": "best-version-control-for-game-development",
+  "title": "GitHub vs GitLab: Code Hosting for Game Studios in 2026",
+  "description": "GitHub sells repository hosting with Copilot, Actions and security features behind a trial; GitLab publishes a free tier and $29 per user monthly Premium.",
+  "published": "2026-12-15",
+  "intro": "GitHub and GitLab both host Git repositories and run pipelines around them, yet their public pages give buyers very different amounts of commercial detail. GitHub describes repository hosting, code review and collaboration, with Copilot, Actions and security products attached. GitLab presents itself as an intelligent orchestration platform for DevSecOps and publishes a Free tier, a $29 per user monthly Premium tier and custom Ultimate pricing. The decision comes down to workflow breadth and how much price transparency you need.",
+  "verdict": "GitLab is easier to budget because the Free and Premium prices and Free-tier limits are public. GitHub is the stronger ecosystem play if your studio leans on Copilot, Actions, Codespaces and GitHub Advanced Security, though plan prices were not on the opened page. Either can host a game repository; pick the one whose pipeline and security tooling your team will actually use.",
+  "pick_a": "Pick GitHub if you want repository hosting and review tightly integrated with Copilot, Actions, Codespaces and code security features, and you are comfortable requesting written plan pricing from the vendor.",
+  "pick_b": "Pick GitLab if you want development, security and operations inside one DevSecOps application with a published per-user price and a free tier your team can test right away today.",
+  "rows": [
+    {
+      "label": "Company and HQ",
+      "a": "GitHub, Inc.; location not given in the pages checked",
+      "b": "GitLab, Inc.; location not given in the pages checked"
+    },
+    {
+      "label": "Positioning",
+      "a": "Repository hosting, code review and collaboration",
+      "b": "Intelligent orchestration platform for DevSecOps"
+    },
+    {
+      "label": "Pricing model",
+      "a": "Not stated in the pages checked",
+      "b": "Per user per month"
+    },
+    {
+      "label": "Entry price or terms",
+      "a": "Plan prices not stated; homepage links See plans and pricing and offers Start Enterprise free trial",
+      "b": "Free at $0 per user/month; Premium $29 per user/month billed annually; Ultimate custom via Contact us"
+    },
+    {
+      "label": "Free option",
+      "a": "Free trial, per the homepage button",
+      "b": "Free tier with 5 users per top-level group, 400 compute minutes per month and 10 GiB storage"
+    },
+    {
+      "label": "Headline features",
+      "a": "Copilot, Actions, Code Security, Codespaces, GitHub CLI, GitHub Advanced Security",
+      "b": "Static Application Security Testing, Advanced CI/CD, Team Project Management, SLA Management, Compliance and Governance"
+    },
+    {
+      "label": "Hosting and operations",
+      "a": "Repository hosting and collaboration on the GitHub platform",
+      "b": "Hosted and managed by GitLab, Inc., according to its pricing FAQ"
+    },
+    {
+      "label": "Named customers",
+      "a": "Duolingo, FedEx, American Airlines, Postmates and Mercado Libre",
+      "b": "NVIDIA, Barclays, Lockheed Martin, Thales, Ericsson and Deutsche Telekom"
+    },
+    {
+      "label": "Main strength",
+      "a": "Broad developer tooling around repositories",
+      "b": "Single application covering code, CI/CD, security and governance"
+    },
+    {
+      "label": "Main limit",
+      "a": "No plan prices on the opened page",
+      "b": "Free tier caps users and compute minutes"
+    },
+    {
+      "label": "Best for",
+      "a": "Teams centered on GitHub collaboration tools",
+      "b": "Teams wanting an end-to-end DevSecOps platform"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "What the pricing pages reveal",
+      "text": [
+        "GitLab's pricing page gives three tiers with clear terms: Free at $0 per user/month with no credit card required, Premium at $29 per user/month billed annually, and Ultimate at custom pricing with a Contact us option. Its notable limits on the Free tier are five users per top-level group, 400 compute minutes per month and 10 GiB storage.",
+        "GitHub's homepage offers Start Enterprise free trial and links to See plans and pricing, but the plan prices are not stated in the opened page. That makes GitHub harder to model from public information. Ask GitHub for a written quote at your current seat count and at a 12-month forecast, including whether Copilot, Codespaces and Advanced Security are separate line items."
+      ]
+    },
+    {
+      "h2": "Pipeline and security scope",
+      "text": [
+        "GitLab names Advanced CI/CD, Static Application Security Testing, Application Security Testing, Team Project Management, SLA Management, and Compliance and Governance. The company describes the product as an orchestration platform for DevSecOps that combines development, security and operations in one application, which suits studios that want audits and controls in the same place as code.",
+        "GitHub's feature list centers on Copilot, Actions, Code Security, Codespaces, GitHub CLI and GitHub Advanced Security. For game developers, Actions covers automation and Codespaces provides cloud development environments; how their usage is billed is not shown on the opened page. A team heavy on code review and AI assistance may find the GitHub set more familiar."
+      ]
+    },
+    {
+      "h2": "Repository size and game assets",
+      "text": [
+        "Neither opened record explains how large binary assets should be stored, so this comparison cannot tell you which vendor handles multi-gigabyte art repositories better. What the records do show is a difference in commercial packaging: GitLab bundles CI minutes and storage into its Free tier limits, while GitHub does not list its limits on the page checked.",
+        "For a game studio, ask both vendors how Git LFS storage is priced, what happens when a repository exceeds soft limits, and whether CI minutes are included or metered. Those three answers will shape the real monthly cost more than the headline seat price."
+      ]
+    },
+    {
+      "h2": "Self-hosting and data control",
+      "text": [
+        "GitLab's record says hosted and managed by GitLab, Inc. in its Dedicated FAQ, and its pricing page lists Free, Premium and Ultimate tiers without describing a self-managed edition on the opened page. GitHub's opened page does not discuss deployment options either.",
+        "If your studio has contractual rules about source code location or needs an on-premises option, confirm availability and price directly. Also ask how each vendor handles access for external contractors and whether audit logs are included in the tier you are quoted."
+      ]
+    },
+    {
+      "h2": "References and a sensible trial",
+      "text": [
+        "Both vendors name large customers. GitHub lists Duolingo, FedEx, American Airlines, Postmates and Mercado Libre; GitLab names NVIDIA, Barclays, Lockheed Martin, Thales, Ericsson and Deutsche Telekom. None of these is a game studio, so a direct reference from a studio with similar team size would be more relevant.",
+        "Trial both with a real repository. Import code, run one CI pipeline, add a security scan and invite a contractor. Measure the setup time and check the invoice estimate at the end of the trial. On GitLab, note the 400 compute minutes and 10 GiB storage limits on the Free tier before you assume it covers a full production repository."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does GitHub publish its plan prices?",
+      "a": "Not on the opened page. GitHub's homepage links to See plans and pricing and offers Start Enterprise free trial, but the page checked does not state amounts. GitLab by contrast lists Free at $0 per user per month, Premium at $29 per user per month billed annually and Ultimate at custom pricing, so ask GitHub for a written quote."
+    },
+    {
+      "q": "What does GitLab's free tier include?",
+      "a": "GitLab's pricing page lists a Free tier at $0 per user per month with no credit card required. The recorded limits are 5 users per top-level group, 400 compute minutes per month and 10 GiB storage. That is enough for a small evaluation but may be tight for a full studio production repository."
+    },
+    {
+      "q": "Which has stronger built-in security features?",
+      "a": "GitLab lists Static Application Security Testing, Application Security Testing, Compliance and Governance, and SLA Management among its features. GitHub lists Code Security and GitHub Advanced Security. Both have security tooling; contract details, scanning languages and what belongs to each plan are not in the opened records."
+    },
+    {
+      "q": "Can GitLab be self-hosted?",
+      "a": "The opened page says hosted and managed by GitLab, Inc. in the Dedicated FAQ, and the pricing page describes Free, Premium and Ultimate tiers. It does not describe a self-managed edition. Ask GitLab directly if source code must stay on your own infrastructure."
+    },
+    {
+      "q": "Which is better for a small game team?",
+      "a": "A small team that wants a published free tier and a low per-user paid step can test GitLab without a sales call. A team already using Copilot, Actions or Codespaces may lean toward GitHub. Run the same trial repository and pipeline on both before deciding."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "The GitHub homepage copyright line reads '© 2026 GitHub, Inc.'.",
+      "url": "https://github.com"
+    },
+    {
+      "fact": "The homepage describes its GitHub product as repository hosting, code review and collaboration.",
+      "url": "https://github.com"
+    },
+    {
+      "fact": "The homepage offers 'Start Enterprise free trial' and links 'See plans and pricing'; plan prices are not stated.",
+      "url": "https://github.com"
+    },
+    {
+      "fact": "The homepage names Duolingo, FedEx, American Airlines, Postmates and Mercado Libre among its customers.",
+      "url": "https://github.com"
+    },
+    {
+      "fact": "The GitLab pricing page states 'Hosted and managed by GitLab, Inc.' in its Dedicated FAQ.",
+      "url": "https://about.gitlab.com/pricing/"
+    },
+    {
+      "fact": "The GitLab pricing page describes GitLab as an intelligent orchestration platform for DevSecOps.",
+      "url": "https://about.gitlab.com/pricing/"
+    },
+    {
+      "fact": "The pricing page lists a Free tier at $0 per user/month, Premium at $29 per user/month billed annually, and Ultimate at custom pricing.",
+      "url": "https://about.gitlab.com/pricing/"
+    },
+    {
+      "fact": "The pricing page names NVIDIA, Barclays, Lockheed Martin, Thales, Ericsson and Deutsche Telekom among its customers.",
+      "url": "https://about.gitlab.com/pricing/"
+    }
+  ]
+}

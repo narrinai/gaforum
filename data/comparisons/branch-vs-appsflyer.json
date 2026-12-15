@@ -1,0 +1,167 @@
+{
+  "slug": "branch-vs-appsflyer",
+  "a": "branch",
+  "b": "appsflyer",
+  "a_name": "Branch",
+  "b_name": "AppsFlyer",
+  "a_site": "https://branch.io/",
+  "b_site": "https://www.appsflyer.com",
+  "category": "best-mobile-attribution-tools-for-games",
+  "title": "Branch vs AppsFlyer: Mobile Attribution for Game Marketers in 2026",
+  "description": "Branch sells cross-platform attribution and deep linking behind a quote; AppsFlyer publishes a free Zero plan with 12K conversions and $0.07 Growth conversions.",
+  "published": "2026-12-15",
+  "intro": "Branch and AppsFlyer both measure where mobile users come from, but their published terms differ sharply. Branch presents itself as a platform connecting customer journeys across ads, email, SMS, social, web, app and chat, with attribution for mobile, web, CTV, SKAN and iOS. AppsFlyer positions its Modern Marketing Cloud around measurement, attribution, deep linking and analytics across mobile, web, CTV, PC and console. One hides pricing behind sales; the other shows an entry rate.",
+  "verdict": "AppsFlyer is easier to evaluate up front because its pricing page states a free Zero plan and a $0.07 per-conversion Growth rate after a 12K conversion Welcome Package. Branch may appeal to teams that need journey orchestration beyond attribution and cross-platform deep linking, but without published prices the evaluation must start with a sales request. Decide on platform coverage first, then compare quoted cost.",
+  "pick_a": "Pick Branch if your acquisition runs across ads, email, SMS, social, web, app and chat and you need deep linking plus attribution stitched across those journeys, and you are ready to negotiate a quote.",
+  "pick_b": "Pick AppsFlyer if you want a published free starting point, PC and console coverage alongside mobile, web and CTV, and usage-based pricing you can calculate before talking to sales.",
+  "rows": [
+    {
+      "label": "Company and HQ",
+      "a": "Not stated in the pages checked",
+      "b": "AppsFlyer; location not given in the pages checked"
+    },
+    {
+      "label": "Product positioning",
+      "a": "Cross-journey platform connecting ads, email, SMS, social, web, app and chat",
+      "b": "Modern Marketing Cloud for measurement, attribution, deep linking and analytics"
+    },
+    {
+      "label": "Pricing model",
+      "a": "Quote only; no prices on the opened home page",
+      "b": "Usage-based with a free Zero plan"
+    },
+    {
+      "label": "Entry price or terms",
+      "a": "Pricing link on the home page was not opened; no amounts shown",
+      "b": "Zero plan includes a Welcome Package with 12K free conversions in year one; Growth conversions $0.07 each after that"
+    },
+    {
+      "label": "Free option",
+      "a": "Unknown from the pages checked",
+      "b": "Free Zero plan; pricing page says you can start free with no credit card"
+    },
+    {
+      "label": "Platforms named",
+      "a": "Mobile, web, CTV and iOS SKAN measurement; Android is not explicitly named on the page",
+      "b": "Mobile, web, CTV, PC and console"
+    },
+    {
+      "label": "Measurement features",
+      "a": "Mobile attribution, web and cross-platform attribution, SKAN and iOS measurement, CTV attribution, deep linking, fraud protection, data exports, multitouch analytics",
+      "b": "Mobile, web, CTV, PC and console attribution, cross-platform measurement, ROI measurement, marketing analytics, fraud protection"
+    },
+    {
+      "label": "Ecosystem claims",
+      "a": "Home page claims a 3 billion-device network and 80+ connected tools, and says more than 100,000 brands since 2014",
+      "b": "Not stated in the pages checked"
+    },
+    {
+      "label": "Main strength",
+      "a": "Journey-wide deep linking and multi-channel attribution",
+      "b": "Broad platform attribution with a published entry price"
+    },
+    {
+      "label": "Main limit",
+      "a": "No published prices or free plan on the opened page",
+      "b": "Growth conversion rate is the only published paid rate in the record"
+    },
+    {
+      "label": "Best for",
+      "a": "Teams mapping cross-channel journeys with deep links",
+      "b": "Game studios wanting measurable cost from day one"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "What each platform measures",
+      "text": [
+        "Branch's home page lists attribution for mobile, web, cross-platform, SKAN and iOS, and CTV. It also describes the company as connecting every customer journey across ads, email, SMS, social, web, app and chat. That framing puts Branch closer to a journey and deep-linking platform than to a pure install tracker.",
+        "AppsFlyer calls itself a Modern Marketing Cloud for measurement, attribution, deep linking and marketing analytics across mobile, web, CTV, PC and console. For game studios, the explicit mention of PC and console matters if you run the same title on several platforms and want attribution in one place. The records do not state which console or PC integrations exist in detail."
+      ]
+    },
+    {
+      "h2": "Published pricing against the quote",
+      "text": [
+        "AppsFlyer's pricing page is specific. The free Zero plan includes a Welcome Package with 12K free conversions for the first year, and Growth plan conversions cost $0.07 each after that package. The page also says users can start for free without a credit card, which lowers the friction of a pilot.",
+        "Branch shows no prices and no free plan on its home page, which links to a Pricing section that was not opened. That does not mean Branch is more expensive; it means a buyer cannot compute cost from the page. Ask Branch for a quote based on conversion volume, the channels you measure and whether deep linking or journey features carry separate fees."
+      ]
+    },
+    {
+      "h2": "Deep links and the growth stack",
+      "text": [
+        "Deep linking appears in both records. Branch lists deep linking, data exports and multitouch analytics as features, and says its home page connects 80+ tools in a growth stack. It also claims a 3 billion-device network, a vendor figure that describes reach rather than results for your game.",
+        "AppsFlyer lists deep linking inside its product description and names cross-platform measurement, ROI measurement and fraud protection among its capabilities. If your growth stack already includes a CRM, email or analytics vendor, ask both companies for a written integration list and test a link from a real campaign before signing."
+      ]
+    },
+    {
+      "h2": "Brand claims and buyer references",
+      "text": [
+        "Branch names Western Union, T-Mobile, Under Armour, PUMA and KFC as customers and says it has been trusted by more than 100,000 brands since 2014. Those references skew toward large consumer brands rather than game studios. AppsFlyer's record contains no named customers on the pages checked.",
+        "For a mid-size game team, references from studios with similar titles and regions are more useful than logo walls. Request two references from mobile or cross-platform game launches and ask how long implementation took, how billing behaved at scale and whether support understood SKAN and console measurement."
+      ]
+    },
+    {
+      "h2": "A practical pilot plan",
+      "text": [
+        "Run a two-week pilot on one live title. Add the SDK to a test build, fire one purchase event and one install event, then reconcile the numbers with your own server logs. Compare attribution windows, reporting delay and how unmatched installs are handled.",
+        "At the same time, price the pilot. AppsFlyer's record lets you estimate a first year using 12K free conversions and $0.07 per conversion after that. Branch requires a quote; ask for a 12-month price at the same conversion count and include any charge for deep linking or data exports."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Branch publish pricing?",
+      "a": "No. Branch's home page shows no prices and no free plan, and links to a Pricing section that was not opened during research. Its pricing model is listed as quote only. Ask Branch for a written quote covering your conversion volume, channels and whether deep linking is included."
+    },
+    {
+      "q": "How much does AppsFlyer cost for a new studio?",
+      "a": "AppsFlyer's free Zero plan includes a Welcome Package with 12K free conversions for the first year. After that, Growth plan conversions cost $0.07 each. The page says you can start for free with no credit card required. Other plans are compared on the pricing page but their rates were not in the opened record."
+    },
+    {
+      "q": "Which one covers PC and console games?",
+      "a": "AppsFlyer's record names mobile, web, CTV, PC and console among the platforms it covers. Branch's record names mobile, web, CTV and iOS SKAN, and its home page does not explicitly name Android. If you ship on PC or console, confirm the exact integrations with each vendor."
+    },
+    {
+      "q": "Is deep linking a shared feature?",
+      "a": "Yes. Branch lists deep linking among its features and describes connecting journeys across ads, email, SMS, social, web, app and chat. AppsFlyer also names deep linking in its Modern Marketing Cloud description. Ask how each handles deferred deep links and links opened on desktop."
+    },
+    {
+      "q": "Do these tools protect against ad fraud?",
+      "a": "Both record fraud protection as a feature: Branch lists it in its key features, and AppsFlyer lists it alongside attribution and measurement. The opened pages do not describe the method or accuracy of either system, so ask for documentation and test it against known install sources during your pilot."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Branch describes itself as a platform that connects every customer journey across ads, email, SMS, social, web, app and chat.",
+      "url": "https://branch.io/"
+    },
+    {
+      "fact": "Branch's home page lists attribution for mobile, web, cross-platform, SKAN and iOS, and CTV.",
+      "url": "https://branch.io/"
+    },
+    {
+      "fact": "Branch's home page shows no prices and no free plan; it links to a Pricing section.",
+      "url": "https://branch.io/"
+    },
+    {
+      "fact": "Branch's home page names Western Union, T-Mobile, Under Armour, PUMA and KFC among its customers.",
+      "url": "https://branch.io/"
+    },
+    {
+      "fact": "Branch's home page says it has been trusted by more than 100,000 brands since 2014.",
+      "url": "https://branch.io/"
+    },
+    {
+      "fact": "AppsFlyer describes itself as a Modern Marketing Cloud for measurement, deep linking and marketing analytics across mobile, web, CTV and console.",
+      "url": "https://www.appsflyer.com"
+    },
+    {
+      "fact": "AppsFlyer's free Zero plan includes a Welcome Package with 12K free conversions for the first year.",
+      "url": "https://www.appsflyer.com/pricing/"
+    },
+    {
+      "fact": "After the Welcome Package, Growth plan conversions are priced at $0.07 each.",
+      "url": "https://www.appsflyer.com/pricing/"
+    }
+  ]
+}

@@ -1,0 +1,291 @@
+{
+  "slug": "sharex",
+  "subject": "ShareX",
+  "subject_site": "https://getsharex.com/",
+  "title": "ShareX Alternatives in 2026",
+  "published": "2026-12-15",
+  "description": "ShareX alternatives for Windows and Mac in 2026: free and paid screen recorders, game clip tools and vertical clip editors, with pricing from vendor pages.",
+  "category": "best-game-capture-and-recording-software",
+  "intro": "ShareX is a free, open source screenshot and screen recorder for Windows, distributed under the ShareX Team copyright line with more than 18 years of development. It captures fullscreen, active window, region and scrolling screenshots, records video and GIFs, and runs customizable workflows after each capture. The vendor lists 29 interface languages and no account requirement. Its limits show up when a creator needs game-focused automatic highlights, a macOS or Linux build, or live streaming, which is why people look at the tools below. Each entry was checked against its own vendor record.",
+  "why_switch": [
+    "ShareX runs on Windows only, so Mac and Linux teams need a cross-platform recorder such as OBS Studio.",
+    "ShareX captures and automates desktop tasks well, but automatic game highlight capture belongs to tools built for competitive play.",
+    "Screenshot utilities do not handle live streaming or the scene layouts that a broadcast needs.",
+    "Clip editing and vertical export for TikTok, Reels and Shorts require a separate repurposing tool rather than a capture app.",
+    "Some GPU owners prefer capture built into the driver utility they already install for updates and game settings."
+  ],
+  "picks": [
+    {
+      "slug": "obs-studio",
+      "name": "OBS Studio",
+      "site": "https://obsproject.com/",
+      "best_for": "Open source recording on three OS",
+      "pricing": "Free and open source software.",
+      "free_plan": "Open source",
+      "note": "OBS Studio records and streams video for free on Windows 10 and 11, macOS 13 or newer, and Linux. It composes scenes from window captures, browser windows, webcams and capture cards, which goes beyond still screenshots into the layout work a stream or tutorial recording needs. ShareX users move here for cross-platform support or live output, while teams that only want quick screenshots keep the lighter ShareX workflow.",
+      "sources": [
+        {
+          "fact": "OBS (Open Broadcaster Software) is free and open source software for video recording and live streaming.",
+          "url": "https://obsproject.com/"
+        },
+        {
+          "fact": "The homepage says OBS supports Windows 10 and Windows 11, macOS 13.0 or newer, and Linux.",
+          "url": "https://obsproject.com/"
+        },
+        {
+          "fact": "The homepage describes scenes made of multiple sources including window captures, browser windows, webcams and capture cards.",
+          "url": "https://obsproject.com/"
+        }
+      ]
+    },
+    {
+      "slug": "action",
+      "name": "Action!",
+      "site": "https://mirillis.com/",
+      "best_for": "Windows game recording with HDR",
+      "pricing": "The homepage offers a free trial download and Buy Action! options; prices were not on the opened page.",
+      "free_plan": "Free trial",
+      "note": "Action! records and streams desktops, apps and games with webcam and microphone on Windows Vista through 11. Mirillis says it can record at 120 FPS with low CPU usage and offers a free trial download; prices were not on the opened page. For gameplay capture in up to 4K and HDR, it targets a different job than ShareX's screenshot and workflow system, and it is a paid product with a trial rather than open source.",
+      "sources": [
+        {
+          "fact": "Action! is screen and game recording software that records and streams desktop, apps and games with webcam and microphone.",
+          "url": "https://mirillis.com/"
+        },
+        {
+          "fact": "Action!'s homepage states it can record video at 120 FPS with low CPU usage and offers a download to try for free.",
+          "url": "https://mirillis.com/"
+        },
+        {
+          "fact": "Action! runs on Windows Vista, 7, 8.1, 10 and 11, per the vendor homepage.",
+          "url": "https://mirillis.com/"
+        }
+      ]
+    },
+    {
+      "slug": "bandicam",
+      "name": "Bandicam",
+      "site": "https://www.bandicam.com/",
+      "best_for": "Simple Windows screen and game recorder",
+      "pricing": "Bandicam has a free version and a full version; the homepage links to a free vs full version comparison. Prices were not on the opened pages.",
+      "free_plan": "Free",
+      "note": "Bandicam records the PC screen, gameplay and webcam on Windows, with built-in editing, an audio recorder and AI tools. Its homepage links to a free versus full version comparison, so both editions exist; prices were not on the opened pages. A user who mostly records tutorials or game footage and wants a single Windows interface will find it closer to that task than ShareX's capture suite.",
+      "sources": [
+        {
+          "fact": "Bandicam is screen recording software for capturing the PC screen, gameplay and webcam, with built-in editing and AI tools.",
+          "url": "https://www.bandicam.com/"
+        },
+        {
+          "fact": "Bandicam's homepage links to a Free vs Full version page, so it is offered in both a free and a full version.",
+          "url": "https://www.bandicam.com/"
+        }
+      ]
+    },
+    {
+      "slug": "fraps",
+      "name": "Fraps",
+      "site": "https://fraps.com/",
+      "best_for": "Old-style FPS counter and capture",
+      "pricing": "A free download to try the software; the paid 'unrestricted full version' requires registration. The download page gives no full-version price.",
+      "free_plan": "Free trial",
+      "note": "Fraps is a Windows utility from Beepa Pty Ltd that shows frame rates, takes screenshots and records video in DirectX and OpenGL games, with real-time capture up to 7680x4800 and 1 to 120 fps. It offers a free download and a paid unrestricted version. The download page lists Fraps 3.5.99 from February 2013 as the latest release, so treat its age as a freshness risk and test it on current Windows builds.",
+      "sources": [
+        {
+          "fact": "Fraps is a universal Windows application for showing frame rates, taking screenshots and recording video in games that use DirectX or OpenGL.",
+          "url": "https://fraps.com/"
+        },
+        {
+          "fact": "The vendor page says 'fraps' and 'beepa' are registered trademarks of Beepa Pty Ltd.",
+          "url": "https://fraps.com/"
+        },
+        {
+          "fact": "The vendor page offers a free download and describes a paid unrestricted full version that requires registration.",
+          "url": "https://fraps.com/"
+        },
+        {
+          "fact": "The download page gives the latest release as Fraps 3.5.99, dated February 26th, 2013.",
+          "url": "https://fraps.com/download.php"
+        }
+      ]
+    },
+    {
+      "slug": "medal",
+      "name": "Medal",
+      "site": "https://medal.tv/",
+      "best_for": "Free PC game clip sharing",
+      "pricing": "Free to download and use on PC, per the homepage meta description.",
+      "free_plan": "Free",
+      "note": "Medal records, edits and shares gaming clips on PC, and its homepage description says it is free to use there. The focus is short gameplay moments and sharing them with friends, not desktop screenshots or scrolling captures. For a ShareX user who wants a clip library and social sharing layer for games, Medal covers that ground, while general screenshot automation still needs ShareX or a comparable capture tool.",
+      "sources": [
+        {
+          "fact": "Medal is a tool to record, edit and share gaming clips and gameplay videos.",
+          "url": "https://medal.tv/"
+        },
+        {
+          "fact": "Medal's homepage description says it is free to record, edit and share gaming clips on PC.",
+          "url": "https://medal.tv/"
+        }
+      ]
+    },
+    {
+      "slug": "outplayed",
+      "name": "Outplayed",
+      "site": "https://outplayed.tv/",
+      "best_for": "Automatic capture of best plays",
+      "pricing": "Free and Premium tiers. Premium removes ads and unlocks premium features; prices were not on the opened page.",
+      "free_plan": "Free",
+      "note": "Outplayed watches gameplay and automatically captures best moments and big plays, with game capture, performance tracking and a video editor. It has a Free tier and a Premium tier that removes ads and unlocks extra features; prices were not on the opened page. That automatic highlight idea replaces manual screenshot hotkeys for competitive players, while ShareX retains the advantage for scripted capture and upload workflows.",
+      "sources": [
+        {
+          "fact": "Outplayed is a capture app for gamers that automatically captures their best moments and biggest plays while they play.",
+          "url": "https://outplayed.tv/"
+        },
+        {
+          "fact": "Outplayed offers a Free tier and a Premium tier, and says Premium removes ads and unlocks premium features.",
+          "url": "https://outplayed.tv/"
+        },
+        {
+          "fact": "Outplayed's homepage lists game capture, performance tracking and a video editor as features.",
+          "url": "https://outplayed.tv/"
+        }
+      ]
+    },
+    {
+      "slug": "nvidia-app",
+      "name": "NVIDIA App",
+      "site": "https://www.nvidia.com/en-us/software/nvidia-app/",
+      "best_for": "Driver update with ShadowPlay capture",
+      "pricing": "",
+      "free_plan": "Unknown",
+      "note": "NVIDIA App is the companion utility for PC gamers and creators with NVIDIA graphics, keeping drivers current and bundling ShadowPlay and the Broadcast App. The download page is organized by region and shows no price. Anyone already running supported GeForce hardware gets capture and broadcast features without another subscription, though it is tied to NVIDIA drivers and does not replace ShareX's uploader and automation rules.",
+      "sources": [
+        {
+          "fact": "The NVIDIA App is described by NVIDIA as the essential companion for PC gamers and creators, used to keep drivers up to date.",
+          "url": "https://www.nvidia.com/en-us/software/nvidia-app/"
+        },
+        {
+          "fact": "The NVIDIA App download page lists NVIDIA ShadowPlay and the Broadcast App among its features.",
+          "url": "https://www.nvidia.com/en-us/software/nvidia-app/"
+        },
+        {
+          "fact": "NVIDIA's download page for the NVIDIA App is available by region and does not show a price.",
+          "url": "https://www.nvidia.com/en-us/software/nvidia-app/"
+        }
+      ]
+    },
+    {
+      "slug": "amd-software-adrenalin",
+      "name": "AMD Software Adrenalin",
+      "site": "https://www.amd.com/en/products/software/adrenalin.html",
+      "best_for": "Capture built into AMD drivers",
+      "pricing": "",
+      "free_plan": "Unknown",
+      "note": "AMD Software Adrenalin Edition is the application for AMD graphics products, combining feature settings, game stats, driver updates, an installed game library and in-game moment capture. It is tied to AMD products and Windows PCs. A Radeon owner who wants quick game clips without installing another recorder can use the driver utility, while ShareX remains the choice for custom workflows, OCR and QR tools on Windows.",
+      "sources": [
+        {
+          "fact": "AMD Software Adrenalin Edition is an application for AMD products that gives access to software features, game stats and driver updates.",
+          "url": "https://www.amd.com/en/products/software/adrenalin.html"
+        },
+        {
+          "fact": "The AMD page says the app lets users configure, launch or view installed games from one location and capture in-game moments.",
+          "url": "https://www.amd.com/en/products/software/adrenalin.html"
+        }
+      ]
+    },
+    {
+      "slug": "allstar",
+      "name": "Allstar",
+      "site": "https://allstar.gg/",
+      "best_for": "Competitive clip capture and montages",
+      "pricing": "Described as free clip capture; the help center lists subscriptions and product tiers without prices on the pages opened.",
+      "free_plan": "Free plan",
+      "note": "Allstar Gaming pitches free clip capture with zero FPS drop for Counter-Strike 2, League of Legends, Fortnite and Dota 2, plus Allstar Studio, Montages, Clip Feed and mobile apps. The help center lists subscriptions and product tiers, without prices on the opened pages. It is narrower than ShareX and aimed at competitive players who publish highlight montages rather than capture any window on the desktop.",
+      "sources": [
+        {
+          "fact": "The homepage describes Allstar as free, fast and easy clip capture with zero FPS drop for Counter-Strike 2, League of Legends, Fortnite and Dota 2.",
+          "url": "https://allstar.gg/"
+        },
+        {
+          "fact": "The help center lists Allstar Studio, Montages, Clip Feed and AllstarBot as product areas, and says Allstar is available as an iOS and Android app.",
+          "url": "https://help.allstar.gg/hc/en-us"
+        },
+        {
+          "fact": "The help center has a Billing and Subscriptions section about Allstar subscriptions and product tiers, and its footer reads Allstar Gaming, Inc.",
+          "url": "https://help.allstar.gg/hc/en-us/categories/12131302868375-Billing-Subscriptions"
+        }
+      ]
+    },
+    {
+      "slug": "streamladder",
+      "name": "StreamLadder",
+      "site": "https://www.streamladder.com/",
+      "best_for": "Stream clips for vertical video",
+      "pricing": "Free to start; paid plans from $15 to $39 a month for Starter, Creator and Pro, with a 7-day free trial on any paid plan.",
+      "free_plan": "Free plan",
+      "note": "StreamLadder takes Twitch, YouTube and Kick streams and uses AI to find clips for TikTok, Reels and Shorts, with captions and vertical export. A free plan exists, and Starter, Creator and Pro cost $15, $27 and $39 per month with a 7-day free trial on paid plans. It picks up where a raw screen recording ends, editing moments for social platforms rather than capturing them.",
+      "sources": [
+        {
+          "fact": "StreamLadder turns Twitch, YouTube and Kick streams into short clips for TikTok, Reels and Shorts with AI.",
+          "url": "https://www.streamladder.com/"
+        },
+        {
+          "fact": "StreamLadder costs $15, $27 or $39 a month for its Starter, Creator and Pro plans, with a free plan.",
+          "url": "https://www.streamladder.com/pricing"
+        },
+        {
+          "fact": "StreamLadder offers a 7-day free trial on any paid plan.",
+          "url": "https://www.streamladder.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "clipprism",
+      "name": "ClipPrism",
+      "site": "https://www.clipprism.com/",
+      "best_for": "Ranked AI clips with transcripts",
+      "pricing": "Free plan with 30 processing minutes a month and a 720p export with watermark; Lite US$7.99 a month; Standard US$14.99 a month; annual billing shows 2 months free.",
+      "free_plan": "Free plan",
+      "note": "ClipPrism accepts MP4, MP3 or WAV uploads and links from 19 platforms including Twitch, YouTube and Kick, then returns ranked clip suggestions with a score, hook summary, transcript quote, timestamps and issue warnings. The Free plan includes 30 processing minutes a month and 720p exports with a watermark; Lite is US$7.99 a month and Standard US$14.99 a month. It turns long recordings into short vertical clips with tiered pricing.",
+      "sources": [
+        {
+          "fact": "ClipPrism lets users upload MP4, MP3 or WAV files or paste video links, then review AI clip suggestions or search by topic.",
+          "url": "https://www.clipprism.com/"
+        },
+        {
+          "fact": "Every ranked ClipPrism clip comes with an overall score, hook summary, transcript quote, exact timestamps and potential-issue warnings.",
+          "url": "https://www.clipprism.com/en/features"
+        },
+        {
+          "fact": "ClipPrism accepts video links from 19 platforms, including Twitch, YouTube and Kick, on every plan.",
+          "url": "https://www.clipprism.com/en/pricing"
+        },
+        {
+          "fact": "ClipPrism's Free plan gives 30 processing minutes a month with a watermark and exports up to 720p; Lite costs US$7.99 a month and Standard US$14.99 a month.",
+          "url": "https://www.clipprism.com/en/pricing"
+        }
+      ]
+    }
+  ],
+  "how_to_pick": "Decide what the capture is for. For screenshots, scrolling captures and automated upload rules on Windows, ShareX does that job free and open source. If the output is a stream or a multi-source recording on Windows, macOS or Linux, start with OBS Studio. Gameplay highlights point to Outplayed, Medal or Allstar, while Action! and Bandicam handle longer game or screen recordings. Once the raw footage exists, StreamLadder and ClipPrism cut it into short clips for social platforms. Check Windows-only and GPU requirements before committing, and test older utilities such as Fraps on a current machine.",
+  "faqs": [
+    {
+      "q": "Is ShareX really free?",
+      "a": "The vendor page describes ShareX as completely free with no advertisements, free forever, open source and requiring no account. The footer names the ShareX Team and the site says the project has over 18 years of active development. There is a Donate page, so support is optional rather than part of a license fee."
+    },
+    {
+      "q": "Is there a version for Mac or Linux?",
+      "a": "The ShareX site names Windows only, though it links to macOS and Linux artifacts without details. For cross-platform recording, OBS Studio supports Windows 10 and 11, macOS 13 or newer, and Linux at no cost. Streamers on Mac should also look at Ecamm Live if they need a curated production studio rather than a general recorder."
+    },
+    {
+      "q": "What replaces ShareX's automatic upload workflow?",
+      "a": "ShareX applies customizable workflows, uploaders and an image editor after capture. Among the picks, OBS Studio focuses on recording and streaming, while Medal, Outplayed, Allstar and ClipPrism focus on clips and sharing. None of the records on the opened pages describes the same custom uploader and task automation chain, so check each tool's feature list if that automation is central."
+    },
+    {
+      "q": "Which tool records gameplay at high frame rates?",
+      "a": "Action! says it can record video at 120 FPS with low CPU usage, and Fraps lists real-time capture at 1 to 120 fps and resolutions up to 7680x4800. Fraps' latest listed release is 3.5.99 from February 2013, so test it on current Windows systems before relying on it. Outplayed and Medal target automatic game highlights instead of framerate benchmarking."
+    },
+    {
+      "q": "Can any of these turn recordings into TikTok or Shorts clips?",
+      "a": "StreamLadder takes streams from Twitch, YouTube and Kick and uses AI to find clips for TikTok, Reels and Shorts, with paid plans from $15 to $39 per month and a 7-day trial. ClipPrism accepts uploads and links, produces ranked suggestions with transcript quotes and timestamps, and costs US$7.99 or US$14.99 per month on Lite and Standard."
+    }
+  ]
+}

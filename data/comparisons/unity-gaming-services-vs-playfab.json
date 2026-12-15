@@ -1,0 +1,167 @@
+{
+  "slug": "unity-gaming-services-vs-playfab",
+  "a": "unity-gaming-services",
+  "b": "playfab",
+  "a_name": "Unity Gaming Services",
+  "b_name": "PlayFab",
+  "a_site": "https://unity.com/solutions/gaming-services",
+  "b_site": "https://playfab.com/",
+  "category": "best-game-backend-platforms",
+  "title": "Unity Gaming Services vs PlayFab: Live Game Backends in 2026",
+  "description": "Unity's Live Services focus on LiveOps such as Cloud Code, A/B testing and Game Overrides; PlayFab offers Microsoft backend services with SDKs and a free start.",
+  "published": "2026-12-15",
+  "intro": "Unity Gaming Services and PlayFab are two ways to add backend and live-operations features to a game without building every service yourself. Unity's page actually presents them as Unity Live Services, tools for post-launch insights and live game operations, and does not use the Unity Gaming Services name. PlayFab is described by Microsoft as backend services for live games that connect players across platforms. The records show different centers of gravity and different levels of published detail.",
+  "verdict": "Unity's Live Services make sense for studios already in Unity that want Cloud Code, Remote Config-like Game Overrides, A/B testing, Cloud Save and Analytics close to the editor, though pricing must be requested. PlayFab is the broader platform bet: Microsoft-backed backend services with SDKs for Unreal, Unity and custom engines, listed console and store integrations, and a free-to-start tier with documented Development Mode limits. Choose by engine and platform roadmap.",
+  "pick_a": "Pick Unity Gaming Services if your game is built in Unity and you want LiveOps features such as Cloud Code, Game Overrides, A/B testing, Diagnostics and Push Notifications from the same vendor.",
+  "pick_b": "Pick PlayFab if you need backend services spanning identity, multiplayer, economy and live service management across Unity, Unreal or custom engines, and you want a free-to-start tier to evaluate.",
+  "rows": [
+    {
+      "label": "Company and HQ",
+      "a": "Unity; location not given in the pages checked",
+      "b": "Microsoft; location not given in the pages checked"
+    },
+    {
+      "label": "Product naming",
+      "a": "Page calls the services Unity Live Services and does not use the name Unity Gaming Services",
+      "b": "PlayFab, part of Microsoft's gaming ecosystem"
+    },
+    {
+      "label": "Positioning",
+      "a": "LiveOps tools for post-launch insights and live game operations",
+      "b": "Backend services for live games connecting players across platforms"
+    },
+    {
+      "label": "Pricing model",
+      "a": "Not stated; page shows Get started for free and a View Pricing link",
+      "b": "Usage-based, free to start with pay-as-you-go as games scale"
+    },
+    {
+      "label": "Entry price or terms",
+      "a": "No prices, figures or tier details on the opened page",
+      "b": "No dollar figures on the page; Development Mode is free to evaluate and limited to 1,000 lifetime player account creations and 10 titles per account"
+    },
+    {
+      "label": "Free option",
+      "a": "Unknown from the opened page, which shows a Get started for free button",
+      "b": "Free plan; free-to-start tier at no additional cost"
+    },
+    {
+      "label": "Platforms and SDKs",
+      "a": "No specific platforms listed; page navigation mentions 25+ platforms Unity supports",
+      "b": "Unreal and Unity SDKs plus custom engine support; PC, console, mobile and streaming; integrations with Xbox, Steam, PlayStation 4 and 5, Nintendo Switch, App Store and Google Play"
+    },
+    {
+      "label": "Core features",
+      "a": "Cloud Code, Cloud Save, Diagnostics, Game Overrides, A/B Testing, Cloud Content Delivery, Push Notifications, Authentication, Analytics, leaderboards, IAP",
+      "b": "Community, Identity, Multiplayer, Player Progression, Game Data Stream, Economy, Monetization and UGC, Live Service Management"
+    },
+    {
+      "label": "Case studies named",
+      "a": "Subway Surfers, MARVEL SNAP, Warhammer 40k: Warpforge, Power Rangers Mighty Force",
+      "b": "Minecraft, Forza Horizon 5, Sea of Thieves, Street Fighter 6"
+    },
+    {
+      "label": "Documented gaps",
+      "a": "The opened page does not mention Multiplay or Matchmaker",
+      "b": "No dollar figures for pay-as-you-go rates on the opened page"
+    },
+    {
+      "label": "Best for",
+      "a": "Unity teams adding LiveOps features",
+      "b": "Multi-engine studios wanting broad backend services"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "LiveOps against backend breadth",
+      "text": [
+        "Unity's page groups features around post-launch operation: Game Overrides, A/B Testing, Diagnostics, Cloud Content Delivery, Push Notifications, Cloud Code and Cloud Save. It also lists player-facing building blocks such as achievements, sign-in, leaderboards, IAP, Authentication and Analytics. The emphasis is on running a live Unity game with minimal custom server code.",
+        "PlayFab reads wider. Its feature list names Community, Identity, Multiplayer, Player Progression, Game Data Stream, Economy, Monetization and UGC, and Live Service Management. A studio that needs multiplayer or an economy alongside LiveOps sees those services on one Microsoft page."
+      ]
+    },
+    {
+      "h2": "Engine and platform coverage",
+      "text": [
+        "PlayFab states SDK support for Unreal and Unity plus custom engines, and lists PC, console, mobile and streaming among its targets. Its integrations name Xbox, Steam, PlayStation 4 and 5, Nintendo Switch, App Store and Google Play. That breadth is its most concrete advantage in the records.",
+        "Unity's page does not list specific platforms for the services; a navigation item mentions 25+ platforms Unity supports without naming them. The record also notes that the page does not mention Multiplay or Matchmaker, so confirm those separately."
+      ]
+    },
+    {
+      "h2": "Free tiers and evaluation limits",
+      "text": [
+        "PlayFab publishes a more specific evaluation path: a free-to-start tier at no additional cost, pay-as-you-go as games scale, and Development Mode limited to 1,000 lifetime player account creations and 10 titles per account. No dollar figures appear on the page, so the step from free to paid is not visible in the record.",
+        "Unity shows a Get started for free button and a View Pricing link, with no prices, figures or tier details. A team must click through or contact sales before comparing costs. Treat both as quote-or-usage models until you receive written rates."
+      ]
+    },
+    {
+      "h2": "References and genre fit",
+      "text": [
+        "Unity cites Subway Surfers, MARVEL SNAP, Warhammer 40k: Warpforge and Power Rangers Mighty Force as case studies. PlayFab names Minecraft, Forza Horizon 5, Sea of Thieves and Street Fighter 6. Both lists point to established live games rather than small indie releases, and vendor case studies are marketing examples, not independent benchmarks.",
+        "A smaller studio should ask for a reference closer to its scale and genre. For a Unity mobile title, ask both how they handle the first 1,000 to 50,000 players and what the bill looks like at each stage. For a console release, ask PlayFab about each named store integration."
+      ]
+    },
+    {
+      "h2": "How to run the comparison",
+      "text": [
+        "Build a short feature matrix from your design document: accounts, cloud saves, leaderboards, economy, matchmaking, notifications, remote configuration, analytics and testing. Tick off what each record confirms. Confirm whether Unity's Matchmaker and Multiplay are separate products, and ask PlayFab for prices after Development Mode.",
+        "Then test the migration path. Exporting player data should be documented; deleting test titles should be straightforward; and a staging environment should not consume production limits. Ask about notice period and data export format before committing live accounts to either vendor."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is Unity Gaming Services the same as Unity Live Services?",
+      "a": "Unity's page presents the tools as Unity Live Services and does not use the name Unity Gaming Services, according to the fact record. The services listed include Cloud Code, Cloud Save, Game Overrides, A/B Testing, Diagnostics, Cloud Content Delivery, Push Notifications, Authentication and Analytics. Ask Unity whether the two names refer to the same bundle or different editions."
+    },
+    {
+      "q": "Does PlayFab have a free tier?",
+      "a": "Yes. PlayFab's Microsoft page describes a free-to-start tier at no additional cost, with pay-as-you-go pricing as games scale and no dollar figures shown. Development Mode is free to evaluate but is limited to 1,000 lifetime player account creations and 10 titles per account."
+    },
+    {
+      "q": "Can I use PlayFab with Unreal Engine?",
+      "a": "Yes. PlayFab's record lists Unreal and Unity SDKs plus support for custom engines. It also lists PC, console, mobile and streaming targets with integrations for Xbox, Steam, PlayStation 4 and 5, Nintendo Switch, App Store and Google Play. Confirm the SDK version you need before starting."
+    },
+    {
+      "q": "Does Unity's offering include matchmaking?",
+      "a": "The opened Unity page does not mention Multiplay or Matchmaker. It lists Cloud Code, Cloud Save, Diagnostics, Game Overrides, A/B Testing, Cloud Content Delivery, Push Notifications, Authentication, Analytics, leaderboards, achievements and IAP. If matchmaking is required, ask Unity whether it is sold separately."
+    },
+    {
+      "q": "How are the services priced?",
+      "a": "Neither opened page states dollar figures. Unity shows Get started for free and a View Pricing link without tiers. PlayFab describes usage-based pay-as-you-go after a free-to-start tier. Request a quote from both based on your expected monthly active players, account creations and cloud saves."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "The page presents Unity's LiveOps services, called Unity Live Services, as tools for post-launch insights and live game operations.",
+      "url": "https://unity.com/solutions/gaming-services"
+    },
+    {
+      "fact": "The page lists achievements, player sign-in, leaderboards, IAP, Cloud Code, Cloud Save, Authentication, Analytics, A/B testing, Diagnostics, Cloud Content Delivery, Game Overrides and Push Notifications.",
+      "url": "https://unity.com/solutions/gaming-services"
+    },
+    {
+      "fact": "The page says Get started for free and links to a View Pricing page, with no figures shown.",
+      "url": "https://unity.com/solutions/gaming-services"
+    },
+    {
+      "fact": "The page cites Subway Surfers, MARVEL SNAP, Warhammer 40k: Warpforge and Power Rangers Mighty Force as live game case studies.",
+      "url": "https://unity.com/solutions/gaming-services"
+    },
+    {
+      "fact": "PlayFab is described on the Microsoft product page as complete backend services for live games, connecting players wherever they want to play.",
+      "url": "https://developer.microsoft.com/en-us/games/products/playfab/"
+    },
+    {
+      "fact": "The page says PlayFab is part of Microsoft's Gaming ecosystem.",
+      "url": "https://developer.microsoft.com/en-us/games/products/playfab/"
+    },
+    {
+      "fact": "The page says PlayFab offers a free-to-start tier at no additional cost, with pay-as-you-go pricing as games scale and no dollar figures shown.",
+      "url": "https://developer.microsoft.com/en-us/games/products/playfab/"
+    },
+    {
+      "fact": "The page limits Development Mode to 1,000 lifetime player account creations per title and 10 titles per account.",
+      "url": "https://developer.microsoft.com/en-us/games/products/playfab/"
+    }
+  ]
+}

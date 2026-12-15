@@ -1,0 +1,272 @@
+{
+  "slug": "stencyl",
+  "subject": "Stencyl",
+  "subject_site": "https://stencyl.com/",
+  "title": "Stencyl Alternatives in 2026",
+  "published": "2026-12-15",
+  "description": "Ten no-code and 2D game creation tools compared with Stencyl in 2026, including GDevelop, Construct, GameMaker, GB Studio, Solar2D, Godot and RPG Maker.",
+  "category": "best-game-jam-tools",
+  "intro": "Stencyl is a no-code game creation tool from Stencyl, LLC for mobile, web and desktop games. Its homepage lists iOS, Android, Windows, Mac, Linux and HTML5 as export targets, describes a Scratch-inspired drag-and-drop block builder, Scene Designer, Actor Editor, custom blocks and code extensions, and claims 500,000 developers have adopted it. Pricing is linked from the homepage but no prices or plan names appear, and ad networks iAds, AdMob and Newgrounds are named. Teams look at alternatives when they want published rates, a browser-based editor, a retro platform with real ROM exports, or a path into code once a project outgrows blocks.",
+  "why_switch": [
+    "Stencyl's homepage links to pricing without stating prices or plan names, which makes budgeting uncertain.",
+    "Some creators want a tool that runs entirely in the browser instead of installing a desktop editor.",
+    "Projects that outgrow visual blocks need a scripting language or a full engine with extensions.",
+    "Retro handheld developers may want a creator that exports real Game Boy ROMs rather than mobile apps.",
+    "Teams targeting consoles look for engines that list console publishing and support terms."
+  ],
+  "picks": [
+    {
+      "slug": "gdevelop",
+      "name": "GDevelop",
+      "site": "https://gdevelop.io/",
+      "best_for": "Open source no-code 2D and 3D engine",
+      "pricing": "Free and open source engine with Silver and Gold paid plans; the prices do not appear in the page text.",
+      "free_plan": "Open source",
+      "note": "GDevelop is a free, open-source, no-code game engine for 2D and 3D, using a drag-and-drop interface, a no-code event system and ready-made behaviors. Publishing targets named on the homepage include web, Android, Steam and iOS, with iOS on a higher tier, and the engine supports one-click exporting plus multiplayer, player services and AI-assisted building. Silver and Gold plans are listed without prices in the page text. For a Stencyl user, GDevelop keeps the block-free logic approach while adding a published open source position and web-first sharing; the paid cloud plan prices still need checking with the vendor.",
+      "sources": [
+        {
+          "fact": "GDevelop is described on the vendor homepage as a free, open-source, no-code game engine for 2D and 3D games.",
+          "url": "https://gdevelop.io/"
+        },
+        {
+          "fact": "The homepage lists Silver and Gold paid plans, but the prices are not shown in the page text.",
+          "url": "https://gdevelop.io/"
+        },
+        {
+          "fact": "The homepage says games can be published to web, Android, Steam and iOS, with one-click exporting.",
+          "url": "https://gdevelop.io/"
+        }
+      ]
+    },
+    {
+      "slug": "construct",
+      "name": "Construct",
+      "site": "https://www.construct.net/",
+      "best_for": "Browser-based 2D builder without code",
+      "pricing": "Personal, Startup, Business and Educational plans with zero royalties; the free edition is limited to 50 events, 2 layers and 2 effects.",
+      "free_plan": "Free plan",
+      "note": "Construct 3 is a browser-based 2D game engine that needs no programming, sold as a subscription by Scirra. It builds for mobile, desktop, console and web, with zero royalties on anything created. The free edition caps projects at 50 events, 2 layers and 2 effects; paid plans are unlimited and include bundled royalty-free asset packs and Game Services on non-education plans. Personal, Startup, Business and Educational tiers exist, with Personal unavailable to registered businesses and Startup limited to businesses under $50,000 annual revenue, $100,000 assets and three employees. The browser editor is useful on school or game jam machines.",
+      "sources": [
+        {
+          "fact": "The Construct buy page describes Construct 3 as a video game maker for building games for mobiles, desktops, consoles and web.",
+          "url": "https://www.construct.net/en/make-games/buy-construct"
+        },
+        {
+          "fact": "The free edition is limited to 50 events, 2 layers and 2 effects; paid versions are unlimited.",
+          "url": "https://www.construct.net/en/make-games/buy-construct"
+        },
+        {
+          "fact": "The page lists Personal, Startup, Business and Educational plans, with zero royalties on anything created.",
+          "url": "https://www.construct.net/en/make-games/buy-construct"
+        }
+      ]
+    },
+    {
+      "slug": "buildbox",
+      "name": "Buildbox",
+      "site": "https://buildbox.com/",
+      "best_for": "No-code game creation for non-programmers",
+      "pricing": "Not stated on the opened games page; a Get Buildbox link leads to a download page with no price or free trial shown.",
+      "free_plan": "Unknown",
+      "note": "Buildbox is software that lets people create games without scripting or programming, described by the vendor as the first software that allows anyone to create games regardless of technical skill. The opened games page says it needs no scripting, programming or software design experience, and links to a download page through a Get Buildbox button without stating a price or trial. Platform and feature details were not available on the page checked, so a direct comparison with Stencyl's exported targets requires a vendor demo. Consider it when minimal setup matters and the team accepts a quote-first evaluation.",
+      "sources": [
+        {
+          "fact": "Buildbox's games page describes it as the world's first software that truly allows anyone to create amazing games regardless of technical skill.",
+          "url": "https://buildbox.com/games"
+        },
+        {
+          "fact": "The games page says Buildbox needs no scripting, programming or software design experience.",
+          "url": "https://buildbox.com/games"
+        },
+        {
+          "fact": "The games page shows a Get Buildbox link to a download page and states no price or free trial.",
+          "url": "https://buildbox.com/games"
+        }
+      ]
+    },
+    {
+      "slug": "gamemaker",
+      "name": "GameMaker",
+      "site": "https://gamemaker.io/",
+      "best_for": "2D engine with blocks-to-GML path",
+      "pricing": "Free tier with no credit card; Professional allows commercial release and Enterprise adds console release, both without prices on the homepage.",
+      "free_plan": "Free plan",
+      "note": "GameMaker is a 2D engine with GML programming, tutorials, asset bundles and a marketplace, plus a free tier that needs no credit card and uploads to GX.games. Professional allows commercial release and Enterprise adds console release, though no prices appear on the homepage. Game targets span Windows, Mac, Linux, Android, iOS, HTML5, Xbox Series X|S, PlayStation 5 and Nintendo Switch. The vendor cites UNDERTALE, Hyper Light Drifter and Chicory: A Colorful Tale. For a Stencyl user ready to learn text code, GML is a natural step with a shared 2D focus and console options on the higher tier.",
+      "sources": [
+        {
+          "fact": "The free tier is described as completely free with no credit card required; no trial is mentioned on the homepage.",
+          "url": "https://gamemaker.io/"
+        },
+        {
+          "fact": "Professional allows commercial release and Enterprise adds release on major console platforms; the homepage gives no prices for either.",
+          "url": "https://gamemaker.io/"
+        },
+        {
+          "fact": "The homepage lists Windows, Mac, Linux, Android, iOS, HTML5, Xbox Series X|S, PlayStation 5 and Nintendo Switch as game targets.",
+          "url": "https://gamemaker.io/"
+        }
+      ]
+    },
+    {
+      "slug": "gb-studio",
+      "name": "GB Studio",
+      "site": "https://gbstudio.dev/",
+      "best_for": "Retro Game Boy games with drag-and-drop scripting",
+      "pricing": "No price is stated; the page links to a download on Itch.io and to Patreon for supporting development.",
+      "free_plan": "Unknown",
+      "note": "GB Studio is a drag-and-drop creator for retro Game Boy games on Windows, Mac and Linux, with visual scripting, a built-in debugger, multiple game types, music tools with piano roll and tracker modes, and exports as real Game Boy ROM files or web builds with mobile controls. The homepage claims over 1000 games made with it and links to a download on Itch.io and Patreon support without stating a price. It is narrower than Stencyl's mobile and HTML5 output, but for a retro game jam it removes store packaging and focuses the team on one handheld target.",
+      "sources": [
+        {
+          "fact": "GB Studio is described on its homepage as a quick and easy drag-and-drop retro game creator for handheld video game systems.",
+          "url": "https://gbstudio.dev/"
+        },
+        {
+          "fact": "The homepage says you can create real ROM files to play on any Game Boy emulator, and export for web.",
+          "url": "https://gbstudio.dev/"
+        },
+        {
+          "fact": "The homepage links to a download on Itch.io and to Patreon for supporting development; no price is stated.",
+          "url": "https://gbstudio.dev/"
+        }
+      ]
+    },
+    {
+      "slug": "solar2d",
+      "name": "Solar2D",
+      "site": "https://solar2d.com/",
+      "best_for": "Lua-based open source 2D engine",
+      "pricing": "Free under the MIT license, with no hidden fees, charges or royalties.",
+      "free_plan": "Open source",
+      "note": "Solar2D is a Lua-based, open source 2D engine forked from the Corona SDK, released under the MIT license by Solar2D LLC in Sheridan, Wyoming, with no fees or royalties. Targets include iOS, tvOS, Android, Android TV, macOS, Windows, Linux and HTML5, and tools cover a Build Fast simulator with live builds, plugins, calling native libraries and privacy-aware settings. Development is sponsored by users through GitHub Sponsors and Patreon, and the Corona SDK it forked from is no longer commercially supported. It is the transition pick when a Stencyl project needs code-level control over mobile and desktop builds without license costs.",
+      "sources": [
+        {
+          "fact": "Solar2D is described on the homepage as a Lua-based, open source 2D game engine, forked from the Corona SDK.",
+          "url": "https://solar2d.com/"
+        },
+        {
+          "fact": "The homepage states Solar2D is released under the MIT license with no hidden fees, charges or royalties.",
+          "url": "https://solar2d.com/"
+        },
+        {
+          "fact": "The homepage lists iOS, tvOS, Android, Android TV, macOS, Windows, Linux and HTML5 as build targets.",
+          "url": "https://solar2d.com/"
+        }
+      ]
+    },
+    {
+      "slug": "godot",
+      "name": "Godot",
+      "site": "https://godotengine.org/",
+      "best_for": "Full open source 2D and 3D engine",
+      "pricing": "Free and open source; the homepage calls it a free, open-source game engine and states no other pricing.",
+      "free_plan": "Open source",
+      "note": "Godot is a free, open-source 2D and 3D engine with a node-and-scene system and scripting in GDScript, C#, C++ or GDExtension. The homepage lists Godot 4.7.2 as the latest download, names Juan Linietsky and Ariel Manzur as creators, and says the Godot Foundation hosts the project. The only editor download link on the homepage is for Windows, exports cover desktop, mobile and web, and consoles are supported through third-party publishers. It is the biggest jump from Stencyl's visual blocks toward a professional engine, with free terms that remove licence cost while adding a learning curve for a no-code team.",
+      "sources": [
+        {
+          "fact": "Godot is described on the vendor homepage as a free, open-source 2D and 3D game engine.",
+          "url": "https://godotengine.org/"
+        },
+        {
+          "fact": "The latest download listed on the homepage is Godot 4.7.2.",
+          "url": "https://godotengine.org/"
+        },
+        {
+          "fact": "The homepage names Juan Linietsky and Ariel Manzur as creators and says the project is hosted by the Godot Foundation.",
+          "url": "https://godotengine.org/"
+        }
+      ]
+    },
+    {
+      "slug": "defold",
+      "name": "Defold",
+      "site": "https://defold.com/",
+      "best_for": "Free cross-platform engine with console targets",
+      "pricing": "Free forever, source available under a developer-friendly license, with no royalties and no runtime fee.",
+      "free_plan": "Free",
+      "note": "Defold is an all-in-one engine for cross-platform 2D and 3D games with a visual editor, code editor, scene editor, particle and tilemap editors, live update, hot reload, profiler and debugger,. It is free forever with no royalties and no runtime fee, and the homepage lists Xbox, PlayStation 5, PlayStation 4, Nintendo Switch, Steam, Linux, Windows, macOS, iOS, Android, HTML5, Poki and Facebook as targets. Xbox support arrives from version 1.14.0 free for approved developers. A Stencyl team that needs console publishing without paying for a higher tier can start here, accepting that the editor uses code alongside visual tools.",
+      "sources": [
+        {
+          "fact": "The homepage states Defold is free forever, source available under a developer-friendly license, with no royalties and no runtime fee.",
+          "url": "https://defold.com/"
+        },
+        {
+          "fact": "The homepage lists targets including Xbox, PlayStation 5, PlayStation 4, Nintendo Switch, Steam, iOS, Android and HTML5.",
+          "url": "https://defold.com/"
+        },
+        {
+          "fact": "The homepage says Xbox support is available from Defold 1.14.0, free of charge for approved Xbox developers.",
+          "url": "https://defold.com/"
+        }
+      ]
+    },
+    {
+      "slug": "rpg-maker",
+      "name": "RPG Maker",
+      "site": "https://www.rpgmakerofficial.com/",
+      "best_for": "Role-playing game creation series",
+      "pricing": "No prices are listed on the page for any product, including MZ and MV; a trial section exists, including a P2D map editor trial for U2U released 2026.10.20.",
+      "free_plan": "Free trial",
+      "note": "RPG Maker is an official series of tools for making role-playing games, listing MZ, MV, RPG Tsukuru U2U, UNITE and ACTION GAME MAKER. No prices appear for any product; a trial section exists, including a P2D map editor trial for U2U released 2026.10.20, and RPG Tsukuru U2U is set for January 28, 2027. UNITE runs on Unity and ACTION GAME MAKER is built on Godot Engine, while the site lists a 3D character converter, pixel scaler, TilesetBuilder and ISEKAI CREATORS asset collection. It fits narrative RPG creators who want built-in systems, unlike Stencyl's general blocks.",
+      "sources": [
+        {
+          "fact": "The official RPG Maker site lists MZ and MV among its products, with no prices shown for any product on the page.",
+          "url": "https://www.rpgmakerofficial.com/"
+        },
+        {
+          "fact": "The site says RPG Tsukuru U2U has a Steam store page published 2026.08.27 and a P2D map editor trial released 2026.10.20.",
+          "url": "https://www.rpgmakerofficial.com/"
+        },
+        {
+          "fact": "The site says UNITE runs on Unity and ACTION GAME MAKER is built on Godot Engine.",
+          "url": "https://www.rpgmakerofficial.com/"
+        }
+      ]
+    },
+    {
+      "slug": "cocos-creator",
+      "name": "Cocos Creator",
+      "site": "https://cocos.com/",
+      "best_for": "Cross-platform 2D and 3D engine toolchain",
+      "pricing": "No pricing or product license statement on the homepage; it shows a download button and a link to a store.",
+      "free_plan": "Unknown",
+      "note": "Cocos Creator is a cross-platform graphics engine and real-time 3D content platform for 2D and 3D games, with a toolchain, debugging and visualization, multi-language development and multi-platform publishing. The homepage is in Chinese and facts are summarized in English; it shows no pricing or license statement, only a download button and a store link. The vendor states it hosts over 70% of game content development and lists ARM, Meta, Google, Huawei, Microsoft, Samsung and Tencent as partners. Cocos Creator is a candidate for teams targeting Asian mobile markets and willing to work with Chinese-language documentation and confirm licensing by quote.",
+      "sources": [
+        {
+          "fact": "Cocos Creator is described on the vendor homepage as a cross-platform graphics engine and real-time 3D content creation platform.",
+          "url": "https://cocos.com/"
+        },
+        {
+          "fact": "The homepage gives no price and no product license statement; it shows a download button and a link to a store.",
+          "url": "https://cocos.com/"
+        },
+        {
+          "fact": "The homepage states it hosts over 70% of game content development and lists partners including ARM, Meta, Google and Microsoft.",
+          "url": "https://cocos.com/"
+        }
+      ]
+    }
+  ],
+  "how_to_pick": "Stay close to no-code if blocks are the reason Stencyl was chosen: compare GDevelop's open source event system with Construct 3's browser editor, and note Construct's free limit of 50 events, 2 layers and 2 effects. Buildbox is worth a sales call only if its no-programming pitch fits and you accept quote-first pricing. For a code step, Solar2D keeps 2D mobile focus under the MIT license, GameMaker adds GML with a free tier, Godot opens 2D and 3D with open source terms, and Defold adds console targets without royalties. Retro handheld games fit GB Studio, narrative RPGs fit RPG Maker, and Asian mobile publishing teams can evaluate Cocos Creator's toolchain.",
+  "faqs": [
+    {
+      "q": "Which Stencyl alternative is completely free and open source?",
+      "a": "GDevelop is described as a free, open-source, no-code engine for 2D and 3D, with Silver and Gold paid plans for extra services. Godot is free and open source with GDScript, C#, C++ and GDExtension. Solar2D is MIT-licensed with no fees or royalties, and Defold is free forever with no royalties or runtime fee. Each has its own export and console terms."
+    },
+    {
+      "q": "Can I build games in a browser without installing software?",
+      "a": "Construct 3 is a browser-based 2D game engine that needs no programming. Its free edition is limited to 50 events, 2 layers and 2 effects, and paid Personal, Startup, Business and Educational plans remove limits with zero royalties. GDevelop also offers web publishing and one-click export, though its editor is primarily a desktop download. Stencyl itself is installed software."
+    },
+    {
+      "q": "What is the best pick for retro Game Boy games?",
+      "a": "GB Studio is a drag-and-drop creator for retro Game Boy games that exports real ROM files for Game Boy emulators and web builds with mobile controls, and runs on Windows, Mac and Linux. It includes a debugger, music tools with piano roll and tracker modes, and no price is stated on its page. It targets one handheld platform rather than Stencyl's broader mobile and desktop list."
+    },
+    {
+      "q": "Which options can publish to consoles?",
+      "a": "Defold lists Xbox, PlayStation 5, PlayStation 4 and Nintendo Switch, with Xbox support from 1.14.0 free for approved developers. GameMaker puts console release on its Enterprise tier without a homepage price. Construct lists consoles as a target. Godot states consoles are supported through third-party publishers, and Unity is not on this page. Confirm certification and developer account costs with platform holders."
+    },
+    {
+      "q": "Do any alternatives reveal their pricing?",
+      "a": "Construct publishes plan names and free-edition limits without listing Personal prices on the buy page text. GDevelop names Silver and Gold plans without prices. Stencyl, Buildbox, GB Studio, RPG Maker and Cocos Creator show no prices on their homepages. GameMaker shows tiers without figures. Budget requests should include a written quote from each vendor before a switch."
+    }
+  ]
+}

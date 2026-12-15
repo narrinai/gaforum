@@ -1,0 +1,167 @@
+{
+  "slug": "firebase-vs-supabase",
+  "a": "firebase",
+  "b": "supabase",
+  "a_name": "Firebase",
+  "b_name": "Supabase",
+  "a_site": "https://firebase.google.com/",
+  "b_site": "https://supabase.com/",
+  "category": "best-game-backend-platforms",
+  "title": "Firebase vs Supabase: App Backends for Game Studios in 2026",
+  "description": "Firebase from Google offers app services with $300 credit and Unity SDKs; Supabase is an open source Postgres backend with a free plan that pauses when idle.",
+  "published": "2026-12-15",
+  "intro": "Firebase and Supabase both give a small game team a backend without operating servers, but they start from different foundations. Firebase is Google's platform of services for building and running intelligent apps, with SDKs for Apple, Android, Web, Flutter, Unity and C++. Supabase is an open source backend built on Postgres, exposing generated APIs, storage and edge functions. The choice is between a managed service suite and a Postgres-first platform you can self-host.",
+  "verdict": "Firebase is the natural pick for teams already in the Google ecosystem or building in Unity with Crashlytics, Remote Config and App Distribution on the roadmap, though the opened page shows billing credit rather than plan rates. Supabase suits developers who want a relational Postgres core, open source tooling and no vendor lock on hosting, while accepting that free projects pause after seven days of low activity. Verify paid tiers with each vendor before launch.",
+  "pick_a": "Pick Firebase if you want a broad set of Google-backed app services, mobile SDK coverage including Unity, and tools such as Crashlytics, Remote Config and App Distribution in one place.",
+  "pick_b": "Pick Supabase if your team prefers Postgres and SQL, wants open source components that can be self-hosted, and needs generated REST, GraphQL and Realtime APIs plus S3-compatible storage.",
+  "rows": [
+    {
+      "label": "Company and HQ",
+      "a": "Google; location not given in the pages checked",
+      "b": "Not stated in the pages checked"
+    },
+    {
+      "label": "Platform model",
+      "a": "Platform of services for building and running intelligent apps",
+      "b": "Open source backend platform built on Postgres"
+    },
+    {
+      "label": "Pricing model",
+      "a": "Not stated in the pages checked",
+      "b": "Freemium"
+    },
+    {
+      "label": "Entry price or terms",
+      "a": "$300 in credit when you create a Billing Account, for services such as hosting and storage; no Spark or Blaze figures shown",
+      "b": "No exact prices on the homepage; Free plan exists with a pause after low activity; full pricing on a separate page"
+    },
+    {
+      "label": "Free option",
+      "a": "Free trial, with $300 billing credit described",
+      "b": "Free plan; projects pause after 7 days of low activity, paid-plan projects do not pause"
+    },
+    {
+      "label": "Platforms and access",
+      "a": "Apple platforms, Android, Web, Flutter, Unity and C++ SDKs",
+      "b": "Any Postgres client, driver or ORM; REST, GraphQL and Realtime APIs; TypeScript and Deno Edge Functions"
+    },
+    {
+      "label": "Database model",
+      "a": "Not described as a relational database on the opened page",
+      "b": "Postgres with Database, Auth, Storage, Edge Functions, Realtime and Vector features"
+    },
+    {
+      "label": "Auth and storage",
+      "a": "App Hosting, SQL Connect, Firebase AI Logic, App Distribution, Crashlytics, Remote Config, Genkit, Extensions",
+      "b": "Auth with 20+ social sign-in providers; S3-compatible Storage with a CDN in 285+ cities"
+    },
+    {
+      "label": "Main strength",
+      "a": "Managed Google services and mobile SDK breadth",
+      "b": "Open source Postgres core with self-hosting option"
+    },
+    {
+      "label": "Main limit",
+      "a": "Plan prices and free-tier figures not shown on the opened page",
+      "b": "Free-plan projects pause after 7 days of low activity"
+    },
+    {
+      "label": "Best for",
+      "a": "Mobile and Unity teams wanting managed app services",
+      "b": "SQL-oriented teams wanting open source control"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Two different foundations",
+      "text": [
+        "Firebase's homepage presents a platform of services for building and running intelligent apps, with an emphasis on speed, security and scalability. Its feature list spans App Hosting, SQL Connect, Firebase AI Logic, App Distribution, Crashlytics, Remote Config, Genkit and Extensions. The platform is backed by Google and its managed infrastructure is powered by Google Cloud.",
+        "Supabase starts from a database. It describes itself as an open source backend platform built on Postgres, with Database, Auth, Storage, Edge Functions, Realtime and Vector as the core features. REST, GraphQL and Realtime APIs are generated from the schema, and TypeScript and Deno Edge Functions handle server logic. The opened page says all core tools are open source and self-hostable, without naming a license."
+      ]
+    },
+    {
+      "h2": "SDKs, engines and clients",
+      "text": [
+        "Firebase lists SDK coverage for Apple platforms, Android, Web, Flutter, Unity and C++. The mention of Unity and C++ makes it directly relevant to game studios, and the named users include Halfbrick alongside NPR, Duolingo and Venmo.",
+        "Supabase does not list client SDKs on its homepage. Instead, it says any Postgres client, driver or ORM can connect, alongside REST, GraphQL and Realtime APIs, a CLI and an MCP server. A game team integrating from Unity or Unreal would rely on Postgres drivers or HTTP calls rather than a first-party game engine SDK named in the record."
+      ]
+    },
+    {
+      "h2": "Free plans and what happens when idle",
+      "text": [
+        "The two pages describe their entry offers in different forms. Firebase offers $300 in credit when you create a Billing Account, for services such as hosting and storage; the opened page does not show Spark or Blaze plan figures or a free-tier allowance. That credit is a starting balance, not necessarily a recurring free plan.",
+        "Supabase says a Free plan exists, and makes one operational limit explicit: free-plan projects pause after 7 days of low activity, while projects on paid plans do not pause. For a game in soft launch or between tests, that pause behavior is worth planning around. Full pricing is on a separate page not captured in the record."
+      ]
+    },
+    {
+      "h2": "Identity and storage details",
+      "text": [
+        "Supabase's homepage states that Auth offers more than 20 social sign-in providers and that Storage is S3-compatible with a CDN in more than 285 cities. Those details give a studio concrete hooks for player accounts and asset delivery, and an S3-compatible bucket usually means existing backup and tooling practices still apply.",
+        "Firebase's record names App Distribution, Crashlytics and Remote Config, which cover beta testing, crash reporting and remote configuration rather than storage specifics. If your team needs crash reports and staged beta builds built into the backend provider, Firebase's list is more explicit on that side."
+      ]
+    },
+    {
+      "h2": "Ecosystem risk and exit",
+      "text": [
+        "The main structural trade-off is openness against integrated services. Supabase's self-hostable core means you could move the backend onto your own infrastructure, though the license was not named on the page checked and support terms for self-hosting are not described. Firebase runs on Google Cloud infrastructure, which brings Google's operations depth but ties the stack to one provider.",
+        "Before choosing, export a sample project and read the data export documentation. Confirm how player accounts, storage objects and functions leave each platform, and ask both vendors for a price at your expected monthly active players and storage volume."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is Supabase really free?",
+      "a": "Supabase lists a Free plan, but the homepage says free-plan projects pause after 7 days of low activity, while paid-plan projects do not pause. The opened page does not show exact paid prices. That makes the Free plan fine for development and risky for a live game with quiet periods."
+    },
+    {
+      "q": "What does Firebase's $300 credit cover?",
+      "a": "Firebase's homepage offers $300 in credit when you create a Billing Account, for services such as hosting and storage. The page does not show Spark or Blaze plan figures or say whether the credit is one-time or recurring. Ask Firebase support how the credit applies across products before budgeting."
+    },
+    {
+      "q": "Which one has a game engine SDK?",
+      "a": "Firebase lists SDK platforms including Apple, Android, Web, Flutter, Unity and C++. Supabase's homepage does not list client SDKs; it says any Postgres client, driver or ORM works and offers REST, GraphQL and Realtime APIs plus a CLI. A Unity team may find Firebase's named SDK easier to start with."
+    },
+    {
+      "q": "Can I self-host Supabase?",
+      "a": "Supabase says all core tools are open source and self-hostable, without naming a license on the opened page. Self-hosting shifts operational duties to your team. Confirm the license, upgrade path and which hosted features such as the CDN or Edge Functions are supported outside the managed service."
+    },
+    {
+      "q": "Does Firebase include crash reporting and remote config?",
+      "a": "Yes. Firebase's homepage lists Crashlytics, Remote Config, App Distribution, App Hosting, SQL Connect, Firebase AI Logic, Genkit and Extensions. Supabase's record focuses on database, auth, storage, edge functions, realtime and vector features, with no crash reporting or remote config named."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Firebase is described on the homepage as a platform of services for building and running intelligent apps.",
+      "url": "https://firebase.google.com/"
+    },
+    {
+      "fact": "The homepage says Firebase is backed by Google and its managed infrastructure is powered by Google Cloud.",
+      "url": "https://firebase.google.com/"
+    },
+    {
+      "fact": "The homepage offers $300 in credit when you create a Billing Account, with no Spark or Blaze plan figures shown.",
+      "url": "https://firebase.google.com/"
+    },
+    {
+      "fact": "The homepage lists SDK platforms including Apple, Android, Web, Flutter, Unity and C++.",
+      "url": "https://firebase.google.com/"
+    },
+    {
+      "fact": "Supabase describes itself on the homepage as an open source backend platform built on Postgres.",
+      "url": "https://supabase.com/"
+    },
+    {
+      "fact": "The homepage says a Free plan exists and that free-plan projects pause after 7 days of low activity, while projects on paid plans do not pause.",
+      "url": "https://supabase.com/"
+    },
+    {
+      "fact": "The homepage says all core tools are open source and self-hostable, without naming a license.",
+      "url": "https://supabase.com/"
+    },
+    {
+      "fact": "The homepage says Auth offers 20+ social sign-in providers and Storage is S3-compatible with a CDN in 285+ cities.",
+      "url": "https://supabase.com/"
+    }
+  ]
+}

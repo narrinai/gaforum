@@ -1,0 +1,284 @@
+{
+  "slug": "vroid-studio",
+  "subject": "VRoid Studio",
+  "subject_site": "https://vroid.pixiv.help/hc/en-us",
+  "title": "VRoid Studio Alternatives in 2026",
+  "published": "2026-12-15",
+  "description": "VRoid Studio alternatives in 2026: VTubing apps and avatar tools for VRM, Live2D, 3D tracking and PNGTubers, with pricing and platforms from vendor pages.",
+  "category": "best-vtuber-software",
+  "intro": "VRoid Studio is a 3D character creation tool in the VRoid family, which the FAQ hub also lists as VRoid Hub, VRoid Mobile, VRoid SDK and VRoid WEAR. The FAQ lists VRoid Studio Stable version 1.0.0 and later, and it is published in English and Japanese; the vroid.com domain returned HTTP 403 when opened and no pricing appeared on the FAQ hub. Creators look at other tools when they need an app to drive an avatar live, a Live2D pipeline, lightweight PNGTuber output or browser-based tracking. The picks below cover those needs from vendor records.",
+  "why_switch": [
+    "Creating a character model is only the first step, and streamers need an app that tracks a face and lips on a live stream.",
+    "Some creators work with Live2D illustrations rather than 3D VRM models.",
+    "A lightweight PNGTuber setup can be enough for a talking-head stream and runs on Windows, macOS and Linux.",
+    "Creators who want custom stages, animations and chat interactions look for a node-based or scriptable VTubing app.",
+    "Free and name-your-own-price tools appeal to new streamers who want to test an avatar before paying for software."
+  ],
+  "picks": [
+    {
+      "slug": "vtube-studio",
+      "name": "VTube Studio",
+      "site": "https://denchisoft.com",
+      "best_for": "Live2D models with webcam tracking",
+      "pricing": "Available on Steam; the homepage does not show a price in the extracted text.",
+      "free_plan": "Unknown",
+      "note": "VTube Studio is an app for virtual YouTubers that brings your own Live2D models to life with webcam tracking, documentation and a license page. The official site is denchisoft.com and links to Steam to get the app. The homepage did not show a price in the extracted text. Creators who already have a Live2D model, or who plan to make one in Cubism, usually treat it as the default playback app for that format.",
+      "sources": [
+        {
+          "fact": "VTube Studio is an app for Virtual YouTubers that makes it easy to bring your own Live2D models to life.",
+          "url": "https://denchisoft.com"
+        },
+        {
+          "fact": "VTube Studio's homepage links to a Steam page for getting the app.",
+          "url": "https://denchisoft.com"
+        },
+        {
+          "fact": "VTube Studio's official site has a license page and documentation.",
+          "url": "https://denchisoft.com"
+        }
+      ]
+    },
+    {
+      "slug": "warudo",
+      "name": "Warudo",
+      "site": "https://warudo.app",
+      "best_for": "3D VTubing with tracking and plugins",
+      "pricing": "Pricing is not shown in the text extracted from the homepage or the pricing URL.",
+      "free_plan": "Unknown",
+      "note": "Warudo is 3D VTubing software with built-in face and hand tracking, custom 3D assets, a blueprint system, C# plugins and Twitch and YouTube integration. Its handbook is available in English, Chinese, Japanese, Korean and Spanish. Pricing was not shown in the text extracted from the homepage or pricing URL. The blueprint and plugin systems give technical streamers more room to build interactions than a simple tracker, at the cost of a learning curve.",
+      "sources": [
+        {
+          "fact": "Warudo is flexible 3D VTubing software with built-in face and hand tracking, custom 3D assets and Twitch and YouTube integration.",
+          "url": "https://warudo.app"
+        },
+        {
+          "fact": "Warudo offers a blueprint system and C# plugins, according to its homepage.",
+          "url": "https://warudo.app"
+        },
+        {
+          "fact": "The Warudo handbook is available in English, Chinese, Japanese, Korean and Spanish.",
+          "url": "https://docs.warudo.app"
+        }
+      ]
+    },
+    {
+      "slug": "vseeface",
+      "name": "VSeeFace",
+      "site": "https://www.vseeface.icu",
+      "best_for": "Free VRM tracking on Windows",
+      "pricing": "Free.",
+      "free_plan": "Free",
+      "note": "VSeeFace is a free, highly configurable face and hand tracking program for VRM and VSFAvatar avatars, aimed at virtual YouTubers. It runs on Windows 8 and above, 64-bit only, and its manual includes pages for the virtual camera, iPhone tracking and the VMC protocol. With no license fee and clear tracking options, it is a common first app for a VRoid VRM model, though Mac and Linux users need another tool.",
+      "sources": [
+        {
+          "fact": "VSeeFace is a free, highly configurable face and hand tracking VRM and VSFAvatar avatar puppeteering program for virtual YouTubers.",
+          "url": "https://www.vseeface.icu"
+        },
+        {
+          "fact": "VSeeFace runs on Windows 8 and above, 64-bit only.",
+          "url": "https://www.vseeface.icu"
+        },
+        {
+          "fact": "The VSeeFace manual has pages for the virtual camera, iPhone tracking and the VMC protocol.",
+          "url": "https://www.vseeface.icu"
+        }
+      ]
+    },
+    {
+      "slug": "vnyan",
+      "name": "VNyan",
+      "site": "https://suvidriel.itch.io/vnyan",
+      "best_for": "Node-based VTubing with chat events",
+      "pricing": "Listed on itch.io as Name your own price.",
+      "free_plan": "Unknown",
+      "note": "VNyan is a downloadable Windows app for VTubing with a node graph interface for designing chat interactions and events, custom animations, stages and tracking tools. It integrates with Twitch, AltStream, YouTube, Kick, Chaturbate, Fansly, Joystick.tv and Pulsoid, and is listed on itch.io as Name your own price. Streamers who want interactive alerts and scenes wired into the avatar rather than separate tools can build those graphs.",
+      "sources": [
+        {
+          "fact": "VNyan is a downloadable app for Windows for VTubing, with a node graph interface for designing chat interactions and events.",
+          "url": "https://suvidriel.itch.io/vnyan"
+        },
+        {
+          "fact": "VNyan integrates with Twitch, AltStream, YouTube, Kick, Chaturbate, Fansly, Joystick.tv and Pulsoid, according to its itch.io page.",
+          "url": "https://suvidriel.itch.io/vnyan"
+        },
+        {
+          "fact": "VNyan is listed on itch.io with a Name your own price option.",
+          "url": "https://suvidriel.itch.io/vnyan"
+        }
+      ]
+    },
+    {
+      "slug": "animaze",
+      "name": "Animaze",
+      "site": "https://www.animaze.us/",
+      "best_for": "2D and 3D avatars with a free tier",
+      "pricing": "Free tier with 80+ free items; individual plans shown at $19.99 ($1.67/month) and $99.99 ($8.34/month); Pro-Streamer commercial rights for streamers earning $6,000 per year.",
+      "free_plan": "Free",
+      "note": "Animaze by FaceRig is software for livestreaming or video chat with custom 2D and 3D animated avatars, backgrounds and props, used on Twitch, Discord, Skype and Zoom among others. The individual pricing page lists a free tier with access to 80+ free items including avatars, backgrounds, props and emotes, plus paid plans at $19.99 ($1.67/month) and $99.99 ($8.34/month). Pro-Streamer commercial rights apply to streamers earning $6,000 per year.",
+      "sources": [
+        {
+          "fact": "Animaze is software for livestreaming or video chat with custom 2D and 3D animated avatars, backgrounds and props.",
+          "url": "https://www.animaze.us/"
+        },
+        {
+          "fact": "Animaze's individual pricing page lists a free tier with access to 80+ free items including avatars, backgrounds, props and emotes.",
+          "url": "https://www.animaze.us/pricing-individual"
+        },
+        {
+          "fact": "Animaze's individual pricing page shows paid plans at $19.99 ($1.67/month) and $99.99 ($8.34/month).",
+          "url": "https://www.animaze.us/pricing-individual"
+        },
+        {
+          "fact": "Pro-Streamer commercial rights on the pricing page are for streamers earning $6,000 per year.",
+          "url": "https://www.animaze.us/pricing-individual"
+        }
+      ]
+    },
+    {
+      "slug": "3tene",
+      "name": "3tene",
+      "site": "https://3tene.com",
+      "best_for": "VRM tracking with PRO full-body option",
+      "pricing": "A free version (3tene) and a paid version (3tene V PRO); prices are not shown on the page opened, and the purchase link leads to a contact page.",
+      "free_plan": "Free",
+      "note": "3tene is a VTuber application from 株式会社プラスプラス that moves VRM files with face tracking and lip sync. It comes as a free version and a paid 3tene V PRO, which adds VR headset support and full-body control. Prices are not shown on the opened page, and the purchase link leads to a contact page. A creator who wants a simple VRM tracker with an upgrade path toward full-body capture can consider it beside VSeeFace.",
+      "sources": [
+        {
+          "fact": "3tene is a VTuber application that moves VRM files with face tracking and lip sync.",
+          "url": "https://3tene.com"
+        },
+        {
+          "fact": "3tene is offered as a free version and as 3tene V PRO, which adds VR headset support and full-body control.",
+          "url": "https://3tene.com"
+        },
+        {
+          "fact": "The 3tene terms of use are issued by 株式会社プラスプラス.",
+          "url": "https://3tene.com/terms/"
+        }
+      ]
+    },
+    {
+      "slug": "veadotube-mini",
+      "name": "Veadotube mini",
+      "site": "https://olmewe.itch.io/veadotube-mini",
+      "best_for": "Lightweight PNGTuber app",
+      "pricing": "Name your own price on itch.io. The page says the full version is on the vendor's own website.",
+      "free_plan": "Free",
+      "note": "veadotube mini is a lightweight PNGTuber app that switches between two images as you talk, with blink support, animated GIF images, unlimited expression slots and hotkey control through mouse, keyboard, gamepad or MIDI. It runs on Windows, macOS and Linux, supports Stream Deck and a WebSocket client for changing states, and is priced as name your own price on itch.io, where the page directs users to the vendor's site for the full version.",
+      "sources": [
+        {
+          "fact": "veadotube mini is a lightweight, easy-to-use PNGtuber app that switches between two images as you talk.",
+          "url": "https://olmewe.itch.io/veadotube-mini"
+        },
+        {
+          "fact": "The itch.io page lists Windows, macOS and Linux as platforms.",
+          "url": "https://olmewe.itch.io/veadotube-mini"
+        },
+        {
+          "fact": "The download is priced as name your own price, and the page directs users to the vendor's website for the full version.",
+          "url": "https://olmewe.itch.io/veadotube-mini"
+        },
+        {
+          "fact": "The page says the app supports Stream Deck control and a WebSocket client for changing states.",
+          "url": "https://olmewe.itch.io/veadotube-mini"
+        }
+      ]
+    },
+    {
+      "slug": "vmagicmirror",
+      "name": "VMagicMirror",
+      "site": "https://malaybaku.github.io/VMagicMirror/",
+      "best_for": "Mirror-like VRM display on Windows",
+      "pricing": "Free Standard Edition and a Full Edition, both downloaded from BOOTH; the Full Edition price is not shown on the page.",
+      "free_plan": "Free",
+      "note": "VMagicMirror is mirror-like software that displays a VRM avatar on a Windows PC and animates it without special devices. It offers a free Standard Edition and a Full Edition, both downloaded from BOOTH, with the Full Edition price not shown on the page. The English docs cover window, face, motion, layout, effects, devices, expressions, the VMC protocol and hot keys. It suits creators who want a visible avatar during talks, practice or desktop work.",
+      "sources": [
+        {
+          "fact": "VMagicMirror is mirror-like software that displays a VRM avatar of the user on a Windows PC without special devices.",
+          "url": "https://malaybaku.github.io/VMagicMirror/"
+        },
+        {
+          "fact": "VMagicMirror offers a free Standard Edition and a Full Edition, both downloaded from BOOTH.",
+          "url": "https://malaybaku.github.io/VMagicMirror/"
+        },
+        {
+          "fact": "The VMagicMirror English docs cover window, face, motion, layout, effects, devices, expressions, the VMC protocol and hot keys.",
+          "url": "https://malaybaku.github.io/VMagicMirror/en/docs/"
+        }
+      ]
+    },
+    {
+      "slug": "kalidoface",
+      "name": "Kalidoface",
+      "site": "https://3d.kalidoface.com/",
+      "best_for": "Browser webcam avatar tracking",
+      "pricing": "Not stated on the opened page, which has little readable text.",
+      "free_plan": "Unknown",
+      "note": "Kalidoface 3D animates character faces, poses and fingers in 3D using just a browser webcam, served from 3d.kalidoface.com after the kalidoface.com address redirects there. The page text is mostly rendered with JavaScript, so no plan or price could be read from it. Because there is nothing to install, it is handy for short appearances, video calls or testing motion tracking before committing to a desktop VTubing application.",
+      "sources": [
+        {
+          "fact": "Kalidoface 3D describes itself as a way to animate character faces, poses and fingers in 3D using just a browser webcam.",
+          "url": "https://3d.kalidoface.com/"
+        },
+        {
+          "fact": "The kalidoface.com address redirects to 3d.kalidoface.com, which is the page the product is served from.",
+          "url": "https://3d.kalidoface.com/"
+        },
+        {
+          "fact": "The page text is mostly rendered with JavaScript, so no plan or price could be read from it.",
+          "url": "https://3d.kalidoface.com/"
+        }
+      ]
+    },
+    {
+      "slug": "live2d-cubism",
+      "name": "Live2D Cubism",
+      "site": "https://www.live2d.com/",
+      "best_for": "Create the 2D model behind Live2D",
+      "pricing": "Cubism Editor comes in PRO and FREE versions. PRO can be tried for 42 days, then the FREE version continues. PRO is sold through the Live2D Store; amounts are not on the opened pages.",
+      "free_plan": "Free plan",
+      "note": "Live2D Cubism Editor creates a 2D model with three-dimensional expression from a single illustration, operated by 株式会社 Live2D. Cubism Editor comes in PRO and FREE editions, with a 42-day PRO trial before continuing on FREE, and eligible students can get a 76% OFF coupon for a 3-year PRO subscription. The Cubism SDK supports Unity, Native, Web, Java, Unreal Engine and Cocos Creator. PRO prices were not on the opened pages.",
+      "sources": [
+        {
+          "fact": "Live2D Cubism Editor creates 2D-based three-dimensional expression from a single illustration, per the vendor's product page.",
+          "url": "https://www.live2d.com/cubism/about/"
+        },
+        {
+          "fact": "Cubism Editor PRO can be tried for 42 days, after which users continue with the FREE version.",
+          "url": "https://www.live2d.com/en/cubism/"
+        },
+        {
+          "fact": "The Live2D Student Discount Program offers a 76% OFF coupon for a 3-year Cubism Editor PRO subscription to eligible students.",
+          "url": "https://www.live2d.com/"
+        },
+        {
+          "fact": "The Cubism SDK is offered for Unity, Native, Web, Java, Unreal Engine and Cocos Creator on the vendor site.",
+          "url": "https://www.live2d.com/"
+        }
+      ]
+    }
+  ],
+  "how_to_pick": "Pick the app that matches the model format you have. VRM characters work with VSeeFace, 3tene, VMagicMirror and Warudo, while Live2D models need VTube Studio and Live2D Cubism. If you only need two images switching with your voice, veadotube mini is a single-purpose PNGTuber app on Windows, macOS and Linux. VNyan leans toward custom animations, stages and chat integrations on Windows, Animaze offers 2D and 3D avatars with a free tier, and Kalidoface runs tracking in a browser webcam. Check operating system support, pricing and tracking features before installing.",
+  "faqs": [
+    {
+      "q": "Is VRoid Studio free?",
+      "a": "The FAQ hub opened for this page shows no pricing, and the vroid.com domain returned HTTP 403 when opened. What the FAQ does list is VRoid Studio Stable version 1.0.0 and later, plus sibling products VRoid Hub, VRoid Mobile, VRoid SDK and VRoid WEAR. The hub is published in English and Japanese. Confirm licensing and platform support on the official VRoid site."
+    },
+    {
+      "q": "Which of these apps track VRM models live?",
+      "a": "VSeeFace is free and offers face and hand tracking for VRM and VSFAvatar models on 64-bit Windows 8 and above, with virtual camera, iPhone tracking and VMC protocol support. 3tene moves VRM files with face tracking and lip sync in a free version and a paid V PRO that adds VR headset support and full-body control. VMagicMirror displays a VRM avatar on a Windows PC in a mirror-like layout without special devices."
+    },
+    {
+      "q": "What should I use for Live2D models?",
+      "a": "VTube Studio is an app for virtual YouTubers that brings your own Live2D models to life with webcam and tracking, offered through Steam on Windows; its homepage did not show a price in the extracted text. Live2D Cubism Editor is the modeling tool, turning a single illustration into a 2D model, with PRO and FREE editions, a 42-day PRO trial and SDKs for Unity, Native, Web, Java, Unreal Engine and Cocos Creator."
+    },
+    {
+      "q": "Which alternatives are cheapest or free?",
+      "a": "VSeeFace is free on Windows, VMagicMirror offers a free Standard Edition and a paid Full Edition through BOOTH, and veadotube mini on itch.io and VNyan both use a name your own price option. Animaze lists a free tier with access to 80+ free items, plus paid plans at $19.99 and $99.99. Pricing was not readable for VRoid Studio, Warudo, VTube Studio, Kalidoface or 3tene."
+    },
+    {
+      "q": "Can I use a VTuber avatar in a browser?",
+      "a": "Kalidoface 3D animates character faces, poses and fingers in 3D using just a browser webcam, served from 3d.kalidoface.com after kalidoface.com redirects. The page text is mostly rendered with JavaScript, so no plan or price could be read from it. Browser tracking is convenient for a quick appearance or video call, while dedicated desktop apps offer more control over hotkeys, scenes and stream integrations."
+    }
+  ]
+}

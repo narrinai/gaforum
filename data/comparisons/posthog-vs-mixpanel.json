@@ -1,0 +1,167 @@
+{
+  "slug": "posthog-vs-mixpanel",
+  "a": "posthog",
+  "b": "mixpanel",
+  "a_name": "PostHog",
+  "b_name": "Mixpanel",
+  "a_site": "https://posthog.com",
+  "b_site": "https://mixpanel.com",
+  "category": "best-game-analytics-software",
+  "title": "PostHog vs Mixpanel: Product Analytics for Game Teams in 2026",
+  "description": "PostHog bundles analytics, replay, errors and experiments on monthly free allowances; Mixpanel offers a free plan with 1M events and a $0-start Growth tier.",
+  "published": "2026-12-15",
+  "intro": "PostHog and Mixpanel both analyze how people use a product, and both publish free tiers that could cover a small game team for a while. PostHog describes itself as a product context layer that ingests analytics, errors, replays and business data so teams and AI agents can query it. Mixpanel calls itself a product intelligence platform combining analytics, session replay, experiments, feature flags and AI insights. The practical choice is between a broad data platform and an analytics-led toolkit.",
+  "verdict": "PostHog is the better match when you want analytics, error tracking, replays and experiments gathered in one place and can work within monthly usage allowances. Mixpanel suits teams whose main need is product analytics with a defined free event volume and a low-friction paid path through Growth. Both products have moved beyond charts, so list the adjacent tools you truly need before picking.",
+  "pick_a": "Pick PostHog if one store for analytics, errors, replays and business data matters more than a narrow analytics tool, and if usage-based allowances after the free tier fit your volume.",
+  "pick_b": "Pick Mixpanel if your team wants product analytics with session replay, experiments and feature flags, and prefers a free plan stated clearly in events per month so budgeting stays predictable.",
+  "rows": [
+    {
+      "label": "Company and HQ",
+      "a": "PostHog; location not given in the pages checked",
+      "b": "Mixpanel; location not given in the pages checked"
+    },
+    {
+      "label": "Positioning",
+      "a": "Product context layer for analytics, errors, replays and business data",
+      "b": "Product intelligence platform for analytics, replay, experiments and flags"
+    },
+    {
+      "label": "Pricing model",
+      "a": "Usage-based after monthly free allowances",
+      "b": "Freemium"
+    },
+    {
+      "label": "Free plan terms",
+      "a": "Monthly free allowances on every product; 1M rows of sources with free historical data and 100K AI observability events per month named",
+      "b": "Free forever, unlimited seats, up to 1M events and 10K session replays per month"
+    },
+    {
+      "label": "Paid entry",
+      "a": "Usage-based pricing after the free allowances; rates not stated in the opened record",
+      "b": "Growth starts at $0 with volume discounts; Enterprise is by sales"
+    },
+    {
+      "label": "Analytics scope",
+      "a": "Product analytics, session replay, error tracking, A/B testing, data pipelines",
+      "b": "Analytics, session replay, heatmaps, experiments, feature flags, AI insights"
+    },
+    {
+      "label": "Data movement",
+      "a": "Data pipelines with 1000+ sources, MCP server, feature inbox",
+      "b": "Metric trees and Mixpanel AI named among features"
+    },
+    {
+      "label": "Vendor scale claim",
+      "a": "Homepage says more than 500,000 teams use PostHog; pricing page says 97% of companies use it for free",
+      "b": "Pricing page says Mixpanel is trusted by 29,000+ companies"
+    },
+    {
+      "label": "Main strength",
+      "a": "Many product data types in one platform",
+      "b": "Focused analytics suite with a clear free event allowance"
+    },
+    {
+      "label": "Main limit",
+      "a": "Free tier limits are split across products and reset monthly",
+      "b": "Paid rates beyond the $0-start Growth plan require a sales conversation"
+    },
+    {
+      "label": "Best for",
+      "a": "Teams consolidating analytics, replay and error data",
+      "b": "Game and app teams doing event-based product analysis"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "What each product actually stores",
+      "text": [
+        "PostHog's record lists product analytics, session replay, error tracking, no-code A/B testing, data pipelines with 1000+ sources, an MCP server and a feature inbox. The company frames the product as a context layer that collects analytics, errors, replays and business data so both people and AI agents can query and act on it.",
+        "Mixpanel's feature list covers analytics, session replay, heatmaps, experiments, feature flags, Mixpanel AI and metric trees. Its description calls the product a product intelligence platform for the AI era. The two products now overlap on replay and experimentation; PostHog adds error tracking and pipeline breadth, while Mixpanel emphasizes analysis."
+      ]
+    },
+    {
+      "h2": "Free allowances and how they run out",
+      "text": [
+        "PostHog's pricing page gives monthly free allowances on every product, described as generous, with usage-based pricing after that. The free tier includes 1M rows of sources with free historical data and 100K AI observability events per month, and the allowances reset each month. Because limits sit on separate products, a team can be inside the allowance on one tool and over it on another.",
+        "Mixpanel's free plan is free forever with unlimited seats and stated ceilings: up to 1M events per month, 10K session replays per month, up to 1k MEU per month for experiments and up to 10 active feature flags. Those are single numbers for the whole plan, which makes the free boundary easier to predict before launch."
+      ]
+    },
+    {
+      "h2": "The paid step",
+      "text": [
+        "On Mixpanel, the Growth plan starts at $0 with volume discounts, and Enterprise is quoted by sales. A team that outgrows the free plan can begin on Growth without a fixed platform fee, though the opened record does not publish the per-event rate that applies as volume grows.",
+        "PostHog's model is usage-based after the monthly free allowances. The record does not state published rates for each product, only that billing continues on usage. Before budgeting, ask both vendors for a price at your expected monthly event count and, at PostHog, for each product your build actually calls."
+      ]
+    },
+    {
+      "h2": "Shipping experiments and flags",
+      "text": [
+        "Mixpanel bundles feature flags and experiments into its plans, with up to 1k MEU for experiments and 10 active flags on the free tier. That means a small team can run an A/B test without buying a separate tool. PostHog lists no-code A/B testing, which covers a similar need, and describes the platform as one that teams and AI agents can query.",
+        "For a game studio, the question is whether flags and tests should live with analytics or with the rest of the release stack. Keeping them in the analytics tool reduces vendors; it can also mean the people managing a live-service rollout need access to the analytics account."
+      ]
+    },
+    {
+      "h2": "Scale claims and what to verify",
+      "text": [
+        "Both vendors publish adoption figures. PostHog's homepage says more than 500,000 teams ship with it, and its pricing page says 97% of companies use PostHog for free. Mixpanel's pricing page says it is trusted by 29,000+ companies. These are vendor claims, not independent audits.",
+        "Neither record includes a headquarters location or a customer list for games. If procurement needs entity details, data residency or a studio reference, request them in writing. Ask how each platform handles event retention and data export, since both list pipelines or exports."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which free plan is larger in events?",
+      "a": "Mixpanel states up to 1M events per month on its free plan, with 10K session replays and unlimited seats. PostHog does not express its free tier as a single event count on the pages checked; it lists monthly allowances per product, including 1M rows of sources with free historical data and 100K AI observability events. Compare against the products you will actually use."
+    },
+    {
+      "q": "Does PostHog replace a separate error tracker?",
+      "a": "PostHog's record lists error tracking as a built-in product alongside analytics and session replay. Whether it covers everything your team needs depends on language support and alerting, which the opened pages do not detail. The benefit is one data store; the risk is assuming parity with a dedicated error tool without testing it."
+    },
+    {
+      "q": "Can I run A/B tests in Mixpanel?",
+      "a": "Yes, Mixpanel lists experiments and feature flags, with the free plan allowing up to 1k MEU per month for experiments and up to 10 active feature flags. PostHog lists no-code A/B testing as well. For live games, confirm how each tool assigns players to variants and how it exports results."
+    },
+    {
+      "q": "Are PostHog and Mixpanel expensive once you grow?",
+      "a": "Neither opened record gives a full paid rate card. Mixpanel's Growth plan starts at $0 with volume discounts and Enterprise is by sales; PostHog bills usage after monthly free allowances. Ask both for a written quote using your last month of event volume plus a 50% growth case."
+    },
+    {
+      "q": "Which one should a small indie studio start with?",
+      "a": "A studio that wants analytics, replay and error reports in one tool can start on PostHog's free allowances and add products as needed. A studio whose priority is funnel and retention analysis with predictable event limits may prefer Mixpanel's free plan. Test install time and data export before committing either way."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "PostHog describes itself as a product context layer that ingests analytics, errors, replays and business data for teams and agents.",
+      "url": "https://posthog.com"
+    },
+    {
+      "fact": "PostHog's pricing page says it has generous monthly free tiers on every product, with usage-based pricing after that.",
+      "url": "https://posthog.com/pricing"
+    },
+    {
+      "fact": "PostHog's free tier includes 1M rows of sources with free historical data, resetting monthly.",
+      "url": "https://posthog.com/pricing"
+    },
+    {
+      "fact": "The PostHog homepage says more than 500,000 teams are shipping with PostHog.",
+      "url": "https://posthog.com"
+    },
+    {
+      "fact": "Mixpanel describes itself as a product intelligence platform for the AI era, combining analytics, session replay, experiments, feature flags and AI insights.",
+      "url": "https://mixpanel.com/home/"
+    },
+    {
+      "fact": "Mixpanel's free plan is free forever and includes up to 1M events per month and 10K session replays per month.",
+      "url": "https://mixpanel.com/pricing/"
+    },
+    {
+      "fact": "Mixpanel's Growth plan starts at $0, with volume discounts available.",
+      "url": "https://mixpanel.com/pricing/"
+    },
+    {
+      "fact": "The Mixpanel pricing page says the company is trusted by 29,000+ companies.",
+      "url": "https://mixpanel.com/pricing/"
+    }
+  ]
+}

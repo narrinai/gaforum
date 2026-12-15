@@ -1,0 +1,167 @@
+{
+  "slug": "pandascore-vs-sportradar",
+  "a": "pandascore",
+  "b": "sportradar",
+  "a_name": "PandaScore",
+  "b_name": "Sportradar",
+  "a_site": "https://www.pandascore.co/",
+  "b_site": "https://sportradar.com",
+  "category": "best-esports-data-apis",
+  "title": "PandaScore vs Sportradar: Esports Data APIs in 2026",
+  "description": "PandaScore publishes a free 1000-request plan and stats tiers from 400€ per game monthly; Sportradar sells sports data and odds through a sales call only.",
+  "published": "2026-12-15",
+  "intro": "PandaScore and Sportradar both supply competitive data to developers, but they address the market from different positions. PandaScore is an esports data and odds API built around titles such as LoL, CS2 and Dota 2, with published plans and prices starting from 400€ per videogame per month. Sportradar is a sports technology company active across sports, media and betting, offering sports data APIs, odds, streaming and integrity services, with pricing handled through sales. The choice depends on whether you need a focused esports feed or a wider sports portfolio.",
+  "verdict": "PandaScore is the clearer starting point for a game or esports product that needs schedules, live stats and odds for major esports titles, with a free tier of 1000 requests per hour and published stats pricing. Sportradar is the broader partner when your product spans traditional sports as well as esports and you need adjacent services such as streaming or integrity. Budget transparency favors PandaScore; portfolio breadth favors Sportradar.",
+  "pick_a": "Pick PandaScore if you are building an esports-focused site or app and want a free tier to test, published per-game stats tiers and an odds feed alongside live data.",
+  "pick_b": "Pick Sportradar if your platform covers mainstream sports too and you need a larger vendor offering data APIs, odds, streaming and integrity services under a single negotiated annual enterprise contract.",
+  "rows": [
+    {
+      "label": "Company and HQ",
+      "a": "PandaScore; 24 Rue Louis Blanc, 75010 Paris, France",
+      "b": "Sportradar AG; Feldlistrasse 2, CH-9000 St. Gallen, Switzerland"
+    },
+    {
+      "label": "Positioning",
+      "a": "Esports data and odds API covering LoL, CS2, Dota 2 and more",
+      "b": "Sports technology company at the intersection of sports, media and betting"
+    },
+    {
+      "label": "Pricing model",
+      "a": "Subscription",
+      "b": "Quote only"
+    },
+    {
+      "label": "Entry price or terms",
+      "a": "Stats plans from 400€ and from 1000€ per videogame per month; custom plans via sliders; annual plans get 10% off",
+      "b": "Not published on the opened pages; prospects are asked to contact sales"
+    },
+    {
+      "label": "Free option",
+      "a": "Free plan with schedules, results and context data, limited to 1000 API requests per hour; no credit card required",
+      "b": "Unknown from the pages checked"
+    },
+    {
+      "label": "Data products",
+      "a": "Schedules and results, live stats, pre-match data, odds feed, static game data for all games, stats for LoL, CS2 and Dota 2",
+      "b": "Sports Data API, odds, streaming, sportsbook platform, integrity services, Synergy coaching and scouting"
+    },
+    {
+      "label": "Developer access",
+      "a": "Web API covering multiple esports titles",
+      "b": "APIs and data products documented at docs.sportradar.com"
+    },
+    {
+      "label": "Use restriction noted",
+      "a": "Stats plans are not available for betting-related usage",
+      "b": "Not stated in the pages checked"
+    },
+    {
+      "label": "Main strength",
+      "a": "Published esports plans and a free testing tier",
+      "b": "Wide sports portfolio with adjacent media and betting services"
+    },
+    {
+      "label": "Main limit",
+      "a": "Betting operators cannot buy stats plans, which limits that use case",
+      "b": "No published prices or self-serve plan"
+    },
+    {
+      "label": "Best for",
+      "a": "Esports stats and odds products",
+      "b": "Multi-sport platforms needing scale and services"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "What each feed contains",
+      "text": [
+        "PandaScore's record lists an odds feed alongside schedules and results, live stats, pre-match data, static game data for all games, and stats for LoL, CS2 and Dota 2. That set is aimed at developers building esports dashboards, fantasy products, media widgets or odds-aware applications on a defined set of titles.",
+        "Sportradar offers sports data APIs plus odds, streaming, a sportsbook platform, integrity services and Synergy coaching and scouting. The company positions itself at the intersection of sports, media and betting. If your product also tracks traditional sports or needs streaming rights and integrity monitoring, Sportradar's catalogue goes well beyond an esports feed."
+      ]
+    },
+    {
+      "h2": "Prices on the page against a sales call",
+      "text": [
+        "PandaScore publishes its structure. Every account starts on a free plan with schedules, results and context data, limited to 1000 API requests per hour and with no credit card required. Stats plans start from 400€ and 1000€ per videogame per month, with custom plans configured through sliders and annual plans receiving a 10% discount.",
+        "Sportradar does not publish prices on the opened pages; the vendor asks prospects to contact sales. That is common for enterprise data contracts, but it means you cannot compare rates without a conversation. Ask Sportradar for a quote scoped to esports titles if that is all you need, and compare the annual cost with PandaScore's per-game tiers."
+      ]
+    },
+    {
+      "h2": "The betting restriction to plan around",
+      "text": [
+        "PandaScore's pricing page states that customers with betting-related usage are not permitted to use its stats plans. The company still offers an odds feed, so the restriction appears to concern how customers use the stats data rather than whether odds exist. Any betting operator or affiliate should read that clause carefully before integrating.",
+        "Sportradar's record does not state a similar split, and its positioning includes betting among its core markets. If your product is betting-adjacent, confirm with both vendors in writing which plans and data sets are permitted, and get the answer before you build the integration."
+      ]
+    },
+    {
+      "h2": "Free testing and API documentation",
+      "text": [
+        "PandaScore's free plan offers a genuine way to test endpoints: 1000 requests per hour with schedules, results and context data, without a credit card. A developer can validate data coverage for LoL, CS2 and Dota 2 during a prototype and only move to a stats plan when the product needs live stats or pre-match detail.",
+        "Sportradar documents its APIs at docs.sportradar.com, and its product page lists sports data APIs for developers. There is no self-serve free tier in the record. Ask Sportradar for trial credentials or a sandbox key as part of the sales process so engineering can test response shape and latency before committing."
+      ]
+    },
+    {
+      "h2": "Which vendor fits which product",
+      "text": [
+        "A startup building a single-title or multi-title esports stats site will likely value PandaScore's narrow focus, published tiers and free plan. A media company, league or betting platform that covers esports alongside football, basketball or tennis may prefer Sportradar for one contract and for services such as integrity and streaming.",
+        "Check coverage per title, update latency during live matches and archive depth. Both records describe live and pre-match data, but neither states update intervals or historical depth, so request sample payloads and service-level terms from both before choosing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I try PandaScore for free?",
+      "a": "Yes. PandaScore's pricing page says all accounts start on a free plan with 1000 API requests per hour and no credit card required. The free plan covers schedules, results and context data. Live stats, pre-match data and deeper coverage sit in the paid stats plans, which start from 400€ and 1000€ per videogame per month."
+    },
+    {
+      "q": "Does Sportradar publish prices?",
+      "a": "No. The opened Sportradar pages do not publish pricing; the vendor asks prospects to contact sales. Sportradar AG is based in St. Gallen, Switzerland, according to its imprint, and documents its APIs at docs.sportradar.com. A written quote is required before you can compare it with PandaScore's public tiers."
+    },
+    {
+      "q": "Can a betting site use PandaScore's stats plans?",
+      "a": "No, according to PandaScore's pricing page, which states that customers with betting-related usage are not permitted to use its stats plans. PandaScore does offer an odds feed, but any betting-related integration needs written clarification from the vendor before development."
+    },
+    {
+      "q": "Which covers more sports?",
+      "a": "Sportradar is positioned across sports, media and betting and lists sports data APIs, odds, streaming, a sportsbook platform and integrity services, so its coverage extends beyond esports. PandaScore's record focuses on esports titles including LoL, CS2 and Dota 2 with schedules, live stats and odds."
+    },
+    {
+      "q": "Is there an annual discount?",
+      "a": "PandaScore's pricing page says annual plans come with a 10% discount. Sportradar's opened pages do not describe discounts. If you expect to commit for a year, ask both vendors for annual and monthly pricing in the same proposal and compare the total including any setup or integration fees."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "PandaScore is an esports data and odds API covering LoL, CS2, Dota 2 and more.",
+      "url": "https://www.pandascore.co/"
+    },
+    {
+      "fact": "PandaScore's address in its footer is 24 Rue Louis Blanc, 75010 Paris, France.",
+      "url": "https://www.pandascore.co/"
+    },
+    {
+      "fact": "All accounts start on a free plan with 1000 API requests per hour, with no credit card required.",
+      "url": "https://www.pandascore.co/pricing"
+    },
+    {
+      "fact": "Stats plans start from 400€ and 1000€ per videogame per month; annual plans come with a 10% discount.",
+      "url": "https://www.pandascore.co/pricing"
+    },
+    {
+      "fact": "Customers with a betting-related usage are not permitted to use PandaScore's stats plans.",
+      "url": "https://www.pandascore.co/pricing"
+    },
+    {
+      "fact": "Sportradar describes itself as the world's leading sports technology company, at the intersection of sports, media and betting.",
+      "url": "https://sportradar.com"
+    },
+    {
+      "fact": "Sportradar AG, Feldlistrasse 2, CH-9000 St. Gallen, Switzerland, is named in its imprint.",
+      "url": "https://sportradar.com/imprint/"
+    },
+    {
+      "fact": "Pricing is not published; the vendor asks prospects to contact sales.",
+      "url": "https://sportradar.com/contact/"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "slug": "launchdarkly-vs-statsig",
+  "a": "launchdarkly",
+  "b": "statsig",
+  "a_name": "LaunchDarkly",
+  "b_name": "Statsig",
+  "a_site": "https://launchdarkly.com",
+  "b_site": "https://statsig.com",
+  "category": "best-game-liveops-platforms",
+  "title": "LaunchDarkly vs Statsig: Feature Flags for Live Games in 2026",
+  "description": "LaunchDarkly sells runtime control with flags, rollback and AgentControl; Statsig bundles flags, experiments, analytics and replay from a 2M-event free tier.",
+  "published": "2026-12-15",
+  "intro": "LaunchDarkly and Statsig both sell feature flags and experimentation, the tools behind staged rollouts and live tuning in a game. LaunchDarkly frames itself as a runtime control platform for software releases and AI agents, with progressive delivery, automated rollback and observability. Statsig describes a product development platform with experimentation, feature management, product analytics and session replay, and says it is part of the Amplitude family. The split is control and rollback versus bundled analytics.",
+  "verdict": "LaunchDarkly suits teams that treat flags as release safety infrastructure and want progressive delivery, automated rollback, observability and agent control in one system. Statsig suits teams that want flags and experiments next to analytics and session replay, with a large free event allowance and a transparent $150 paid entry. Both publish real numbers, so price a typical game's event and seat volume before choosing.",
+  "pick_a": "Pick LaunchDarkly if safe rollout and instant rollback across clients and services matter most, and you want feature flags, progressive delivery and observability under one runtime control platform for live games.",
+  "pick_b": "Pick Statsig if you want feature flags, experimentation, product analytics and session replay in a single product, with generous free event limits and a published $150 tier to grow into.",
+  "rows": [
+    {
+      "label": "Company and HQ",
+      "a": "LaunchDarkly; location not given in the pages checked",
+      "b": "Statsig; location not given in the pages checked"
+    },
+    {
+      "label": "Ownership note",
+      "a": "Not stated in the pages checked",
+      "b": "Part of the Amplitude family, per its homepage"
+    },
+    {
+      "label": "Positioning",
+      "a": "Runtime control platform for software releases and AI agents",
+      "b": "Product development platform for experimentation and feature management"
+    },
+    {
+      "label": "Pricing model",
+      "a": "Usage-based",
+      "b": "Usage-based"
+    },
+    {
+      "label": "Free plan terms",
+      "a": "Developer plan free forever at $0/month with unlimited seats; 5 free service connections and 1K free client-side MAU",
+      "b": "Developer free tier with 2M events per month, unlimited flag and config checks and 50,000 session replays per month"
+    },
+    {
+      "label": "Paid entry",
+      "a": "Foundation is pay-as-you-go; service connections $10 each yearly ($12 monthly) after 5 free; client-side MAU $8.33 per 1K yearly ($10 monthly) after 1K free",
+      "b": "$150 tier includes 5M events, then $0.05 per 1K events, and 100,000 session replays per month; Enterprise by sales"
+    },
+    {
+      "label": "Billing saving",
+      "a": "Annual billing saves 17% on usage rates",
+      "b": "Annual discount not stated in the pages checked"
+    },
+    {
+      "label": "Feature set",
+      "a": "Feature flags, progressive delivery, experimentation, observability, session replays, AgentControl, Release Autopilot",
+      "b": "Experimentation, feature flags, product analytics, session replay, web analytics, infra analytics, warehouse native"
+    },
+    {
+      "label": "Main strength",
+      "a": "Release control with automated rollback and AI agent control",
+      "b": "Flags, tests and product data in one bundled platform"
+    },
+    {
+      "label": "Main limit",
+      "a": "Costs scale with connections and client-side MAU beyond the free limits",
+      "b": "Event-based pricing grows with analytics volume"
+    },
+    {
+      "label": "Best for",
+      "a": "Live ops and engineering teams managing risky releases",
+      "b": "Product teams pairing flags with analytics and replay"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "The free tier in practice",
+      "text": [
+        "LaunchDarkly's Developer plan is $0 per month forever with unlimited seats, which removes the per-seat barrier for a studio. The metered limits sit elsewhere: five free service connections and 1K free client-side MAU, with service connections at $10 each billed yearly ($12 monthly) after that and client-side MAU at $8.33 per 1K billed yearly ($10 per 1K monthly) after the first 1K.",
+        "Statsig's Developer tier is free with 2M events per month, unlimited flag and config checks and 50,000 session replays per month. The next tier is $150 and includes 5M events, then $0.05 per 1K events, plus 100,000 session replays per month. The two vendors meter different things, so map your game's usage onto connections and MAU for LaunchDarkly and on events for Statsig."
+      ]
+    },
+    {
+      "h2": "Rollout safety versus analytics depth",
+      "text": [
+        "LaunchDarkly's feature list includes progressive delivery, automated rollback, observability and Release Autopilot, plus AgentControl for AI agents and session replays. That combination reads as a control plane: flags decide who gets what, progressive delivery stages the release, and rollback limits the blast radius when telemetry turns bad.",
+        "Statsig lists experimentation, feature flags, product analytics, session replay, web analytics, infra analytics and warehouse native. A team that already runs analytics elsewhere may still value flags alongside experiments, but the product is built to connect the test to the measurement. LaunchDarkly names experimentation and observability too, so expect overlap in evaluation."
+      ]
+    },
+    {
+      "h2": "How billing behaves at scale",
+      "text": [
+        "LaunchDarkly publishes usage rates and notes that annual billing saves 17% compared with monthly. A studio with many small services should count connections carefully, because each connection beyond five adds a recurring yearly cost. Client-side MAU applies to players checking flags from client builds, which for a free-to-play game can be a large number.",
+        "Statsig's units are events and replays. The free tier's 2M events per month and 50,000 replays, and the $150 tier's 5M events with $0.05 per 1K after, let a team model a launch month. Statsig says it is part of the Amplitude family, which matters if procurement prefers vendors from different groups."
+      ]
+    },
+    {
+      "h2": "Which teams should look closer",
+      "text": [
+        "Engineering-led game teams running frequent client builds, backend services and live events often want kill switches and staged rollouts they can trust under pressure; LaunchDarkly's positioning around runtime control, automated rollback and Release Autopilot fits that brief. Ask for an architecture review of your connection count before choosing a plan.",
+        "Product-led teams testing shop offers, onboarding flows or matchmaking variants may prefer Statsig's combined flags, experiments, analytics and replay. Because experimentation needs enough events to reach a conclusion, the event-based tier structure can align with how you already budget analytics."
+      ]
+    },
+    {
+      "h2": "Questions for both vendors",
+      "text": [
+        "Ask how each SDK behaves when the network drops, how flag evaluation is cached on device, and what the audit log records. For live games, the flag service becomes a dependency for every session, so test offline defaults and rate limits during a simulated outage.",
+        "Then ask for a written price at your projected player counts for a launch month and a quieter month. Compare the annual options: LaunchDarkly states a 17% saving with yearly billing, while Statsig's opened page does not mention an annual discount. Ask whether either offers a startup program or credits."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which has the larger free tier?",
+      "a": "They measure different resources. LaunchDarkly offers a free Developer plan forever with unlimited seats, 5 service connections and 1K client-side MAU. Statsig offers a free Developer tier with 2M events per month, unlimited flag and config checks and 50,000 session replays. Compare against the usage your game will generate in each vendor's unit."
+    },
+    {
+      "q": "Does Statsig belong to another company?",
+      "a": "Statsig's homepage says it is part of the Amplitude family. The opened pages do not describe how this affects contracts, roadmaps or data sharing. If vendor consolidation matters to your procurement team, ask Statsig directly what the relationship means for product support and billing."
+    },
+    {
+      "q": "Can LaunchDarkly control AI agents?",
+      "a": "LaunchDarkly's record lists AgentControl among its features and describes the platform as runtime control for software releases and AI agents. The page does not explain the technical mechanism. If you operate in-game AI features, request a demo of AgentControl and confirm which SDKs and languages it supports."
+    },
+    {
+      "q": "How much does Statsig cost after the free tier?",
+      "a": "Statsig's pricing page lists a $150 tier that includes 5M events, then $0.05 per 1K events, and 100,000 session replays per month. Enterprise pricing is by sales. The $150 tier's billing period is not stated in the opened record, so confirm whether it is monthly or annual."
+    },
+    {
+      "q": "Is annual billing cheaper?",
+      "a": "For LaunchDarkly, yes: the pricing page states that annual billing saves 17% on usage rates, and the service-connection rate drops from $12 monthly to $10 yearly. Statsig's opened pages do not mention an annual discount. Ask both for a 12-month quote billed annually and monthly."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "LaunchDarkly describes itself as runtime control for software, with feature flags, progressive delivery, automated rollback and AI agent control.",
+      "url": "https://launchdarkly.com"
+    },
+    {
+      "fact": "LaunchDarkly's pricing page lists a free Developer plan at $0 per month, forever, with unlimited seats.",
+      "url": "https://launchdarkly.com/pricing/"
+    },
+    {
+      "fact": "Service connections cost $10 each billed yearly ($12 billed monthly) after the 5 free connections.",
+      "url": "https://launchdarkly.com/pricing/"
+    },
+    {
+      "fact": "LaunchDarkly saves 17% on usage rates when billed yearly instead of monthly.",
+      "url": "https://launchdarkly.com/pricing/"
+    },
+    {
+      "fact": "Statsig describes itself as a modern product development platform with experimentation, feature management, product analytics and session replay.",
+      "url": "https://statsig.com"
+    },
+    {
+      "fact": "Statsig's homepage says it is part of the Amplitude family.",
+      "url": "https://statsig.com"
+    },
+    {
+      "fact": "Statsig's Developer tier is free and includes 2M events per month and 50,000 session replays per month.",
+      "url": "https://www.statsig.com/pricing"
+    },
+    {
+      "fact": "A $150 Statsig tier includes 5M events, then $0.05 per 1K events, and 100,000 session replays per month.",
+      "url": "https://www.statsig.com/pricing"
+    }
+  ]
+}

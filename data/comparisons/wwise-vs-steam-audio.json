@@ -1,0 +1,156 @@
+{
+  "slug": "wwise-vs-steam-audio",
+  "a": "wwise",
+  "b": "steam-audio",
+  "a_name": "Wwise",
+  "b_name": "Steam Audio",
+  "a_site": "https://www.audiokinetic.com/en/",
+  "b_site": "https://valvesoftware.github.io/steam-audio/",
+  "category": "best-game-audio-middleware",
+  "title": "Wwise vs Steam Audio: Audio Middleware or Spatial Audio in 2026",
+  "description": "Wwise is licensed per title and platform with an Indie tier free up to a $250K budget; Steam Audio is a free spatial audio SDK. Compare cost, platforms and fit.",
+  "published": "2026-12-15",
+  "intro": "Wwise is Audiokinetic's interactive audio middleware for multi-platform games, sold under Indie, Pro, Premium and Platinum licenses priced per title and per platform. Steam Audio is Valve's free 3D spatial audio API and SDK, with plugins for Unity, Unreal Engine, FMOD Studio and Wwise. They solve different layers of a game's sound: one runs the whole audio design pipeline, the other handles physics-based spatialization and can plug into the other.",
+  "verdict": "Pick Wwise when you need a complete interactive audio middleware with sound design tooling, platform licensing and support options, and your production budget justifies the tier. Pick Steam Audio when you need spatial audio with occlusion, reflection and HRTF rendering on a limited budget or inside an existing audio stack. Many teams can run Steam Audio inside Wwise through its Wwise plugin instead of treating the two as exclusive.",
+  "pick_a": "Pick Wwise if you want an end-to-end interactive audio middleware with documented budgets, per-platform licenses, support plans and a free Indie tier for projects with a production budget up to $250K.",
+  "pick_b": "Pick Steam Audio if your requirement is spatial audio, occluded and reflected sound, ambisonics or baked propagation, and you want it free under a license agreement or as an Apache-2.0 source project.",
+  "rows": [
+    {
+      "label": "Company and HQ",
+      "a": "Audiokinetic; HQ not stated in the pages checked",
+      "b": "Valve Corporation; HQ not stated in the pages checked"
+    },
+    {
+      "label": "Product type",
+      "a": "Interactive audio middleware for multi-platform games, described as an end-to-end audio solution",
+      "b": "3D spatial audio API and SDK for games and VR"
+    },
+    {
+      "label": "Pricing model",
+      "a": "One-time license, per title and per platform, set by total production budget",
+      "b": "Free"
+    },
+    {
+      "label": "Entry price or terms",
+      "a": "Indie plan free for projects with a production budget up to $250K, unlimited sound files, first platform free",
+      "b": "Free to all developers under the license agreement; source on GitHub under Apache-2.0"
+    },
+    {
+      "label": "Free option",
+      "a": "Free",
+      "b": "Free"
+    },
+    {
+      "label": "Pro tier",
+      "a": "Pro for budgets up to $2M: $8,000 first platform, $4,000 each extra platform",
+      "b": "Not applicable; free for all developers"
+    },
+    {
+      "label": "Higher tiers",
+      "a": "Premium $25,000 first platform and $17,000 each extra; Platinum $45,000 first platform and $23,000 each extra, with no budget cap",
+      "b": "Not applicable"
+    },
+    {
+      "label": "Platforms and integrations",
+      "a": "Multiple platforms; a Wwise license is required per platform used",
+      "b": "PC and mobile SDK; Unity, Unreal Engine, FMOD Studio and Wwise plugins plus a C API"
+    },
+    {
+      "label": "Key capabilities",
+      "a": "All engine features, continuous updates, royalty-free 0% license option, premium plug-ins, Sound Engine source code with a support package",
+      "b": "Realtime sound propagation, occlusion and reflection, HRTF 3D audio, ambisonics, baked propagation"
+    },
+    {
+      "label": "Best for",
+      "a": "Studios that want a full interactive audio pipeline and are ready to license per title and platform",
+      "b": "Teams that need spatial audio and may already use Unity, Unreal, FMOD or Wwise"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Two different layers of game audio",
+      "text": [
+        "Wwise is described by Audiokinetic as an end-to-end interactive audio solution for multi-platform games. Its feature list covers all engine features, continuous updates, a royalty-free 0% license option, premium plug-ins on Premium and Platinum tiers, source code access for the Sound Engine with a support package, and support plans. A studio adopting Wwise is choosing its overall audio authoring and runtime layer.",
+        "Steam Audio is narrower by design. It is a spatial audio API and SDK for games and VR, with realtime sound propagation, occlusion and reflection, HRTF-based 3D audio, ambisonics and baked propagation. That is a specialist component rather than a full middleware suite, which is why its plugin list includes FMOD Studio and Wwise among the engines it can feed."
+      ]
+    },
+    {
+      "h2": "What each license costs at different budgets",
+      "text": [
+        "Wwise's pricing page is built around production budget bands. The Indie plan is free for projects with a production budget up to $250K, with unlimited sound files and the first platform free. Pro covers projects with a budget up to $2M at $8,000 for the first platform and $4,000 for each extra platform.",
+        "Above that, Premium starts at $25,000 for the first platform and $17,000 for each extra, and Platinum starts at $45,000 and $23,000. Audiokinetic says Premium and Platinum have no production budget cap. The pricing page also notes royalty-based and GaaS licenses alongside the core license, and states that cost is set by total production budget.",
+        "Steam Audio's cost is simpler: it is free to all developers under its license agreement, and the source code on GitHub is Apache-2.0. That removes the license line item, although it does not include the sound design pipeline that Wwise sells."
+      ]
+    },
+    {
+      "h2": "Integrating spatial audio without replacing a stack",
+      "text": [
+        "Because Steam Audio ships plugins for Wwise as well as Unity, Unreal Engine, FMOD Studio and a C API, a Wwise studio can evaluate Steam Audio's propagation and HRTF features inside its existing middleware rather than migrating the project. The reverse is not described: Steam Audio does not list the broader authoring features that Wwise provides.",
+        "The latest Steam Audio release on its downloads page is 4.8.1. Teams should test CPU cost and feature parity on their target hardware, since the opened pages do not include performance figures."
+      ]
+    },
+    {
+      "h2": "When each choice makes sense",
+      "text": [
+        "A studio building a larger game with complex interactive music, many sound assets and console requirements will likely need the full middleware layer and should budget for Wwise's per-platform fees or stay within the Indie budget ceiling.",
+        "A smaller project, a VR title or a team already using FMOD can add Steam Audio for spatial realism at no license cost. Check the license agreement text and the plugin versions for your engine before relying on either page alone."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is Wwise free for indie developers?",
+      "a": "Audiokinetic's Indie plan is free for projects with a production budget up to $250K. It includes unlimited sound files and the first platform free. Above that budget, Pro starts at $8,000 for the first platform with additional platforms at $4,000 each. Confirm your budget band against the pricing page before assuming the free tier."
+    },
+    {
+      "q": "Is Steam Audio free for commercial games?",
+      "a": "Yes, according to its downloads page, Steam Audio is available for free to all developers under its license agreement. The GitHub repository is published under Apache-2.0. Read the license agreement for the exact obligations, and note that the record lists a PC and mobile SDK with plugins for Unity, Unreal Engine, FMOD Studio and Wwise."
+    },
+    {
+      "q": "Can Wwise and Steam Audio be used together?",
+      "a": "Steam Audio ships a plugin for Wwise, so the spatial audio features can sit inside a Wwise project. That lets a team keep Wwise for its broader audio pipeline while using Steam Audio for propagation, occlusion, reflection and HRTF rendering. Test the integration on your target platforms before committing."
+    },
+    {
+      "q": "Which has better spatial audio features?",
+      "a": "Steam Audio's product is specifically spatial audio, and its recorded features include realtime sound propagation, occlusion and reflection, HRTF 3D audio, ambisonics and baked propagation. Wwise is positioned as end-to-end interactive audio middleware rather than a spatial-only SDK. For a spatial-only need, Steam Audio's scope is the closer match."
+    },
+    {
+      "q": "What should a buyer ask Audiokinetic?",
+      "a": "Ask which license tier your production budget falls into, whether the royalty-based or GaaS licenses fit your release model, the platform fees for each console, and what the support package includes for Sound Engine source code access. Prices are starting points on the pricing page and apply per title and per platform."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Audiokinetic offers Wwise for Games with an Indie plan that is free for projects with a production budget up to $250K.",
+      "url": "https://www.audiokinetic.com/en/wwise/pricing/for-games/"
+    },
+    {
+      "fact": "Wwise Pro licenses start at $8,000 for the first platform and $4,000 for each extra platform, for projects with a production budget up to $2M.",
+      "url": "https://www.audiokinetic.com/en/wwise/pricing/for-games/"
+    },
+    {
+      "fact": "Wwise Premium and Platinum licenses start at $25,000 and $45,000 for the first platform, with no production budget cap for Premium and Platinum.",
+      "url": "https://www.audiokinetic.com/en/wwise/pricing/for-games/"
+    },
+    {
+      "fact": "Audiokinetic's pricing page lists Indie, Pro, Premium and Platinum plans, each with a starting price on the page.",
+      "url": "https://www.audiokinetic.com/en/wwise/pricing/"
+    },
+    {
+      "fact": "Steam Audio is a spatial audio API for games and VR offering realtime sound propagation, occlusion, reflection and HRTF-based 3D audio.",
+      "url": "https://valvesoftware.github.io/steam-audio/"
+    },
+    {
+      "fact": "Steam Audio is available for free to all developers under its license agreement.",
+      "url": "https://valvesoftware.github.io/steam-audio/downloads.html"
+    },
+    {
+      "fact": "Steam Audio ships plugins for Unity, Unreal Engine, FMOD Studio and Wwise, plus a C API.",
+      "url": "https://valvesoftware.github.io/steam-audio/downloads.html"
+    },
+    {
+      "fact": "The Steam Audio GitHub repository is published under the Apache-2.0 license.",
+      "url": "https://github.com/ValveSoftware/steam-audio"
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "slug": "how-to-choose-a-stream-automation-tool",
+  "title": "How to Choose a Stream Automation Tool in 2026",
+  "description": "Choose a stream automation tool by supported platforms, triggers and actions, OBS control, hardware surface and pricing, from free bots to paid suites.",
+  "kind": "Playbook",
+  "topic": "Livestreaming",
+  "published": "2026-12-15",
+  "intro": "A stream automation tool connects what happens on a stream to actions in your software: a chat command changes an OBS scene, a subscription triggers an alert or a hardware button starts a replay. Streamer.bot, Mix It Up, Firebot, SAMMI and Aitum focus on automation and chat, while Elgato Stream Deck, Macro Deck and Bitfocus Companion sit at the control surface and NodeCG handles graphics. The right stack depends on your streaming platforms, your trigger list and whether you prefer free open-source tools or a paid suite.",
+  "key_takeaways": [
+    "List the streaming platforms you use before choosing, because Twitch-only bots will not cover a multistream on YouTube or Kick.",
+    "Separate the automation engine from the control surface and from graphics: they can come from different vendors.",
+    "Check which OBS Studio versions a plugin supports and whether it runs as a standalone Windows app, a cross-platform tool or a browser page.",
+    "Confirm how chat commands, channel point rewards, subscriptions and channel events can trigger actions.",
+    "Test free tools first, since several strong options cost nothing and a paid suite only makes sense for a specific convenience."
+  ],
+  "sections": [
+    {
+      "h2": "Map the four jobs stream automation usually mixes",
+      "paras": [
+        "Most streams combine four jobs: responding to chat with commands or moderation, running actions when stream events happen, controlling OBS scenes and sources, and showing graphics or alerts on screen. A single tool may cover several of these jobs, but not always at the same depth. Naming the jobs first stops a chat bot from being compared with a graphics framework.",
+        "Streamer.bot is a Windows app that connects Twitch, YouTube, Kick, OBS Studio and Streamlabs and runs actions when something happens on stream. Mix It Up is a free streaming bot for Twitch, YouTube, Kick and Velora with commands, overlays, events, giveaways and moderation. Firebot is a free, open-source bot for Twitch with an effects system, chat moderation and a desktop interface. SAMMI is a free stream automation toolkit that lets Twitch and YouTube Live audiences trigger buttons, OBS actions and alerts. Aitum describes itself as an automation tool for streamers that triggers actions from Stream Deck buttons or Twitch and YouTube events, and also runs multistreaming and OBS plugins."
+      ]
+    },
+    {
+      "h2": "Start with platform support and account connections",
+      "paras": [
+        "Platform coverage is the first hard filter. Streamer.bot lists Twitch, YouTube, Kick, OBS Studio and Streamlabs as connected services. Mix It Up lists Twitch, YouTube, Kick and Velora, with platform documentation that also covers VPZone. SAMMI listens to Twitch and YouTube Live events and sends chat messages. Aitum lists Twitch and YouTube events as triggers. Firebot is described as an all-in-one bot for Twitch, so a team streaming elsewhere should verify support before building around it.",
+        "Consider how many accounts and channels you operate. A single creator needs one connection per platform; an esports channel or agency may connect several channels and want shared commands. Write down each platform, whether you need chat moderation there, and whether tokens must be refreshed by one owner or by several staff accounts."
+      ]
+    },
+    {
+      "h2": "List your triggers and actions in plain language",
+      "paras": [
+        "Write the automations you actually use or plan to use, in the form when this happens, do that. Examples include a viewer redeeming a channel point reward to switch a scene, a new subscriber firing an alert and chat message, or a moderator command starting a clip. SAMMI connects to OBS WebSocket, listens to Twitch and YouTube Live events, sends chat messages and edits channel point rewards using visual programming. Streamer.bot covers actions triggered by stream events along with chat and OBS Studio integration. Mix It Up lists commands, overlays, events, giveaways and moderation, and its homepage cites 133 features and 43 integrations.",
+        "Then check how each tool expresses conditional logic. Firebot uses an effects system and commands alongside alerts and moderation. Streamer.bot offers Stream Deck decks as a feature. SAMMI advertises visual button programming and a desktop or browser panel. The more complex your conditions, the more time you will spend in the editor, so pick a tool whose editing model matches the people maintaining it."
+      ]
+    },
+    {
+      "h2": "Decide whether you need a control surface and what kind",
+      "paras": [
+        "Hardware control surfaces put frequent actions under a finger. Elgato Stream Deck is a hardware control surface with 15 customizable LCD keys that triggers actions in apps and tools, with plugins and icon packs; the EU store lists models including Stream Deck Mini, Classic, XL, Neo and Stream Deck + with prices in euro, while Stream Deck Mobile gives six keys for free with plugin and hotkey support. Streamer.bot supports Stream Deck decks, and Aitum lists Stream Deck automation, including triggering any action on Stream Deck according to its homepage.",
+        "If you want a surface without buying hardware, Macro Deck is a free, open-source macro pad for Windows, macOS and Linux that builds control surfaces from buttons, sliders, media controls, live widgets and plugins, operated from a phone, tablet or web browser. Its documentation includes guides and a plugin tutorial. Bitfocus Companion turns an Elgato Stream Deck and similar devices into control surfaces for broadcast equipment, presentation switchers, video playback software and home automation. The Companion page opened does not show a price, so confirm licensing directly if budget approval is required."
+      ]
+    },
+    {
+      "h2": "Keep graphics in the right layer",
+      "paras": [
+        "Graphics are usually a separate layer from automation. NodeCG is a framework for creating broadcast graphics with Node.js and a browser, where graphics are ordinary web pages; it offers browser-based controls, bundles and a quick start guide, and works with OBS Studio, vMix, XSplit and CasparCG. The home page shows version 2.6.0 and copyright to Alex Van Camp, Matthew McNamara and contributors. No pricing is shown on the opened pages.",
+        "Some automation tools also handle overlays. Mix It Up lists overlays alongside commands and events. SAMMI's documentation lists integrations with Crowd Control, Elgato Stream Deck, Meld Studio, Mix It Up, OBS Studio, Pulsoid, Twitch, Voicemod and YouTube Live, so it can coordinate tools that draw overlays. Aitum's Stream Suite is a plugin for OBS Studio 32 or newer that combines vertical and multistream plugins. If your broadcast uses a switcher such as vMix or CasparCG, check graphics compatibility before choosing an automation suite."
+      ]
+    },
+    {
+      "h2": "Compare the price and license of each layer",
+      "paras": [
+        "Several automation tools are free. Streamer.bot is free for everyone and portable with nothing to install, and runs on Windows with Linux support via Wine according to its homepage. Mix It Up is free. Firebot is free and open source, with its wiki, issue tracker and source code on GitHub. SAMMI describes itself as completely free with a free Core app, though license details are on a separate license page. Macro Deck is free and open source.",
+        "Paid options are narrower. Aitum lists everything it offers at £4.99 per month with a 14-day free trial and a free presets section. Elgato Stream Deck is hardware sold per model with prices in euro in the EU store, while Stream Deck Mobile offers six keys for free. Bitfocus Companion and NodeCG do not show prices on the pages opened. For a single creator, free tools can cover commands, alerts, OBS control and a mobile or browser surface; a paid subscription or hardware purchase should be justified by time saved during a show."
+      ]
+    },
+    {
+      "h2": "Check operating systems, OBS versions and maintenance",
+      "paras": [
+        "Compatibility problems often appear at the edges: a plugin tied to a specific OBS release, a Windows-only app on a Mac studio or an abandoned GitHub project. Streamer.bot is a Windows app with Linux via Wine listed, while Macro Deck supports Windows, macOS and Linux. Aitum says Stream Suite requires OBS Studio 32 or newer. Firebot is a desktop app, and the opened text does not state supported operating systems, so confirm before installing.",
+        "Maintenance matters more than feature count for a long-running channel. Check where the source code and issue tracker live, as Firebot publishes both on GitHub, how recent the documentation is and whether the tool depends on a browser, a desktop app or a plugin inside OBS. A tool that works through a standard protocol such as OBS WebSocket, which SAMMI uses, is often easier to keep running when another component updates."
+      ]
+    },
+    {
+      "h2": "Pilot the stack on a short rehearsal stream",
+      "paras": [
+        "Do not discover a broken trigger during a paid show or a tournament broadcast. Run an unlisted rehearsal that exercises every automation and control surface you plan to rely on, and have one person keep a stopwatch on how long a recovery action takes."
+      ],
+      "list": [
+        "Install each candidate on the machine that will run the stream and confirm it connects to every platform and to OBS Studio.",
+        "Create one chat command, one channel point reward or equivalent event and one subscription alert, then trigger each from a test account.",
+        "Add a scene change and a source visibility toggle, and verify they work from both the automation tool and the control surface.",
+        "Trigger an alert with audio and confirm the volume levels and any delays.",
+        "Disconnect and reconnect one platform account to check what happens when a token expires mid-stream.",
+        "Switch between two presets or decks and time how long it takes to recover from a mistake.",
+        "Run the rehearsal for at least an hour with the normal scene collection and note memory use and any duplicate alerts."
+      ],
+      "ordered": true,
+      "after": [
+        "If a free tool passes every step, there is little reason to pay for another automation layer. If a paid suite replaces several manual steps during a busy segment, measure that saving against its monthly price over a full season of streams."
+      ]
+    },
+    {
+      "h2": "Ask about permissions, tokens and handover",
+      "paras": [
+        "Stream automation touches platform accounts, chat moderation and channel point rewards, so access control deserves a short review even for a solo creator."
+      ],
+      "list": [
+        "Which platform accounts need to be connected, and what permissions are granted to each bot or app?",
+        "Who can edit commands, triggers and channel point rewards, and is there a backup of the configuration?",
+        "How do you revoke access if a team member leaves?",
+        "Where do logs and saved variables live, and can they be moved to another machine?",
+        "What is the update process for OBS Studio plugins and desktop apps?"
+      ],
+      "ordered": false
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which free stream automation tool should a new streamer try first?",
+      "a": "If you stream on Twitch only, Firebot is free and open source with an effects system and chat moderation. For multiples of Twitch, YouTube and Kick, Streamer.bot and Mix It Up are free; Streamer.bot connects Twitch, YouTube, Kick, OBS Studio and Streamlabs, while Mix It Up lists Twitch, YouTube, Kick and Velora with commands, overlays, events, giveaways and moderation. SAMMI is also free and suits viewers triggering buttons and OBS actions."
+    },
+    {
+      "q": "What is the difference between Stream Deck, Macro Deck and Bitfocus Companion?",
+      "a": "Elgato Stream Deck is a hardware control surface with 15 customizable LCD keys, plugins and icon packs, plus a free Stream Deck Mobile option with six keys. Macro Deck is a free open-source macro pad for Windows, macOS and Linux that can be used from a phone, tablet or browser. Bitfocus Companion turns a Stream Deck or similar device into a control surface for broadcast equipment, presentation switchers, video playback and home automation."
+    },
+    {
+      "q": "Can these tools control OBS Studio and vMix?",
+      "a": "Streamer.bot and SAMMI both integrate with OBS Studio; SAMMI connects through OBS WebSocket and controls scenes and sources, and Streamer.bot lists OBS Studio integration. NodeCG graphics work with OBS Studio, vMix, XSplit and CasparCG, which makes it a candidate when your broadcast uses a switcher. Verify vMix control separately if you need automation to drive vMix, since the tool pages opened here list OBS control explicitly."
+    },
+    {
+      "q": "Is a paid automation tool worth it?",
+      "a": "Most core automation is available free through Streamer.bot, Mix It Up, Firebot, SAMMI and Macro Deck. Aitum is the paid option in this set at £4.99 per month with a 14-day free trial, and it bundles a Stream Suite plugin for OBS Studio 32 or newer with multistream and vertical plugins. Pay if that bundle replaces several separate installs or saves measurable time during your stream; otherwise start with a free tool and spend the budget on a control surface."
+    },
+    {
+      "q": "How do I handle multistreaming with automation?",
+      "a": "Aitum's Stream Suite for OBS Studio 32 or newer combines vertical and multistream plugins, while SAMMI lists Meld Studio and Mix It Up among its integrations. Before combining tools, check that chat commands and alerts do not fire twice when you stream to two platforms. Test the setup with one platform connected first, then add the second and watch the logs for duplicate event handling."
+    },
+    {
+      "q": "What should I back up before changing a stream automation setup?",
+      "a": "Export the OBS scene collection and profiles, the automation tool's configuration, any custom scripts or decks and a copy of channel point rewards and command lists. SAMMI lets you edit channel point rewards, and Streamer.bot supports Stream Deck decks, so changes made from a tool can affect the platform account as well as the local PC. A written list of triggers and actions makes it easier to rebuild or migrate to another tool later."
+    }
+  ],
+  "related_categories": [
+    "best-stream-deck-and-stream-automation-software",
+    "best-twitch-chat-bots",
+    "best-stream-overlay-and-alert-tools"
+  ],
+  "related_guides": [
+    "how-to-set-up-stream-overlays-and-alerts",
+    "how-to-start-streaming-games-on-twitch-and-youtube",
+    "how-to-multistream-without-lag"
+  ],
+  "sources": [
+    {
+      "title": "Streamer.bot homepage",
+      "url": "https://streamer.bot",
+      "publisher": "Streamer.bot"
+    },
+    {
+      "title": "Mix It Up homepage",
+      "url": "https://mixitup.bot/",
+      "publisher": "Mix It Up"
+    },
+    {
+      "title": "Firebot homepage",
+      "url": "https://firebot.app",
+      "publisher": "Firebot"
+    },
+    {
+      "title": "SAMMI homepage",
+      "url": "https://sammi.solutions/",
+      "publisher": "SAMMI"
+    },
+    {
+      "title": "SAMMI documentation",
+      "url": "https://sammi.solutions/docs",
+      "publisher": "SAMMI"
+    },
+    {
+      "title": "Stream Deck product page",
+      "url": "https://www.elgato.com/eu/en/p/stream-deck",
+      "publisher": "Elgato"
+    },
+    {
+      "title": "Macro Deck homepage",
+      "url": "https://macro-deck.app/",
+      "publisher": "Macro Deck"
+    },
+    {
+      "title": "Bitfocus Companion page",
+      "url": "https://bitfocus.io/companion",
+      "publisher": "Bitfocus"
+    },
+    {
+      "title": "NodeCG homepage",
+      "url": "https://www.nodecg.dev/",
+      "publisher": "NodeCG contributors"
+    },
+    {
+      "title": "Aitum homepage",
+      "url": "https://aitum.tv/",
+      "publisher": "Aitum"
+    }
+  ]
+}
