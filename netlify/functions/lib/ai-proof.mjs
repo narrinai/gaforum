@@ -38,3 +38,35 @@ export function auditTarget(email, product = "") {
   const host = (String(email || "").split("@")[1] || "").toLowerCase().trim().replace(/^www\./, "");
   return !host || FREE_MAIL.test(host) ? "your product" : host;
 }
+
+// The proof paragraph rendered as a table in the HTML part (Seb, 15 Dec 2026: the loose lines read badly).
+// Works on any stored text: the intro line (with "Ahrefs", ending in ":"), then one "Site: cited in [about ]N AI answers[, focus][ (date)]"
+// line per site (Dutch on hrsystems.nl: "Site: genoemd in [ongeveer ]N AI-antwoorden[, focus]"),
+// with or without a leading "- ". Returns null for any other paragraph. The plain-text part gets bullets (proofBulletsText).
+export const SITE_URL = { "European Purpose": "https://europeanpurpose.com", "The Knowledge Engineers": "https://theknowledgeengineers.com", "The Interregnum": "https://theinterregnum.net", "AI Tool Compare": "https://aitoolcompare.ai", "Same Team Partners": "https://sameteampartners.com", "FreeVector": "https://freevector.co", "HRevolution": "https://hrevolution.eu", "HR Matters": "https://hrmatters.eu", "HR Systems": "https://hrsystems.nl", "Sweet Sensors": "https://sweetsensors.com" };
+const PROOF_LINE = /^(?:- )?([^:\n]+?): (cited in|genoemd in) (about |ongeveer )?([\d.,]+) (?:AI answers|AI-antwoorden)(?:, ([^()\n]+?))?(?: \(([^()\n]+)\))?\.?$/;
+export function parseProof(para) {
+  const lines = String(para).trim().split("\n").map((l) => l.trim());
+  if (lines.length < 3 || !/Ahrefs/.test(lines[0]) || !/:$/.test(lines[0]) || !/AI answers|AI-antwoorden/.test(lines[0])) return null;
+  const rows = lines.slice(1).map((l) => l.match(PROOF_LINE));
+  if (rows.some((m) => !m)) return null;
+  return { intro: lines[0], nl: rows[0][2] === "genoemd in", rows: rows.map((m) => ({ site: m[1], approx: !!m[3], n: Number(m[4].replace(/[.,]/g, "")), shown: m[4], focus: m[5] || "", date: m[6] || "" })) };
+}
+const escH = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+export function proofTableHtml(para) {
+  const p = parseProof(para);
+  if (!p) return null;
+  const rows = [...p.rows].sort((a, b) => b.n - a.n);
+  const cell = "padding:7px 12px;border-bottom:1px solid #e5e5e5;";
+  const tr = rows.map((r) => {
+    const url = SITE_URL[r.site];
+    const name = url ? `<a href="${url}" style="color:#1a56db;text-decoration:none;">${escH(r.site)}</a>` : escH(r.site);
+    const notes = [r.focus, r.date ? `${p.nl ? "gemeten" : "measured"} ${r.date}` : ""].filter(Boolean).map((n) => n.replace(/^mainly for /, "mainly "));
+    const note = notes.length ? ` <span style="color:#777777;font-size:13px;">(${escH(notes.join(", "))})</span>` : "";
+    return `<tr><td style="${cell}">${name}${note}</td><td style="${cell}text-align:right;font-weight:600;white-space:nowrap;">${r.approx ? (p.nl ? "ongeveer " : "about ") : ""}${escH(r.shown)}</td></tr>`;
+  }).join("");
+  const th = "padding:7px 12px;border-bottom:2px solid #d0d0d0;font-size:13px;font-weight:600;color:#666666;background:#f7f7f7;";
+  return `<p style="margin:0 0 8px;">${escH(p.intro)}</p>\n<table cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:collapse;margin:0 0 20px;font-size:15px;border:1px solid #e5e5e5;"><tr><th style="${th}text-align:left;">Site</th><th style="${th}text-align:right;">${p.nl ? "AI-antwoorden" : "AI answers"}</th></tr>${tr}</table>`;
+}
+// Plain-text part: the same paragraph with every figure line as a "- " bullet.
+export const proofBulletsText = (text) => String(text).split(/(\n{2,})/).map((para) => parseProof(para) ? para.split("\n").map((l, i) => (i === 0 || l.startsWith("- ") ? l : `- ${l}`)).join("\n") : para).join("");

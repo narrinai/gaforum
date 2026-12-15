@@ -12,7 +12,7 @@
 //   GAF_EMAIL_DELAY_SECONDS optional; default 600, 0 sends at once
 //   EP_INGEST_KEY                   same value as on europeanpurpose.com; without it the lead is not sent to the tracker (site "gaf")
 
-import { SITE_NAME, siteCount, siteNames, joinNames, proofParagraphs, endingParagraphs, auditTarget } from "./lib/ai-proof.mjs";
+import { SITE_NAME, siteCount, siteNames, joinNames, proofParagraphs, proofTableHtml, proofBulletsText, endingParagraphs, auditTarget } from "./lib/ai-proof.mjs";
 import { VENDOR_DOMAINS } from "./lib/vendor-domains.mjs";
 import { signatureHtml } from "./lib/email-signature.mjs";
 import { CROSS_SITE_INDEX, CROSS_SITE_ALT_INDEX } from "./lib/cross-site-index.mjs";
@@ -194,7 +194,7 @@ function escapeHtml(s) {
 // Plain text keeps the words of [text](url) and drops the markup, in paragraphs and in bullets alike.
 const plain = (x) => x.replace(/\*\*(.+?)\*\*/g, "$1").replace(/\[([^\]]+)\]\((https?:[^)]+)\)/g, "$1");
 export function renderText(blocks) {
-  return blocks
+  return proofBulletsText(blocks
     .map((b) => {
       if (b.table) {
         const rows = [b.table.head, ...b.table.rows];
@@ -206,7 +206,7 @@ export function renderText(blocks) {
       if (b.section) return plain([b.section.heading, ...b.section.bullets.map((x) => `- ${x}`)].join("\n"));
       return b.replace(/\*\*(.+?)\*\*/g, "$1").replace(/\[([^\]]+)\]\((https?:[^)]+)\)/g, "$1");
     })
-    .join("\n\n");
+    .join("\n\n"));
 }
 
 // Deliberately spartan HTML: it should read like a typed personal email. The
@@ -243,6 +243,7 @@ export function renderHtml(blocks) {
     .map((b) => {
       // The plain signature block becomes the branded HTML signature (lib/email-signature.mjs).
       if (b === FULL_SIGNATURE) return signatureHtml("gaf");
+      if (typeof b === "string") { const proof = proofTableHtml(b); if (proof) return proof; }
       if (b.section) {
         const lead = `<p style="margin:0 0 ${b.section.bullets.length ? 8 : 16}px;"><strong>${escapeHtml(b.section.heading)}</strong></p>`;
         if (!b.section.bullets.length) return lead;
