@@ -307,7 +307,8 @@ def header_html(active=None):
 <main id="main">'''
 
 
-HOME_FOOT_LINE = '<p>Every ranking follows our <a href="/editorial-process">editorial process</a>.</p>'
+HOME_FOOT_LINE = ('<p>Independent research, market data and statistics on software, with rankings, comparisons and a forum. '
+                  'How we work: our <a href="/editorial-process">editorial process</a>.</p>')
 NETWORK_LINE = '<p><a href="https://freevector.co/">FreeVector - Independent rankings of vector, design and AI image tools</a></p>\n'
 
 
@@ -939,7 +940,7 @@ def build_home():
 <section class="sec"><div class="wrap split"><div><div class="sec__head"><h2>Guides</h2><a href="/guides">All guides</a></div><div class="cards cards--1">{guides}</div></div>
 <div><div class="sec__head"><h2>Head-to-head</h2><a href="/compare">All comparisons</a></div><ul class="linklist">{cmps}</ul>
 <div class="sec__head"><h2>In the forum</h2><a href="/forum">Forum</a></div><ul class="linklist">{threads}</ul></div></div></section>
-<section class="sec sec--ink"><div class="wrap narrow"><h2>How we work</h2><p>Every product on a ranking was checked on its own website, documentation or pricing page on the date shown, and those pages are listed under the entry. The order is our verdict, each product gets a written weakness, and there are no scores out of ten.</p><p><a href="/editorial-process">Read the methodology</a></p></div></section>'''
+<section class="sec sec--ink"><div class="wrap narrow"><h2>Research, data and rankings</h2><p>GA Forum publishes {len(RESEARCH)} research pages with market data and statistics on games, streaming and esports, next to {len(CATS)} rankings, {len(COMPARES)} head-to-heads and {len(GUIDES)} guides. Every figure links to the page it came from, and every product in a ranking was checked on its own website on the date shown.</p><p><a href="/research">Browse the research</a> · How we work: our <a href="/editorial-process">editorial process</a>.</p></div></section>'''
     page('/', 'GA Forum: independent software reviews, comparisons and forum', SITE['description'], body, None, ld, 'Home')
 
 
