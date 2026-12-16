@@ -1,15 +1,15 @@
 // Proof, bundle and 2 Steps Ahead paragraphs of the form auto-replies for the newer sites (FreeVector, MiCandidate, GA Forum).
 // No screenshots (Seb, 25 Nov 2026): the portfolio figures are quoted as text and the site itself is said to be new.
 // Source of the figures: scripts/lead-check/data/metrics.json in the European Purpose repo (Ahrefs, AI responses, All platforms); keep in sync.
-export const METRICS_DATE = "14 Dec 2026";
+export const METRICS_DATE = "16 Dec 2026";
 export const SITE_NAME = { ep: "European Purpose", tke: "The Knowledge Engineers", ti: "The Interregnum", atc: "AI Tool Compare", stp: "Same Team Partners", fv: "FreeVector", mic: "MiCandidate", gaf: "GA Forum" };
 export const METRICS = {
-  ep: { answers: 3200, approx: true },
-  tke: { answers: 889 },
-  ti: { answers: 399 },
+  ep: { answers: 3400, approx: true },
+  tke: { answers: 955 },
+  ti: { answers: 422 },
   atc: { answers: 593, date: "11 Dec 2026" },
-  stp: { answers: 343, focus: "mainly for HR topics" },
-  fv: { answers: 366 },
+  stp: { answers: 351, focus: "mainly for HR topics" },
+  fv: { answers: 437 },
 };
 export const PORTFOLIO = ["ep", "tke", "ti", "atc", "stp", "fv"];
 export const ALL_SITES = ["ep", "tke", "ti", "atc", "stp", "fv", "mic", "gaf"];
