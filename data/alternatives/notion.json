@@ -1,0 +1,288 @@
+{
+  "slug": "notion",
+  "subject": "Notion",
+  "subject_site": "https://www.notion.com",
+  "title": "Notion Alternatives in 2026",
+  "published": "2026-12-16",
+  "description": "Notion alternatives in 2026 for game studios, from Trello boards and Airtable databases to Azure DevOps, Assembla, Slack and other team scheduling apps.",
+  "category": "best-project-management-software-for-game-studios",
+  "intro": "Notion is an AI workspace for docs, databases, search and agents, sold by Notion Labs, Inc. Its pricing page lists a free plan at €0 per member per month and paid tiers at €9.50 and €19.50 per member per month, with Enterprise available through sales. Studios that plan sprints, track assets or coordinate a distributed team sometimes find a document-first workspace too open ended, or costly once every contractor needs a seat. The alternatives below split into task boards, relational databases, development platforms, chat tools and scheduling apps, each with the pricing its vendor page states.",
+  "why_switch": [
+    "Some production teams want fixed boards or sprint fields rather than building their own trackers from blank pages and databases.",
+    "Per-seat pricing of €9.50 or €19.50 per member per month can add up quickly once playtesters and contractors get access.",
+    "Code hosting, bug tracking and pipelines are better served by a development platform than by linked pages.",
+    "Studios heavy on Git or Perforce want tickets and source control from the same vendor.",
+    "Scheduling shifts, matches or playtests is faster in a calendar or team app built for time slots than in a wiki."
+  ],
+  "picks": [
+    {
+      "slug": "trello",
+      "name": "Trello",
+      "site": "https://trello.com",
+      "best_for": "Simple Kanban boards for tasks",
+      "pricing": "Free plan; paid Standard, Premium and Enterprise plans (prices are not in the extracted text).",
+      "free_plan": "Free plan",
+      "note": "Trello organizes to-do lists and projects on boards, with an Inbox, Planner, automation, Power-Ups, templates and an MCP server. It spun off from Fog Creek as Trello, Inc. in July 2014. A free plan exists beside Standard, Premium and Enterprise tiers, though the opened pricing page did not yield amounts. A studio that wants a Kanban pipeline for tasks, art or bug triage gets structure immediately; it gives up Notion-style long-form documentation and relational databases unless pages are added through Power-Ups.",
+      "sources": [
+        {
+          "fact": "Trello is a board tool for organizing to-dos and projects, with Inbox, Planner and automation.",
+          "url": "https://trello.com"
+        },
+        {
+          "fact": "Trello offers a free plan and paid Standard, Premium and Enterprise plans.",
+          "url": "https://trello.com/pricing"
+        },
+        {
+          "fact": "Trello became a separate company, Trello, Inc., when it spun off from Fog Creek in July 2014.",
+          "url": "https://trello.com/about"
+        }
+      ]
+    },
+    {
+      "slug": "airtable",
+      "name": "Airtable",
+      "site": "https://www.airtable.com",
+      "best_for": "Relational no-code databases and apps",
+      "pricing": "Free plan; Team and Business plans are charged per seat for users with edit permission on a base; Enterprise plans by contact sales.",
+      "free_plan": "Free plan",
+      "note": "Airtable is a no-code platform for building business apps, workflows and AI agents on shared databases, with a public API and guest users. Plans are charged per seat, and on Free plans all users are free; Team and Business plans bill users with edit permission on a base. For game studios tracking characters, items, levels or localization strings in linked tables, Airtable is closer to a lightweight production database than Notion's document pages, but like any database tool it needs someone to design and maintain the schema.",
+      "sources": [
+        {
+          "fact": "Airtable is a no-code platform for building business apps, workflows and AI agents.",
+          "url": "https://www.airtable.com"
+        },
+        {
+          "fact": "Airtable plans are charged per seat, and on Free plans all users are free.",
+          "url": "https://airtable.com/pricing"
+        },
+        {
+          "fact": "Airtable offers a public API, documented at airtable.com/developers.",
+          "url": "https://www.airtable.com"
+        },
+        {
+          "fact": "Airtable says it started in 2012, according to its About page.",
+          "url": "https://airtable.com/about"
+        }
+      ]
+    },
+    {
+      "slug": "azure-devops",
+      "name": "Azure DevOps",
+      "site": "https://azure.microsoft.com/en-us/products/devops/",
+      "best_for": "Boards, repos and pipelines from Microsoft",
+      "pricing": "Plan prices are not stated; the page mentions 'flexible licensing options for bundles and individual services' and 'Pay as you go'. No free tier user limits are stated.",
+      "free_plan": "Unknown",
+      "note": "Azure DevOps is Microsoft's set of cloud development services for planning, collaborating and shipping software, spanning Azure Boards, Pipelines, Test Plans, Repos, Artifacts and Managed DevOps Pools. Pipelines run in parallel on Linux, macOS and Windows and can deploy to any cloud or on-premises environment; customers named on the page include Novo Nordisk, Visma, Vodafone and Lumen. Plan prices are not stated on the product page, which mentions flexible licensing and pay as you go. It replaces Notion's trackers with work item fields and pipelines.",
+      "sources": [
+        {
+          "fact": "The Azure DevOps product page describes it as a set of cloud development services for planning, collaborating and shipping software.",
+          "url": "https://azure.microsoft.com/en-us/products/devops/"
+        },
+        {
+          "fact": "The page lists Azure Boards, Azure Pipelines, Azure Test Plans, Azure Repos and Azure Artifacts among its services.",
+          "url": "https://azure.microsoft.com/en-us/products/devops/"
+        },
+        {
+          "fact": "The page says plan prices are not stated and mentions flexible licensing options for bundles and individual services.",
+          "url": "https://azure.microsoft.com/en-us/products/devops/"
+        },
+        {
+          "fact": "The page names Novo Nordisk, Visma, Vodafone and Lumen among its customers.",
+          "url": "https://azure.microsoft.com/en-us/products/devops/"
+        }
+      ]
+    },
+    {
+      "slug": "assembla",
+      "name": "Assembla",
+      "site": "https://get.assembla.com/",
+      "best_for": "Perforce and Git hosting with tickets",
+      "pricing": "Start free for 14 days with no credit card; the pricing page says to request a quote or book a demo.",
+      "free_plan": "Free trial",
+      "note": "Assembla is a source code management platform for Perforce, SVN and Git teams with managed cloud hosting, ticketing, sprint planning, an AI agent connection and project management in one SOC 2 certified service. Its pricing page starts with a 14-day free trial and no credit card, then invites users to request a quote. Game studios that want tickets linked to commits or Perforce depots gain that integration, while the quote-only model means smaller teams cannot budget from a public price list.",
+      "sources": [
+        {
+          "fact": "Assembla describes itself as a source code management platform for Perforce, SVN and Git teams, with managed hosting.",
+          "url": "https://get.assembla.com/"
+        },
+        {
+          "fact": "Assembla's homepage says the platform is SOC 2 certified and includes project management.",
+          "url": "https://get.assembla.com/"
+        },
+        {
+          "fact": "Assembla's pricing page says plans start with a 14-day free trial and no credit card, and invites users to request a quote.",
+          "url": "https://get.assembla.com/pricing/"
+        }
+      ]
+    },
+    {
+      "slug": "slack",
+      "name": "Slack",
+      "site": "https://slack.com",
+      "best_for": "Channel based chat with canvases",
+      "pricing": "Free plan at €0 forever; paid plans per user per month, with €6.75 per user per month billed annually and €15 per user per month billed annually on the higher tier, per the pricing page.",
+      "free_plan": "Free",
+      "note": "Slack is an AI work platform for team messaging in channels, with huddles, canvas docs, lists, workflow automation and Slack Connect; Salesforce acquired it in 2021. A free plan runs at €0 forever, and paid plans are billed per user per month at €6.75 and €15 when billed annually. It replaces Notion's comment threads and meeting notes with real-time conversation, but it is not a database: decisions and specs still need a written home, which is why many studios keep a wiki beside it.",
+      "sources": [
+        {
+          "fact": "Slack is an AI work platform for channels, huddles, canvas docs and workflow automation.",
+          "url": "https://slack.com"
+        },
+        {
+          "fact": "Slack offers a free plan at €0 forever, with paid plans priced per user per month.",
+          "url": "https://slack.com/pricing"
+        },
+        {
+          "fact": "Slack was acquired by Salesforce in 2021, according to its About page.",
+          "url": "https://slack.com/about"
+        }
+      ]
+    },
+    {
+      "slug": "discord",
+      "name": "Discord",
+      "site": "https://discord.com/",
+      "best_for": "Voice and text for game communities",
+      "pricing": "No prices on the homepage; it links to a Nitro page (discord.com/nitro).",
+      "free_plan": "Unknown",
+      "note": "Discord is a group chat app for gaming and for building communities, with voice, text, video and low-latency streaming on Windows, Mac, browser, phone and console. Its homepage links to Nitro and shows no prices. Studios running playtests, community servers or a developer presence already use it daily, and it can hold announcements and voice rooms cheaply; as a Notion substitute it gives up structured docs and task tracking, so treat it as the communication layer rather than the project system.",
+      "sources": [
+        {
+          "fact": "Discord describes itself as a group chat app for gaming and for hanging out with friends or building communities.",
+          "url": "https://discord.com"
+        },
+        {
+          "fact": "The homepage says Discord is available on PC, phone and console, with Windows and Mac downloads and browser access.",
+          "url": "https://discord.com"
+        },
+        {
+          "fact": "The homepage links to Nitro (discord.com/nitro) and shows no prices.",
+          "url": "https://discord.com"
+        }
+      ]
+    },
+    {
+      "slug": "teamup",
+      "name": "Teamup",
+      "site": "https://www.teamup.com/",
+      "best_for": "Shared calendar with access control",
+      "pricing": "Free plan; paid plans per master calendar in USD: $12 / mo ($15 billed monthly), $30 / mo ($35 billed monthly, 25 users, extra users $3/mo each), $70 / mo ($85 billed monthly), $125 / mo ($160 billed monthly); Contact Sales for larger setups; 3-day free trial.",
+      "free_plan": "Free plan",
+      "note": "Teamup is a customizable shared calendar from Teamup Solutions AG in Zurich, with 12 calendar views, custom fields, 9 levels of access control, calendar sync, an API and Zapier integration. A free plan exists, and paid plans begin at $12 per month ($15 billed monthly) per master calendar with a 3-day trial on paid plans; the 25-user plan costs $30 per month yearly and extra users $3 per month each. It replaces Notion's content calendar for milestone and playtest scheduling.",
+      "sources": [
+        {
+          "fact": "Teamup is a customizable shared calendar for business with 12 calendar views and 9 levels of access control.",
+          "url": "https://www.teamup.com/"
+        },
+        {
+          "fact": "Teamup Calendar is developed by Teamup Solutions AG in Zurich, Switzerland.",
+          "url": "https://www.teamup.com/about-us/"
+        },
+        {
+          "fact": "Teamup offers a free plan and paid plans from $12 / mo, with a 3-day free trial on paid plans.",
+          "url": "https://www.teamup.com/pricing/"
+        },
+        {
+          "fact": "Teamup's pricing applies per master calendar, and its 25-user plan can add users at $3/mo each.",
+          "url": "https://www.teamup.com/pricing/"
+        }
+      ]
+    },
+    {
+      "slug": "teamsnap",
+      "name": "TeamSnap",
+      "site": "https://www.teamsnap.com/",
+      "best_for": "Youth sports rosters and schedules",
+      "pricing": "TeamSnap Classic is free; TeamSnap ONE for clubs and leagues is priced to the organization's needs (quote, book a demo); optional TeamSnap+ subscription.",
+      "free_plan": "Free",
+      "note": "TeamSnap is a team, club and league management platform for youth sports, covering schedules, messaging, rosters, registration and payments, live streaming, a website builder and tournaments. Free team management is offered through TeamSnap Classic, while TeamSnap ONE for clubs and leagues is priced by quote and an optional TeamSnap+ subscription exists. For a studio running youth esports camps or school clubs, it handles rosters and fees that Notion databases handle awkwardly; it is not a tool for production tasks.",
+      "sources": [
+        {
+          "fact": "TeamSnap is a team, club and league management platform for youth sports.",
+          "url": "https://www.teamsnap.com/"
+        },
+        {
+          "fact": "TeamSnap says free team management is available through TeamSnap Classic, with paid plans for extra features.",
+          "url": "https://www.teamsnap.com/pricing"
+        },
+        {
+          "fact": "TeamSnap ONE is a paid platform for clubs and leagues, priced by quote.",
+          "url": "https://www.teamsnap.com/pricing"
+        },
+        {
+          "fact": "TeamSnap says it was founded to transform youth sports with technology.",
+          "url": "https://www.teamsnap.com/company"
+        }
+      ]
+    },
+    {
+      "slug": "spond",
+      "name": "Spond",
+      "site": "https://www.spond.com/",
+      "best_for": "Free team scheduling and payments",
+      "pricing": "The Spond team app is free to use; Spond Club features are listed without public prices on the opened pages.",
+      "free_plan": "Free",
+      "note": "Spond is a sports team management app for scheduling events, sending invites and reminders, messaging, collecting payments, availability requests and file storage. The team app is free, and a separate Spond Club product adds club management, membership and course features, with no public prices on the opened pages. It fits organizers of regular play sessions or youth leagues who mainly need attendance and payments; compared with Notion it drops documents and trackers in favor of quick mobile replies.",
+      "sources": [
+        {
+          "fact": "Spond is a free sports team management app for scheduling events and sending invites.",
+          "url": "https://www.spond.com/"
+        },
+        {
+          "fact": "Spond offers a separate Spond Club product for clubs, with club management, membership and course features.",
+          "url": "https://www.spond.com/"
+        },
+        {
+          "fact": "Spond lists sports and activities including football, rugby, cricket, basketball and netball.",
+          "url": "https://www.spond.com/"
+        }
+      ]
+    },
+    {
+      "slug": "heja",
+      "name": "Heja",
+      "site": "https://heja.io",
+      "best_for": "Team availability and messaging app",
+      "pricing": "Free app; paid plans from $8.33 (period not stated on the page) add ad-free use; the vendor offers talks with sales for several club teams.",
+      "free_plan": "Free",
+      "note": "Heja is a free sports team management and communication app for coaches, managers, parents and players, with schedules, availability replies, team messaging, carpool organizing, calendar sync and fundraising. Its paid plans start from $8.33 and add ad-free use, and the vendor says 500,000+ teams use it. For esports academies or school teams coordinating practice times it is a phone-first alternative to Notion pages, but it has no project boards or docs, so studio production work still needs another tool.",
+      "sources": [
+        {
+          "fact": "Heja is a free sports team management and communication app for coaches, parents and players.",
+          "url": "https://heja.io"
+        },
+        {
+          "fact": "Heja's paid plans start from $8.33 and add ad-free use.",
+          "url": "https://heja.io/pricing"
+        },
+        {
+          "fact": "Heja says it is trusted by 500,000+ teams.",
+          "url": "https://heja.io"
+        }
+      ]
+    }
+  ],
+  "how_to_pick": "Ask what is slowing the studio down in Notion. If work needs a fixed board, Trello is the lightest switch. If the problem is linked records for items, levels or quests, Airtable gives a real relational database with a per-seat model. Development-heavy teams that want boards beside repos and pipeline runs should weigh Azure DevOps or Assembla, the latter when Perforce or SVN is in use. Slack and Discord replace conversation, Teamup replaces shared dates, and TeamSnap, Spond and Heja serve youth esports programs and clubs. Check each free plan before moving a whole team.",
+  "faqs": [
+    {
+      "q": "Is there a free alternative to Notion for a small studio?",
+      "a": "Several picks have a free entry tier. Trello offers a free plan beside paid Standard, Premium and Enterprise tiers. Airtable has a Free plan where all users are free, with per-seat billing on Team and Business. Slack's free plan is €0 forever. Teamup lists a free plan, TeamSnap Classic is free, Spond's team app is free, and Heja is a free app with ad-free plans from $8.33."
+    },
+    {
+      "q": "Which option fits a studio that already uses Perforce or Git?",
+      "a": "Assembla describes itself as a source code management platform for Perforce, SVN and Git teams with managed hosting, project management and SOC 2 certification. Its pricing page starts with a 14-day free trial and no credit card, then asks users to request a quote. Azure DevOps bundles Azure Boards, Repos and Pipelines as cloud development services, with pricing described only as flexible licensing and pay as you go."
+    },
+    {
+      "q": "What do the paid tools cost?",
+      "a": "Notion charges €9.50 and €19.50 per member per month above its free plan. Slack paid plans cost €6.75 and €15 per user per month billed annually. Teamup paid plans start at $12 per month per master calendar ($15 billed monthly), with a 25-user plan at $30 per month yearly and extra users $3 per month each. Heja paid plans start from $8.33."
+    },
+    {
+      "q": "Can chat apps replace Notion as a studio workspace?",
+      "a": "Slack and Discord handle conversation, not structured planning. Slack offers channels, huddles, canvas docs, lists and workflow automation, with a free tier and paid plans per user. Discord is built for gaming communities with voice, text, video and streaming on PC, phone and console, and its homepage shows no prices. Most studios pair one of them with a board or database tool rather than using chat alone."
+    },
+    {
+      "q": "Which pick suits an esports club or youth program?",
+      "a": "TeamSnap manages youth sports teams, clubs and leagues with schedules, rosters, payments, registration and tournaments, with free team management on TeamSnap Classic and TeamSnap ONE priced by quote. Spond schedules events, sends invites, messages and collects payments at no charge for the team app. Heja covers availability, messaging and carpooling and says 500,000+ teams use it. Teamup handles shared calendars with 9 access levels."
+    }
+  ]
+}

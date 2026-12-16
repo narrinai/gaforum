@@ -1,0 +1,272 @@
+{
+  "slug": "blackmagic-atem",
+  "subject": "Blackmagic ATEM",
+  "subject_site": "https://www.blackmagicdesign.com/products/atem",
+  "title": "Blackmagic ATEM Alternatives in 2026",
+  "published": "2026-12-16",
+  "description": "Blackmagic ATEM alternatives in 2026 for esports production: software switchers, graphics playout and streaming tools such as vMix, OBS Studio and Wirecast.",
+  "category": "best-esports-broadcast-production-software",
+  "intro": "Blackmagic ATEM is the hardware live production switcher line from Blackmagic Design. Its ATEM Constellation range runs from 1 M/E to 4 M/E models, from a 1 M/E unit with 10 inputs up to a 4 M/E 4K Plus model with 80 inputs. Free ATEM Software Control is included, and an ATEM Advanced Panel can be added. Tournament and esports organizers comparing alternatives usually want software running on commodity PCs, IP video, cloud graphics, or tools that pair with a switcher. The options below cover those routes, with the details each vendor publishes.",
+  "why_switch": [
+    "Organizers without a hardware switcher budget want live production in software on an existing Windows or Mac machine.",
+    "Distributed esports casts need remote guests, multistreaming or cloud graphics that a hardware panel does not provide.",
+    "Graphics-heavy broadcasts look for dedicated overlay and title tools that sit on top of a switcher.",
+    "Broadcast playout of scheduled clips and sponsor reels calls for server software that runs unattended.",
+    "IP video workflows need free NDI tools to discover and monitor streams across a venue network."
+  ],
+  "picks": [
+    {
+      "slug": "vmix",
+      "name": "vMix",
+      "site": "https://www.vmix.com/",
+      "best_for": "Windows software switcher with replay",
+      "pricing": "Homepage shows purchase from $50 per month; a free 60-day trial is offered.",
+      "free_plan": "Free trial",
+      "note": "vMix is a live streaming and live production software video mixer and switcher for Windows, adding mixing, switching, NDI and SRT input, instant replay, video call input and a GT Title Designer. The homepage shows purchase from $50 per month and a free 60-day trial. For esports productions that want replay and multiple inputs without a rack of hardware, it is the closest software equivalent. It is Windows only, and a Mac-based crew will need another option.",
+      "sources": [
+        {
+          "fact": "vMix is a live streaming and live production software video mixer and switcher for Windows.",
+          "url": "https://www.vmix.com/"
+        },
+        {
+          "fact": "The homepage shows the purchase option from $50 per month.",
+          "url": "https://www.vmix.com/"
+        },
+        {
+          "fact": "The homepage offers a free 60-day trial download.",
+          "url": "https://www.vmix.com/"
+        }
+      ]
+    },
+    {
+      "slug": "obs-studio",
+      "name": "OBS Studio",
+      "site": "https://obsproject.com/",
+      "best_for": "Free open source streaming studio",
+      "pricing": "Free and open source software.",
+      "free_plan": "Open source",
+      "note": "OBS Studio is free and open source software for video recording and live streaming on Windows 10 and 11, macOS 13 or newer, and Linux. Scenes combine window captures, browser windows, webcams and capture cards, which covers a basic esports overlay with camera and game feed at zero cost. What it does not match is ATEM style hardware operation, dedicated replay or panel control; those come from plugins or separate tools such as NodeCG, which lists OBS among its compatible outputs.",
+      "sources": [
+        {
+          "fact": "OBS (Open Broadcaster Software) is free and open source software for video recording and live streaming.",
+          "url": "https://obsproject.com/"
+        },
+        {
+          "fact": "The homepage says OBS supports Windows 10 and Windows 11, macOS 13.0 or newer, and Linux.",
+          "url": "https://obsproject.com/"
+        },
+        {
+          "fact": "The homepage describes scenes made of multiple sources including window captures, browser windows, webcams and capture cards.",
+          "url": "https://obsproject.com/"
+        }
+      ]
+    },
+    {
+      "slug": "wirecast",
+      "name": "Wirecast",
+      "site": "https://www.wirecast.io/",
+      "best_for": "Mac and Windows broadcast production",
+      "pricing": "Studio from $34/mo billed yearly ($408/yr) or $59 month to month; Pro from $42/mo billed yearly. The free trial includes every feature.",
+      "free_plan": "Free trial",
+      "note": "Wirecast is live video streaming and broadcast software for Mac and Windows with multi-camera switching, remote guests and multistreaming. Pricing lists Studio from $34 per month billed yearly ($408 per year) or $59 month to month, and Pro from $42 per month billed yearly, with a free trial that includes every feature. Compared with a hardware switcher, it trades tactile buttons for a desktop workspace and remote guest features, which fits distributed esports casts but puts control in a mouse and keyboard.",
+      "sources": [
+        {
+          "fact": "Wirecast is live video streaming and broadcast software for Mac and Windows, with unlimited cameras, remote guests and multistreaming.",
+          "url": "https://www.wirecast.io/"
+        },
+        {
+          "fact": "The pricing page lists Wirecast Studio from $34/mo billed yearly ($408/yr) or $59 month to month, and Pro from $42/mo billed yearly.",
+          "url": "https://www.wirecast.io/pricing/"
+        },
+        {
+          "fact": "The pricing page states that the free trial includes every feature.",
+          "url": "https://www.wirecast.io/pricing/"
+        }
+      ]
+    },
+    {
+      "slug": "singular-live",
+      "name": "Singular.live",
+      "site": "https://www.singular.live/",
+      "best_for": "Cloud graphics and overlays for esports",
+      "pricing": "Free access with a watermark; a Professional plan for small productions and an Enterprise plan with scalability and SSO. Amounts are on the pricing page and were not captured.",
+      "free_plan": "Free",
+      "note": "Singular.live is a live graphics and overlay platform for broadcast and esports productions that runs in a web browser. Free access carries a watermark, and paid tiers listed on its pricing page are Professional for small productions and Enterprise with scalability and SSO, though the amounts were not captured. Productions pairing a switcher with scoreboards, lower thirds and sponsor graphics gain a cloud overlay layer; what is missing from this record is exact pricing, so confirm it with the vendor.",
+      "sources": [
+        {
+          "fact": "Singular.live is a live graphics platform for productions, with a free tier that carries a watermark.",
+          "url": "https://www.singular.live/"
+        },
+        {
+          "fact": "The homepage links to a pricing page with Free, Professional (for small productions) and Enterprise (scalability and SSO) tiers.",
+          "url": "https://www.singular.live/"
+        },
+        {
+          "fact": "The pricing page is titled Singular.live Pricing; amounts are not captured in this fact set.",
+          "url": "https://www.singular.live/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "nodecg",
+      "name": "NodeCG",
+      "site": "https://www.nodecg.dev/",
+      "best_for": "Browser based broadcast graphics framework",
+      "pricing": "No pricing is shown on the opened pages.",
+      "free_plan": "Unknown",
+      "note": "NodeCG is a framework for building broadcast graphics with Node.js and the browser, where graphics are ordinary web pages controlled from browser based dashboards. It lists compatibility with OBS Studio, vMix, XSplit and CasparCG, and the home page shows version 2.6.0 with installation and bundle creation documentation. No pricing is shown on the opened pages. It gives technical teams full control over HTML and JavaScript graphics at the cost of building bundles in house instead of picking from a template library.",
+      "sources": [
+        {
+          "fact": "NodeCG is a framework for creating broadcast graphics with Node.js and a browser.",
+          "url": "https://www.nodecg.dev/"
+        },
+        {
+          "fact": "NodeCG is compatible with OBS Studio, vMix, xSplit and CasparCG.",
+          "url": "https://www.nodecg.dev/"
+        },
+        {
+          "fact": "The NodeCG home page shows version 2.6.0 and links to installation and bundle-creation docs.",
+          "url": "https://www.nodecg.dev/"
+        }
+      ]
+    },
+    {
+      "slug": "casparcg",
+      "name": "CasparCG",
+      "site": "https://casparcg.com",
+      "best_for": "Open source playout and graphics server",
+      "pricing": "Free and open source under the GPL license, with no license fees or commercial limitations.",
+      "free_plan": "Open source",
+      "note": "CasparCG Server is Windows and Linux software that plays out broadcast graphics, audio and video to multiple outputs, with a layer based compositor and an open network protocol. It is free and open source under the GPL license with no license fees or commercial limitations, and the vendor says it has been used in 24/7 broadcast production since 2006. It replaces the channel playout and CG duties around a switcher rather than the switching desk itself.",
+      "sources": [
+        {
+          "fact": "CasparCG Server is Windows and Linux software used to play out graphics, audio and video to multiple outputs.",
+          "url": "https://www.casparcg.com/docs/downloads/server-client"
+        },
+        {
+          "fact": "CasparCG is free and open source under the GPL license, with no license fees.",
+          "url": "https://casparcg.com"
+        },
+        {
+          "fact": "CasparCG says it has been used in 24/7 broadcast production since 2006.",
+          "url": "https://casparcg.com"
+        }
+      ]
+    },
+    {
+      "slug": "vizrt",
+      "name": "Vizrt",
+      "site": "https://www.vizrt.com/",
+      "best_for": "Broadcast grade real time 3D graphics",
+      "pricing": "Not stated on the homepage.",
+      "free_plan": "Unknown",
+      "note": "Vizrt supplies software defined visual storytelling, real time 3D graphics, live production systems and studio automation for professional broadcasters. The homepage title calls it real time graphics and live production software, and pricing is not stated there. Large esports events that want broadcast grade graphics and template driven workflows check Vizrt, but the product depth is aimed at established broadcast operations, leaving smaller tournament organizers to consider Singular.live or NodeCG first.",
+      "sources": [
+        {
+          "fact": "Vizrt provides software-defined visual storytelling solutions, including real-time 3D graphics, live production systems and studio automation tools.",
+          "url": "https://www.vizrt.com/"
+        },
+        {
+          "fact": "The homepage title describes Vizrt as real-time graphics and live production software.",
+          "url": "https://www.vizrt.com/"
+        },
+        {
+          "fact": "Pricing is not stated on the homepage.",
+          "url": "https://www.vizrt.com/"
+        }
+      ]
+    },
+    {
+      "slug": "ecamm-live",
+      "name": "Ecamm Live",
+      "site": "https://ecamm.com/",
+      "best_for": "Mac production studio with scenes",
+      "pricing": "The pricing page lists two plans at $16/mo (billed as one payment of $192) and $32/mo (billed as one payment of $384), with a 14-day free trial that needs no credit card.",
+      "free_plan": "Free trial",
+      "note": "Ecamm Live is a live streaming and video production studio built for Mac and requiring macOS 11.2 or newer, with saved scenes, Stream Deck support, on screen titles and split screens. Two plans cost $16 and $32 per month (billed as $192 and $384), with a 14 day trial that needs no credit card. For Mac based esports commentators it offers an accessible production desk; Windows users and anyone needing SDI style hardware inputs are outside its scope.",
+      "sources": [
+        {
+          "fact": "Ecamm Live is described as a live streaming and video production studio built for Mac and requiring macOS 11.2 or newer.",
+          "url": "https://ecamm.com/"
+        },
+        {
+          "fact": "The pricing page lists two plans at $16/mo (billed as one payment of $192) and $32/mo (billed as one payment of $384).",
+          "url": "https://appg2.ecamm.com/users/pricingplans"
+        },
+        {
+          "fact": "The pricing page states the free trial lasts 14 days and does not require a credit card.",
+          "url": "https://appg2.ecamm.com/users/pricingplans"
+        }
+      ]
+    },
+    {
+      "slug": "switcher-studio",
+      "name": "Switcher Studio",
+      "site": "https://www.switcherstudio.com/",
+      "best_for": "Mobile camera switching and streaming",
+      "pricing": "14-day free trial; the pricing page lists Studio plans and an annual Studio option, with amounts not captured.",
+      "free_plan": "Free trial",
+      "note": "Switcher Studio is multi camera live streaming software that lets creators switch between cameras and stream to several platforms at once. A 14 day free trial is offered, and the pricing page lists Studio plans plus an annual Studio option, though the amounts were not captured for this record. It suits phone and tablet camera setups common in creator led esports coverage; organizers needing hardware switching, replay or timecode will look to vMix, Wirecast or an ATEM device instead.",
+      "sources": [
+        {
+          "fact": "Switcher Studio is multi-camera live streaming software that lets users stream to several platforms.",
+          "url": "https://www.switcherstudio.com/"
+        },
+        {
+          "fact": "The homepage offers a 14-day free trial.",
+          "url": "https://www.switcherstudio.com/"
+        },
+        {
+          "fact": "The pricing page is titled Switcher Studio Pricing with a free 14-day trial offer.",
+          "url": "https://www.switcherstudio.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "ndi-tools",
+      "name": "NDI Tools",
+      "site": "https://ndi.video/tools/",
+      "best_for": "Free NDI discovery and monitoring tools",
+      "pricing": "Downloadable from the vendor page; the page shows no prices.",
+      "free_plan": "Free",
+      "note": "NDI Tools is a free set of tools and plugins for setting up, testing and managing NDI video streams on Windows and macOS, including Discovery, Studio Monitor and NDI Free Audio. No price is shown on the vendor page. It is not a switcher, but esports venues that route game PCs, cameras and graphics sources over IP rely on it to find and check every stream feeding a control room, so it belongs in any software production kit list.",
+      "sources": [
+        {
+          "fact": "NDI Tools is a set of tools and plugins for setting up, testing and managing NDI streams on Windows and macOS.",
+          "url": "https://ndi.video/tools/"
+        },
+        {
+          "fact": "The NDI Tools page lists Discovery, Studio Monitor and NDI Free Audio among the included tools.",
+          "url": "https://ndi.video/tools/"
+        },
+        {
+          "fact": "NDI Tools can be downloaded from the vendor page; no price is shown.",
+          "url": "https://ndi.video/tools/"
+        }
+      ]
+    }
+  ],
+  "how_to_pick": "Decide first which ATEM job you are replacing. For switching multiple cameras and game feeds in software, compare vMix on Windows, Wirecast on Mac and Windows, Ecamm Live on Mac and Switcher Studio for phone-based cameras, with OBS Studio as the free baseline. If the switcher stays and you need scoreboards, titles or overlays, look at Singular.live, NodeCG or Vizrt. CasparCG covers unattended playout and NDI Tools keeps IP sources discoverable. Check platform support, trial length and published price before shortlisting.",
+  "faqs": [
+    {
+      "q": "What is a software alternative to an ATEM switcher for esports?",
+      "a": "vMix is a live production software mixer for Windows with NDI, SRT, instant replay and a GT Title Designer, sold from $50 per month with a 60-day trial. OBS Studio is free and open source. Wirecast runs on Mac and Windows with Studio from $34 per month billed yearly and Pro from $42 per month billed yearly, and Ecamm Live offers a Mac studio at $16 or $32 per month."
+    },
+    {
+      "q": "Which options are free?",
+      "a": "OBS Studio is free and open source software on Windows, macOS and Linux. CasparCG is free and open source under the GPL license with no license fees, and says it has been used in 24/7 broadcast production since 2006. NodeCG shows no pricing on its pages, and NDI Tools is a free download for Windows and macOS that includes Discovery, Studio Monitor and NDI Free Audio."
+    },
+    {
+      "q": "How do graphics tools fit alongside a switcher?",
+      "a": "Singular.live is a live graphics and overlay platform whose free tier carries a watermark, with Professional and Enterprise tiers on its pricing page. NodeCG is a Node.js framework for browser-based broadcast graphics and lists OBS Studio, vMix, XSplit and CasparCG as compatible. Vizrt provides real time 3D graphics, live production systems and studio automation, with no pricing on its homepage."
+    },
+    {
+      "q": "Do Wirecast, vMix and Ecamm Live offer trials?",
+      "a": "vMix offers a free 60-day trial download. Wirecast's pricing page says its free trial includes every feature. Ecamm Live has a 14-day trial that needs no credit card, and Switcher Studio offers a 14-day free trial with Studio plans and an annual option listed on its pricing page, though the amounts were not captured."
+    },
+    {
+      "q": "Which tools run on a Mac?",
+      "a": "Wirecast supports Mac and Windows. Ecamm Live is built for Mac and needs macOS 11.2 or newer. OBS Studio supports macOS 13.0 or newer, and NDI Tools installs on Windows and macOS. vMix is a Windows product, so a Mac-only crew skips it. Switcher Studio's record lists it as software without detailing operating systems."
+    }
+  ]
+}

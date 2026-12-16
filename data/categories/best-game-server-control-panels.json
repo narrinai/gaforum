@@ -1,0 +1,561 @@
+{
+  "slug": "best-game-server-control-panels",
+  "name": "Game server control panels",
+  "title": "Best Game Server Control Panels in 2026",
+  "group": "Game development",
+  "hub": "games",
+  "published": "2026-12-16",
+  "reviewed": "2026-12-16",
+  "summary_line": "Game server control panels let studios, communities and hosts deploy, monitor and sell game servers from a browser on their own hardware.",
+  "definition": "A game server control panel is a web interface that creates, starts, stops and monitors game server instances on one or more machines. It usually pairs a browser panel with an agent on each node, handles files, backups, schedules and user permissions, and often connects to billing or onboarding systems for hosting businesses.",
+  "intro": "Running dedicated game servers for a test group, a community or paying customers quickly becomes a spreadsheet of machines, ports and crash restarts. A control panel puts those jobs behind one login: deploy a game, set memory and CPU limits, edit files, schedule backups and assign access. This ranking covers eleven panels, from self-hosted open source tools to commercial systems for hosting providers. We opened vendor homepages, pricing pages, documentation and license pages in December 2026 and compared published terms. We did not install or benchmark the panels, so adoption numbers are vendor claims. CubeCoders AMP, Open Game Panel, GamePanel.io, GamePanelX and Hydrodactyl were dropped because their sites blocked access or did not respond.",
+  "criteria": [
+    {
+      "heading": "Self-hosted, hosted or shell based",
+      "text": "Pterodactyl, Pelican, FeatherPanel, Crafty Controller, Easy-Wi and PufferPanel install on machines you control, while WISP is a hosted service billed per node and LinuxGSM is a command-line tool rather than a browser panel. TCAdmin sits in the commercial self-hosted camp with a per-server license. Check install requirements: FeatherPanel targets Ubuntu and Debian LTS releases, Easy-Wi needs PHP 5.5 or newer with MySQL, and TCAdmin runs on Windows Server and several Linux distributions. The choice decides who patches the panel and who is on call when a node fails."
+    },
+    {
+      "heading": "Isolation and resource controls",
+      "text": "A panel is only as good as the walls around each game server. Pterodactyl runs every server in its own Docker container and applies a CPU quota, a hard memory ceiling, an IO weight and a cap of 512 processes. Pelican and FeatherPanel also rely on containers; GameCP offers Docker containers or a Native mode; PufferPanel documents Docker and Standard environments. TCAdmin adds virtual servers, Wine and WSL hosting. If one game is likely to hog a machine, isolation prevents it from dragging down every other server on the node."
+    },
+    {
+      "heading": "Game catalog and update path",
+      "text": "Count the titles you run and see how each panel supports them. Pelican lists 329 eggs for 173 games, Pterodactyl maintains an egg library, TCAdmin advertises 116 game configs, GameCP more than 100 native titles plus Egg and Docker imports, and LinuxGSM 148 servers with SteamCMD updates. Multicraft and Crafty Controller cover Minecraft only, including jar-based servers and Bedrock executables. Ask how updates arrive: TCAdmin does SteamCMD on demand or on a schedule, WISP advertises automatic updates with rollback, and Easy-Wi detects updates through templates."
+    },
+    {
+      "heading": "Licenses, billing modules and renewal math",
+      "text": "License terms vary as much as prices. Pterodactyl is MIT, Pelican and FeatherPanel use AGPLv3, Crafty Controller uses GPLv3, PufferPanel uses Apache 2 and Easy-Wi carries a permissive notice. On the paid side, TCAdmin charges per server each month, GameCP and WISP charge per node, and Multicraft charges per gameserver above a free tier. If you sell servers, confirm the billing integration: WHMCS appears in TCAdmin, GameCP and WISP Enterprise, while Blesta and FOSSBilling modules come from Multicraft. Price the second year too, such as GameCP Self-Hosted at $100 per year after $500 in year one."
+    }
+  ],
+  "market_notes": [
+    "Seven of the eleven panels here install at no license cost: Pterodactyl under MIT, Pelican under AGPLv3, FeatherPanel under AGPL-3.0, Crafty Controller under GPLv3, PufferPanel under Apache 2, plus Easy-Wi and LinuxGSM. Four publish price figures on the pages we opened: TCAdmin ($7.95 or $15.95 per server per month), GameCP ($2.50 or $5 per node per month), WISP ($5 or $10 per node per month, with a free Personal tier) and Multicraft (free to 25 servers, then EUR 1.49 per gameserver). Open source still carries a bill in administrator hours and server capacity, so zero license cost is not zero cost.",
+    "The list splits three ways. Multicraft and Crafty Controller serve Minecraft only, while the other nine cover broader game libraries through eggs, configs or templates. A second split is who buys: TCAdmin, GameCP, Multicraft and WISP Enterprise carry billing modules or reseller features for hosting companies, whereas PufferPanel explicitly limits support to personal use. Finally, the headline adoption numbers come from the vendors themselves, such as TCAdmin's 54,065 running servers and Crafty's install counts, so treat them as vendor statements rather than audited figures."
+  ],
+  "how_to_choose": [
+    {
+      "title": "Decide who operates the panel",
+      "text": "Write down who will install updates, watch nodes and answer tickets. A one-person studio with a single machine can start with LinuxGSM or PufferPanel, or host Pterodactyl on one box. A community with volunteers may prefer WISP so the vendor handles the panel, while a company selling game servers needs the billing modules and per-server licenses of TCAdmin or Multicraft. That staffing answer narrows the list fast."
+    },
+    {
+      "title": "Test your own game on a spare node",
+      "text": "Before committing, install two candidates on a spare Linux machine and bring up one real server apart from Minecraft if that is your title. Time the install, check the console, file manager and backups, and confirm the game has an egg, config or template. On Pterodactyl and Pelican, look for an egg; on TCAdmin, a game config; on GameCP, a native title or Docker image. Try a crash to see whether monitoring restarts it."
+    },
+    {
+      "title": "Model cost across nodes, years and add-ons",
+      "text": "Published rates make comparison possible. TCAdmin starts at $7.95 per server each month and $15.95 for unlimited services; GameCP charges $2.50 or $5 per node; WISP $5 or $10 per node; Multicraft's Dynamic license runs from free at 25 gameservers to EUR 1.49 per gameserver. Add the second-year cost, such as GameCP Self-Hosted at $500 then $100 annually, and trial periods: 30 days with TCAdmin, 14 days with GameCP. Count staff time as a real line item."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the best game server control panel in 2026?",
+      "a": "Pterodactyl takes first place for most studios and communities: it is MIT licensed, puts each server in its own Docker container and maintains an egg library, with no paid tiers. Pelican is the better pick if you want a newer fork with passkeys, plugins and an in-place Pterodactyl upgrade. Pick TCAdmin instead when you sell game servers to customers and want published per-server prices and a billing API."
+    },
+    {
+      "q": "Which game server control panels are free and open source?",
+      "a": "Seven of the eleven tools on this page can be self-hosted at no license cost. Pterodactyl uses the MIT License, Pelican uses AGPLv3, FeatherPanel uses AGPL-3.0, Crafty Controller uses GPLv3, PufferPanel uses Apache 2, Easy-Wi displays a permissive notice, and LinuxGSM is a free command-line tool. Multicraft also has a free tier, but it is a freemium commercial product rather than open source."
+    },
+    {
+      "q": "Can one panel manage several different games?",
+      "a": "Yes, if it is a multi-game panel. Pelican lists 329 eggs for 173 games, TCAdmin has 116 ready-made configs, GameCP claims native support for more than 100 titles plus Egg and Docker imports, and LinuxGSM covers 148 servers. Multicraft and Crafty Controller are the exceptions: both are built for Minecraft only, though they can run jar-based servers such as Paper or Spigot and Bedrock executables."
+    },
+    {
+      "q": "Do these panels support Windows game servers?",
+      "a": "TCAdmin supports Windows Server 2012 through 2025 and Windows 10 and 11, alongside several Linux distributions, and can run Windows-only servers on Linux through Wine. Multicraft offers Linux and Windows builds and can manage both kinds of server from a single panel. Most other entries are Linux-first: Pelican and PufferPanel document Linux installs or Docker, and LinuxGSM is Linux only. FeatherPanel lists Ubuntu and Debian hosts."
+    },
+    {
+      "q": "Which panels work for a game hosting business?",
+      "a": "Look for billing integration and customer roles. Multicraft provides modules for Blesta, WHMCS and FOSSBilling; TCAdmin includes a WHMCS module and billing API; GameCP offers WHMCS integration and reseller features in its Self-Hosted edition; WISP Enterprise adds a WHMCS module and white-label branding. PufferPanel's FAQ says it does not provide a billing module and only supports personal use, so it is not aimed at paid hosting."
+    },
+    {
+      "q": "What does TCAdmin or GameCP cost?",
+      "a": "TCAdmin lists Community at $7.95 per server per month with up to four services and Professional at $15.95 with unlimited services, in USD excluding tax, each with a 30-day trial. GameCP charges Operator $2.50 per node per month (or $25 a year) and Titan $5 per node per month ($50 a year), with a 14-day free trial; its Self-Hosted edition costs $500 in year one and $100 a year after. WISP is $5 or $10 per node monthly."
+    },
+    {
+      "q": "How hard is it to move from Pterodactyl to Pelican?",
+      "a": "Pelican's FAQ says its installer upgrades an existing Pterodactyl database in place, so users, servers and nodes carry over. The original API stays backwards compatible, which means billing setups such as WHMCS should keep working through the API. One limitation: Blueprint extensions built for Pterodactyl will not work on Pelican. WISP Enterprise also provides a migration page in its admin area that moves services per node after you install WISP."
+    }
+  ],
+  "related": [
+    "best-game-server-hosting-providers",
+    "best-dedicated-game-server-orchestration-platforms",
+    "best-ddos-protection-for-game-servers",
+    "best-game-backend-platforms",
+    "best-multiplayer-networking-sdks",
+    "best-version-control-for-game-development"
+  ],
+  "tools": [
+    {
+      "slug": "pterodactyl",
+      "name": "Pterodactyl",
+      "site": "https://pterodactyl.io/",
+      "company": "Pterodactyl project",
+      "country": "",
+      "tagline": "Free MIT-licensed game server panel with Docker isolation",
+      "best_for": "Studios and communities self-hosting game servers",
+      "pricing": "Free and open source under the MIT License, with no paid tiers or feature gates; the panel you install is the whole panel.",
+      "pricing_model": "Open source",
+      "free_plan": "Open source",
+      "platforms": "Self-hosted; PHP, React and Go panel with Wings daemon on Linux",
+      "features": [
+        "Docker container per server",
+        "Wings CPU, memory and IO limits",
+        "Eggs game recipes",
+        "Extensions SDK",
+        "Live console and schedules",
+        "Scoped API keys and TOTP"
+      ],
+      "summary": "The default open source choice: MIT license, a large egg collection and Docker isolation that keeps one busy server from starving its neighbors.",
+      "verdict": "Pterodactyl puts each game server inside its own Docker container through the Wings daemon, which applies a CPU quota, a memory ceiling, an IO weight and a 512 process cap. The web panel carries a live console, files, backups, schedules and a scoped API. The project is MIT licensed, has no paid tiers and reports 194 contributors and 5,055,318 downloads. For a studio or community that hosts its own panel, that mix of permissive license and wide egg library earns first place.",
+      "weaknesses": "The panel assumes Docker and Linux know-how, and the extensions marketplace mixes free and paid purchases, so add-ons can carry extra costs. There is no published support contract on the homepage.",
+      "wrong_for": "Teams that want someone else to run the panel, or hosts selling servers with a ready billing module, should look at WISP or TCAdmin instead.",
+      "sources": [
+        {
+          "fact": "The Pterodactyl homepage calls it a free, open-source control panel for game servers, for friend groups and hosting companies alike.",
+          "url": "https://pterodactyl.io/"
+        },
+        {
+          "fact": "The homepage says every server runs in its own Docker container with a live console, files, backups and schedules.",
+          "url": "https://pterodactyl.io/"
+        },
+        {
+          "fact": "The homepage says Wings holds each server to a CPU quota, a hard memory ceiling, an IO weight and a cap of 512 processes.",
+          "url": "https://pterodactyl.io/"
+        },
+        {
+          "fact": "The homepage states that Pterodactyl is MIT licensed, built in public by 194 contributors, with no paid tiers or feature gates.",
+          "url": "https://pterodactyl.io/"
+        }
+      ]
+    },
+    {
+      "slug": "pelican",
+      "name": "Pelican",
+      "site": "https://pelican.dev/",
+      "company": "Pelican project",
+      "country": "",
+      "tagline": "Open source Pterodactyl fork with plugins and modern UI",
+      "best_for": "Communities wanting a newer Pterodactyl alternative",
+      "pricing": "Free and open source under AGPLv3, with no paid tiers listed.",
+      "pricing_model": "Open source",
+      "free_plan": "Open source",
+      "platforms": "Self-hosted Panel and Wings agent; Linux with Docker, amd64 or arm64",
+      "features": [
+        "329 eggs for 173 games",
+        "Docker containers per server",
+        "Plugin system",
+        "S3 backup hosts",
+        "Passkeys and two-factor auth",
+        "Pterodactyl in-place migration"
+      ],
+      "summary": "A fork of Pterodactyl that reached 1.0.0 in December 2026, adding plugins, passkeys, S3 backups and an in-place upgrade path from the original.",
+      "verdict": "Pelican began as a fork of Pterodactyl and now ships its own 1.0.0 stable release, dated 9 December 2026. Servers still run in Docker containers under a Wings agent that works on any Linux machine with Docker. The catalog lists 329 eggs for 173 games, plus 124 plugins. Backups can go to S3 hosts. Existing Pterodactyl installations can upgrade their database in place, which makes this the strongest second pick for teams that like the model but want newer tooling.",
+      "weaknesses": "AGPLv3 is a copyleft license that fits less comfortably than MIT for some commercial plans. Blueprint extensions from Pterodactyl do not work, and Wings plugins are not currently planned.",
+      "wrong_for": "Hosting businesses that depend on Blueprint extensions or need a vendor support contract should stay with Pterodactyl or evaluate TCAdmin.",
+      "sources": [
+        {
+          "fact": "The Pelican homepage describes a free, self-hosted panel for running game servers under the AGPLv3 license, with each server in its own Docker container.",
+          "url": "https://pelican.dev/"
+        },
+        {
+          "fact": "The homepage lists 329 eggs covering 173 games and says Wings works on any Linux machine with Docker, amd64 or arm64.",
+          "url": "https://pelican.dev/"
+        },
+        {
+          "fact": "The Pelican FAQ says Pelican 1.0.0 is the latest stable release, out since 9 December 2026, and that it upgrades an existing Pterodactyl database in place so users, servers and nodes carry over.",
+          "url": "https://pelican.dev/faq"
+        },
+        {
+          "fact": "The FAQ says the original API stays backwards compatible, while Blueprint extensions will not work with Pelican.",
+          "url": "https://pelican.dev/faq"
+        }
+      ]
+    },
+    {
+      "slug": "tcadmin",
+      "name": "TCAdmin",
+      "site": "https://tcadmin.com/",
+      "company": "Servinetcom LLC",
+      "country": "",
+      "tagline": "Commercial Windows and Linux panel for game hosting providers",
+      "best_for": "Hosting providers selling game servers to customers",
+      "pricing": "Community $7.95 per server per month (up to 4 services), Professional $15.95 per server per month (unlimited services), Enterprise custom; 30-day free trial; prices in USD excluding tax.",
+      "pricing_model": "Per server / month",
+      "free_plan": "Free trial",
+      "platforms": "Windows Server 2012-2025 and Windows 10/11; Ubuntu, Debian, AlmaLinux, Rocky, Red Hat, Fedora and CentOS; Docker image",
+      "features": [
+        "116 game configs",
+        "Windows and Linux hosts",
+        "Tico AI assistant",
+        "Modrinth and CurseForge mods",
+        "Backups to disk, FTP or S3",
+        "WHMCS module and billing API"
+      ],
+      "summary": "A provider-grade panel with published per-server prices, 116 game configs and both Windows and Linux hosts, backed by a 30-day trial.",
+      "verdict": "TCAdmin 3 targets hosting providers rather than hobby servers. It lists 116 game configs, supports Windows and Linux machines in one installation. The vendor reported 54,065 servers running on TCAdmin and a business dating to 2004. Pricing is public: Community costs $7.95 per server each month for up to four services, Professional $15.95 with no service limit, after a 30-day trial. For a studio selling game servers, this is the most complete commercial package here.",
+      "weaknesses": "Licenses are sold per machine, so cost rises with every node you add. The feature set leans toward billing and customer management that an internal studio does not need.",
+      "wrong_for": "A small studio running two internal servers should choose Pterodactyl or Pelican instead. Groups that want a hosted panel should see WISP.",
+      "sources": [
+        {
+          "fact": "The TCAdmin homepage describes TCAdmin 3 as the control panel hosting providers use to deploy, update and sell game servers on Windows and Linux.",
+          "url": "https://tcadmin.com/"
+        },
+        {
+          "fact": "The homepage says 54,065 game servers were running on TCAdmin and that 116 games have ready-made configs.",
+          "url": "https://tcadmin.com/"
+        },
+        {
+          "fact": "The pricing page lists Community at $7.95 per server per month for up to 4 services and Professional at $15.95 per server per month with unlimited services, in USD excluding tax.",
+          "url": "https://tcadmin.com/pricing"
+        },
+        {
+          "fact": "The pricing page says every license starts with a 30-day free trial and Enterprise is custom priced for large fleets.",
+          "url": "https://tcadmin.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "gamecp",
+      "name": "GameCP",
+      "site": "https://www.gamecp.com/",
+      "company": "GameCP",
+      "country": "",
+      "tagline": "Per-node game panel with Docker or native runtime",
+      "best_for": "Small hosts and clans wanting low node pricing",
+      "pricing": "Community free for 14 days (1 node, 3 game servers), Operator $2.50 per node per month or $25 per year, Titan $5 per node per month or $50 per year, Self-Hosted $500 first year then $100 per year.",
+      "pricing_model": "Per node subscription",
+      "free_plan": "Free trial",
+      "platforms": "Desktop, laptop, VPS or dedicated server; Self-Hosted on Linux with Docker",
+      "features": [
+        "Docker or Native runtime",
+        "Mod manager for four sources",
+        "WHMCS integration",
+        "REST API with OpenAPI docs",
+        "WebSocket live console",
+        "Eggs and Docker imports"
+      ],
+      "summary": "A newer panel with the lowest published node rates on this page, a choice between Docker and Native runtime, and an optional source-code license.",
+      "verdict": "GameCP charges per node, with Operator at $2.50 and Titan at $5 per node each month, both included in a 14-day trial. Servers run in Docker containers or in a Native mode on bare metal, and the mod manager pulls from CurseForge, Modrinth, Steam Workshop and SpigotMC. More than 100 titles are listed natively, with Eggs and Docker images for anything else. A WHMCS module and an OpenAPI-documented REST API cover billing and automation, and a Self-Hosted option at $500 for the first year hands over the source code. That low entry price earns fourth place.",
+      "weaknesses": "The Community tier is a 14-day trial only, with 1 node and 3 game servers. Self-Hosted costs $500 in year one, arrives without support and renews at $100 per year.",
+      "wrong_for": "Large fleets with custom contracts should compare TCAdmin Enterprise or WISP Enterprise. Minecraft-only hosts may find Multicraft simpler to run.",
+      "sources": [
+        {
+          "fact": "The GameCP homepage describes a complete game server control panel for managing game servers, nodes and users, with native support for over 100 titles and import of Eggs or Docker images.",
+          "url": "https://www.gamecp.com/"
+        },
+        {
+          "fact": "The homepage lists a Hybrid Runtime Engine with isolated Docker containers or Native mode, plus a mod manager for CurseForge, Modrinth, Steam Workshop and SpigotMC.",
+          "url": "https://www.gamecp.com/"
+        },
+        {
+          "fact": "The pricing page lists Operator at $2.50 per node per month or $25 per year and Titan at $5 per node per month or $50 per year, and a Community tier free for 14 days limited to 1 node and 3 game servers.",
+          "url": "https://www.gamecp.com/pricing"
+        },
+        {
+          "fact": "The pricing page lists GameCP Self-Hosted at $500 the first year then $100 per year.",
+          "url": "https://www.gamecp.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "featherpanel",
+      "name": "FeatherPanel",
+      "site": "https://featherpanel.com/",
+      "company": "MythicalSystems Studios LLC",
+      "country": "",
+      "tagline": "Open source panel for game servers, VMs and web hosting",
+      "best_for": "Operators consolidating game, VM and web workloads",
+      "pricing": "Free and open source under AGPL-3.0, with no feature gates or paywalled modules.",
+      "pricing_model": "Open source",
+      "free_plan": "Open source",
+      "platforms": "Ubuntu 22.04, 24.04, 25.10 and 26.04 LTS; Debian 11, 12 and 13; PWA web UI",
+      "features": [
+        "Game servers",
+        "Proxmox virtual machines",
+        "Web hosting",
+        "WireGuard private networks",
+        "Teams and scoped roles",
+        "FeatherOS desktop and editor"
+      ],
+      "summary": "An AGPL-3.0 panel that handles game servers, Proxmox VMs and web hosting in one login, with 131 listed features in version 1.5.8.",
+      "verdict": "FeatherPanel is the broadest open source entry here: one login covers game servers, Proxmox virtual machines and web hosting, all under AGPL-3.0 with no feature gates. Its first release came in November 2025, so the project is young but active. The features page counts 131 entries across 10 areas and notes that unused modules can be switched off. Extras include teams, WireGuard private networks, scoped API keys and a desktop-style workspace called FeatherOS. Hosts wanting one panel for several infrastructure types will find the scope useful; others may prefer a narrower tool.",
+      "weaknesses": "The first release arrived in November 2025, so the installed base is younger than Pterodactyl's. Its performance comparisons are self-run benchmarks, and game coverage relies on the spell ecosystem.",
+      "wrong_for": "Teams that want a panel focused only on game servers, with years of community eggs, are better served by Pterodactyl or Pelican.",
+      "sources": [
+        {
+          "fact": "The FeatherPanel homepage describes one open-source control panel for game servers, Proxmox virtual machines and web hosting, self-hosted for free.",
+          "url": "https://featherpanel.com/"
+        },
+        {
+          "fact": "The about page says FeatherPanel is licensed under AGPL-3.0 with full source and no feature gates, started as MythicalNodes hosting in 2021 and first released v1.0 in November 2025.",
+          "url": "https://featherpanel.com/about"
+        },
+        {
+          "fact": "The about page lists 200+ supported games via the spell ecosystem and a remote, worldwide team under MythicalSystems Studios LLC.",
+          "url": "https://featherpanel.com/about"
+        },
+        {
+          "fact": "The features page counts 131 entries across 10 areas, checked against the code on 14 December 2026, and says unused modules can be switched off.",
+          "url": "https://featherpanel.com/features"
+        }
+      ]
+    },
+    {
+      "slug": "multicraft",
+      "name": "Multicraft",
+      "site": "https://multicraft.org/",
+      "company": "xhost.ch GmbH",
+      "country": "Switzerland",
+      "tagline": "Minecraft hosting panel with billing modules and tiered licenses",
+      "best_for": "Minecraft hosts and personal Minecraft servers",
+      "pricing": "Free for personal use with unlimited gameservers and one machine per panel; Dynamic is free up to 25 gameservers then EUR 1.49 per gameserver per month, with a 50-server tier at 74.50 EUR or 81.00 USD; Enterprise is custom.",
+      "pricing_model": "Freemium tiers",
+      "free_plan": "Free plan",
+      "platforms": "Linux and Windows downloads, version 2.5.0; one panel can manage Windows and Linux servers",
+      "features": [
+        "Minecraft server management",
+        "Built-in FTP server",
+        "Plugin list and databases",
+        "Blesta, WHMCS and FOSSBilling modules",
+        "API",
+        "Scheduled tasks and backups"
+      ],
+      "summary": "A Minecraft-only panel with a free personal tier, a 25-server free Dynamic tier and ready billing modules for three hosting platforms.",
+      "verdict": "Multicraft has specialized in Minecraft hosting for years. It offers Linux and Windows builds, a built-in FTP server, plugin management, database provisioning and a multi-level permission system. Deployment can be simple, with the panel on the same machine, remote with a separate server machine, or cloud with several remote machines feeding one central panel. Billing integration covers Blesta, WHMCS and FOSSBilling. The free license is generous for a commercial product: personal use is free, and Dynamic costs nothing up to 25 gameservers before EUR 1.49 per gameserver each month.",
+      "weaknesses": "Coverage stops at Minecraft, so a studio with other titles needs a second panel. Larger Dynamic tiers climb quickly: the 1,000-server tier is listed at 1,490 EUR or 1,620 USD.",
+      "wrong_for": "Studios running Rust, Valheim or Counter-Strike 2 alongside Minecraft should pick Pterodactyl, Pelican or TCAdmin for wider game coverage.",
+      "sources": [
+        {
+          "fact": "The Multicraft homepage calls it the complete Minecraft server hosting solution and lists billing integration with Blesta, WHMCS and FOSSBilling.",
+          "url": "https://multicraft.org/"
+        },
+        {
+          "fact": "The pricing page says Multicraft is free for personal use with unlimited gameservers, one machine per panel and unlimited players.",
+          "url": "https://multicraft.org/site/page/pricing"
+        },
+        {
+          "fact": "The pricing page says the Dynamic license is free up to 25 gameservers and then EUR 1.49 per gameserver per month, with a 50-server tier listed at 74.50 EUR or 81.00 USD.",
+          "url": "https://multicraft.org/site/page/pricing"
+        },
+        {
+          "fact": "The features page describes Simple Installation, Remote Panel and Cloud Installation modes, and says one panel can manage thousands of Minecraft servers.",
+          "url": "https://multicraft.org/site/page/features"
+        }
+      ]
+    },
+    {
+      "slug": "crafty-controller",
+      "name": "Crafty Controller",
+      "site": "https://craftycontrol.com/",
+      "company": "Arcadia Technology",
+      "country": "",
+      "tagline": "Free GPLv3 web panel built only for Minecraft",
+      "best_for": "Minecraft server admins on a modest budget",
+      "pricing": "Free and open source under the GNU General Public License v3, free as in cost and as in speech.",
+      "pricing_model": "Open source",
+      "free_plan": "Open source",
+      "platforms": "Linux, Windows, macOS, Docker and Unraid",
+      "features": [
+        "Minecraft server creation",
+        "Web file manager",
+        "Backup manager",
+        "Task scheduler and webhooks",
+        "User and role permissions",
+        "Server metrics and Prometheus"
+      ],
+      "summary": "A dedicated Minecraft panel that is free under GPLv3, with install packages for Linux, Windows and macOS and 36,453+ Docker installs reported.",
+      "verdict": "Crafty Controller does one job: creating and administering Minecraft servers from a browser. It is self-hosted, licensed under GPLv3, and ships install paths for Linux, Windows, macOS, Docker and Unraid. The homepage reports 32,991+ Linux installs, 13,918+ Windows installs and 36,453+ Docker installs. Its documentation covers a file manager, backups, task scheduler, webhooks, roles and Prometheus metrics. Crafty runs any Minecraft server that uses a jar file and can also handle Bedrock executables. For a Minecraft server, it is a narrower but friendlier package.",
+      "weaknesses": "Non-Minecraft games are out of scope. The interface is reachable on the local network and needs port forwarding for remote access. The documentation assumes admins can follow Linux, Windows or Docker steps.",
+      "wrong_for": "Anyone hosting games beyond Minecraft, or needing billing and customer accounts, should choose Pterodactyl, Pelican or TCAdmin instead of Crafty.",
+      "sources": [
+        {
+          "fact": "The Crafty Controller homepage describes a free and open-source Minecraft launcher and manager that runs as a self-hosted web server.",
+          "url": "https://craftycontrol.com/"
+        },
+        {
+          "fact": "The homepage says Crafty is available under the GNU General Public License v3 and defaults to an SSL-secured web server with Argon2 password hashing.",
+          "url": "https://craftycontrol.com/"
+        },
+        {
+          "fact": "The homepage lists 32,991+ Linux installs, 13,918+ Windows installs and 36,453+ Docker installs.",
+          "url": "https://craftycontrol.com/"
+        },
+        {
+          "fact": "The homepage says Crafty runs any Minecraft server that uses a jar file and can also run Bedrock executables, with Windows, Linux and macOS installs and a built-in mobile app for monitoring.",
+          "url": "https://craftycontrol.com/"
+        }
+      ]
+    },
+    {
+      "slug": "wisp",
+      "name": "WISP",
+      "site": "https://wisp.gg/",
+      "company": "Infraly, LLC DBA WISP Software",
+      "country": "",
+      "tagline": "Hosted game panel with per-node plans and modpack tools",
+      "best_for": "Communities and hosts wanting a managed panel",
+      "pricing": "Personal free (1 node, basic features), Community $5 per node per month, Enterprise $10 per node per month with WHMCS module, white-label branding and application API.",
+      "pricing_model": "Per node subscription",
+      "free_plan": "Free plan",
+      "platforms": "Hosted SaaS panel; community servers need Docker support",
+      "features": [
+        "Jar, plugin and modpack managers",
+        "Automatic updates and health monitor",
+        "Workshop downloader and FastDL",
+        "Remote backups to S3",
+        "Git tools and audit logs",
+        "White-label branding (Enterprise)"
+      ],
+      "summary": "A hosted panel from Infraly that takes care of updates for you, starting with a free one-node Personal plan and priced per node after that.",
+      "verdict": "WISP takes the opposite approach to Pterodactyl: it is hosted by Infraly, which announced it in June 2019 and launched it in August 2020. The free Personal plan allows one node with basic features; Community costs $5 per node each month; Enterprise doubles that to $10 and adds white-label branding, an application API, a WHMCS module and enterprise support. It leans on automation: automatic updates with rollback, a jar manager spanning Mojang, Fabric, Forge, Purpur and Spigot, plugin and modpack managers, a workshop downloader and S3 backups.",
+      "weaknesses": "The panel is a hosted subscription, so pricing scales with connected nodes, and the free plan stops at one node with basic features. High availability is still marked as coming in 2026.",
+      "wrong_for": "Studios that need full data control or a zero-cost panel should install Pterodactyl, Pelican or FeatherPanel on their own machines.",
+      "sources": [
+        {
+          "fact": "The WISP homepage lists Personal as free with 1 node and basic features, Community at $5 per node per month and Enterprise at $10 per node per month.",
+          "url": "https://wisp.gg/"
+        },
+        {
+          "fact": "The homepage says the Enterprise plan adds white-label branding, an application API, a WHMCS module and enterprise support.",
+          "url": "https://wisp.gg/"
+        },
+        {
+          "fact": "The features page lists automatic updates, a jar manager for Mojang, Bungeecord, Craftbukkit, Fabric, Forge, Purpur, QuiltMC, Spigot, Spongevanilla and Waterfall, a game query, plugin and modpack managers, a workshop downloader, automatic FastDL, remote S3 backups and server move tools.",
+          "url": "https://wisp.gg/features"
+        },
+        {
+          "fact": "The about page says WISP was announced on 9 June 2019 and launched in August 2020 as a SaaS built from Pterodactyl experience.",
+          "url": "https://wisp.gg/about"
+        }
+      ]
+    },
+    {
+      "slug": "easy-wi",
+      "name": "Easy-Wi",
+      "site": "https://easy-wi.com/",
+      "company": "Easy-Wi",
+      "country": "",
+      "tagline": "Self-hosted web interface for game, voice and web services",
+      "best_for": "Hosting providers mixing game, voice and webspace",
+      "pricing": "Free and open source; the site displays a permissive license notice allowing use, copy, modification and distribution free of charge.",
+      "pricing_model": "Open source",
+      "free_plan": "Open source",
+      "platforms": "PHP 5.5+ with MySQL or MariaDB; Debian, Ubuntu and CentOS; game module on most Linux distributions",
+      "features": [
+        "Game server templates and updates",
+        "TeamSpeak 3 and TSDNS management",
+        "Webspace and MySQL",
+        "REST API and Steam API",
+        "Backup and restart planner",
+        "CMS and ticket system"
+      ],
+      "summary": "An older but broad hosting suite that bundles game servers, TeamSpeak 3 voice, webspace and MySQL administration behind one PHP web interface.",
+      "verdict": "Easy-Wi is a hosting web interface and CMS, not a game-only panel. Alongside game servers it manages TeamSpeak 3 and TSDNS voice servers, webspace and MySQL databases. Game features include a template editor, automated updates, multigame support, a config editor, a backup and restart planner, Fast Download and optional Easy Anti Cheat setup. The interface needs PHP 5.5 or newer with MySQL or MariaDB, and the installer covers Debian 8+, Ubuntu 16.04+ and CentOS 7+. It suits an older-style host that offers more than games.",
+      "weaknesses": "The project looks less active than the alternatives: the newest news item is Update 6.0.4, the docs footer reads 2017-2020, and installers target older distributions. No support contract is published.",
+      "wrong_for": "A studio that only needs game servers will find Pterodactyl or Pelican simpler. Teams needing active commercial support should consider TCAdmin.",
+      "sources": [
+        {
+          "fact": "The Easy-Wi homepage says it can manage services such as TeamSpeak 3 and game servers in a distributed fashion, with services monitored and set to auto restart on crash.",
+          "url": "https://easy-wi.com/"
+        },
+        {
+          "fact": "The Easy-Wi functions page says the interface manages game servers, voice servers, TSDNS, webspace and MySQL databases, and offers a REST API that can use external APIs such as the Steam API.",
+          "url": "https://easy-wi.com/en/faq/functions/"
+        },
+        {
+          "fact": "The functions page lists a game template editor, automated updates, multigame support, config editor, backup and restart planner, Fast Download and optional Easy Anti Cheat configuration.",
+          "url": "https://easy-wi.com/en/faq/functions/"
+        },
+        {
+          "fact": "The conditions page says the web interface needs PHP 5.5 or newer and MySQL or MariaDB, and its installation script supports Debian 8 and newer, Ubuntu 16.04 and newer and CentOS 7 and newer.",
+          "url": "https://easy-wi.com/en/faq/conditions/"
+        }
+      ]
+    },
+    {
+      "slug": "linuxgsm",
+      "name": "LinuxGSM",
+      "site": "https://linuxgsm.com/",
+      "company": "",
+      "country": "",
+      "tagline": "Command-line tool for Linux dedicated game servers",
+      "best_for": "Linux admins who prefer the terminal",
+      "pricing": "Free and open source command-line tool; the opened pages list no paid tiers.",
+      "pricing_model": "Open source",
+      "free_plan": "Open source",
+      "platforms": "Linux (Ubuntu, Debian, CentOS); Docker image per game; Akamai and DigitalOcean marketplace launches",
+      "features": [
+        "148 game servers",
+        "Installer and SteamCMD updates",
+        "Monitoring and auto restart",
+        "Alert channels",
+        "Docker images per game",
+        "Backups and console"
+      ],
+      "summary": "Not a browser panel but a command-line manager that covers 148 dedicated game servers, with install, update, monitor, alert and backup commands in one tool.",
+      "verdict": "LinuxGSM is included because many studios manage Linux game servers without a web panel at all. The command-line tool handles install, update, monitor, alert, backup and console for 148 game servers, either directly on Ubuntu, Debian or CentOS or through one Docker image per game. Monitoring restarts a process that stops answering. Alerts reach Discord, email, Telegram, Slack or ntfy. One-click cloud images exist on the Akamai (Linode) and DigitalOcean marketplaces. It is the lightest option here.",
+      "weaknesses": "There is no web interface, so delegating tasks to non-technical staff is harder. Linux only: no Windows or macOS server hosts. Each server is managed separately rather than through nodes and user accounts.",
+      "wrong_for": "Teams that want a browser dashboard, customer roles or billing should choose Pterodactyl, Pelican or TCAdmin instead of a shell tool.",
+      "sources": [
+        {
+          "fact": "The LinuxGSM homepage says it installs, updates, monitors and backs up 148 dedicated game servers, run in Docker with one command or installed straight onto Linux.",
+          "url": "https://linuxgsm.com/"
+        },
+        {
+          "fact": "The homepage lists alert channels including Discord, email, Telegram, Slack, ntfy and Gotify, and one-click cloud launches on the Akamai (Linode) and DigitalOcean marketplaces.",
+          "url": "https://linuxgsm.com/"
+        },
+        {
+          "fact": "The GitHub repository describes LinuxGSM as the command-line tool for quick, simple deployment and management of Linux dedicated game servers, with installer, monitor, alerts, updater, server details, backup and console features.",
+          "url": "https://github.com/GameServerManagers/LinuxGSM"
+        },
+        {
+          "fact": "The LinuxGSM servers page says all 148 game servers run from their own Docker image or install directly on Linux.",
+          "url": "https://linuxgsm.com/servers/"
+        }
+      ]
+    },
+    {
+      "slug": "pufferpanel",
+      "name": "PufferPanel",
+      "site": "https://pufferpanel.com/",
+      "company": "",
+      "country": "",
+      "tagline": "Simple free open source game management panel",
+      "best_for": "Single-server hobbyists who want a minimal panel",
+      "pricing": "Free and open source under the Apache 2 license, maintained by a small group of individuals with GitHub Sponsors donations.",
+      "pricing_model": "Open source",
+      "free_plan": "Open source",
+      "platforms": "Self-hosted; Docker and Standard environments; Minecraft, Forge, NeoForge, Sponge, Source and more",
+      "features": [
+        "Minecraft and Forge templates",
+        "NeoForge and Sponge",
+        "Source Dedicated Servers",
+        "Docker and Standard environments",
+        "Node management",
+        "User registration toggle"
+      ],
+      "summary": "The smallest panel on the list: Apache 2 licensed, easy to install, with templates for Minecraft, Forge, NeoForge, Sponge and Source servers.",
+      "verdict": "PufferPanel describes itself as the simplest free, open source game management panel. Its template list covers Minecraft, Forge, NeoForge, Sponge, Source Dedicated Servers, BungeeCord, PocketMine and more, and the 3.x documentation offers Docker and Standard environments plus a migration guide from v2. The code is under the Apache 2 license, run by a few individuals in their spare time and funded through GitHub Sponsors. That simplicity suits a single server, but the project's own FAQ draws a clear line: support is for personal use and there is no billing module.",
+      "weaknesses": "The FAQ says PufferPanel only supports personal use and advises people selling servers to pick software with paid support. There is no billing module, and a small volunteer team maintains the project.",
+      "wrong_for": "Hosting businesses and teams that need customer billing, commercial support or a wider egg catalog should look at TCAdmin, WISP or Pelican.",
+      "sources": [
+        {
+          "fact": "The PufferPanel homepage calls it the simplest, free, open source game management panel and lists support for Minecraft, Forge, NeoForge, Sponge, Source Dedicated Servers, BungeeCord and PocketMine.",
+          "url": "https://pufferpanel.com/"
+        },
+        {
+          "fact": "The PufferPanel 3.x documentation is copyright 2023 under the Apache 2 license and lists Docker and Standard environments.",
+          "url": "https://docs.pufferpanel.com/en/3.x/"
+        },
+        {
+          "fact": "The FAQ says PufferPanel does not provide a billing module and takes the stance that people selling servers should use software with paid support.",
+          "url": "https://docs.pufferpanel.com/en/3.x/faq.html"
+        },
+        {
+          "fact": "The FAQ says PufferPanel only provides support for personal use, not for game, bot or application hosts.",
+          "url": "https://docs.pufferpanel.com/en/3.x/faq.html"
+        }
+      ]
+    }
+  ]
+}

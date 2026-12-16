@@ -1,0 +1,554 @@
+{
+  "slug": "best-ai-voice-generators-for-games",
+  "name": "AI voice generators for games",
+  "title": "Best AI Voice Generators for Games in 2026",
+  "group": "Game development",
+  "hub": "games",
+  "published": "2026-12-16",
+  "reviewed": "2026-12-16",
+  "summary_line": "AI voice generators for games turn scripts into character dialogue, narration and barks through voice cloning, text-to-speech studios and real-time speech APIs.",
+  "definition": "AI voice generators for games are text-to-speech and voice-cloning services that turn a script, or a recorded performance, into character dialogue, narration and barks. They may run in a web studio for offline audio files, stream through a real-time API into a game engine, or supply voices to conversational NPC platforms. Most license voices per generation, per character or by subscription.",
+  "intro": "Studios need voices for a cast of characters, a narrator, barks and crowd lines, and increasingly for lines that were never scripted. Buying a generator for that job means weighing the voice library, cloning rules, the license under each voice, how audio reaches Unity or Unreal, and what a thousand characters cost. For this page we read the vendor homepages, pricing tables, feature pages and API descriptions for eleven tools that sell synthetic speech, then compared what each publishes about voices, languages, cloning, commercial rights and price. Every figure below comes from those pages, and vendor claims such as user counts or voice totals are attributed to the company. Tools are ordered by how directly they serve game production, starting with platforms that cover character voices, narration and audio effects, and ending with speech APIs and conversational layers that need more assembly.",
+  "criteria": [
+    {
+      "heading": "Voice library and character range",
+      "text": "A game cast needs contrast: heroes, vendors, creatures, announcers and background chatter. Compare how many voices a vendor publishes and how they are organized. Fish Audio claims over 2,000,000 voices in 30+ languages, Speechify lists 400+ in 60+ languages, Murf advertises 200+ in 35+ languages and WellSaid licenses 300 across 55 languages. Check whether a vendor offers voices aimed at characters, like Fish Audio's games and interactive stories pitch, rather than only a corporate narrator. Also look at emotional controls and style tags before a library size impresses you."
+    },
+    {
+      "heading": "Cloning, consent and commercial licensing",
+      "text": "Cloning lets a studio keep one actor's timbre across years of updates or build a new creature voice from a scratch take. Read the ownership terms before recording reference audio. WellSaid says every voice comes from a professional actor who consented and is paid. Murf says it partners with actors who permit use and receive royalties, and Fish Audio requires premium subscribers to use verified voices they own for commercial work. Watch the free tiers: Fish Audio limits free output to personal, non-commercial projects and Murf Studio's free plan carries no commercial rights. Get the license in writing before shipping."
+    },
+    {
+      "heading": "Delivery to engines and pipelines",
+      "text": "Decide whether the voice is baked into files at build time or synthesized while the player is in the game. Offline production suits studios that record a fixed script in a web studio and export WAV or MP3 files. Runtime speech needs an API with predictable latency: Murf quotes sub-100 ms time to first audio for Falcon 2, Fish Audio advertises a real-time model, and CAMB.AI describes speech running on Broadcom NPUs. Engine-side character packages differ again: Convai lists Unity and Unreal plugins, Respeecher ships a Pro Tools plugin, and Deepgram lists APIs only. Match the delivery route to your engine early."
+    },
+    {
+      "heading": "Cost per finished script and per live line",
+      "text": "Pricing models diverge enough to flip budgets. Subscription credits dominate: ElevenLabs runs from a 10k-credit free tier to Business at $990 per month, Fish Audio from free to Max at $749 yearly-billing rate, and CAMB.AI from a one-time 20,000-credit free plan to Expert at $900. Murf charges per 1,000 characters on its API at $0.01, Inworld prices TTS-2 at USD 25 per 1M characters, and Deepgram gives a $200 credit before pay-as-you-go rates. WellSaid quotes per project with no public figures. Estimate total characters for scripted dialogue and spoken turns for live characters, then add retakes."
+    }
+  ],
+  "market_notes": [
+    "Among the eleven tools ranked, nine publish price figures on the pages we read: ElevenLabs, Respeecher, Murf, Fish Audio, Inworld, CAMB.AI, Speechify, Kits AI and Deepgram. WellSaid sells only custom-scoped plans, and Convai's plan amounts sit behind JavaScript. Ten entries offer a free tier or trial credit, including CAMB.AI's one-time 20,000 credits and Deepgram's $200 credit, while WellSaid states plainly that it has no free plan. Only Respeecher names a home country in its record (Ukraine, founded in February 2018); Inworld, Fish Audio, Kits AI and Speechify name corporate entities in their pages but no location.",
+    "The list splits into three production styles. Studio products (Murf, WellSaid, Speechify, Kits AI) generate and edit files; API vendors (ElevenLabs, Respeecher, Inworld, CAMB.AI, Deepgram, Fish Audio) expose speech through endpoints; Convai wraps conversation and speech into engine plugins. Trade-offs follow the split: free tiers often forbid commercial use, per-character billing is easy to forecast for scripted dialogue but harder for chatty NPCs billed per turn, and custom-scoped plans such as WellSaid hide price until a sales conversation. A studio can pair a baked-voice tool with a runtime API without replacing either."
+  ],
+  "how_to_choose": [
+    {
+      "title": "Audition voices with your own barks and battle lines",
+      "text": "Take ten real lines from your script, including a shout, a whisper, an invented place name and a short bark. Run those lines through the free tier or trial of at least three vendors. Check pronunciation of names, how well emotion tags or style settings work, and whether the voice you liked is downloadable on the plan you can afford. Studio tools such as Murf, WellSaid and Speechify expose editing controls; API-first vendors such as Inworld and Deepgram expect you to drive them from code."
+    },
+    {
+      "title": "Check the license before you clone anything",
+      "text": "List every voice that will appear in the shipped game and confirm how the vendor licenses it. Free tiers can ban commercial use, as Murf Studio and Fish Audio do. Actor-licensed catalogs such as WellSaid and Murf's actor program document consent and payment. If you clone your own performer, keep the consent record with the project. For runtime characters, also confirm that the plan covers interactive output, since live NPC speech is a different use from a promotional video."
+    },
+    {
+      "title": "Separate offline VO sessions from runtime speech",
+      "text": "Most games need both fixed dialogue and reactive lines. Choose one tool for high-quality scripted sessions, where an editor, pronunciation library and approval flow matter, and a second for realtime speech if NPCs improvise. Convai lists Unity and Unreal plugins for character conversation, Inworld sells realtime voice models with language inference, and Deepgram offers building-block APIs. Keeping the two roles apart lets you buy an affordable per-character API for the live layer while holding a premium licensed voice for the hero cast."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the best AI voice generator for games in 2026?",
+      "a": "ElevenLabs takes the top spot because one account covers character voices, cloning, dubbing, sound effects and developer SDKs, with plans from a 10k-credit free tier to Business at $990 per month. Fish Audio is better when the budget is tight and you want a huge voice library with 15-second cloning and emotion tags. Inworld suits teams that need real-time NPC speech with language inference and a pay-as-you-go commercial license."
+    },
+    {
+      "q": "Can an AI voice generator speak NPC lines at runtime?",
+      "a": "Yes, through APIs built for live responses. Inworld sells realtime voice models with TTS-2 priced at USD 25 per 1M characters, Fish Audio advertises a real-time model with emotion tags, and Murf says Falcon 2 reaches first audio in under 100 ms. Convai goes further by packaging conversation and speech inside Unity and Unreal plugins. Studios using office-style voiceover tools for scripted dialogue should keep a runtime API for reactive lines."
+    },
+    {
+      "q": "Which tools let a studio clone an actor's voice?",
+      "a": "ElevenLabs lists voice cloning among its core features, Fish Audio says a voice can be cloned in 15 seconds, Respeecher builds its business on enterprise voice cloning and speech-to-speech, and Inworld includes voice cloning and voice design. Murf and WellSaid instead license voices from professional actors who give consent and are paid when their voices are used. Confirm commercial rights on your plan before recording a reference clip."
+    },
+    {
+      "q": "How do free plans restrict commercial game audio?",
+      "a": "Restrictions vary. Murf Studio's free tier allows 10 minutes of generation but carries no commercial rights, Fish Audio's free tier is limited to personal, non-commercial projects and three public voice slots, and Kits AI's free plan has zero download minutes. ElevenLabs' free plan gives 10k credits per month, CAMB.AI offers 20,000 one-time credits, and Deepgram gives a $200 credit. WellSaid has no free plan at all."
+    },
+    {
+      "q": "Which generators help localize a game into many languages?",
+      "a": "CAMB.AI is built around it, with MARS voices in 150+ languages, live dubbing, subtitles and translation sharing one credit system. ElevenLabs lists dubbing alongside text-to-speech, Murf Studio voices cover 35+ languages with Murf Dubbing in 40+ languages, WellSaid licenses 300 voices across 55 languages, Fish Audio covers 30+ languages, and Speechify lists 400+ voices in 60+ languages with AI dubbing. Check per-language voice quality with your own script."
+    },
+    {
+      "q": "What does a small studio spend to voice an indie game?",
+      "a": "Entry costs are public. Fish Audio Plus is $11 per month billed yearly ($132 a year) for 250,000 credits, Murf Creator is $19 per month billed annually, CAMB.AI Pro is $20 per month, Inworld charges TTS-2 at USD 25 per 1M characters, and Murf's API bills $0.01 per 1,000 characters. ElevenLabs Creator is $22 per month after the first month, and Deepgram starts with a $200 credit before usage rates. Estimate script characters before choosing."
+    },
+    {
+      "q": "Do I still need an NPC dialogue platform with a voice generator?",
+      "a": "Not if your game only plays recorded or pre-generated lines. If characters answer players in free conversation, a voice generator handles the speech while something must manage persona, memory and turns. Convai and Inworld both combine those pieces, and Convai adds Unity and Unreal plugins. A studio can also generate scripted voice files with Murf or WellSaid and link them to a written dialogue system instead."
+    }
+  ],
+  "related": [
+    "best-ai-npc-and-dialogue-platforms",
+    "best-game-audio-middleware",
+    "best-audio-editing-and-sound-design-software-for-games",
+    "best-game-localization-platforms",
+    "best-game-art-and-animation-software"
+  ],
+  "tools": [
+    {
+      "slug": "elevenlabs",
+      "name": "ElevenLabs",
+      "site": "https://elevenlabs.io/",
+      "company": "",
+      "country": "",
+      "tagline": "Broad text-to-speech, cloning and sound effects platform",
+      "best_for": "Character voices and audio effects",
+      "pricing": "Free: $0/mo with 10k credits per month. Starter: $1 first month, then $6/mo. Creator: $11 first month, then $22/mo (30k credits). Pro: $99/mo (121k credits). Scale: $299/mo. Business: $990/mo. Enterprise: custom pricing.",
+      "pricing_model": "Subscription",
+      "free_plan": "Free",
+      "platforms": "Web app; API with SDKs",
+      "features": [
+        "Text to speech",
+        "Speech to text",
+        "Voice cloning",
+        "Dubbing",
+        "Sound effects",
+        "Voice agents (ElevenAgents)"
+      ],
+      "summary": "Widest published feature set here, pairing a large voice library with cloning, dubbing, sound effects and SDKs, so one vendor can cover most game audio jobs.",
+      "verdict": "Three products sit under one account: ElevenCreative for voice and audio production, ElevenAPI for code and ElevenAgents for spoken assistants. A game team can generate barks and trailers in the browser, clone an approved actor, dub a trailer for another market and pull impact sounds from the same dashboard. The free tier gives 10k credits a month, Starter drops to $6 after a $1 first month, Creator costs $22 and the self-serve ladder runs up to Business at $990, with Enterprise quoted separately. Published APIs and SDKs keep runtime integration in reach without a separate middleware purchase.",
+      "weaknesses": "Credit metering means long scripts with many retakes draw down the monthly allowance. The top self-serve plan is Business at $990 per month, and anything larger goes through Enterprise sales, which slows budgeting for mid-size studios.",
+      "wrong_for": "Teams that need custom-invoiced narration with actor-level licensing should read WellSaid. Studios that want a plug-and-play talking NPC component in Unity or Unreal should compare Convai.",
+      "sources": [
+        {
+          "fact": "ElevenLabs describes itself as an AI research and product company with three platforms: ElevenAgents, ElevenCreative and ElevenAPI.",
+          "url": "https://elevenlabs.io/about"
+        },
+        {
+          "fact": "The ElevenLabs free plan includes 10k credits per month; the Starter plan is $1 for the first month, then $6 per month.",
+          "url": "https://elevenlabs.io/pricing"
+        },
+        {
+          "fact": "ElevenLabs paid plans run from Creator at $22 per month after the first month to Business at $990 per month, with Enterprise on custom pricing.",
+          "url": "https://elevenlabs.io/pricing"
+        },
+        {
+          "fact": "ElevenLabs offers text to speech, speech to text, voice cloning, dubbing and sound effects, and provides APIs and SDKs for developers.",
+          "url": "https://elevenlabs.io/"
+        }
+      ]
+    },
+    {
+      "slug": "fish-audio",
+      "name": "Fish Audio",
+      "site": "https://fish.audio/",
+      "company": "Hanabi AI Inc.",
+      "country": "",
+      "tagline": "Expressive character voices with fast cloning and emotion tags",
+      "best_for": "Game characters and indie budgets",
+      "pricing": "Free $0 per month with 8,000 credits monthly, up to 7 minutes of generation and 3 public voice slots for personal non-commercial use; Plus $15 per month ($11 per month billed yearly, $132 per year) with 250,000 credits and up to 200 minutes; Pro $100 per month ($75 billed yearly, $900 per year) with 2,000,000 credits and 3 team seats; Max $999 per month ($749 billed yearly) with 25,000,000 credits and 10 team seats. API is billed separately pay-as-you-go.",
+      "pricing_model": "Subscription and usage-based",
+      "free_plan": "Free",
+      "platforms": "Web app; API",
+      "features": [
+        "Text to speech",
+        "Voice cloning in 15 seconds",
+        "2,000,000+ voice library",
+        "Emotion and special audio tags",
+        "30+ languages",
+        "Pay-as-you-go speech API"
+      ],
+      "summary": "Pitches character voices for games, animation and interactive stories, with 15-second cloning, a 2,000,000+ voice library and entry tiers around $11 to $15 monthly.",
+      "verdict": "The homepage names games as a target use case for character voices and puts emotion tags such as whispering, laughing or sighing inside the text box, which maps well to barks and reactive lines. Cloning takes about 15 seconds according to the vendor, and the shared library carries over 2,000,000 voices in 30+ languages. Pricing runs from a free tier with 8,000 monthly credits through Plus at $11 per month billed yearly ($15 monthly), Pro at $75 yearly ($100 monthly) and Max at $749 yearly. API use is billed separately from subscriptions.",
+      "weaknesses": "Generated audio on the free tier is restricted to personal, non-commercial projects, and free accounts hold only 3 public voice slots, so any shipped game needs a paid plan. API credits sit outside the subscription.",
+      "wrong_for": "Productions that require named actor contracts and approval history should choose WellSaid, while studios needing engine components for live NPC chat should look at Convai.",
+      "sources": [
+        {
+          "fact": "Fish Audio's homepage says it offers character voices for games, animation and interactive stories, with voice cloning and emotion tags.",
+          "url": "https://fish.audio/"
+        },
+        {
+          "fact": "Fish Audio's homepage says users can clone any voice in 15 seconds and that the voice library hosts over 2,000,000 voices across 30+ languages.",
+          "url": "https://fish.audio/"
+        },
+        {
+          "fact": "Fish Audio's pricing page lists Free at $0 per month with 8,000 credits, Plus at $11 per month billed yearly ($15 monthly), Pro at $75 per month billed yearly ($100 monthly) and Max at $749 per month billed yearly ($999 monthly).",
+          "url": "https://fish.audio/pricing"
+        },
+        {
+          "fact": "Fish Audio's pricing FAQ says free plan users can only use generated content for personal, non-commercial projects, while premium subscribers can use verified voices they own commercially.",
+          "url": "https://fish.audio/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "inworld",
+      "name": "Inworld",
+      "site": "https://inworld.ai/",
+      "company": "Theai, Inc. dba Inworld AI",
+      "country": "",
+      "tagline": "Realtime voice models and LLM inference for characters",
+      "best_for": "Real-time NPC and voice agent speech",
+      "pricing": "On-Demand plan at USD 0 pay as you go (TTS-2 USD 25 per 1M characters, LLM inference from USD 0.07 per 1M tokens on open models); Creator plan USD 25 per month; higher tiers with volume discounts and a contact sales option.",
+      "pricing_model": "Usage-based",
+      "free_plan": "Free",
+      "platforms": "",
+      "features": [
+        "Text to speech",
+        "Speech to text",
+        "Speech to speech",
+        "LLM inference",
+        "Voice cloning and voice design",
+        "Commercial license on on-demand plan"
+      ],
+      "summary": "Stacks speech models next to language model inference, charging TTS-2 at USD 25 per 1M characters on a pay-as-you-go plan that carries a commercial license.",
+      "verdict": "Inworld sells realtime voice models and LLM inference for consumer applications, which covers NPCs that need to listen, think and answer in one loop. The On-Demand plan starts at USD 0 pay as you go, with TTS-2 at USD 25 per 1M characters and language inference from USD 0.07 per 1M tokens on open models. A Creator plan costs USD 25 per month and higher tiers add volume discounts plus a sales route. Voice cloning and voice design appear in the feature list, and pricing material states GDPR and SOC 2 Type II.",
+      "weaknesses": "Speech and language tokens are billed separately, so a chatty NPC with long replies can cost more than a per-minute estimate suggests. The recorded pages list no engine plugins or SDKs, leaving integration to the team.",
+      "wrong_for": "A studio that expects a ready Unity or Unreal component should weigh Convai. Teams producing linear narration instead of live replies get better value from Murf or Fish Audio.",
+      "sources": [
+        {
+          "fact": "Inworld AI describes its product as realtime voice models and LLM inference built for consumer applications.",
+          "url": "https://inworld.ai/"
+        },
+        {
+          "fact": "Inworld's pricing page lists an On-Demand plan at USD 0 pay as you go, with TTS-2 at USD 25 per 1M characters and a Creator plan at USD 25 per month.",
+          "url": "https://inworld.ai/pricing"
+        },
+        {
+          "fact": "Inworld's terms of service name the contracting entity as Theai, Inc. dba Inworld AI.",
+          "url": "https://inworld.ai/terms"
+        }
+      ]
+    },
+    {
+      "slug": "respeecher",
+      "name": "Respeecher",
+      "site": "https://www.respeecher.com/",
+      "company": "",
+      "country": "Ukraine",
+      "tagline": "Studio voice cloning with marketplace and Pro Tools plugin",
+      "best_for": "High-fidelity character and actor cloning",
+      "pricing": "Marketplace plans listed at $18/month (first month $9), $89/month (first month $44.50) and $499/month (first month $249.50), plus a custom enterprise plan; a pay-as-you-go plan is also linked.",
+      "pricing_model": "Subscription",
+      "free_plan": "Free trial",
+      "platforms": "Web voice marketplace, real-time TTS API, Pro Tools plugin",
+      "features": [
+        "Voice cloning",
+        "Speech-to-speech",
+        "Real-time TTS API",
+        "AI voice marketplace",
+        "Pro Tools plugin",
+        "Custom enterprise plans"
+      ],
+      "summary": "Production-grade cloning and synthetic speech with a voice marketplace, a real-time TTS API and a Pro Tools plugin, priced for studios and media teams.",
+      "verdict": "Founded in February 2018 in Ukraine by Alex Serdiuk, Dmytro Bielievtsov and Grant Reaber, Respeecher focuses on enterprise voice cloning and synthetic speech for production work. The marketplace combines a voice library with a Pro Tools plugin, which fits teams that cut dialogue inside an audio DAW, and it keeps a real-time text-to-speech API for interactive use. Marketplace tiers list $18, $89 and $499 per month, each with a discounted first month, plus a custom organization plan. For a hero character or a performance match, the craft angle is stronger than the entry price suggests.",
+      "weaknesses": "The published marketplace ladder starts at $18 per month and reaches $499, with enterprise work quoted individually. The recorded pages do not name a game engine plugin, so real-time use depends on the API.",
+      "wrong_for": "An indie team wanting thousands of cheap character barks should consider Fish Audio or Murf. Document-style narration with review and sign-off belongs on WellSaid.",
+      "sources": [
+        {
+          "fact": "Respeecher's homepage describes enterprise-grade voice cloning and synthetic speech services for production work.",
+          "url": "https://www.respeecher.com/"
+        },
+        {
+          "fact": "Respeecher's homepage lists a voice marketplace with a library of AI voices and a plugin for Pro Tools.",
+          "url": "https://www.respeecher.com/"
+        },
+        {
+          "fact": "Respeecher's marketplace pricing page lists plans at $18/month, $89/month and $499/month, each with a discounted first month, plus a custom plan for organizations.",
+          "url": "https://www.respeecher.com/marketplace/pricing"
+        },
+        {
+          "fact": "Respeecher's about page says the company was founded in February 2018 by Alex Serdiuk, Dmytro Bielievtsov and Grant Reaber, and that it was founded in Ukraine.",
+          "url": "https://www.respeecher.com/about-us"
+        }
+      ]
+    },
+    {
+      "slug": "murf",
+      "name": "Murf",
+      "site": "https://murf.ai/",
+      "company": "Murf AI",
+      "country": "",
+      "tagline": "Voiceover studio and speech API with 200+ voices",
+      "best_for": "Narration, trailers and voiceover production",
+      "pricing": "Studio Free is $0 per month with 10 projects and 10 minutes of voice generation and no commercial rights; Creator is $19 per month ($228 billed annually) with 100 projects and 24 hours of voice generation per year; Business is $66 per month ($792 billed annually) with 500 projects and 96 hours per year; Enterprise is custom. API: free trial with $10 in free API calls, then pay as you go at $0.01 per 1,000 characters for TTS and $0.12 per hour for STT.",
+      "pricing_model": "Subscription and usage-based",
+      "free_plan": "Free",
+      "platforms": "Web app (Murf Studio); API; Canva, PowerPoint, Google Slides and Adobe Captivate integrations",
+      "features": [
+        "200+ voices in 35+ languages",
+        "Murf Studio editor",
+        "Murf Dubbing in 40+ languages",
+        "Falcon 2 real-time model",
+        "Custom pronunciation library",
+        "Say It My Way",
+        "Canva and PowerPoint integrations"
+      ],
+      "summary": "A studio-first platform with 200+ voices across 35+ languages and a gaming use case, backed by a separate speech API with published per-character pricing.",
+      "verdict": "Murf splits into Studio for scripted voiceover, Dubbing for localized video and an API for developers. The homepage advertises 200+ voices in 35+ languages and says Falcon 2 handles real-time conversation with sub-100 ms time to first audio. Studio tiers run from Free at $0 with 10 minutes and no commercial rights to Creator at $19 per month billed annually and Business at $66. The API gives $10 in free calls, then $0.01 per 1,000 characters for speech. Murf says its voices come from consenting, paid actors, and a pronunciation library keeps invented names consistent.",
+      "weaknesses": "The free Studio tier allows 10 minutes of generation and carries no commercial rights. Paid Studio plans exclude broadcast rights, and the self-serve editor handles one seat per plan.",
+      "wrong_for": "For live speech inside a running game, inspect Inworld or Convai. Teams that need many voice actors under annual approval cycles should read WellSaid.",
+      "sources": [
+        {
+          "fact": "Murf's homepage says its Studio offers 200+ expressive voices across 35+ languages and lists Gaming among its creator use cases.",
+          "url": "https://murf.ai/"
+        },
+        {
+          "fact": "Murf's pricing page lists Studio plans at Free ($0 with 10 minutes of voice generation and no commercial rights), Creator ($19 per month billed annually) and Business ($66 per month billed annually), with Enterprise on custom pricing.",
+          "url": "https://murf.ai/pricing"
+        },
+        {
+          "fact": "Murf's API pricing page shows a free trial with $10 in free API calls, then pay as you go at $0.01 per 1,000 characters for text to speech and $0.12 per hour for speech to text.",
+          "url": "https://murf.ai/pricing"
+        },
+        {
+          "fact": "Murf's homepage says the Falcon 2 model is tuned for real-time conversations and lists sub-100 ms time to first audio.",
+          "url": "https://murf.ai/"
+        }
+      ]
+    },
+    {
+      "slug": "wellsaid",
+      "name": "WellSaid",
+      "site": "https://www.wellsaidlabs.com/",
+      "company": "WellSaid",
+      "country": "",
+      "tagline": "Licensed actor voices with review and approval workflows",
+      "best_for": "Studio narration with legal sign-off",
+      "pricing": "Pricing is not listed as tiers on the website; plans are custom-scoped around finished voiceover volume, licensed voices and whether Studio, Producer or both are used, usually combining a platform fee with usage, and the page says WellSaid does not offer a free plan.",
+      "pricing_model": "Custom quote",
+      "free_plan": "None",
+      "platforms": "Web app (WellSaid Studio); WellSaid Producer through MCP and API",
+      "features": [
+        "WellSaid Studio voiceover editor",
+        "300 licensed voices across 55 languages",
+        "Pronunciation library",
+        "Line-by-line direction",
+        "48kHz audio output",
+        "WellSaid Producer via MCP and API",
+        "Review and approval versions"
+      ],
+      "summary": "Built for teams producing narrated content at volume, with 300 actor-licensed voices, editable project history and approvals, but no published price list.",
+      "verdict": "WellSaid treats voiceover as a production workflow rather than a character meter. WellSaid Studio holds scripts, voices, direction and pronunciation history, generates audio natively at 48kHz and keeps reviewers in the same loop; WellSaid Producer reaches Studio through MCP and an API from other tools. The catalog covers 300 licensed voices across 55 languages and accents, and the vendor says every voice is built from recordings of a paid, consenting actor. Plans are scoped by finished voiceover volume and voices licensed, usually a platform fee plus usage. The homepage claims nearly half of the Fortune 100.",
+      "weaknesses": "There is no price list and no free plan, so cost is only known after a sales call. The product aims at recurring team production, and runtime character speech is not its stated use.",
+      "wrong_for": "A solo developer or a studio that needs per-character API pricing should take Murf or Fish Audio. Real-time NPC conversation belongs with Inworld or Convai.",
+      "sources": [
+        {
+          "fact": "WellSaid describes its platform as a voiceover production platform with WellSaid Studio as its editing application and WellSaid Producer for use through MCP and API.",
+          "url": "https://www.wellsaidlabs.com/"
+        },
+        {
+          "fact": "WellSaid's homepage says every voice is built from recordings of a real voice actor who gave consent and is paid when the voice is used.",
+          "url": "https://www.wellsaidlabs.com/"
+        },
+        {
+          "fact": "WellSaid's homepage says audio is generated natively at 48kHz and offers voiceover in 55+ languages and accents.",
+          "url": "https://www.wellsaidlabs.com/"
+        },
+        {
+          "fact": "WellSaid's pricing page says plans are custom-scoped around finished voiceover, licensed voices and workflow needs, and that WellSaid does not offer a free plan.",
+          "url": "https://www.wellsaidlabs.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "camb-ai",
+      "name": "CAMB.AI",
+      "site": "https://www.camb.ai/",
+      "company": "CAMB.AI",
+      "country": "",
+      "tagline": "MARS speech models, dubbing and on-device voice",
+      "best_for": "Multilingual dubbing and broadcast voice",
+      "pricing": "Free with 20,000 one-time credits at $0 per month; Essentials $5 per month for 10,000 credits; Pro $20 per month for 42,000 credits; Premier $75 per month for 165,000 credits; Advanced $250 per month for 575,000 credits; Expert $900 per month for 1,350,000 credits; Enterprise custom pricing. Yearly billing offers up to 2 months free.",
+      "pricing_model": "Subscription credits",
+      "free_plan": "Free",
+      "platforms": "Web platform; API; on-device via Broadcom NPU integration",
+      "features": [
+        "MARS text-to-speech models",
+        "150+ languages",
+        "Live dubbing and voice translation",
+        "Custom voice limits from 1 to 150",
+        "Speech to text and subtitles",
+        "API access",
+        "On-device TTS via Broadcom NPU"
+      ],
+      "summary": "A localization-led platform whose MARS voices span 150+ languages, with dubbing, live translation and credit tiers that start at $5 per month.",
+      "verdict": "CAMB.AI began with live dubbing and broadcast personalization, and its MARS text-to-speech models support 150+ languages on the same credit system as translation and subtitles. The homepage says it was the first native TTS on Google Vertex AI and first voice model on Amazon Bedrock, and that its speech runs on Broadcom NPUs without cloud reliance. Plans range from Free with 20,000 one-time credits to Expert at $900 per month, with Enterprise quoted. Character limits rise from 500 on Free to unlimited on Expert, and custom voices from 1 to 150.",
+      "weaknesses": "Live streaming features appear only on the Expert plan, with 24 minutes and one concurrent stream. Free credits are a one-time grant, and custom voice slots are scarce on the lower tiers.",
+      "wrong_for": "An English-only character cast will not use the localization breadth, and Murf or Fish Audio charge less for that job. For actor-recorded narration with contracts, look at WellSaid.",
+      "sources": [
+        {
+          "fact": "CAMB.AI's homepage describes live AI dubbing, broadcast personalization and text-to-speech with its MARS models in 150+ languages.",
+          "url": "https://www.camb.ai/"
+        },
+        {
+          "fact": "CAMB.AI's homepage says it put text-to-speech on the NPU inside Broadcom chips so AI voice is generated on the device without reliance on the cloud.",
+          "url": "https://www.camb.ai/"
+        },
+        {
+          "fact": "CAMB.AI's pricing page lists a Free plan with 20,000 one-time credits, Essentials at $5 per month and Pro at $20 per month, up to Expert at $900 per month and Enterprise on custom pricing.",
+          "url": "https://www.camb.ai/pricing"
+        },
+        {
+          "fact": "CAMB.AI's pricing page shows text-to-speech character limits per generation from 500 on Free to unlimited on Expert, with custom voice limits from 1 on Free to 150 on Expert.",
+          "url": "https://www.camb.ai/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "speechify",
+      "name": "Speechify",
+      "site": "https://speechify.com/",
+      "company": "Speechify Inc.",
+      "country": "",
+      "tagline": "Text-to-speech app and Studio with 400+ voices",
+      "best_for": "Fast voiceovers and prototype narration",
+      "pricing": "Free plan with 10 standard voices up to 1.5x speed and up to 5 file uploads; Premium is $11.58 per month billed yearly ($139 per year) or $29 per month on monthly billing, with 400+ voices, up to 4.5x speed and unlimited voice typing.",
+      "pricing_model": "Subscription",
+      "free_plan": "Free",
+      "platforms": "Web app, iOS, Android, Mac, Windows, Chrome and Edge extensions",
+      "features": [
+        "400+ voices in 60+ languages",
+        "Speechify Studio",
+        "13 emotions",
+        "AI dubbing",
+        "AI avatars",
+        "Pronunciation library",
+        "Text to speech API"
+      ],
+      "summary": "A consumer reading app whose Studio side adds 400+ voices, emotion controls and dubbing, with Premium costing $11.58 per month on yearly billing.",
+      "verdict": "Best known for reading documents aloud, Speechify's AI Voice Generator page puts 400+ voices in 60+ languages to work for video, podcast and voiceover scripts with no sign-up to try. Speechify Studio adds 13 emotions, controls for speed, pitch, pauses, pronunciation and tone, a Pronunciation Library, AI dubbing and AI avatars, and the vendor says Studio offers an API and SOC 2 Type II compliance. The free tier has 10 standard voices and up to 1.5x speed. Premium is $11.58 per month billed yearly at $139 total, or $29 month to month.",
+      "weaknesses": "The month-to-month Premium rate is $29 against $11.58 on the annual plan, and the free tier is limited to 10 standard voices at 1.5x speed. Recorded pages name no game engine integration.",
+      "wrong_for": "Engine-level NPC chat goes to Convai or Inworld, and teams wanting scripted actor licensing with approvals should read WellSaid.",
+      "sources": [
+        {
+          "fact": "Speechify's AI Voice Generator page offers 400+ lifelike AI voices in 60+ languages for videos, podcasts and voiceovers with no sign-up required.",
+          "url": "https://speechify.com/ai-voice-generator"
+        },
+        {
+          "fact": "Speechify's AI Voice Generator page says Speechify Studio includes 13 emotions, granular controls for speed, pitch, pauses, pronunciation and tone, AI dubbing and a Pronunciation Library.",
+          "url": "https://speechify.com/ai-voice-generator"
+        },
+        {
+          "fact": "Speechify's pricing page lists a Free plan with 10 standard voices and speeds up to 1.5x, and Premium at $11.58 per month billed yearly ($139 per year) or $29 per month monthly.",
+          "url": "https://speechify.com/pricing"
+        },
+        {
+          "fact": "Speechify's homepage lists more than 60 million users and 400+ voices in 60+ languages.",
+          "url": "https://speechify.com/"
+        }
+      ]
+    },
+    {
+      "slug": "kits-ai",
+      "name": "Kits AI",
+      "site": "https://kits.ai/",
+      "company": "Arpeggi Labs Inc.",
+      "country": "",
+      "tagline": "AI singing voices, cloning and vocal processing for music",
+      "best_for": "Sung vocals and character songs",
+      "pricing": "Free $0 per month with 15 conversion minutes, 0 voice slots and 0 download minutes; Starter $10 per month with 60 conversion minutes, 2 voice slots and 15 download minutes; Producer $30 per month with unlimited conversion minutes, unlimited voice slots and 60 download minutes; Professional $60 per month with unlimited conversion minutes, voice slots and download minutes.",
+      "pricing_model": "Subscription",
+      "free_plan": "Free",
+      "platforms": "Web app; desktop app download",
+      "features": [
+        "Custom AI singing voices",
+        "Professional voice cloning",
+        "Voice designer and voice blender",
+        "AI voice changers",
+        "AI mastering",
+        "Stem separation"
+      ],
+      "summary": "A vocal-music toolbox rather than a dialogue engine, useful when a game needs sung themes or stylized character songs built on cloned voices.",
+      "verdict": "Kits AI groups custom voice models, voice cloning, a voice designer and blender, vocal removal, stem separation and AI mastering around singers and producers. Its homepage says voices are licensed from artists, with revenue sharing when vocal data is used. Plans are priced by conversion minutes, voice slots and download minutes: Free at $0 gives 15 conversion minutes with no voice slots or downloads, Starter costs $10 per month for 60 minutes and 2 slots, Producer costs $30 with unlimited conversion and slots, and Professional runs $60 with unlimited downloads. The footer names Arpeggi Labs Inc.",
+      "weaknesses": "The toolset targets singing and music production, so spoken dialogue direction and game runtime are outside the recorded features. Free accounts cannot store a custom voice or download audio, and unlimited tiers are subject to fair use.",
+      "wrong_for": "Spoken barks and NPC lines are cheaper to produce in Fish Audio or Murf. Multilingual dubbing and broadcast work points to CAMB.AI.",
+      "sources": [
+        {
+          "fact": "Kits AI's homepage describes studio-quality AI audio tools for creating custom voices, singing in any style, playing instruments and isolating vocals.",
+          "url": "https://kits.ai/"
+        },
+        {
+          "fact": "Kits AI's homepage says every voice in its models is licensed from artists and that artists share in revenue from their vocal data.",
+          "url": "https://kits.ai/"
+        },
+        {
+          "fact": "Kits AI's pricing page lists Free at $0 per month with 15 conversion minutes and 0 voice slots, Starter at $10 per month with 2 voice slots and Producer at $30 per month with unlimited voice slots.",
+          "url": "https://kits.ai/pricing"
+        },
+        {
+          "fact": "Kits AI's pricing page lists a Professional plan at $60 per month with unlimited conversion minutes, voice slots and download minutes.",
+          "url": "https://kits.ai/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "deepgram",
+      "name": "Deepgram",
+      "site": "https://deepgram.com/",
+      "company": "",
+      "country": "",
+      "tagline": "Enterprise speech APIs with text-to-speech and voice agents",
+      "best_for": "Developer pipelines that mix STT and TTS",
+      "pricing": "Free $200 credit then pay-as-you-go, with no minimums, no expiration and no credit card required to start. Pre-paid credits for the year from $4,000+ per year.",
+      "pricing_model": "Usage-based",
+      "free_plan": "Free trial",
+      "platforms": "API",
+      "features": [
+        "Speech-to-text API",
+        "Text-to-speech API",
+        "Voice agent API",
+        "Audio intelligence"
+      ],
+      "summary": "An API-first vendor that places text to speech beside speech to text, voice agents and audio intelligence under a single $200 trial credit.",
+      "verdict": "Deepgram fits studios that already pipe audio through developer infrastructure. Its platform exposes speech-to-text, text-to-speech and voice agent APIs, so the same account can transcribe playtest recordings and synthesize lines for a prototype. The pricing page gives a $200 free credit with no card required, then moves to pay-as-you-go with no minimums and no expiration, while annual pre-paid credits start at $4,000+ per year. No desktop studio, marketplace or engine plugin appears in the recorded pages; this is a building block for programmers who plan to own the pipeline.",
+      "weaknesses": "The recorded record covers APIs only, with no voice catalog counts, editing interface or engine plugin. Annual pre-paid credits begin at $4,000+ per year, and the $200 credit is a trial rather than a free tier.",
+      "wrong_for": "Voice directors who want an audition library and editor should use Murf or Speechify. Conversational characters dropped into Unity or Unreal need Convai.",
+      "sources": [
+        {
+          "fact": "Deepgram offers speech-to-text, text-to-speech and voice agent APIs for enterprise voice AI.",
+          "url": "https://deepgram.com/"
+        },
+        {
+          "fact": "Deepgram's pricing page states a free $200 credit, then pay-as-you-go pricing with no card required to start.",
+          "url": "https://deepgram.com/pricing"
+        },
+        {
+          "fact": "Deepgram's pricing page lists pre-paid credits for the year from $4,000+ per year.",
+          "url": "https://deepgram.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "convai",
+      "name": "Convai",
+      "site": "https://convai.com/",
+      "company": "Convai",
+      "country": "",
+      "tagline": "Conversational AI characters with Unity and Unreal plugins",
+      "best_for": "Shipping talking NPCs in Unity or Unreal",
+      "pricing": "Credit-based billing: each conversation turn, connected session and processed file draws from the plan's Convai credit balance. The pricing page renders with JavaScript and its plan amounts could not be read.",
+      "pricing_model": "Usage-based",
+      "free_plan": "Free",
+      "platforms": "Unity and Unreal Engine plugins; web plugins; Convai Pixel Streaming embed",
+      "features": [
+        "AI characters",
+        "Convai Playground",
+        "Avatar Studio",
+        "Convai Sim",
+        "Unity SDK",
+        "Unreal Engine plugin"
+      ],
+      "summary": "Closes the list because it sells a conversational character system rather than a voice catalog, though Unity and Unreal teams get spoken NPCs in one package.",
+      "verdict": "Convai builds interactive AI characters for virtual worlds, and its documentation covers a Unity SDK, an Unreal Engine plugin, web plugins, a modding framework and a Core API. Teams define a personality in Convai Playground, attach an avatar in Avatar Studio and test scenes in Convai Sim. Billing runs on credits: every conversation turn, connected session and processed file draws from the plan balance. The pricing page mentions a free tier for developers through to studio and enterprise plans, though the page renders through JavaScript and its amounts could not be read from the page we fetched.",
+      "weaknesses": "Plan amounts sit behind client-side rendering, so the cost of a given credit balance is unknown from the public page. Credit-based turn and session billing makes long player conversations harder to forecast.",
+      "wrong_for": "Teams producing recorded dialogue or narration should choose ElevenLabs or Respeecher. A studio that only wants speech synthesis for its own code should start with Inworld or Deepgram.",
+      "sources": [
+        {
+          "fact": "Convai describes its platform as conversational AI for building interactive AI characters for virtual worlds, with Unity and Unreal Engine plugins.",
+          "url": "https://convai.com/"
+        },
+        {
+          "fact": "Convai's documentation says every turn of a conversation, connected session and processed file draws from the plan's credit balance.",
+          "url": "https://docs.convai.com/api-docs/credits-and-billing/convai-credits"
+        },
+        {
+          "fact": "Convai's pricing page describes plans for building AI-powered characters, from free-tier access for developers to plans for studios and enterprises.",
+          "url": "https://convai.com/pricing"
+        },
+        {
+          "fact": "Convai's documentation lists the Convai Unity SDK and Unreal Engine plugin as its plugins and integrations.",
+          "url": "https://docs.convai.com/api-docs"
+        }
+      ]
+    }
+  ]
+}

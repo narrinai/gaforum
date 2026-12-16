@@ -1,0 +1,491 @@
+{
+  "slug": "best-team-chat-and-collaboration-software-for-game-studios",
+  "name": "Team chat and collaboration software for game studios",
+  "title": "Best Team Chat and Collaboration Software for Game Studios in 2026",
+  "group": "Game development",
+  "hub": "games",
+  "published": "2026-12-16",
+  "reviewed": "2026-12-16",
+  "summary_line": "Team chat software gives a game studio channels, threads and calls for daily production talk, with self-hosted options for security-minded teams.",
+  "definition": "Team chat and collaboration software is the messaging layer a game studio uses for daily work: channels or rooms for departments and projects, direct messages, threads, file sharing and often voice or video calls. Studios with strict security needs can run some of these tools on their own servers, while others are hosted cloud services that a team joins in minutes.",
+  "intro": "A game studio's day mixes art reviews, build notices, playtest feedback and late-night bug reports, and those conversations often span several time zones. The chat tool has to organize them without burying decisions under chatter, and for studios under a publisher's security review it may also have to run on company hardware. This ranking read the vendor homepages, pricing and plans pages for ten messaging products: how a team joins, whether the software can be self-hosted or air-gapped, what the plans cost where a figure is published and where only a sales contact is offered. We did not run trials or measure message latency. The order favors a working studio that wants structured channels and a clear route to self-hosting when needed, with standalone video conferencing placed last because it complements chat.",
+  "criteria": [
+    {
+      "heading": "Channels that map to a production pipeline",
+      "text": "A studio talks in parallel tracks: art, programming, audio, QA and publishing. Slack structures this with channels, Slack Connect for outside partners, canvas documents, lists and workflow automation. Discord relies on multiple group chats, while Stoat uses servers and channels with role-based permissions and moderation tools. Zulip markets itself as organized team chat for distributed teams, and Telegram offers Communities. Look for rooms you can name after projects and clients, plus a way to keep decisions findable months later when a build is being audited."
+    },
+    {
+      "heading": "Self-hosting, air-gap and data control",
+      "text": "Some studios cannot keep unreleased code or designs on a vendor's cloud. Mattermost offers self-hosted, private cloud and air-gapped deployment, and Element lists self-hosted and air-gapped options with its frontend and backend free of charge. Rocket.Chat describes self-hosted and enterprise deployments, Zulip lets customers self-host its 100% open-source software, and Jitsi can run on your own servers. Matrix goes further as an open protocol for decentralized messaging. Running infrastructure yourself shifts cost from subscriptions to administration and upgrades."
+    },
+    {
+      "heading": "Voice, video and huddles beside text",
+      "text": "Game work needs faces and screens as well as typed notes. Slack bundles huddles, Discord lists voice and text chat plus low-latency streaming, Rocket.Chat names voice and video in its core platform, and Stoat includes voice chat. Jitsi is a dedicated video conferencing tool for web and mobile that can be embedded in an app or used through the hosted JaaS service. Check whether calls live inside the same app as channels or need a separate service; several tools here describe messaging only, so a studio may pair two products."
+    },
+    {
+      "heading": "Plan prices you can see before calling sales",
+      "text": "Budgeting is easier where vendors publish rates. Slack lists a free plan at €0 forever and paid tiers at €6.75 and €15 per user per month billed annually, while Zulip lists $6.67 or $10 per user per month billed annually and $8 or $12 monthly, with a free plan for many organizations. Element prices its Server Suite per seat per month without an amount in the record, and Mattermost and Rocket.Chat route buyers to sales. Telegram, Discord and Matrix show no price on the pages opened, so cost there stays unknown until checked."
+    }
+  ],
+  "market_notes": [
+    "Two of the ten vendor pages opened publish per-user amounts. Slack lists €6.75 and €15 per user per month billed annually on top of a free plan at €0 forever, and Zulip lists $6.67 or $10 per user per month billed annually, $8 or $12 billed monthly, plus a free plan for many organizations. Mattermost and Rocket.Chat send every plan through sales. Element's self-hosted frontend and backend are free of charge, though its Server Suite is priced per seat, and Jitsi is free open-source software with a hosted JaaS option. Telegram and Discord show no pricing on the pages read.",
+    "The split between hosted and self-managed runs through the list. Slack, Discord and Telegram are cloud services a team joins quickly, while Mattermost, Element, Zulip, Rocket.Chat and Jitsi can sit on a studio's own machines, with Mattermost and Element adding air-gapped options. Self-hosting trades subscription fees for server administration and upgrades; Element's plan of an LTS release every six months with security backports suggests the maintenance rhythm. Voice and video are uneven too: Slack has huddles, Rocket.Chat lists voice and video, Discord adds streaming, Stoat includes voice chat, and Jitsi stands alone as conferencing that needs a text chat partner."
+  ],
+  "how_to_choose": [
+    {
+      "title": "Decide where studio messages must live",
+      "text": "Ask whether a publisher, investor or legal team requires messages to stay on company hardware. If yes, shortlist Mattermost for air-gapped environments, Element for Matrix-based self-hosting, Rocket.Chat for its open-source project, or Zulip with its 100% open-source self-hosted edition. If no, hosted Slack or Discord removes server maintenance. Matrix is worth considering only when your engineers want to build on the protocol itself, since it is not a finished chat product."
+    },
+    {
+      "title": "Shape channels around how the team ships",
+      "text": "Sketch the rooms a production needs: one per discipline, one per milestone, one shared with a publisher. Slack covers channels, Slack Connect, canvas and lists; Stoat and Discord use servers and channels; Telegram offers Communities. Think about whether your team works synchronously in a shared office or asynchronously across time zones, and whether voice rooms matter for playtests. Also plan how contractors outside the studio will join without seeing every channel."
+    },
+    {
+      "title": "Test a free plan and calculate the per-user bill",
+      "text": "Start on a free tier where one exists: Slack at €0 forever, Zulip's free plan for eligible organizations, Element's self-hosted frontend and backend, or open-source Stoat and Jitsi. Add up the seats that will actually message, including outsourced artists and QA, then compare Slack's €6.75 and €15 tiers and Zulip's $6.67 to $12 tiers. For Mattermost or Rocket.Chat, request a quote early, because both are quote-only and a sales cycle can outlast a milestone."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the best team chat and collaboration software for game studios in 2026?",
+      "a": "Slack ranks first for most studios because it combines channels, huddles, canvas documents, lists and workflows with a free plan and published euro prices. Mattermost is better when a publisher requires self-hosted or air-gapped deployment, and Zulip is better when you want organized team chat with published dollar pricing and an open-source self-hosted edition."
+    },
+    {
+      "q": "Can a game studio self-host its team chat?",
+      "a": "Yes. Mattermost runs self-hosted, in private cloud or air-gapped environments. Element lists self-hosted and air-gapped deployments, with the frontend and backend free of charge. Rocket.Chat describes self-hosted and enterprise deployments, Zulip offers a 100% open-source self-hosted edition, and Jitsi can launch on your own servers. Matrix is the open protocol underneath options such as Element."
+    },
+    {
+      "q": "Is Discord suitable for internal studio communication?",
+      "a": "It can be. Discord offers voice and text chat, low-latency streaming, multiple group chats, a Developer Portal and activities, on Windows, Mac, browser, phone and console. The homepage shows no prices, only a link to Nitro, and nothing in the facts describes self-hosting. Studios that need private servers, project channels or audit trails often choose Slack or a self-hosted tool instead."
+    },
+    {
+      "q": "What does Slack cost for a game studio?",
+      "a": "Slack has a free plan at €0 forever. Its pricing page lists paid plans priced per user per month at €6.75 per user per month and €15 per user per month when billed annually, with the €15 figure on the higher tier. Multiply those rates by everyone who needs a paid seat, including contractors, and note that Slack was acquired by Salesforce in 2021."
+    },
+    {
+      "q": "Which tool keeps long development discussions organized?",
+      "a": "Zulip describes itself as organized team chat for distributed teams, with web, desktop and mobile apps, integrations and an API. Slack offers channels, canvas documents, lists and workflows. Stoat includes Markdown support, role-based permissions and moderation tools. For pure video meetings, Jitsi covers conferencing while leaving written chat to one of the others."
+    },
+    {
+      "q": "Do these chat tools include video calls?",
+      "a": "Several do. Slack has huddles, Rocket.Chat lists voice and video in its platform, Discord covers voice, text, video and streaming, and Stoat offers voice chat. Jitsi is solely free open-source video conferencing for web and mobile, with self-hosting, app embedding and the hosted JaaS service. Telegram's opened page does not mention video rooms for teams."
+    },
+    {
+      "q": "What is Matrix and how does it relate to Element?",
+      "a": "Matrix is an open protocol for secure decentralized communications, maintained by the Matrix.org Foundation with a Governing Board and committees. It is a standard rather than a finished chat app. Element describes its secure collaboration and messaging product as built on the Matrix standard, with self-hosted and air-gapped options, so a studio that wants Matrix usually starts with a client such as Element."
+    }
+  ],
+  "related": [
+    "best-community-platforms-for-game-studios",
+    "best-community-chat-platforms-for-gaming-communities",
+    "best-project-management-software-for-game-studios",
+    "best-version-control-for-game-development",
+    "best-community-management-tools-for-game-studios"
+  ],
+  "tools": [
+    {
+      "slug": "slack",
+      "name": "Slack",
+      "site": "https://slack.com",
+      "company": "Slack Technologies, LLC",
+      "country": "",
+      "tagline": "Channel-based messaging with huddles, canvas and workflows",
+      "best_for": "Studios wanting chat and calls together",
+      "pricing": "Free plan at €0 forever; paid plans per user per month, with €6.75 per user per month billed annually and €15 per user per month billed annually on the higher tier, per the pricing page.",
+      "pricing_model": "Per user / month",
+      "free_plan": "Free",
+      "platforms": "",
+      "features": [
+        "Channels",
+        "Slack Connect",
+        "Huddles",
+        "Canvas",
+        "Lists",
+        "Workflows"
+      ],
+      "summary": "Slack leads because it bundles channels, huddles, canvas documents, lists and workflow automation with a free plan and published per-user prices in euros.",
+      "verdict": "Slack takes first place as the default for a studio that wants chat, calls and lightweight documents together. The vendor describes an AI work platform for channels, huddles, canvas docs and workflow automation, with Slack Connect for external partners, lists, workflows and Slackbot. A free plan costs €0 forever, and the pricing page lists paid tiers at €6.75 and €15 per user per month when billed annually. Salesforce acquired Slack in 2021. For an indie team coordinating artists, programmers and a publisher, the mix of channels and quick huddles covers most daily needs.",
+      "weaknesses": "The service is a hosted cloud product with no self-hosting route in the facts, so data stays with the vendor. Prices are per user, which adds up as a studio grows, and the free plan's limits are not in the record.",
+      "wrong_for": "A studio under a security review that must keep messages on its own servers should choose Mattermost, Element or Zulip rather than a cloud-only tool.",
+      "sources": [
+        {
+          "fact": "Slack is an AI work platform for channels, huddles, canvas docs and workflow automation.",
+          "url": "https://slack.com"
+        },
+        {
+          "fact": "Slack offers a free plan at €0 forever, with paid plans priced per user per month.",
+          "url": "https://slack.com/pricing"
+        },
+        {
+          "fact": "Slack was acquired by Salesforce in 2021, according to its About page.",
+          "url": "https://slack.com/about"
+        }
+      ]
+    },
+    {
+      "slug": "mattermost",
+      "name": "Mattermost",
+      "site": "https://mattermost.com",
+      "company": "",
+      "country": "",
+      "tagline": "Self-hosted, air-gap-ready collaboration for regulated teams",
+      "best_for": "Studios with air-gap or defense-grade requirements",
+      "pricing": "All plans are quote-based; the pricing page directs buyers to contact sales.",
+      "pricing_model": "Quote only",
+      "free_plan": "Unknown",
+      "platforms": "Self-hosted, private cloud, air-gapped environments, Mattermost Cloud Enterprise",
+      "features": [
+        "Self-hosted deployment",
+        "Air-gapped deployment",
+        "Private cloud",
+        "Zero-trust collaboration",
+        "Automation",
+        "AI features"
+      ],
+      "summary": "Mattermost targets studios that must keep chat in-house, offering self-hosted, private-cloud and air-gapped deployment, but every plan is quote-based through sales.",
+      "verdict": "Mattermost ranks second for studios whose publisher or legal team demands control over where messages sit. It describes zero-trust collaboration, automation and AI in private cloud, self-hosted and air-gapped environments, and the pricing page names national security, defense, critical infrastructure and regulated enterprises as its audience. Deployment choices cover self-hosted, private cloud and Mattermost Cloud Enterprise, with automation and AI features. The catch is commercial: all plans are quote-based and the pricing page sends buyers to sales. For a studio handling unreleased builds under NDA, that trade can be acceptable.",
+      "weaknesses": "No price is published anywhere on the pricing page, and a free plan is not confirmed in the record. The positioning around government and defense may mean more configuration and procurement paperwork than an indie team expects.",
+      "wrong_for": "A small studio that simply wants a hosted chat room and self-serve prices should pick Slack or Zulip instead of a quote-only platform.",
+      "sources": [
+        {
+          "fact": "Mattermost describes itself as zero-trust collaboration, automation and AI in private cloud, self-hosted and air-gapped environments.",
+          "url": "https://mattermost.com"
+        },
+        {
+          "fact": "The Mattermost pricing page says all plans are quote-based.",
+          "url": "https://mattermost.com/pricing/"
+        },
+        {
+          "fact": "The Mattermost pricing page describes its offering as self-hosted and air-gap ready for national security, defense, critical infrastructure and regulated enterprises.",
+          "url": "https://mattermost.com/pricing/"
+        },
+        {
+          "fact": "The Mattermost pricing page links to subscription documentation at docs.mattermost.com.",
+          "url": "https://mattermost.com/pricing/"
+        }
+      ]
+    },
+    {
+      "slug": "zulip",
+      "name": "Zulip",
+      "site": "https://zulip.com",
+      "company": "Kandra Labs, Inc.",
+      "country": "",
+      "tagline": "Organized team chat with topics, cloud or self-hosted",
+      "best_for": "Distributed studios that need searchable threads",
+      "pricing": "A free plan (free for many organizations and eligible open-source projects); paid Zulip Cloud plans at $6.67 per user per month billed annually or $8 billed monthly, and $10 per user per month billed annually or $12 billed monthly.",
+      "pricing_model": "Per user / month",
+      "free_plan": "Free",
+      "platforms": "Web, desktop and mobile apps; Zulip Cloud or self-hosting",
+      "features": [
+        "Desktop and mobile apps",
+        "Integrations",
+        "API",
+        "Self-hosting",
+        "Security",
+        "Feature matrix"
+      ],
+      "summary": "Zulip structures its chat around topics, sells Zulip Cloud from $6.67 per user per month billed annually and publishes a free plan plus 100% open-source self-hosting.",
+      "verdict": "Zulip is third for distributed teams that lose decisions in fast-moving chat. It is an organized team chat app for distributed teams of all sizes, with web, desktop and mobile apps, integrations and an API. Customers can pick managed Zulip Cloud or self-host the 100% open-source software. Cloud pricing is the most transparent on this page for a paid tier: $6.67 per user per month billed annually or $8 monthly, then $10 billed annually or $12 monthly, and many organizations and eligible open-source projects qualify for a free Standard plan.",
+      "weaknesses": "Calls are not part of the record, so voice and video need a separate service such as Jitsi. Users need to learn topic-based conversations, and pricing is per user on the cloud plans.",
+      "wrong_for": "A studio that wants voice rooms and community-style servers for playtests should use Discord or Slack instead of a thread-first tool.",
+      "sources": [
+        {
+          "fact": "Zulip describes itself as an organized team chat app for distributed teams of all sizes.",
+          "url": "https://zulip.com"
+        },
+        {
+          "fact": "The Zulip plans page says customers can sign up for a managed cloud solution or self-host its 100% open-source software.",
+          "url": "https://zulip.com/plans/"
+        },
+        {
+          "fact": "The Zulip plans page lists paid Zulip Cloud plans at $6.67 per user per month billed annually or $8 billed monthly, and $10 per user per month billed annually or $12 billed monthly.",
+          "url": "https://zulip.com/plans/"
+        },
+        {
+          "fact": "The Zulip homepage footer names Kandra Labs, Inc. as the owner of the Zulip name.",
+          "url": "https://zulip.com"
+        }
+      ]
+    },
+    {
+      "slug": "element",
+      "name": "Element",
+      "site": "https://element.io/en",
+      "company": "",
+      "country": "",
+      "tagline": "Secure Matrix-based messaging with self-hosted and air-gapped options",
+      "best_for": "Studios wanting Matrix messaging on their own servers",
+      "pricing": "The self-hosted frontend and backend are free of charge; the Element Server Suite is priced per seat per month, and enterprise plans are on the pricing page.",
+      "pricing_model": "Freemium",
+      "free_plan": "Free",
+      "platforms": "Self-hosted and air-gapped deployments (as stated on the site)",
+      "features": [
+        "Self-hosted deployment",
+        "Element Server Suite",
+        "Air-gapped option",
+        "LTS releases every 6 months",
+        "The Matrix Standard"
+      ],
+      "summary": "Element builds secure collaboration on the Matrix standard, with free self-hosted frontend and backend, an air-gapped option and a per-seat Server Suite.",
+      "verdict": "Element takes fourth as the Matrix-native option. The vendor calls it secure collaboration and messaging, with Element, Element Server Suite and self-hosted options. The plans page says the self-hosted frontend and backend are free of charge, the Element Server Suite is priced per seat per month, enterprise plans appear on the pricing page, and LTS versions are released every 6 months with backports of critical security fixes. Self-hosted and air-gapped deployments are named on the site. A studio already on Matrix will find the path clear.",
+      "weaknesses": "Per-seat amounts for the Server Suite are not shown in the record, so enterprise pricing requires a quote. Voice and video calling are not named in the facts, and a self-hosted install brings server administration work.",
+      "wrong_for": "A studio without a Matrix administrator that wants calls and quick setup should pick Slack or Zulip instead of a self-managed server suite.",
+      "sources": [
+        {
+          "fact": "Element describes itself as secure collaboration and messaging, with Element, Element Server Suite and self-hosted options.",
+          "url": "https://element.io/en"
+        },
+        {
+          "fact": "The Element plans page lists the self-hosted frontend and backend as free of charge.",
+          "url": "https://element.io/en/pricing"
+        },
+        {
+          "fact": "The Element plans page says the Element Server Suite is priced per seat per month.",
+          "url": "https://element.io/en/pricing"
+        },
+        {
+          "fact": "The Element plans page says LTS versions are released every 6 months, with backports of critical security fixes.",
+          "url": "https://element.io/en/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "discord",
+      "name": "Discord",
+      "site": "https://discord.com/",
+      "company": "Discord",
+      "country": "",
+      "tagline": "Gaming group chat with voice, text, video and streaming",
+      "best_for": "Playtest voice rooms and studio-wide hangouts",
+      "pricing": "No prices on the homepage; it links to a Nitro page (discord.com/nitro).",
+      "pricing_model": "Not stated",
+      "free_plan": "Unknown",
+      "platforms": "Windows, Mac, browser, phone, console",
+      "features": [
+        "Voice and text chat",
+        "Low-latency streaming",
+        "Custom emoji, stickers and soundboard",
+        "Activities and built-in games",
+        "Developer Portal",
+        "Multiple group chats"
+      ],
+      "summary": "Discord brings voice, text, video and streaming to PC, phone, console and browser, which suits playtest rooms, though its homepage lists no prices.",
+      "verdict": "Discord occupies fifth because studios share it with their players. The company describes a group chat app for gaming and for hanging out with friends or building communities. The homepage lists voice and text chat, low-latency streaming, custom emoji, stickers and a soundboard, activities with built-in games, a Developer Portal, apps and multiple group chats. It runs on Windows, Mac, browser, phone and console. The homepage links to Safety, Parent, Policy, Privacy and Wellbeing hubs, and to Nitro without prices. For a studio that runs frequent playtests, reusing one app for internal voice and external testers saves friction.",
+      "weaknesses": "The homepage shows no price beyond a Nitro link, and nothing on the page describes self-hosting or an air-gapped deployment. Long development discussions are not the page's focus, and the facts list no export or compliance options.",
+      "wrong_for": "A studio that needs searchable project channels and self-hosting should choose Zulip, Mattermost or Element instead of a player-facing app.",
+      "sources": [
+        {
+          "fact": "Discord describes itself as a group chat app for gaming and for hanging out with friends or building communities.",
+          "url": "https://discord.com"
+        },
+        {
+          "fact": "The homepage says Discord is available on PC, phone and console, with Windows and Mac downloads and browser access.",
+          "url": "https://discord.com"
+        },
+        {
+          "fact": "The homepage links to Nitro (discord.com/nitro) and shows no prices.",
+          "url": "https://discord.com"
+        }
+      ]
+    },
+    {
+      "slug": "rocket-chat",
+      "name": "Rocket.Chat",
+      "site": "https://rocket.chat",
+      "company": "",
+      "country": "",
+      "tagline": "Secure messaging, voice and video with government and defense plans",
+      "best_for": "Defense and government-facing studios with compliance needs",
+      "pricing": "Commercial, Government and Defense plans; pricing is obtained through sales contact (the plans page links to a pricing request).",
+      "pricing_model": "Quote only",
+      "free_plan": "Open source",
+      "platforms": "Self-hosted and enterprise deployments (per plans page); mission-grade communications for defense",
+      "features": [
+        "Messaging",
+        "Voice and video",
+        "Governed AI",
+        "Commercial, government and defense plans",
+        "Developer guides",
+        "Documentation"
+      ],
+      "summary": "Rocket.Chat offers messaging, voice, video and governed AI through Commercial, Government and Defense plans, with an open-source project behind it and quote-based pricing.",
+      "verdict": "Rocket.Chat comes sixth as a self-hostable platform with formal plans for sensitive buyers. Its homepage describes one secure platform for messaging, voice, video and governed AI for defense and government. The plans page lists Commercial, Government and Defense tiers, links to sales for pricing and points to an open-source project with a modes-of-contribution guide. The about page says the company was founded in 2015 in Porto Alegre, Brazil. It bundles voice and video in one product, and the open-source project gives technical teams a starting point. Budgeting is still a conversation with sales.",
+      "weaknesses": "Every commercial tier requires contacting sales, and the record shows no published price or confirmed free plan for a self-hosted open-source edition beyond the open-source project link. Running the server adds operational work.",
+      "wrong_for": "A studio that wants to compare prices online before a call should look at Zulip or Slack instead of a quote-only vendor.",
+      "sources": [
+        {
+          "fact": "Rocket.Chat's homepage describes one secure platform for messaging, voice, video and governed AI for defense and government.",
+          "url": "https://rocket.chat"
+        },
+        {
+          "fact": "The Rocket.Chat plans page lists Commercial, Government and Defense plans and links to sales contact for pricing.",
+          "url": "https://rocket.chat/plans"
+        },
+        {
+          "fact": "The Rocket.Chat plans page links to an open-source project and a modes-of-contribution guide.",
+          "url": "https://rocket.chat/plans"
+        },
+        {
+          "fact": "Rocket.Chat's about page says the company was founded in 2015 in Porto Alegre, Brazil.",
+          "url": "https://rocket.chat/company/about-us"
+        }
+      ]
+    },
+    {
+      "slug": "stoat",
+      "name": "Stoat",
+      "site": "https://stoat.chat",
+      "company": "",
+      "country": "",
+      "tagline": "Open-source, free group chat with servers and voice",
+      "best_for": "Small teams wanting a free Discord-style space",
+      "pricing": "Free and open source, now and forever, per the vendor site; no subscription is needed for the extras it lists.",
+      "pricing_model": "Open source",
+      "free_plan": "Open source",
+      "platforms": "Desktop downloads (including Apple Silicon) and an open web app",
+      "features": [
+        "Servers and channels",
+        "Voice chat",
+        "File sharing",
+        "Markdown support",
+        "Role-based permissions",
+        "Moderation tools"
+      ],
+      "summary": "Stoat offers a free, open-source chat app with servers, channels, voice and role permissions, desktop and web access, and a 20MB upload limit.",
+      "verdict": "Stoat ranks seventh as an open-source alternative with a familiar server layout. It describes itself as an open-source group chat app for friends and communities, with servers, channels, voice chat and file sharing. The vendor promises it stays free and open source, with no ads and no data mining, and lists Markdown support, role-based permissions, moderation tools, custom emojis and server-specific profile pictures without a subscription. A small indie team that wants a no-cost Discord-shaped room can try it, though the record stops short of self-hosting details.",
+      "weaknesses": "Uploads cap at 20MB, which is tight for builds, captures or audio bounces. The facts describe desktop and web apps but not a server installation, so self-hosting is unconfirmed, and governance or compliance features are absent.",
+      "wrong_for": "A studio that must install chat software on its own hardware should pick Element, Mattermost or Zulip rather than a hosted app.",
+      "sources": [
+        {
+          "fact": "Stoat is an open-source group chat app for friends and communities, with servers, channels, voice chat and file sharing.",
+          "url": "https://stoat.chat"
+        },
+        {
+          "fact": "Stoat says it is free and open source, now and forever.",
+          "url": "https://stoat.chat"
+        },
+        {
+          "fact": "Stoat says it has no ads and no data mining.",
+          "url": "https://stoat.chat"
+        },
+        {
+          "fact": "Stoat lists custom emojis, a 20MB file upload limit and server-specific profile pictures with no subscription required.",
+          "url": "https://stoat.chat"
+        }
+      ]
+    },
+    {
+      "slug": "telegram",
+      "name": "Telegram",
+      "site": "https://telegram.org",
+      "company": "",
+      "country": "",
+      "tagline": "Cloud messaging app with communities and an open API",
+      "best_for": "Announcement channels and mobile-first coordination",
+      "pricing": "No pricing is shown on the page opened; the page says the API and source code are free for everyone.",
+      "pricing_model": "Not stated",
+      "free_plan": "Unknown",
+      "platforms": "Mobile and desktop apps",
+      "features": [
+        "Rich text editor",
+        "Communities",
+        "Ephemeral messages in groups",
+        "Open API",
+        "350 million GIFs"
+      ],
+      "summary": "Telegram is cloud messaging for mobile and desktop with communities, ephemeral group messages and a free open API and source code, with no prices on its page.",
+      "verdict": "Telegram lands eighth as a light, mobile-first channel. It describes itself as a cloud-based mobile and desktop messaging app focused on security and speed. It lists a rich text editor, Communities, ephemeral group messages and 350 million GIFs, and a free open API and source code for everyone. For a studio spread across phones in different countries, or for shipping builds and announcements to external contractors, a Telegram group is quick to set up and script through the API. It lacks the structured work channels and self-hosted server options higher on this list.",
+      "weaknesses": "No pricing appears on the opened page and no self-hosting option is described. The facts mention no voice rooms, role permissions or project channels, which limits its use as a studio's main workspace.",
+      "wrong_for": "A studio that needs organized project channels, role permissions and huddles should use Slack, Zulip or Mattermost instead of a general messenger.",
+      "sources": [
+        {
+          "fact": "Telegram describes itself as a cloud-based mobile and desktop messaging app with a focus on security and speed.",
+          "url": "https://telegram.org"
+        },
+        {
+          "fact": "Telegram says it has an open API and source code free for everyone.",
+          "url": "https://telegram.org"
+        },
+        {
+          "fact": "The Telegram home page lists Communities and ephemeral messages in groups among its features.",
+          "url": "https://telegram.org"
+        }
+      ]
+    },
+    {
+      "slug": "matrix",
+      "name": "Matrix",
+      "site": "https://matrix.org",
+      "company": "The Matrix.org Foundation",
+      "country": "",
+      "tagline": "Open protocol for secure, decentralized communication",
+      "best_for": "Teams building or federating their own chat network",
+      "pricing": "Open protocol; the site shows no commercial pricing.",
+      "pricing_model": "Open source",
+      "free_plan": "Open source",
+      "platforms": "",
+      "features": [
+        "Open protocol",
+        "Decentralized communication",
+        "Spec",
+        "Governing Board"
+      ],
+      "summary": "Matrix is an open protocol for secure, decentralized communication maintained by a foundation with a governing board, not a chat app on its own.",
+      "verdict": "Matrix is ninth because it is a protocol rather than a product. The project describes itself as the open protocol for secure decentralized communications. The Matrix.org Foundation oversees it, with a Governing Board and board committees. A studio with an engineering team can build internal chat on the protocol, federate with partner organizations or pick a client such as Element, which the facts identify as built on the Matrix standard. The site lists no commercial pricing, and non-technical staff will need a finished app on top.",
+      "weaknesses": "There is no ready-made chat product or price on matrix.org, so a studio must choose a client and a hosting arrangement separately. Voice, video and project management features are not mentioned in the record.",
+      "wrong_for": "A studio without engineers to run infrastructure in-house should start with Slack, Zulip or Element rather than a bare protocol.",
+      "sources": [
+        {
+          "fact": "Matrix describes itself as the open protocol for secure decentralised communications.",
+          "url": "https://matrix.org"
+        },
+        {
+          "fact": "The Matrix.org site describes an open network for secure, decentralised communication.",
+          "url": "https://matrix.org"
+        },
+        {
+          "fact": "The Matrix.org site lists a Foundation section with a Governing Board and Governing Board Committees.",
+          "url": "https://matrix.org"
+        }
+      ]
+    },
+    {
+      "slug": "jitsi",
+      "name": "Jitsi",
+      "site": "https://jitsi.org/",
+      "company": "",
+      "country": "",
+      "tagline": "Free open-source video conferencing you can self-host",
+      "best_for": "Design reviews and standups over video",
+      "pricing": "Free open-source software; the homepage also offers JaaS, a hosted version run by the Jitsi team.",
+      "pricing_model": "Open source",
+      "free_plan": "Open source",
+      "platforms": "Web and mobile; self-hosted or embedded (per vendor page)",
+      "features": [
+        "Video conferencing",
+        "Self-hosting",
+        "Embedding in apps",
+        "JaaS hosted service"
+      ],
+      "summary": "Jitsi supplies free open-source video conferencing for web and mobile, ready to self-host, embed in an app or use through the hosted JaaS service.",
+      "verdict": "Jitsi closes the list as the video piece beside a text chat tool. It is free open-source video conferencing software for web and mobile that can run on your own servers or be integrated into an app. The homepage also promotes JaaS, a hosted service run by the team that builds Jitsi. For a distributed game studio, a self-hosted Jitsi room covers art reviews, standups and playtest walkthroughs without a per-seat chat licence, and pairing it with Zulip, Element or Rocket.Chat gives a complete stack. It does not replace persistent text channels.",
+      "weaknesses": "The record covers video only, with no persistent channels, threads or role permissions, so it is a companion rather than a standalone chat workspace. Pricing for JaaS is not stated on the page opened.",
+      "wrong_for": "A studio looking for one tool for everyday channels plus calls should choose Slack or Rocket.Chat instead of a conferencing add-on.",
+      "sources": [
+        {
+          "fact": "Jitsi is free open-source video conferencing software for web and mobile that can be launched on your own servers or integrated into your app.",
+          "url": "https://jitsi.org/"
+        },
+        {
+          "fact": "The homepage promotes JaaS, a hosted service run by the team that builds Jitsi.",
+          "url": "https://jitsi.org/"
+        },
+        {
+          "fact": "The homepage is powered by Jitsi and links to an About page.",
+          "url": "https://jitsi.org/"
+        }
+      ]
+    }
+  ]
+}

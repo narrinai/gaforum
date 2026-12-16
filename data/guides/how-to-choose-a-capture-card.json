@@ -1,0 +1,176 @@
+{
+  "slug": "how-to-choose-a-capture-card",
+  "title": "How to Choose a Capture Card for Streaming",
+  "description": "A practical guide to choosing a capture card for streaming: match capture resolution, passthrough, interface speed, audio and software support to your setup.",
+  "kind": "Buying guide",
+  "topic": "Livestreaming",
+  "published": "2026-12-16",
+  "intro": "A capture card converts an HDMI signal from a console, camera or second computer into a video feed your streaming software can read. The right card matches the resolution and frame rate you actually broadcast, passes a clean picture through to your gaming display, and connects over an interface with enough bandwidth for the job. Features such as HDR capture, built-in encoding and standalone recording are refinements on those basics. This guide works through each specification in the order that matters, using the published product pages of ten cards as examples.",
+  "key_takeaways": [
+    "Settle the capture resolution and frame rate you will stream at first, then confirm the card lists them in its own specification table.",
+    "Check what the passthrough output sends to your monitor, because a card can capture 1080p while passing 4K or a high refresh rate through.",
+    "Compare the connection type and speed: PCIe, USB 3.2 Gen 2, USB 3.2 Gen 1 and USB 3.0 cards do not carry the same volume of video data.",
+    "Operating system support can change the maximum resolution or audio channels, so read the platform notes rather than the headline figure.",
+    "Decide between a simple HDMI-to-USB capture device and a card with a built-in encoder or passthrough port before you compare prices."
+  ],
+  "sections": [
+    {
+      "h2": "Map your sources and your stream target first",
+      "paras": [
+        "A capture card sits between a video source and a computer. Typical sources are a game console, a dedicated camera, a second gaming PC or an older console with analog output. Write down which of these you need to bring into your broadcast, because the answer decides whether you need HDMI only or extra analog inputs, and whether you need passthrough at all.",
+        "Next, write down the stream you plan to send. A 1080p60 stream does not need a card that captures 4K144, and a card limited to 1080p60 will not become a 4K card later. If you also record locally at a higher quality than you broadcast, note the recording target separately from the stream target. The two numbers are the filter for everything that follows."
+      ],
+      "list": [
+        "Source: console, camera, second PC or analog device, and which connector each uses.",
+        "Stream target: resolution and frame rate you send to the platform.",
+        "Recording target: resolution and frame rate you want in local recordings, if any.",
+        "Display: the resolution and refresh rate your gaming monitor needs from a passthrough port.",
+        "Computer: operating system, free PCIe slot or USB port, and its generation."
+      ]
+    },
+    {
+      "h2": "Read capture resolution and frame rate line by line",
+      "paras": [
+        "Vendors often lead with one large number, so look at the full list instead. Elgato's Game Capture 4K S tech specs list capture resolutions of 2160p60, 1440p60, 1080p120, 1080p60, 720p60, 576p and 480p. AVerMedia's Live Gamer ULTRA 2.1 page states a maximum capture resolution of 2160p144 on Windows with Streaming Center software and 2160p60 on macOS, so the operating system changes the ceiling.",
+        "Some cards cap capture below their input. The Hauppauge HD PVR Pro 60 records and streams at 1080p60 and downscales a 4K input to 1080p60 in hardware. The ClonerAlliance Chert 4KC accepts 4K30 input and captures up to 1080p60. Blackmagic Design's Intensity Pro 4K supports video formats up to 1080p60 and 2160p30, with 10-bit YUV capture saved as ProRes, DNxHD or uncompressed video. The Magewell USB Capture HDMI Gen 2 lists capture resolutions up to 2048x2160 and frame rates up to 120fps."
+      ],
+      "list": [
+        "Does the card capture the exact resolution and frame rate you chose in the first step?",
+        "Is that figure the same on your operating system, or tied to specific software?",
+        "Is the card downscaling a higher input, and are you happy with that lower capture quality?",
+        "Does the spec sheet name the video formats it outputs, such as YUY2, NV12, RGB24, P010 or MJPEG?"
+      ]
+    },
+    {
+      "h2": "Match the interface to the video data",
+      "paras": [
+        "The connection between card and computer sets how much uncompressed video can move. Elgato lists a USB-C 3.2 Gen1 5Gbps interface on the 4K S, while AVerMedia lists USB 3.2 Gen 2 Type-C at 10Gbps on the GC553G2, a faster link for its higher capture modes. Hauppauge uses USB 3.0, ClonerAlliance describes a USB 3.0 Type-C dongle, and AJA lists USB 3.0 (USB 3.2 Gen 1) on the U-TAP HDMI. The Blackmagic Intensity Pro 4K is a PCI Express card that fits inside a desktop instead.",
+        "Compression also matters. AVerMedia's spec sheet lists YUY2, NV12, RGB24, P010 for HDR and MJPEG as video formats, and its page says 4K144 recording uses MJPEG. ClonerAlliance lists MJPEG and YUY2 output. Magewell notes its USB 3.0 device is compatible with USB 2.0, but a slower port will limit what it can carry. Check that your computer actually has the port generation the card expects before ordering."
+      ]
+    },
+    {
+      "h2": "Check what the passthrough port sends to your monitor",
+      "paras": [
+        "Passthrough is the copy of the signal that goes out to your television or gaming monitor so you can play while the card captures. Elgato says the 4K S passes through up to 2160p60, 1440p120 and 1080p240 over HDMI 2.0 with lag-free passthrough, and lists HDR10 passthrough up to 2160p60. AVerMedia lists maximum pass-through resolutions of 2160p144, 3440x1440p120, 1440p240 and 1080p360 with HDR and VRR on the GC553G2. Hauppauge describes lag-free 4K 60 fps in and out pass-through on the HD PVR Pro 60.",
+        "Do not assume every device has an output. Compact HDMI-to-USB dongles and single-port capture devices may take the HDMI signal in and send nothing back to a screen. Elgato's page also draws a distinction between passthrough and capture for HDR: HDR10 passthrough reaches 2160p60, while HDR10 capture reaches 1080p60 on Windows only. Note any such split before you plan an HDR workflow.",
+        "If you play on the same computer that runs the stream, you may not need passthrough, because the game renders straight to your monitor. Passthrough matters most when an external console or camera feeds the card."
+      ]
+    },
+    {
+      "h2": "Confirm operating system support and the software you will use",
+      "paras": [
+        "Operating system requirements are part of the product, not fine print. Elgato's tech specs list Windows 11 or later, macOS 14.2 or later and iPadOS 18 with USB-C for the 4K S. AVerMedia lists Windows and macOS, and says 5.1 surround sound capture is available for Windows only. Epiphan describes the AV.io HD+ as a plug-and-play webcam that captures 1080p on Windows, Mac or Linux with no driver installation, and names Zoom, Microsoft Teams, Wirecast and OBS among compatible applications.",
+        "Hauppauge says the HD PVR Pro 60 works with OBS, XSplit and Streamlabs and mentions Zoom, Skype, YouTube Live, Twitch and vMix. Magewell lists Windows, Linux, Mac and Chrome OS, with compatibility for OBS Studio, XSplit, Zoom Rooms, Microsoft Teams Rooms and VLC. AJA states the U-TAP HDMI is UVC and UAC compliant with no additional drivers on Mac, Windows and Linux. ClonerAlliance says the Chert 4KC needs no driver and works with Windows, Mac, Linux and Android."
+      ],
+      "list": [
+        "Is your operating system version listed in the vendor's requirements, not just the operating system name?",
+        "Does the card appear on the compatibility list of the streaming or meeting application you use?",
+        "Does the card need a companion app, and is that app available for your platform?",
+        "For a PCIe card, do you have a free slot and is your desktop chassis big enough?"
+      ]
+    },
+    {
+      "h2": "Weigh onboard encoding, standalone recording and special features",
+      "paras": [
+        "Most capture cards send raw video to the computer and let the streaming software encode it, and usually carry HDMI audio along with it. Epiphan's AV.io HD+ takes audio from the HDMI source, a 3.5 mm input, or both at once, while Osprey's VB-HDMI pairs embedded 2-channel 16-bit PCM 48 kHz audio with an analog stereo input on a 3.5 mm jack. A few cards do more. Hauppauge's HD PVR Pro 60 has a built-in H.264 1080p60 encoder and an audio mixer, and can record standalone to a full-size SD card up to 256GB formatted exFAT or FAT32 while bus powered over USB 3.0. That suits recording without a computer running and streaming at the same time.",
+        "Other cards offer features aimed at specific workflows. Genki describes the ShadowCast 3 as a compact HDMI to USB-C capture card for PC, tablets and smartphones, with zero latency passthrough and a 1-year limited warranty. Epiphan's AV.io HD+ includes a Config Tool for setting EDID on the HDMI input, customizing output resolution and labeling each device, and it handles scaling and deinterlacing in hardware. AJA's U-TAP HDMI offers automatic video scaling and aspect ratio conformity up to 1080p60. The Blackmagic Intensity Pro 4K includes Media Express software and DaVinci Resolve and also has analog YUV, S-Video and NTSC/PAL connections, which suits older hardware or editing-focused setups. Factor these extras in only if you will use them."
+      ]
+    },
+    {
+      "h2": "Compare listed prices and what you can verify",
+      "paras": [
+        "Prices in this category range widely, and sale prices can change between visits. On the vendor pages referenced here, Elgato listed the Game Capture 4K S at $159.99. ClonerAlliance listed the Chert 4KC at $156.59, reduced from $173.99. Genki showed a sale price of €93.95 for the ShadowCast 3. Blackmagic Design listed the Intensity Pro 4K at $305. Epiphan listed the AV.io HD+ at $449.95, marked in stock. No readable price appeared on the AVerMedia, Hauppauge, Magewell, AJA or Osprey product pages referenced for this guide, so check those vendor stores directly.",
+        "Warranty terms differ too: Genki lists a 1-year limited warranty, Magewell lists a 2-year warranty and says the device can work continuously 24 hours a day, seven days a week, and AJA lists a three-year warranty on the USB bus powered U-TAP HDMI. A longer warranty can matter for a device that sits in a stream for hours every day."
+      ]
+    },
+    {
+      "h2": "Run this checklist before you buy",
+      "paras": [
+        "Bring the notes from the steps above to the product page and check each item against the vendor's own specification table."
+      ],
+      "list": [
+        "Capture resolution and frame rate at your stream target, listed for your operating system.",
+        "Passthrough resolution, refresh rate and HDR support, if a gaming monitor connects through the card.",
+        "Connection type and speed that your computer has free: PCIe, USB 3.2 Gen 2, USB 3.2 Gen 1 or USB 3.0.",
+        "Audio input method, channel count and whether you need an analog 3.5 mm input.",
+        "Operating system version and software compatibility with your streaming, recording or meeting app.",
+        "Whether you need a built-in encoder or standalone SD card recording, or only a capture feed.",
+        "Price shown at the vendor store on the day you buy, including any sale or reduction.",
+        "Warranty length and return terms."
+      ],
+      "ordered": true,
+      "after": [
+        "When two cards pass the checklist, the tie usually breaks on the connection your computer already has and the passthrough mode your monitor needs. Our ranking of [capture cards for streaming](/software/best-capture-cards-for-streaming) lists the verified options with their published specs, and the guide to [recording gameplay without FPS loss](/guides/how-to-record-gameplay-without-fps-loss) covers the encoding side once video reaches your PC."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do I need a capture card to stream PC games?",
+      "a": "No. When the game and the streaming software run on the same computer, the software can capture the game directly. A capture card becomes necessary when the video source is separate: a console, a camera, or a second PC dedicated to playing while the first one runs the stream. It is also useful when you want a hardware encoder or standalone recording."
+    },
+    {
+      "q": "What does passthrough mean on a capture card?",
+      "a": "Passthrough is an HDMI output that forwards the source signal to your television or monitor while the card captures it. Elgato lists lag-free passthrough up to 2160p60, 1440p120 and 1080p240 on the 4K S, and Hauppauge lists lag-free 4K 60 fps in and out pass-through on the HD PVR Pro 60. Not every capture device has an output port."
+    },
+    {
+      "q": "Is USB 3.2 Gen 1 fast enough for 4K capture?",
+      "a": "It depends on the resolution and format the card uses. Elgato pairs a USB-C 3.2 Gen1 5Gbps interface with capture up to 2160p60 on the Game Capture 4K S, while AVerMedia uses USB 3.2 Gen 2 at 10Gbps for card modes up to 2160p144 on Windows. Check the capture modes the vendor lists for the specific interface before assuming a limit."
+    },
+    {
+      "q": "How do I choose between Windows and Mac support?",
+      "a": "Read the requirements line for the card. Elgato lists Windows 11 or later, macOS 14.2 or later and iPadOS 18 with USB-C. AVerMedia lists 2160p144 capture on Windows with Streaming Center and 2160p60 on macOS, with 5.1 surround only on Windows. A card that works on both may still have different ceilings per platform."
+    },
+    {
+      "q": "Do capture cards record audio as well as video?",
+      "a": "Yes, usually through the HDMI signal. AJA lists 2-channel 24-bit HDMI embedded audio on the U-TAP HDMI, Osprey lists embedded 2-channel 16-bit PCM 48 kHz audio, and Epiphan's AV.io HD+ can take audio from HDMI, a 3.5 mm input or both. Some cards add a built-in mixer, such as the Hauppauge HD PVR Pro 60."
+    },
+    {
+      "q": "Should I buy a PCIe card or an external USB card?",
+      "a": "A PCIe card such as the Blackmagic Intensity Pro 4K installs inside a desktop and adds analog inputs on that model. External USB cards are easier to move between computers and laptops. Both appear across the category, so choose by the machine that will run your stream and by the inputs you need, not by form factor alone."
+    }
+  ],
+  "related_categories": [
+    "best-capture-cards-for-streaming",
+    "best-live-streaming-software-for-creators",
+    "best-gaming-monitors",
+    "best-webcams-for-streaming"
+  ],
+  "related_guides": [
+    "how-to-record-gameplay-without-fps-loss",
+    "how-to-multistream-without-lag",
+    "how-to-start-streaming-games-on-twitch-and-youtube"
+  ],
+  "sources": [
+    {
+      "title": "Game Capture 4K S product page",
+      "url": "https://www.elgato.com/us/en/p/game-capture-4k-s",
+      "publisher": "Elgato"
+    },
+    {
+      "title": "Live Gamer ULTRA 2.1 (GC553G2) product page",
+      "url": "https://www.avermedia.com/us/product-detail/GC553G2",
+      "publisher": "AVerMedia"
+    },
+    {
+      "title": "HD PVR Pro 60 product page",
+      "url": "https://www.hauppauge.com/pages/products/data_hdpvrpro60.html",
+      "publisher": "Hauppauge"
+    },
+    {
+      "title": "Chert 4KC product page",
+      "url": "https://www.cloneralliance.com/cloneralliance-chert-4kc/",
+      "publisher": "ClonerAlliance"
+    },
+    {
+      "title": "Intensity Pro 4K product page",
+      "url": "https://www.blackmagicdesign.com/products/intensitypro4k",
+      "publisher": "Blackmagic Design"
+    },
+    {
+      "title": "AV.io HD+ product page",
+      "url": "https://www.epiphan.com/products/av-io-hd-plus/",
+      "publisher": "Epiphan"
+    }
+  ]
+}

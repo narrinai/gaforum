@@ -1,0 +1,166 @@
+{
+  "slug": "godot-vs-phaser",
+  "a": "godot",
+  "b": "phaser",
+  "a_name": "Godot",
+  "b_name": "Phaser",
+  "a_site": "https://godotengine.org/",
+  "b_site": "https://github.com/phaserjs/phaser",
+  "category": "best-web-game-engines",
+  "title": "Godot vs Phaser: Which Fits Your Game in 2026?",
+  "description": "Godot is a free, open-source 2D and 3D engine; Phaser is an MIT-licensed HTML5 framework for JavaScript and TypeScript browser games. Compare targets and fit.",
+  "published": "2026-12-16",
+  "intro": "Godot is a free, open-source game engine for 2D and 3D projects, and Phaser is an MIT-licensed 2D framework for HTML5 games written in JavaScript or TypeScript. One ships as an editor and exports to desktop, mobile and the web; the other runs in desktop and mobile browsers and reaches other stores through third-party tools. Both cost nothing to license, so price does not separate them. This page compares what the two projects publish about platforms, languages, rendering and tooling, and how to choose between them.",
+  "verdict": "Phaser fits teams building 2D browser games in JavaScript or TypeScript, with HTML5 delivery to portals, streaming overlays and mobile browsers. Godot fits teams that want a full 2D and 3D engine, an editor whose homepage download link is for Windows, exports to desktop, mobile and the web, and console publishing through third-party partners.",
+  "pick_a": "your project is a 2D or 3D game that needs a full editor, desktop and mobile exports, scripting in GDScript, C#, C++ or GDExtension, or console publishing through third-party publishers.",
+  "pick_b": "you are building a 2D browser game in JavaScript or TypeScript and want Canvas or WebGL rendering plus HTML5 distribution to browser portals, YouTube Playables, Discord Activities and Twitch overlays.",
+  "rows": [
+    {
+      "label": "License",
+      "a": "Free and open source; license name not stated in the page text",
+      "b": "MIT license"
+    },
+    {
+      "label": "Price",
+      "a": "Free; no other pricing statement on the homepage",
+      "b": "Free"
+    },
+    {
+      "label": "Latest release",
+      "a": "Godot 4.7.2 listed on the homepage",
+      "b": "v4.2.1 referenced on the repository page"
+    },
+    {
+      "label": "Core type",
+      "a": "2D and 3D game engine with a dedicated 2D engine",
+      "b": "2D game framework for HTML5 games"
+    },
+    {
+      "label": "Languages",
+      "a": "GDScript, C#, C++, GDExtension",
+      "b": "JavaScript or TypeScript"
+    },
+    {
+      "label": "Editor download",
+      "a": "Only editor download link on the homepage is for Windows",
+      "b": "Repository at github.com/phaserjs/phaser is the site in the record"
+    },
+    {
+      "label": "Export targets",
+      "a": "Desktop, mobile and web; consoles through third-party publishers",
+      "b": "Desktop and mobile browsers; YouTube Playables, Discord Activities, Reddit games, Twitch overlays; iOS, Android, Steam and native apps via third-party tools"
+    },
+    {
+      "label": "Rendering",
+      "a": "Dedicated 2D engine; 3D with OpenXR and WebXR support",
+      "b": "Canvas and WebGL; node-based render architecture; unified Filter system; SpriteGPULayer and TilemapGPULayer"
+    },
+    {
+      "label": "C# on the web",
+      "a": "Needs Godot 3, per the homepage",
+      "b": "Not applicable; written for JavaScript or TypeScript"
+    },
+    {
+      "label": "Backing",
+      "a": "Hosted by the Godot Foundation; sponsors include W4 Games, JetBrains and Mega Crit",
+      "b": "Developed commercially by Phaser Studio Inc with an open source community"
+    },
+    {
+      "label": "Main limit",
+      "a": "Editor download link on the homepage is Windows only",
+      "b": "2D focus; no 3D features listed"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "License and cost",
+      "text": [
+        "Both projects are free. Godot's homepage calls itself your free, open-source game engine and makes no other pricing statement; the license name is not spelled out in the page text. Phaser's GitHub repository states the project is licensed under the MIT license. For a studio, the practical difference is not a license fee, which is zero for each, but the terms each license sets, so read the actual license text before you plan distribution."
+      ]
+    },
+    {
+      "h2": "What each tool is for",
+      "text": [
+        "Godot is a full engine covering 2D and 3D. Its feature list includes a node and scene system, a dedicated 2D engine, 3D support with OpenXR and WebXR, and scripting through GDScript, C#, C++ or GDExtension. The latest download on the homepage is Godot 4.7.2, and the project is hosted by the Godot Foundation, with Juan Linietsky and Ariel Manzur named as creators.",
+        "Phaser targets 2D HTML5 games and is written for JavaScript or TypeScript. The repository references v4.2.1 as the current release and notes Phaser 4 is built on a new WebGL renderer. Rendering options include Canvas and WebGL, and the feature list names a node-based render architecture, a unified Filter system, SpriteGPULayer, TilemapGPULayer and an overhauled tint system."
+      ]
+    },
+    {
+      "h2": "Where the games run",
+      "text": [
+        "Godot exports to desktop, mobile and the web, and consoles are supported through third-party publishers. The homepage's only editor download link is for Windows, so Mac and Linux developers should confirm the current editor builds on the download page. C# on the web requires Godot 3, per the homepage, which affects web projects that plan to script in C#.",
+        "Phaser runs in desktop and mobile browsers and lists distribution through YouTube Playables, Discord Activities, Reddit games and Twitch overlays, with iOS, Android, Steam and native apps reachable through third-party tools. A team shipping a browser game for portals or streaming overlays fits Phaser's stated targets; a team shipping the same game to consoles and mobile stores has a clearer path in Godot's export list."
+      ]
+    },
+    {
+      "h2": "Project backing and maturity",
+      "text": [
+        "Godot's homepage names patron and corporate sponsors including Scorewarrior, W4 Games, JetBrains and Mega Crit, and the Godot Foundation hosts the project. These names signal corporate involvement alongside community work.",
+        "Phaser's repository says Phaser Studio Inc develops the framework commercially together with an open source community, that it has been actively developed for over 13 years, and that the project has 40.7k GitHub stars. The repository is also the vendor site listed in the facts, so issues and release notes are public."
+      ]
+    },
+    {
+      "h2": "Picking between them",
+      "text": [
+        "Choose by target platform and language first. A browser-only 2D game built by a JavaScript or TypeScript team is a natural Phaser project. A 2D or 3D game that needs an editor, desktop and mobile exports, or console publishing through third-party partners points to Godot. Check the export list and the scripting language against your launch stores before you write gameplay code, since changing either later costs time.",
+        "For a wider field, see the [web game engine ranking](/software/best-web-game-engines)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is Godot really free?",
+      "a": "Godot's homepage calls it a free, open-source game engine and states no other pricing. The page text fetched does not name the license, so confirm the license terms on the official site before you ship a commercial game."
+    },
+    {
+      "q": "Can Phaser make 3D games?",
+      "a": "Phaser's vendor facts describe it as a 2D game framework for HTML5 games, and no 3D features are listed. Godot, by contrast, describes itself as a 2D and 3D engine with OpenXR and WebXR support."
+    },
+    {
+      "q": "Can Godot export to consoles?",
+      "a": "Yes, through third-party publishers, according to its vendor facts. The homepage also names desktop, mobile and web as export targets. Phaser reaches iOS, Android, Steam and native apps through third-party tools rather than a built-in console path."
+    },
+    {
+      "q": "Can I write Phaser in TypeScript?",
+      "a": "Phaser is written for JavaScript or TypeScript, per its repository page. Godot instead uses GDScript, C#, C++ or GDExtension, and its homepage notes that C# on the web needs Godot 3."
+    },
+    {
+      "q": "Which one is better for a game jam?",
+      "a": "Both are free, so the jam choice comes down to skills and target. A JavaScript or TypeScript programmer aiming at a browser build can start in Phaser; a team wanting a scene editor and later desktop or mobile exports has Godot's editor and export options. The Godot editor download linked on its homepage is for Windows."
+    }
+  ],
+  "sources": [
+    {
+      "fact": "Godot is described on the vendor homepage as a free, open-source 2D and 3D game engine.",
+      "url": "https://godotengine.org/"
+    },
+    {
+      "fact": "The homepage makes no pricing statement beyond calling Godot a free, open-source game engine.",
+      "url": "https://godotengine.org/"
+    },
+    {
+      "fact": "The latest download listed on the homepage is Godot 4.7.2.",
+      "url": "https://godotengine.org/"
+    },
+    {
+      "fact": "The homepage names Juan Linietsky and Ariel Manzur as creators and says the project is hosted by the Godot Foundation.",
+      "url": "https://godotengine.org/"
+    },
+    {
+      "fact": "Phaser is described on its official GitHub repository as a fun, free and fast 2D game framework for HTML5 games.",
+      "url": "https://github.com/phaserjs/phaser"
+    },
+    {
+      "fact": "The repository page states the project is licensed under the MIT license.",
+      "url": "https://github.com/phaserjs/phaser"
+    },
+    {
+      "fact": "The repository page references v4.2.1 as the current release, with Phaser 4 built on a new WebGL renderer.",
+      "url": "https://github.com/phaserjs/phaser"
+    },
+    {
+      "fact": "The repository page says Phaser Studio Inc develops the framework commercially together with an open source community.",
+      "url": "https://github.com/phaserjs/phaser"
+    }
+  ]
+}

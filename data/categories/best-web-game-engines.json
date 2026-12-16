@@ -1,0 +1,585 @@
+{
+  "slug": "best-web-game-engines",
+  "name": "Web game engines",
+  "title": "Best Web Game Engines in 2026",
+  "group": "Game development",
+  "hub": "games",
+  "published": "2026-12-16",
+  "reviewed": "2026-12-16",
+  "summary_line": "Web game engines and frameworks build games that run in the browser through HTML5, WebGL or WebGPU, with no install and no app store.",
+  "definition": "Web game engines are software frameworks, libraries and editors that turn code or visual logic into a game that loads in a web browser. They handle rendering with Canvas, WebGL or WebGPU, input, audio and asset loading, and they output a build that runs on desktop and mobile browsers without a download.",
+  "intro": "Shipping a browser game brings its own constraints: the first load has to be small enough for a phone connection, the engine has to speak JavaScript and TypeScript, and one build should work on desktop and mobile browsers. The twelve projects below range from code-first libraries to full visual editors, from native HTML5 frameworks to engines that compile C++ or export from Unity. Every claim about features, pricing and licenses here comes from vendor homepages and repository pages read in December 2026; nothing was benchmarked and no build sizes were measured. Rankings favor an indie or mid-size team publishing a browser game without leaving the JavaScript and TypeScript toolchain.",
+  "criteria": [
+    {
+      "heading": "Does the engine target the browser directly?",
+      "text": "A web game needs an explicit browser path. Phaser is described as a 2D framework for HTML5 games running in desktop and mobile browsers, Construct is edited in the browser and builds for web among other targets, and GDevelop exports to the web with one click. Godot lists web export beside desktop and mobile. Flax Engine states no platforms on its homepage, so a web-first team should ask about export before investing."
+    },
+    {
+      "heading": "JavaScript and TypeScript workflow",
+      "text": "Most browser teams live in JavaScript or TypeScript. Phaser, KAPLAY and Excalibur.js are written for or made with TypeScript, Wonderland Engine offers TypeScript development, and Three.js is a JavaScript 3D library. Babylon.js targets the web and WebGPU, while Needle Engine ships content from Unity, Blender or three.js with integrations for SvelteKit, Vue/Nuxt, React and plain HTML. Favor tools in the language your programmers already use."
+    },
+    {
+      "heading": "License and cost clarity",
+      "text": "Terms differ sharply. Phaser is MIT, Excalibur.js is BSD 2 Clause, and Godot, GDevelop and KAPLAY call themselves open source, though KAPLAY and Godot do not name their license in the page text. Three.js, Babylon.js and Flax Engine state no license on the homepages we read. Paid tools differ: Construct restricts the Personal License to non-business buyers, Needle Engine requires Pro for commercial work, and Rive free exports carry a splash screen."
+    },
+    {
+      "heading": "3D, WebXR and multi-device reach",
+      "text": "If the game leaves flat 2D behind, the options narrow. Babylon.js focuses on web rendering, 3D feature breadth and WebGPU. Wonderland Engine delivers to desktop, tablet, phone and VR headsets from one build and is designed for WebXR, while Godot lists OpenXR and WebXR support. Needle Engine covers interactive AR and VR. For conventional 2D titles, the simpler libraries and editors above cover desktop and mobile browsers well enough."
+    }
+  ],
+  "market_notes": [
+    "Of the twelve projects here, five are labeled open source: Phaser under MIT, Excalibur.js under BSD 2 Clause, and Godot, GDevelop and KAPLAY as open-source or free projects whose license names were not in the page text. Rive publishes the clearest paid figures, with seats at $9, $32 and $120 per seat per month and a free build tier whose exports show a splash screen. Construct sells subscriptions across Personal, Startup, Business and Educational plans. Three.js, Babylon.js and Flax Engine state neither license nor pricing. The records name two companies, Wonderland GmbH and Needle Tools GmbH.",
+    "The list splits into three kinds of tool, and choosing the wrong kind wastes more time than any feature gap. Libraries such as Three.js and KAPLAY hand game loops to a programmer. Full engines such as Godot and Wonderland Engine add an editor and project structure. Visual tools such as Construct and GDevelop replace code with events and drag-and-drop. Platform support also varies: Godot says C# on the Web needs Godot 3, KAPLAY and Phaser center on HTML5, and Construct caps its free edition at 50 events, 2 layers and 2 effects."
+  ],
+  "how_to_choose": [
+    {
+      "title": "Decide between a library, an engine and a visual tool",
+      "text": "Write down who will build the game. A JavaScript developer who wants full control will move faster in Phaser, KAPLAY, Three.js or Excalibur.js than in a heavy editor. A team that needs scenes, lighting and cross-platform exports should compare Godot, Wonderland Engine or Babylon.js. Designers with no programming background should look at Construct and GDevelop first. Make this call before the prototype."
+    },
+    {
+      "title": "Confirm the web export and license terms",
+      "text": "For each candidate, find the sentence that proves browser export exists, then find the license. Godot, Phaser, GDevelop and Construct all state web output, while Flax Engine does not. Check how the license affects your business model: Construct bars registered businesses from its Personal License, Needle Engine asks for Pro on commercial projects, and Rive adds a splash screen to free exports. Check repositories when a homepage stays silent."
+    },
+    {
+      "title": "Test the first load on a real phone",
+      "text": "Browser games live or die on load time and touch input. Build a minimal scene with the same texture sizes and model counts as your target game, export it, and open it on a mid-range phone over cellular data. Compare how each candidate handles compression: Wonderland Engine advertises automatic asset optimization, Needle Engine lists automatic optimization and compression, and Godot exports to mobile and web from one editor."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the best web game engine in 2026?",
+      "a": "Phaser is the best overall pick for browser games, with a free MIT license, 2D HTML5 focus, Canvas and WebGL rendering and support for desktop and mobile browsers. Godot is better for a full 2D and 3D engine with web export, and Babylon.js for advanced 3D rendering with WebGPU and a desktop editor."
+    },
+    {
+      "q": "Which web game engines are free and open source?",
+      "a": "Phaser states an MIT license, Excalibur.js states BSD 2 Clause, and Godot, GDevelop and KAPLAY call themselves free and open source, though Godot and KAPLAY do not name a license where we looked. Rive offers open-source runtimes with paid seats. Three.js, Babylon.js and Flax Engine state no license on the homepages we opened."
+    },
+    {
+      "q": "Can I make a browser game without writing code?",
+      "a": "Yes. Construct 3 is a browser-based 2D engine where no programming is required, with unlimited events on paid plans and a free edition capped at 50 events, 2 layers and 2 effects. GDevelop is a free, open-source, no-code engine for 2D and 3D games with a drag-and-drop interface. Both export to the web."
+    },
+    {
+      "q": "Can Godot export games to the web?",
+      "a": "Godot's homepage lists export to desktop, mobile and the web, with OpenXR and WebXR support. Two details matter for browsers: the homepage says C# on the Web needs Godot 3, and the only editor download link shown is for Windows. The latest download listed is Godot 4.7.2, and the Godot Foundation hosts the project."
+    },
+    {
+      "q": "Which engines on this page handle 3D and WebXR in a browser?",
+      "a": "Babylon.js is described as a web rendering engine for the web and WebGPU, with features such as Frame Graph and Gaussian Splat support. Wonderland Engine supports desktop, tablet, phone and VR headsets from a single build and is designed for WebXR. Godot lists OpenXR and WebXR support, and Needle Engine lists interactive AR and VR."
+    },
+    {
+      "q": "Is Three.js a game engine?",
+      "a": "Three.js titles itself a JavaScript 3D Library, so it provides rendering rather than a complete game toolkit. Its homepage links version r187 on GitHub releases and the mrdoob/three.js repository, and it states neither pricing nor a license in the text we read. Teams wanting an editor or a named license should compare Babylon.js, Phaser or Godot instead."
+    },
+    {
+      "q": "What does a web game engine cost?",
+      "a": "Several are free: Phaser, Excalibur.js, Godot, GDevelop and KAPLAY are open source or free. Rive publishes seat prices of $9, $32 and $120 per seat per month for Cadet, Voyager and Enterprise, and free exports show a splash screen. Construct sells subscriptions with a capped free edition, and Needle Engine is free for personal projects but requires Pro for commercial use."
+    }
+  ],
+  "related": [
+    "best-2d-game-engines",
+    "best-3d-game-engines-for-small-studios",
+    "best-open-source-game-engines",
+    "best-game-engines-for-mobile-games",
+    "best-no-code-game-makers"
+  ],
+  "tools": [
+    {
+      "slug": "phaser",
+      "name": "Phaser",
+      "site": "https://github.com/phaserjs/phaser",
+      "company": "Phaser Studio Inc",
+      "country": "",
+      "tagline": "MIT-licensed 2D framework for HTML5 browser games",
+      "best_for": "2D browser games in JavaScript or TypeScript",
+      "pricing": "Free, MIT license, per the official repository page.",
+      "pricing_model": "Open source",
+      "free_plan": "Open source",
+      "platforms": "Desktop and mobile browsers; YouTube Playables, Discord Activities, Reddit games and Twitch overlays; JavaScript or TypeScript",
+      "features": [
+        "Canvas and WebGL rendering",
+        "Node-based render architecture",
+        "Unified Filter system",
+        "SpriteGPULayer",
+        "TilemapGPULayer",
+        "Overhauled tint system"
+      ],
+      "summary": "Phaser is a free, MIT-licensed 2D framework for HTML5 games, aimed at desktop and mobile browsers and written for JavaScript or TypeScript.",
+      "verdict": "Phaser leads because it is built for the browser first and the license is unambiguous. The repository page describes a free, fast 2D game framework for HTML5 games, licensed under MIT, with Phaser Studio Inc developing it commercially alongside an open source community. Phaser 4 runs on a new WebGL renderer, and listed targets include YouTube Playables, Discord Activities, Reddit games and Twitch overlays. It is the safest 2D starting point for a JavaScript or TypeScript team.",
+      "weaknesses": "It is a 2D framework: the repository facts describe Canvas and WebGL rendering and no 3D pipeline. Native iOS, Android and Steam builds rely on third-party tools, and there is no visual editor in the record.",
+      "wrong_for": "A team that needs 3D scenes, a full scene editor or a no-code workflow should look at Godot, Babylon.js or Construct.",
+      "sources": [
+        {
+          "fact": "Phaser is described on its official GitHub repository as a fun, free and fast 2D game framework for HTML5 games.",
+          "url": "https://github.com/phaserjs/phaser"
+        },
+        {
+          "fact": "The repository page states the project is licensed under the MIT license.",
+          "url": "https://github.com/phaserjs/phaser"
+        },
+        {
+          "fact": "The repository page references v4.2.1 as the current release, with Phaser 4 built on a new WebGL renderer.",
+          "url": "https://github.com/phaserjs/phaser"
+        },
+        {
+          "fact": "The repository page says Phaser Studio Inc develops the framework commercially together with an open source community.",
+          "url": "https://github.com/phaserjs/phaser"
+        }
+      ]
+    },
+    {
+      "slug": "godot",
+      "name": "Godot",
+      "site": "https://godotengine.org/",
+      "company": "Godot Foundation",
+      "country": "",
+      "tagline": "Free open-source 2D and 3D engine with web export",
+      "best_for": "Full 2D and 3D projects exporting to web",
+      "pricing": "Free and open source; the homepage calls Godot a free, open-source game engine and makes no other pricing statement, and the license name is not given in the page text.",
+      "pricing_model": "Open source",
+      "free_plan": "Open source",
+      "platforms": "Exports to desktop, mobile and the web; consoles through third-party publishers; the homepage editor download link is Windows only",
+      "features": [
+        "Node and Scene system",
+        "GDScript, C#, C++ or GDExtension",
+        "Dedicated 2D engine",
+        "3D engine",
+        "OpenXR and WebXR support",
+        "Export to desktop, mobile and web"
+      ],
+      "summary": "Godot is a free, open-source 2D and 3D engine that exports to desktop, mobile and the web, with a scene system, four scripting routes and OpenXR and WebXR support.",
+      "verdict": "Godot takes second as the full engine in the list. The homepage describes a free, open-source 2D and 3D engine with a dedicated 2D path and a 3D path, a node and scene system, scripting through GDScript, C#, C++ or GDExtension, and exports to desktop, mobile and the web. OpenXR and WebXR support make it a serious choice for browser 3D or VR projects. The latest download listed is Godot 4.7.2, and the project is hosted by the Godot Foundation.",
+      "weaknesses": "The homepage states that C# on the Web needs Godot 3, which limits .NET teams targeting browsers. The only editor download link on the homepage is for Windows, and the license name is not stated.",
+      "wrong_for": "A JavaScript team that wants a lightweight 2D framework without a full editor should pick Phaser or KAPLAY on this page instead.",
+      "sources": [
+        {
+          "fact": "Godot is described on the vendor homepage as a free, open-source 2D and 3D game engine.",
+          "url": "https://godotengine.org/"
+        },
+        {
+          "fact": "The homepage makes no pricing statement beyond calling Godot a free, open-source game engine.",
+          "url": "https://godotengine.org/"
+        },
+        {
+          "fact": "The latest download listed on the homepage is Godot 4.7.2.",
+          "url": "https://godotengine.org/"
+        },
+        {
+          "fact": "The homepage names Juan Linietsky and Ariel Manzur as creators and says the project is hosted by the Godot Foundation.",
+          "url": "https://godotengine.org/"
+        }
+      ]
+    },
+    {
+      "slug": "babylon-js",
+      "name": "Babylon.js",
+      "site": "https://www.babylonjs.com/",
+      "company": "",
+      "country": "",
+      "tagline": "Web rendering engine built for 3D and WebGPU",
+      "best_for": "WebGPU and advanced 3D rendering in the browser",
+      "pricing": "Not stated on the homepage; the homepage states no license either.",
+      "pricing_model": "Not stated",
+      "free_plan": "Unknown",
+      "platforms": "The web and WebGPU; also Babylon Native Runtime, Babylon React Native and a desktop Babylon.js Editor",
+      "features": [
+        "Clustered Lighting",
+        "Textured Area Lights",
+        "Gaussian Splat support",
+        "Frame Graph",
+        "Dynamic IBL Shadows",
+        "Physically Based Atmosphere"
+      ],
+      "summary": "Babylon.js is a web rendering engine for the browser and WebGPU, with a desktop editor, native runtimes and features such as Frame Graph and Gaussian Splat support.",
+      "verdict": "Babylon.js is third for teams that want the deepest 3D feature set in a browser. Its homepage sets the mission of being one of the leading open web rendering engines at version 9.0. The feature list includes Clustered Lighting, Textured Area Lights, Gaussian Splat support, Frame Graph, Dynamic IBL Shadows and Physically Based Atmosphere, and the page also lists Babylon Native Runtime, Babylon React Native and a desktop Babylon.js Editor. For a rendering-heavy 3D title, that breadth earns the podium place.",
+      "weaknesses": "The homepage states neither a license nor pricing, so legal and budget clearance needs another source. The entry is a rendering engine rather than a complete game editor, and the recorded facts say nothing about built-in physics.",
+      "wrong_for": "A team wanting a named open-source license or a full scene-based game editor should compare Phaser, Godot or Wonderland Engine on this page.",
+      "sources": [
+        {
+          "fact": "The homepage welcomes readers to Babylon.js 9.0.",
+          "url": "https://www.babylonjs.com/"
+        },
+        {
+          "fact": "The homepage lists Babylon Native Runtime, Babylon React Native and a desktop Babylon.js Editor.",
+          "url": "https://www.babylonjs.com/"
+        },
+        {
+          "fact": "The homepage does not state a license or pricing.",
+          "url": "https://www.babylonjs.com/"
+        }
+      ]
+    },
+    {
+      "slug": "three-js",
+      "name": "Three.js",
+      "site": "https://threejs.org/",
+      "company": "",
+      "country": "",
+      "tagline": "JavaScript 3D library with source on GitHub",
+      "best_for": "Custom 3D scenes in plain JavaScript",
+      "pricing": "Not stated on the homepage; no license is stated either.",
+      "pricing_model": "Not stated",
+      "free_plan": "Unknown",
+      "platforms": "Not stated on the homepage",
+      "features": [
+        "JavaScript 3D library",
+        "Version r187 release",
+        "GitHub releases",
+        "mrdoob/three.js repository"
+      ],
+      "summary": "Three.js is a JavaScript 3D library whose homepage links version r187 on GitHub releases and the mrdoob/three.js repository, without stating a license or pricing.",
+      "verdict": "Three.js ranks fourth as the minimalist option: a JavaScript 3D library, in the words of its homepage title, with a header link to version r187 on GitHub releases and a footer link to the mrdoob/three.js repository. Its appeal is a narrow scope, since the library supplies 3D rendering for the web and leaves the rest of the game architecture to the developer. It sits behind Babylon.js and Godot because the homepage states no license, no pricing, no platform list and no feature list.",
+      "weaknesses": "The homepage states no license, pricing, supported platforms or feature list, so due diligence has to look at the GitHub repository itself. The record also describes only a 3D library, with no editor, physics or 2D tooling named.",
+      "wrong_for": "A team that wants a documented editor, license and feature list on the vendor site should choose Babylon.js or Godot on this page instead.",
+      "sources": [
+        {
+          "fact": "Three.js is titled on its homepage as a JavaScript 3D Library.",
+          "url": "https://threejs.org/"
+        },
+        {
+          "fact": "The homepage header links to version r187 on GitHub releases.",
+          "url": "https://threejs.org/"
+        },
+        {
+          "fact": "The homepage links to the mrdoob/three.js GitHub repository.",
+          "url": "https://threejs.org/"
+        },
+        {
+          "fact": "The homepage states no license or pricing.",
+          "url": "https://threejs.org/"
+        }
+      ]
+    },
+    {
+      "slug": "wonderland-engine",
+      "name": "Wonderland Engine",
+      "site": "https://wonderlandengine.com/",
+      "company": "Wonderland GmbH",
+      "country": "",
+      "tagline": "3D engine for the web and WebXR experiences",
+      "best_for": "3D configurators, visualizations and WebXR",
+      "pricing": "Teams can start with a free license and there is a Get started free option; the Pricing page is linked but no plan names or prices appear in the page text.",
+      "pricing_model": "Not stated",
+      "free_plan": "Free plan",
+      "platforms": "Desktop, tablet, phone and VR headsets from a single build; iOS Safari; designed for WebXR",
+      "features": [
+        "Instant delivery via shareable URL",
+        "Multi-device support including VR headsets",
+        "C++ compiled to WebAssembly",
+        "Visual editor with live reload",
+        "Automatic asset optimization",
+        "TypeScript development"
+      ],
+      "summary": "Wonderland Engine is a 3D engine for web and XR experiences built in C++ and compiled to WebAssembly, with a visual editor, TypeScript and a free license to start.",
+      "verdict": "Wonderland Engine comes fifth for browser 3D that has to run everywhere. Its homepage describes a next-generation 3D engine for the web used for configurators, visualizations and interactive 3D and XR experiences, delivered to desktop, tablet, phone and VR headsets from one build and designed for WebXR. The engine code is C++ compiled to WebAssembly, with TypeScript development, a visual editor with live reload, automatic asset optimization and instant sharing by URL. Teams can begin on a free license.",
+      "weaknesses": "No plan names or prices appear in the page text, so the cost of a commercial license is unknown. The homepage is oriented to configurators, visualizations and XR rather than a classic 2D game loop, and no physics features are listed.",
+      "wrong_for": "A studio making a 2D browser game in TypeScript will get a better fit from Phaser or KAPLAY on this page.",
+      "sources": [
+        {
+          "fact": "Wonderland Engine is described on its homepage as a next-generation 3D engine for the web, used to build interactive 3D and XR experiences.",
+          "url": "https://wonderlandengine.com/"
+        },
+        {
+          "fact": "The homepage says teams can start with a free license and offers a Get started free option; no plan prices are shown.",
+          "url": "https://wonderlandengine.com/"
+        },
+        {
+          "fact": "The homepage lists the latest release as Wonderland Engine 1.6.1, dated April 23, 2026.",
+          "url": "https://wonderlandengine.com/"
+        },
+        {
+          "fact": "The homepage says the engine code is built in C++ and compiled to WebAssembly.",
+          "url": "https://wonderlandengine.com/"
+        }
+      ]
+    },
+    {
+      "slug": "construct",
+      "name": "Construct",
+      "site": "https://www.construct.net/",
+      "company": "Scirra",
+      "country": "",
+      "tagline": "Browser-based 2D game maker without programming",
+      "best_for": "No-code 2D games built in the browser",
+      "pricing": "Personal, Startup, Business and Educational plans; free edition limited to 50 events, 2 layers and 2 effects. Personal price not captured in page text.",
+      "pricing_model": "Subscription",
+      "free_plan": "Free plan",
+      "platforms": "Browser-based editor; games for mobiles, desktops, consoles and web",
+      "features": [
+        "No programming required",
+        "Unlimited events, layers and effects on paid plans",
+        "Bundled royalty-free asset packs",
+        "Free Construct Game Services plan on non-education paid plans"
+      ],
+      "summary": "Construct 3 is a subscription 2D game engine with a browser-based editor and no programming, with a free edition capped at 50 events, 2 layers and 2 effects.",
+      "verdict": "Construct is sixth as the strongest no-code route to a browser game. The buy page calls Construct 3 a video game maker for mobiles, desktops, consoles and web, sold on subscription with zero royalties on anything created. Plans are Personal, Startup, Business and Educational, and the free edition is limited to 50 events, 2 layers and 2 effects. A Startup Plan suits registered businesses with up to $50,000 in annual revenue and three employees; other registered businesses need the Business Plan.",
+      "weaknesses": "The Personal License cannot be bought by registered businesses, and the Startup Plan's revenue, asset and headcount limits push growing companies to Business. The Personal price was not captured, and the free edition's caps rule out a full game.",
+      "wrong_for": "A developer who prefers writing JavaScript or TypeScript with an open-source license should look at Phaser or Godot on this page.",
+      "sources": [
+        {
+          "fact": "The Construct buy page describes Construct 3 as a video game maker for building games for mobiles, desktops, consoles and web.",
+          "url": "https://www.construct.net/en/make-games/buy-construct"
+        },
+        {
+          "fact": "The free edition is limited to 50 events, 2 layers and 2 effects; paid versions are unlimited.",
+          "url": "https://www.construct.net/en/make-games/buy-construct"
+        },
+        {
+          "fact": "The page lists Personal, Startup, Business and Educational plans, with zero royalties on anything created.",
+          "url": "https://www.construct.net/en/make-games/buy-construct"
+        },
+        {
+          "fact": "The Personal License is not permitted for purchase by registered businesses.",
+          "url": "https://www.construct.net/en/make-games/buy-construct"
+        }
+      ]
+    },
+    {
+      "slug": "gdevelop",
+      "name": "GDevelop",
+      "site": "https://gdevelop.io/",
+      "company": "",
+      "country": "",
+      "tagline": "Free open-source no-code engine for 2D and 3D",
+      "best_for": "No-code games with one-click web export",
+      "pricing": "Two paid plans, Silver and Gold, are listed on the homepage but the prices do not appear in the page text. The engine is described as open source; no license name is given.",
+      "pricing_model": "Subscription",
+      "free_plan": "Open source",
+      "platforms": "Desktop, web and mobile export with one-click exporting; publishing to web, Android, Steam and iOS (iOS on the higher-tier plan)",
+      "features": [
+        "Drag and drop interface",
+        "No-code event system",
+        "Ready-made behaviors",
+        "One-click exporting",
+        "Multiplayer and player services",
+        "AI-assisted building and AI tutor"
+      ],
+      "summary": "GDevelop is a free, open-source, no-code engine for 2D and 3D games with a visual event system and one-click export to web, Android, Steam and iOS.",
+      "verdict": "GDevelop ranks seventh as the free alternative to Construct. Its homepage calls it a free, open-source, no-code game engine for 2D and 3D games, with a drag-and-drop interface, a no-code event system, ready-made behaviors, one-click exporting, and multiplayer and player services. Published targets include web, Android, Steam and iOS, with iOS on the higher-tier plan. Silver and Gold are the two paid plans, whose prices are not shown.",
+      "weaknesses": "Silver and Gold prices do not appear in the page text, and no license name is given for the open-source engine. iOS publishing sits on the higher tier, so free web and Android exports come first.",
+      "wrong_for": "A studio that needs a defined commercial license for a registered business should compare Construct, which spells out business plan rules.",
+      "sources": [
+        {
+          "fact": "GDevelop is described on the vendor homepage as a free, open-source, no-code game engine for 2D and 3D games.",
+          "url": "https://gdevelop.io/"
+        },
+        {
+          "fact": "The homepage lists Silver and Gold paid plans, but the prices are not shown in the page text.",
+          "url": "https://gdevelop.io/"
+        },
+        {
+          "fact": "The homepage says games can be published to web, Android, Steam and iOS, with one-click exporting.",
+          "url": "https://gdevelop.io/"
+        }
+      ]
+    },
+    {
+      "slug": "needle-engine",
+      "name": "Needle Engine",
+      "site": "https://needle.tools/",
+      "company": "Needle Tools GmbH",
+      "country": "",
+      "tagline": "Ships interactive 3D to the web from Unity or Blender",
+      "best_for": "Teams bringing Unity or Blender scenes to browsers",
+      "pricing": "Free for personal projects. Go Pro for commercial use. The homepage links to a pricing page with no figures.",
+      "pricing_model": "Freemium",
+      "free_plan": "Free plan",
+      "platforms": "Unity, Blender and three.js (as a Web Component); integrations for SvelteKit, Vue/Nuxt, React and plain HTML/JavaScript; content hosted on Needle Cloud",
+      "features": [
+        "FastHDR environment lighting",
+        "Interactive AR and VR",
+        "Lightmaps",
+        "Shader Graph export",
+        "Automatic optimization and compression",
+        "PBR materials and MaterialX"
+      ],
+      "summary": "Needle Engine takes Unity, Blender or three.js content and ships interactive 3D to the web as a Web Component, free for personal projects and Pro for commercial use.",
+      "verdict": "Needle Engine sits eighth as a bridge for studios that already build in Unity or Blender. It ships interactive 3D to the web from Unity, Blender or code, and provides integrations for SvelteKit, Vue/Nuxt, React and plain HTML/JavaScript, plus three.js output as a Web Component. The feature list covers FastHDR environment lighting, interactive AR and VR, lightmaps, Shader Graph export, automatic optimization and compression, and PBR materials. Personal projects are free and commercial use requires Pro.",
+      "weaknesses": "Commercial use needs the Pro tier, and the homepage links to a pricing page without figures. The record centers on hosting and delivery of 3D scenes, lists no physics or game logic features, and names Needle Cloud as the hosting option.",
+      "wrong_for": "A studio without Unity or Blender assets that wants a code-first game framework should choose Phaser or Babylon.js on this page.",
+      "sources": [
+        {
+          "fact": "Needle Engine is described on its homepage as a tool for shipping interactive 3D to the web from Unity, Blender or code.",
+          "url": "https://needle.tools/"
+        },
+        {
+          "fact": "The homepage says it is free for personal projects and asks users to go Pro for commercial use; no prices are shown.",
+          "url": "https://needle.tools/"
+        },
+        {
+          "fact": "The homepage lists Unity, Blender and three.js as sources, with integrations for SvelteKit, Vue/Nuxt, React and plain HTML/JavaScript.",
+          "url": "https://needle.tools/"
+        },
+        {
+          "fact": "The homepage claims FastHDR loads 10 times faster than EXR.",
+          "url": "https://needle.tools/"
+        }
+      ]
+    },
+    {
+      "slug": "kaplay",
+      "name": "KAPLAY",
+      "site": "https://kaplayjs.com/",
+      "company": "",
+      "country": "",
+      "tagline": "Friendly JavaScript and TypeScript game library for the web",
+      "best_for": "Small 2D web games with a simple API",
+      "pricing": "Free and open source; the homepage says 'It's Open Source, free and always will be' and offers optional donations via Open Collective and Cafecito. No license name is given in the page text.",
+      "pricing_model": "Open source",
+      "free_plan": "Open source",
+      "platforms": "HTML5 games and the web",
+      "features": [
+        "Friendly, easy-to-learn API",
+        "Strong TypeScript support",
+        "Built-in physics and collision helpers",
+        "Effects such as shake() and flash()",
+        "KAPLAYGROUND online playground",
+        "Examples and assets"
+      ],
+      "summary": "KAPLAY is a free, open-source JavaScript and TypeScript game library for web games, with built-in physics, effects, an online playground and examples.",
+      "verdict": "KAPLAY ranks ninth as the lightest code-first option for small browser games. The homepage describes a JavaScript and TypeScript game library for creating games for the web, with a friendly, easy-to-learn API, strong TypeScript support, built-in physics and collision helpers, effects such as shake() and flash(), the KAPLAYGROUND online playground and examples and assets. The project is open source, free and always will be, with optional donations on Open Collective and Cafecito and sponsors Colyseus, Wavedash and RD Consultance.",
+      "weaknesses": "The homepage names no license, which leaves the legal terms to the GitHub repository at github.com/kaplayjs/kaplay. The record lists no 3D rendering or exporter beyond HTML5 and the web, and the footer showed version 1.5.12.",
+      "wrong_for": "A team that needs an explicitly named license and a larger community should compare Phaser on this page of the list instead.",
+      "sources": [
+        {
+          "fact": "KAPLAY is described on its homepage as a JavaScript and TypeScript game library for creating games for the web.",
+          "url": "https://kaplayjs.com/"
+        },
+        {
+          "fact": "The homepage says KAPLAY is open source, free and always will be, with optional donations through Open Collective and Cafecito.",
+          "url": "https://kaplayjs.com/"
+        },
+        {
+          "fact": "The homepage lists Colyseus, Wavedash and RD Consultance as sponsors.",
+          "url": "https://kaplayjs.com/"
+        },
+        {
+          "fact": "The homepage links to the project's GitHub repository at github.com/kaplayjs/kaplay.",
+          "url": "https://kaplayjs.com/"
+        }
+      ]
+    },
+    {
+      "slug": "excalibur-js",
+      "name": "Excalibur.js",
+      "site": "https://excaliburjs.com/",
+      "company": "",
+      "country": "",
+      "tagline": "TypeScript 2D game engine for the web",
+      "best_for": "TypeScript teams wanting an engine and docs",
+      "pricing": "Free and open source under the BSD 2 Clause license; the homepage says it 'is and always will be free and open source'. A Premium Support page is linked with no price shown.",
+      "pricing_model": "Open source",
+      "free_plan": "Open source",
+      "platforms": "Web browsers including mobile; games compile to modern JavaScript; packaging with Apache Cordova, Universal Windows Apps or Electron",
+      "features": [
+        "Free and open source",
+        "Made with TypeScript",
+        "Extensive documentation with auto-updated API reference",
+        "Designed for cross-platform",
+        "Online playground",
+        "Flappy Bird-style tutorial"
+      ],
+      "summary": "Excalibur.js is a free, BSD 2 Clause TypeScript 2D game engine for the web, with extensive documentation, an online playground and a Flappy Bird-style tutorial.",
+      "verdict": "Excalibur.js takes tenth for TypeScript-first 2D teams that value documentation. The homepage describes a TypeScript 2D game engine for the web, free and open source under the BSD 2 Clause license. It highlights extensive documentation with an auto-updated API reference, an online playground and a Flappy Bird-style tutorial, and games compile to modern JavaScript for browsers including mobile, with Apache Cordova, Universal Windows Apps or Electron named for packaging. A Premium Support page exists without a published price.",
+      "weaknesses": "Packaging beyond the browser relies on Apache Cordova, Universal Windows Apps or Electron rather than a first-party exporter. Premium Support has no price shown, and the record covers 2D only, with no 3D capability described.",
+      "wrong_for": "A developer who wants a smaller library with built-in physics helpers should try KAPLAY on this page instead, which lists both.",
+      "sources": [
+        {
+          "fact": "Excalibur.js is described on its homepage as a TypeScript 2D game engine for the web.",
+          "url": "https://excaliburjs.com/"
+        },
+        {
+          "fact": "The homepage says Excalibur is and always will be free and open source, under the BSD 2 Clause license.",
+          "url": "https://excaliburjs.com/"
+        },
+        {
+          "fact": "The homepage links to a Premium Support page but states no price for it.",
+          "url": "https://excaliburjs.com/"
+        },
+        {
+          "fact": "The homepage footer credits the Excalibur.js Project with a 2026 copyright.",
+          "url": "https://excaliburjs.com/"
+        }
+      ]
+    },
+    {
+      "slug": "rive",
+      "name": "Rive",
+      "site": "https://rive.app",
+      "company": "",
+      "country": "",
+      "tagline": "2D and 3D engine with an editor for interactive graphics",
+      "best_for": "Interactive menus, UI and animated graphics",
+      "pricing": "Free to build with; free exports show a Rive splash screen. Paid seats: Cadet $9 per seat per month, Voyager $32 per seat per month, Enterprise $120 per seat per month.",
+      "pricing_model": "Per seat / month",
+      "free_plan": "Free",
+      "platforms": "Web, mobile, desktop, consoles, TVs and vehicles (per pricing page); open-source runtimes for every platform",
+      "features": [
+        "Rive Editor",
+        "Rive CLI for coding agents",
+        "2D and 3D game engine",
+        "Open-source runtimes",
+        "Renderer",
+        ".riv file format"
+      ],
+      "summary": "Rive pairs a 2D and 3D engine and editor with open-source runtimes and a .riv format; free exports show its splash screen, with seats from $9 to $120.",
+      "verdict": "Rive ranks eleventh because it is aimed at interactive graphics as much as full games. The vendor describes an agent-native 2D and 3D engine for games, apps and UI, with an editor for designing and animating graphics, open-source runtimes for every platform and a Rive CLI for coding agents. Pricing is the most explicit on this page: building is free, free exports carry a splash screen that upgrade removes, and paid seats are Cadet at $9, Voyager at $32 and Enterprise at $120 per seat per month.",
+      "weaknesses": "Free exports display a Rive splash screen, so removing it needs a paid seat starting at $9 per seat monthly. Its listed strengths are graphics, animation and UI, and the record does not present it as a physics-based game engine.",
+      "wrong_for": "A programmer building a full 2D game loop should pick Phaser, KAPLAY or Excalibur.js, which are code-first game frameworks on this list.",
+      "sources": [
+        {
+          "fact": "Rive describes itself as an agent-native 2D and 3D engine for games, apps and UI.",
+          "url": "https://rive.app"
+        },
+        {
+          "fact": "Rive's pricing page lists Free, Cadet at $9 per seat per month, Voyager at $32 per seat per month and Enterprise at $120 per seat per month.",
+          "url": "https://rive.app/pricing"
+        },
+        {
+          "fact": "Rive's pricing page says building with Rive is free, but free exports play a Rive splash screen that is removed on upgrade.",
+          "url": "https://rive.app/pricing"
+        },
+        {
+          "fact": "Rive's homepage describes open-source runtimes for every platform and a Rive Editor for designing and animating graphics.",
+          "url": "https://rive.app"
+        }
+      ]
+    },
+    {
+      "slug": "flax-engine",
+      "name": "Flax Engine",
+      "site": "https://flaxengine.com/",
+      "company": "",
+      "country": "",
+      "tagline": "Source-available game engine with C++, C# and visual scripting",
+      "best_for": "Studios wanting full engine source code",
+      "pricing": "The homepage says 'Full source code' and links to a Licensing page; no license name, royalty terms or prices are in the page text.",
+      "pricing_model": "Not stated",
+      "free_plan": "Unknown",
+      "platforms": "Not stated on the homepage",
+      "features": [
+        "C++, C# and Visual Scripting support",
+        "Extensible Flax Editor",
+        "Version control system support",
+        "Full source code"
+      ],
+      "summary": "Flax Engine is a game engine advertising full source code plus C++, C# and visual scripting, with a licensing page whose terms are not stated on the homepage.",
+      "verdict": "Flax Engine ends the list because its browser story is the least documented in the records we read. The homepage advertises full source code, scripting in C++, C# and Visual Scripting, an extensible editor and version control support, and links the Flax 1.13 release post, which reports more than 999 commits. The licensing page is linked, but no license name, royalty terms or prices appear in the page text, and no platforms or browser target are stated.",
+      "weaknesses": "The homepage states no supported platforms and no browser or web export target, and neither a license name nor pricing appears in the page text. The two questions a web team must answer first, export path and licensing cost, are unconfirmed.",
+      "wrong_for": "A team whose first requirement is a documented browser export should compare Godot or Phaser on this page, both of which state web support.",
+      "sources": [
+        {
+          "fact": "Flax Engine describes itself on the homepage as 'The most agile game engine is now available' and advertises full source code.",
+          "url": "https://flaxengine.com/"
+        },
+        {
+          "fact": "The homepage lists scripting support for C++, C# and Visual Scripting.",
+          "url": "https://flaxengine.com/"
+        },
+        {
+          "fact": "The homepage links to a Licensing page; the license name and pricing are not stated in the page text.",
+          "url": "https://flaxengine.com/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,614 @@
+[
+ {
+  "slug": "sentry",
+  "name": "Sentry",
+  "status": "verified",
+  "drop_reason": "",
+  "site": "https://sentry.io/",
+  "company": "Functional Software, Inc.",
+  "hq": "San Francisco, CA, USA",
+  "country": "United States",
+  "country_code": "US",
+  "what_it_is": "Application monitoring platform with error tracking, crash reporting, performance tracing, logs, session replay and an AI debugging agent called Seer.",
+  "platforms": "Web console; SDKs for Unity, Unreal Engine, Godot, Sentry Native (C/C++), Android, Apple and 100+ languages; Xbox, PlayStation and Nintendo Switch console support on Enterprise",
+  "pricing": "Free Developer plan for solo developers with 5,000 errors and 5M spans per month; Team at $29 per month and Business at $89 per month billed monthly, Enterprise custom; paid plans include baseline volume per telemetry type with pay-as-you-go overage rates.",
+  "pricing_model": "Freemium with usage-based overage",
+  "free_plan": "Free plan",
+  "key_features": [
+   "Error and crash monitoring",
+   "Session replay",
+   "Structured logs and tracing",
+   "Release health and crash-free sessions",
+   "Unity, Unreal Engine and Godot SDKs",
+   "Sentry Native SDK and minidumps",
+   "Seer AI debugging agent",
+   "Console crash reporting on Enterprise"
+  ],
+  "notable": [
+   "Game developers page lists Xbox, PlayStation and Nintendo Switch console support",
+   "Console support is a paid Enterprise feature gated by platform holder verification",
+   "About page lists offices in San Francisco, Vienna and Toronto"
+  ],
+  "logo_hint": "",
+  "facts": [
+   {
+    "fact": "The Sentry game developers page says it offers real-time crash and performance monitoring for any engine on any platform, with console crash reporting for Xbox, PlayStation and Nintendo Switch.",
+    "url": "https://sentry.io/solutions/game-developers/"
+   },
+   {
+    "fact": "Sentry has purpose-built SDKs for Unity, Unreal Engine and Godot, and its Sentry Native SDK covers custom engines with Crashpad and Breakpad backends and raw minidump uploads.",
+    "url": "https://sentry.io/solutions/game-developers/"
+   },
+   {
+    "fact": "The Sentry game page says console support is a paid feature on the Enterprise plan and access is gated by each platform holder's middleware verification.",
+    "url": "https://sentry.io/solutions/game-developers/"
+   },
+   {
+    "fact": "Sentry's pricing page lists a free Developer plan for solo devs with 5,000 errors and 5M spans per month, Team at $29 per month and Business at $89 per month, with custom Enterprise pricing.",
+    "url": "https://sentry.io/pricing/"
+   },
+   {
+    "fact": "Sentry's about page says it supports 100+ coding languages and lists offices in San Francisco USA, Vienna Austria and Toronto Canada; the footer names Functional Software, Inc.",
+    "url": "https://sentry.io/about/"
+   }
+  ]
+ },
+ {
+  "slug": "backtrace",
+  "name": "Backtrace",
+  "status": "verified",
+  "drop_reason": "",
+  "site": "https://backtrace.io/",
+  "company": "Sauce Labs Inc.",
+  "hq": "San Francisco, CA, USA",
+  "country": "United States",
+  "country_code": "US",
+  "what_it_is": "Error and crash reporting platform for games and mobile apps, with SDKs for Unity, Unreal Engine, custom engines and consoles.",
+  "platforms": "Unity, Unreal Engine, custom engines, Android, iOS, Windows, Mac, Linux, web; Xbox, PlayStation and Nintendo Switch",
+  "pricing": "Pricing is not stated on the opened pages; the pricing link returned a 404 and the product pages direct visitors to contact sales or create an account.",
+  "pricing_model": "Not published",
+  "free_plan": "Unknown",
+  "key_features": [
+   "Crash and exception capture",
+   "Minidump support",
+   "Custom attributes",
+   "Query and search",
+   "Cloud and on-premise deployment",
+   "Symbol management and dump analysis",
+   "PII data scrubbing"
+  ],
+  "notable": [
+   "Game-focused platform with Unity, Unreal and custom engine SDKs",
+   "Console support listed for PlayStation, Xbox and Nintendo Switch",
+   "Footer names Sauce Labs Inc. as the company"
+  ],
+  "logo_hint": "",
+  "facts": [
+   {
+    "fact": "Backtrace's homepage describes error and crash reporting for games and mobile apps, with support listed for Unity, Unreal Engine, custom engines, Android, iOS, Windows, Mac, Linux, web, Xbox, PlayStation and Nintendo Switch.",
+    "url": "https://backtrace.io/"
+   },
+   {
+    "fact": "The Backtrace homepage lists custom attributes, built-in query and search, cloud-hosted and on-premise deployment, web debugging with symbol management, and PII data scrubbing.",
+    "url": "https://backtrace.io/"
+   },
+   {
+    "fact": "Backtrace's Unreal page says it captures handled and unhandled exceptions, crashes and application not responding errors, and has minidump support for .dmp files from Windows, macOS and Linux.",
+    "url": "https://backtrace.io/unreal"
+   },
+   {
+    "fact": "Backtrace's site footer names Sauce Labs Inc. and gives an address at 450 Sansome Street, San Francisco, California.",
+    "url": "https://backtrace.io/"
+   }
+  ]
+ },
+ {
+  "slug": "firebase-crashlytics",
+  "name": "Firebase Crashlytics",
+  "status": "verified",
+  "drop_reason": "",
+  "site": "https://firebase.google.com/products/crashlytics",
+  "company": "Google",
+  "hq": "",
+  "country": "",
+  "country_code": "",
+  "what_it_is": "Firebase's realtime crash and error reporting product for Android, Apple, Web, Flutter and Unity apps.",
+  "platforms": "Android, Apple, Web, Flutter and Unity apps",
+  "pricing": "No cost for mobile apps; web apps use Google Cloud pricing.",
+  "pricing_model": "Free for mobile apps",
+  "free_plan": "Free",
+  "key_features": [
+   "Realtime crash and error reporting",
+   "Crash grouping by user impact",
+   "AI crash insights with Gemini in Firebase",
+   "Custom logging and breadcrumbs",
+   "Realtime release monitoring",
+   "Alerts for new and regressed errors"
+  ],
+  "notable": [
+   "Works with Android, Apple, Web, Flutter and Unity",
+   "Integrates with Jira, Slack, BigQuery, Cloud Observability and Android Studio",
+   "Firebase pricing table lists Crashlytics for mobile apps as no-cost"
+  ],
+  "logo_hint": "",
+  "facts": [
+   {
+    "fact": "Firebase Crashlytics is described as realtime crash and error reporting for Android, Apple, Web, Flutter and Unity apps that groups crashes into issues based on impact on real users.",
+    "url": "https://firebase.google.com/products/crashlytics"
+   },
+   {
+    "fact": "The Crashlytics page says it provides AI crash insights powered by Gemini in Firebase and integrates with Jira, Slack, BigQuery, Cloud Observability and Android Studio.",
+    "url": "https://firebase.google.com/products/crashlytics"
+   },
+   {
+    "fact": "The Crashlytics page says logs, keys, non-fatal events and custom events can be instrumented as breadcrumbs, and alerts cover new errors, regressed errors and errors occurring at higher rates.",
+    "url": "https://firebase.google.com/products/crashlytics"
+   },
+   {
+    "fact": "The Crashlytics page says there is no cost to using Crashlytics for mobile apps, while web apps use Google Cloud pricing, and the Firebase pricing table lists Crashlytics mobile apps as no-cost.",
+    "url": "https://firebase.google.com/pricing"
+   }
+  ]
+ },
+ {
+  "slug": "bugsnag",
+  "name": "BugSnag",
+  "status": "verified",
+  "drop_reason": "",
+  "site": "https://www.bugsnag.com/",
+  "company": "SmartBear Software",
+  "hq": "",
+  "country": "",
+  "country_code": "",
+  "what_it_is": "Error monitoring, performance monitoring and distributed tracing product for mobile, web, desktop and server applications, owned by SmartBear.",
+  "platforms": "50+ platforms across mobile, web, desktop and server applications",
+  "pricing": "Free plan with 1 user, 7.5K events and 1M spans per month; the pricing page lists Preferred and Enterprise tiers with size-based event and span options and custom Enterprise terms.",
+  "pricing_model": "Freemium",
+  "free_plan": "Free plan",
+  "key_features": [
+   "Error monitoring",
+   "Stability scores",
+   "Error inbox by severity and impact",
+   "Performance monitoring",
+   "Distributed tracing",
+   "Symbolicated stack traces",
+   "Breadcrumbs and custom filters"
+  ],
+  "notable": [
+   "Pricing page lists 50+ platforms and 30+ third-party integrations on the free plan",
+   "SmartBear MCP server brings error data into the IDE",
+   "Paid plans add SAML single sign-on and on-premises or SaaS deployment"
+  ],
+  "logo_hint": "",
+  "facts": [
+   {
+    "fact": "BugSnag's homepage describes error monitoring, performance monitoring and distributed tracing for mobile, web, desktop and server applications, with stability scores and an error inbox sorted by severity and user impact.",
+    "url": "https://www.bugsnag.com/"
+   },
+   {
+    "fact": "The BugSnag homepage says SmartBear's MCP server brings error data into an IDE and provides AI-powered fix suggestions, and lists breadcrumbs, stack traces, device and user info among captured diagnostics.",
+    "url": "https://www.bugsnag.com/"
+   },
+   {
+    "fact": "BugSnag's pricing page says the free plan includes 1 user, 7.5K events and 1M spans per month, 50+ platforms and 30+ third-party integrations, and paid plans add unlimited users, SAML single sign-on and on-premises or SaaS deployment.",
+    "url": "https://www.bugsnag.com/pricing/"
+   },
+   {
+    "fact": "The BugSnag pricing page says unhandled exceptions are automatically captured and handled exceptions can be reported, with symbolicated stack traces from source maps, dSYMs and ProGuard mappings.",
+    "url": "https://www.bugsnag.com/pricing/"
+   },
+   {
+    "fact": "The BugSnag site footer names SmartBear Software and lists contact phone numbers for the USA, Ireland and Australia.",
+    "url": "https://www.bugsnag.com/"
+   }
+  ]
+ },
+ {
+  "slug": "rollbar",
+  "name": "Rollbar",
+  "status": "verified",
+  "drop_reason": "",
+  "site": "https://rollbar.com/",
+  "company": "Rollbar Inc.",
+  "hq": "",
+  "country": "",
+  "country_code": "",
+  "what_it_is": "Error tracking platform with error monitoring, session replay, deploy tracking and an agent called Resolve that writes tested pull requests.",
+  "platforms": "SDKs for server, client and mobile applications; web dashboard",
+  "pricing": "Free plan at $0 monthly with 5,000 occurrences, 1,000 replays, unlimited users and 30-day data retention; paid Essentials, Advanced and custom Enterprise tiers are listed with higher volumes and up to 180-day retention.",
+  "pricing_model": "Freemium with usage-based tiers",
+  "free_plan": "Free plan",
+  "key_features": [
+   "Error monitoring",
+   "Session replay",
+   "Deploy and version tracking",
+   "Intelligent error grouping",
+   "RQL and Metrics API",
+   "Resolve AI fix agent",
+   "MCP server"
+  ],
+  "notable": [
+   "Homepage advertises a free plan with 5K occurrences and 1K replays per month",
+   "Pricing page lists a 14-day full access trial with 200K occurrences and 10K replays",
+   "Footer names Rollbar Inc."
+  ],
+  "logo_hint": "",
+  "facts": [
+   {
+    "fact": "Rollbar's homepage describes error monitoring, session replay, deploy tracking and Resolve, an agent that writes a tested pull request for selected errors.",
+    "url": "https://rollbar.com/"
+   },
+   {
+    "fact": "The Rollbar homepage says it offers a free plan with 5K occurrences and 1K replays per month and a 14-day full access trial, and is trusted by over 64,000 users.",
+    "url": "https://rollbar.com/"
+   },
+   {
+    "fact": "Rollbar's pricing page lists a Free plan at $0 monthly with 5,000 occurrences, 1,000 replays, unlimited users and 30-day data retention, alongside Essentials, Advanced and custom Enterprise tiers.",
+    "url": "https://rollbar.com/pricing/"
+   },
+   {
+    "fact": "The Rollbar pricing page says Essentials includes 4K credits and 90-day retention and Advanced adds RQL, the Metrics API and 180-day retention.",
+    "url": "https://rollbar.com/pricing/"
+   }
+  ]
+ },
+ {
+  "slug": "raygun",
+  "name": "Raygun",
+  "status": "verified",
+  "drop_reason": "",
+  "site": "https://raygun.com/",
+  "company": "Raygun Limited",
+  "hq": "",
+  "country": "New Zealand",
+  "country_code": "NZ",
+  "what_it_is": "Application monitoring suite with crash reporting, real user monitoring, application performance monitoring and AI Error Resolution.",
+  "platforms": "Web and mobile applications with SDKs and agents for major languages and frameworks",
+  "pricing": "Crash Reporting Basic is $40 per 100,000 errors per month billed annually ($60 billed monthly), Team is $80/$120 per 200,000 errors and Business is $400/$600 per 1,000,000 errors, with a 14-day free trial.",
+  "pricing_model": "Subscription by monthly error volume",
+  "free_plan": "Free trial",
+  "key_features": [
+   "Crash reporting",
+   "Real user monitoring",
+   "Application performance monitoring",
+   "AI Error Resolution",
+   "Deployment tracking",
+   "Alerting",
+   "Crash-free users"
+  ],
+  "notable": [
+   "Pricing page lists Crash Reporting plans with annual and monthly rates per error volume",
+   "Homepage says integrations include Slack, GitHub, Jira and Bitbucket",
+   "Privacy policy names Raygun Limited, New Zealand company number 1899673"
+  ],
+  "logo_hint": "",
+  "facts": [
+   {
+    "fact": "Raygun's homepage describes crash reporting, real user monitoring and application performance monitoring, with AI Error Resolution that prompts an LLM with error context from the stack trace, environment and affected code.",
+    "url": "https://raygun.com/"
+   },
+   {
+    "fact": "The Raygun pricing page lists Crash Reporting Basic at $40 per 100,000 errors per month billed annually ($60 billed monthly), Team at $80/$120 per 200,000 errors and Business at $400/$600 per 1,000,000 errors, with a 14-day free trial.",
+    "url": "https://raygun.com/pricing/"
+   },
+   {
+    "fact": "Raygun's pricing page lists unlimited apps and members, deployment tracking and alerting on every Crash Reporting plan, with extra usage charged at $0.001 per error.",
+    "url": "https://raygun.com/pricing/"
+   },
+   {
+    "fact": "Raygun's privacy policy identifies Raygun Limited as a New Zealand company with company number 1899673, and the site footer names Raygun Limited as the trademark owner.",
+    "url": "https://raygun.com/privacy/"
+   }
+  ]
+ },
+ {
+  "slug": "airbrake",
+  "name": "Airbrake",
+  "status": "verified",
+  "drop_reason": "",
+  "site": "https://www.airbrake.io/",
+  "company": "Airbrake",
+  "hq": "Austin, TX, USA",
+  "country": "United States",
+  "country_code": "US",
+  "what_it_is": "Error monitoring and performance monitoring service with notifiers for major languages and frameworks and deployment tracking.",
+  "platforms": "Web, desktop and mobile apps; notifiers for JavaScript, Python, Ruby, Angular, Django, Go, Java, .NET and more",
+  "pricing": "Monthly plans start at $19 per month for 25,000 errors, with tiers at $59 for 100,000, $129 for 300,000, $299 for 1 million and $799 for 5 million errors; annual billing saves 10% and a free trial requires a credit card.",
+  "pricing_model": "Subscription tiers by error volume",
+  "free_plan": "Free trial",
+  "key_features": [
+   "Error monitoring",
+   "Performance monitoring",
+   "Deployment tracking",
+   "Hotspots and insights",
+   "Usage caps",
+   "Open-source SDK notifiers",
+   "Integrations"
+  ],
+  "notable": [
+   "Homepage says it is trusted by 1600+ organizations",
+   "Pricing FAQ lists five monthly tiers by error quota",
+   "Footer gives an Austin, Texas address"
+  ],
+  "logo_hint": "",
+  "facts": [
+   {
+    "fact": "Airbrake's homepage describes error monitoring and performance monitoring for web, desktop and mobile apps, with notifiers for major languages and frameworks and real-time error alerts.",
+    "url": "https://www.airbrake.io/"
+   },
+   {
+    "fact": "The Airbrake homepage says hotspots and insights flag high-risk files and errors, deployment tracking correlates errors with deployments, and installation uses open-source SDK notifiers.",
+    "url": "https://www.airbrake.io/"
+   },
+   {
+    "fact": "Airbrake's pricing FAQ says monthly pricing plans start at $19 per month for 25,000 errors, with tiers at $59 for 100,000, $129 for 300,000, $299 for 1 million and $799 for 5 million errors.",
+    "url": "https://www.airbrake.io/pricing"
+   },
+   {
+    "fact": "The Airbrake pricing page says annual pricing gets a 10% discount, on-demand errors cost $5 per 10K, and starting a new account requires a valid email and credit card.",
+    "url": "https://www.airbrake.io/pricing"
+   },
+   {
+    "fact": "The Airbrake homepage says it is trusted by 1600+ organizations and its footer gives an address at 98 San Jacinto Blvd, Suite 1300, Austin, Texas.",
+    "url": "https://www.airbrake.io/"
+   }
+  ]
+ },
+ {
+  "slug": "bugsplat",
+  "name": "BugSplat",
+  "status": "verified",
+  "drop_reason": "",
+  "site": "https://www.bugsplat.com/",
+  "company": "BugSplat",
+  "hq": "",
+  "country": "",
+  "country_code": "",
+  "what_it_is": "Cross-platform crash reporting service built for games and native apps, with symbolication, crash grouping and console platform support.",
+  "platforms": "Unreal Engine, Unity, Windows C++, .NET, macOS, Crashpad, Xbox, PlayStation, Nintendo Switch, Electron, Java, Python, mobile and web",
+  "pricing": "Free plan with 1 user, 10,000 crashes a month and 60-day retention; Starter, Pro and Studio are listed at $29, $149 and $749 per month billed monthly ($290, $1,490 and $7,490 billed yearly); Enterprise is quoted and console platforms are $299 per month add-ons on Pro.",
+  "pricing_model": "Freemium subscription with add-ons",
+  "free_plan": "Free plan",
+  "key_features": [
+   "Game and native crash reporting",
+   "Crash grouping rules",
+   "Symbolication",
+   "Regression detection",
+   "Jira integration",
+   "MCP server",
+   "Console platform add-ons"
+  ],
+  "notable": [
+   "About page says it launched in 2005 with SketchUp as its first customer",
+   "Pricing page lists Xbox, PlayStation and Nintendo Switch console support",
+   "About page says the company is bootstrapped and independent"
+  ],
+  "logo_hint": "",
+  "facts": [
+   {
+    "fact": "BugSplat's homepage describes cross-platform crash reporting built for games and native apps, with SDK support listed for Unreal Engine, Unity, Windows C++, .NET, macOS, Crashpad, Xbox, PlayStation and Nintendo Switch.",
+    "url": "https://www.bugsplat.com/"
+   },
+   {
+    "fact": "The BugSplat homepage says crash reports are grouped by rules that decide which call stacks count as the same bug, and crashes can be filed to Jira with the stack attached or pulled into an editor through an MCP server.",
+    "url": "https://www.bugsplat.com/"
+   },
+   {
+    "fact": "BugSplat's pricing page lists a free plan with 1 user login, 10,000 crashes a month, 60-day retention and 10 GB storage, and paid Starter, Pro and Studio plans at $29, $149 and $749 per month billed monthly.",
+    "url": "https://www.bugsplat.com/pricing/"
+   },
+   {
+    "fact": "The BugSplat pricing page says Pro plans can add up to three game console platforms as add-ons at $299 per month each, while Studio includes one console platform.",
+    "url": "https://www.bugsplat.com/pricing/"
+   },
+   {
+    "fact": "BugSplat's about page says it launched in 2005 with SketchUp as its first customer and remains 100% bootstrapped and independent.",
+    "url": "https://www.bugsplat.com/about/"
+   }
+  ]
+ },
+ {
+  "slug": "youtrack",
+  "name": "YouTrack",
+  "status": "verified",
+  "drop_reason": "",
+  "site": "https://www.jetbrains.com/youtrack/",
+  "company": "JetBrains",
+  "hq": "",
+  "country": "",
+  "country_code": "",
+  "what_it_is": "JetBrains' project management, issue tracking and team collaboration tool available in cloud or on-premises versions.",
+  "platforms": "Cloud or on-premises; web, iOS and Android apps",
+  "pricing": "The features page says YouTrack is free for up to 10 users and offers cloud or on-premises hosting and a free trial; paid plan prices were not in the page text retrieved.",
+  "pricing_model": "Free for up to 10 users with paid tiers",
+  "free_plan": "Free plan",
+  "key_features": [
+   "Issue tracking",
+   "Scrum and Kanban boards",
+   "Gantt charts and time tracking",
+   "20 configurable reports",
+   "Knowledge base and helpdesk",
+   "AI assistant and MCP",
+   "Apps and workflows"
+  ],
+  "notable": [
+   "Features page says it powers teams in more than 100,000 companies worldwide",
+   "Supports OpenAI, Anthropic and Google models through JetBrains AI or bring-your-own-key",
+   "Mobile apps for iOS and Android"
+  ],
+  "logo_hint": "",
+  "facts": [
+   {
+    "fact": "JetBrains' YouTrack features page describes YouTrack as a project management and team collaboration tool available with cloud or on-premises hosting and free for up to 10 users.",
+    "url": "https://www.jetbrains.com/youtrack/features/"
+   },
+   {
+    "fact": "The YouTrack features page says its task management core powers teams in more than 100,000 companies worldwide and offers Scrum and Kanban board presets.",
+    "url": "https://www.jetbrains.com/youtrack/features/"
+   },
+   {
+    "fact": "YouTrack's features page lists 20 configurable reports, unlimited dashboards, Gantt charts, time tracking, helpdesk projects and a knowledge base.",
+    "url": "https://www.jetbrains.com/youtrack/features/"
+   },
+   {
+    "fact": "The YouTrack features page says external AI tools can connect through MCP and the mobile app is available on iOS and Android.",
+    "url": "https://www.jetbrains.com/youtrack/features/"
+   }
+  ]
+ },
+ {
+  "slug": "shortcut",
+  "name": "Shortcut",
+  "status": "verified",
+  "drop_reason": "",
+  "site": "https://shortcut.com/",
+  "company": "Shortcut Software Company",
+  "hq": "",
+  "country": "United States",
+  "country_code": "US",
+  "what_it_is": "Project management and issue tracking tool for software teams and AI agents, with Stories, sprints, roadmaps, docs and automations.",
+  "platforms": "Web app; MCP server and integrations with Claude Code, Codex, Cursor and VS Code",
+  "pricing": "Free plan at $0 per user per month with up to 10 users; Team at $8.50 per user per month, Business at $12 per user per month and custom Enterprise; paid plans start with a 14-day free trial.",
+  "pricing_model": "Freemium per user",
+  "free_plan": "Free plan",
+  "key_features": [
+   "Kanban boards",
+   "Roadmaps and objectives",
+   "Sprints and iterations",
+   "Docs",
+   "Automations",
+   "Reporting",
+   "AI agent support and MCP server"
+  ],
+  "notable": [
+   "Homepage shows assigning work to AI agents through Shortcut Open Agents",
+   "Pricing page lists a free plan with up to 10 users",
+   "Privacy policy says the platform is operated by Shortcut in the United States"
+  ],
+  "logo_hint": "",
+  "facts": [
+   {
+    "fact": "Shortcut's homepage describes project management for software teams and AI agents, with boards, roadmaps, docs, sprints, automations, reporting, backlogs and objectives.",
+    "url": "https://shortcut.com/"
+   },
+   {
+    "fact": "The Shortcut homepage shows assigning work to AI agents through Shortcut Open Agents and an MCP server at mcp.shortcut.com that works with Claude Code, Codex, Cursor and VS Code.",
+    "url": "https://shortcut.com/"
+   },
+   {
+    "fact": "Shortcut's pricing page lists a Free plan at $0 per user per month with up to 10 users, Team at $8.50 per user per month, Business at $12 per user per month, and custom Enterprise pricing.",
+    "url": "https://shortcut.com/pricing"
+   },
+   {
+    "fact": "The Shortcut pricing page says paid plans include a 14-day free trial with no credit card required, and Free covers Kanban views, a Roadmap, Reports, Iterations and Docs.",
+    "url": "https://shortcut.com/pricing"
+   },
+   {
+    "fact": "The Shortcut privacy policy says the websites and platform are operated by Shortcut in the United States.",
+    "url": "https://shortcut.com/privacy"
+   }
+  ]
+ },
+ {
+  "slug": "bugzilla",
+  "name": "Bugzilla",
+  "status": "verified",
+  "drop_reason": "",
+  "site": "https://www.bugzilla.org/",
+  "company": "Zarro Boogs Corporation",
+  "hq": "",
+  "country": "United States",
+  "country_code": "US",
+  "what_it_is": "Open source, web-based defect tracking system that is installed on your own server and licensed under the Mozilla Public License 2.0.",
+  "platforms": "Web-based, installed on your own server; runs on Windows, Mac and Linux",
+  "pricing": "Free and open source under the Mozilla Public License 2.0.",
+  "pricing_model": "Open source",
+  "free_plan": "Open source",
+  "key_features": [
+   "Bug and defect tracking",
+   "Advanced search",
+   "Products and components",
+   "Milestones",
+   "Workflow management",
+   "Bug visibility and security controls",
+   "Custom fields"
+  ],
+  "notable": [
+   "Project managed by Zarro Boogs Corporation, a non-profit based in the United States",
+   "Latest stable release series is 5.2, with a 5.9.1 development snapshot",
+   "Homepage lists open source users including Mozilla, Red Hat, Linux Kernel and LibreOffice"
+  ],
+  "logo_hint": "",
+  "facts": [
+   {
+    "fact": "Bugzilla's about page describes Bugzilla as a web-based defect-tracking system that is free as in freedom and free as in price, and needs to be installed on your own server.",
+    "url": "https://www.bugzilla.org/about/"
+   },
+   {
+    "fact": "The Bugzilla about page says organizations turn to Bugzilla for workflow management, bug visibility control and custom fields, and that it is installable on Windows, Mac and Linux.",
+    "url": "https://www.bugzilla.org/about/"
+   },
+   {
+    "fact": "Bugzilla's download page says it is licensed under the Mozilla Public License 2.0, with the latest stable release series at 5.2 and a 5.9.1 development snapshot.",
+    "url": "https://www.bugzilla.org/download/"
+   },
+   {
+    "fact": "The Bugzilla about page says the project is managed by Zarro Boogs Corporation, a non-profit based in the United States founded in 2023, and that Bugzilla was first deployed publicly in 1998.",
+    "url": "https://www.bugzilla.org/about/"
+   },
+   {
+    "fact": "Bugzilla's homepage lists Advanced Search, Products and Components, and Milestones among its features.",
+    "url": "https://www.bugzilla.org/"
+   }
+  ]
+ },
+ {
+  "slug": "backlog",
+  "name": "Backlog",
+  "status": "verified",
+  "drop_reason": "",
+  "site": "https://backlog.com/",
+  "company": "Nulab",
+  "hq": "",
+  "country": "",
+  "country_code": "",
+  "what_it_is": "Project management and issue tracking tool from Nulab with bug tracking, built-in Git and SVN repositories, boards, Gantt charts and wikis.",
+  "platforms": "Web, iOS and Android apps; self-hosted option listed in the pricing comparison",
+  "pricing": "Free plan at $0 with 10 users, 1 project and 100 MB storage; Starter $35 per month for 30 users, Standard $100 per month and Premium $175 per month with unlimited users, Enterprise custom; flat pricing with no per-user fees and a 30-day free trial of paid plans.",
+  "pricing_model": "Flat monthly plans, no per-user fees",
+  "free_plan": "Free plan",
+  "key_features": [
+   "Issue and bug tracking",
+   "Kanban board",
+   "Gantt and burndown charts",
+   "Built-in Git and SVN",
+   "Custom fields and templates",
+   "AI Assistant",
+   "Email issue creation"
+  ],
+  "notable": [
+   "Homepage says it is trusted by over 4 million users worldwide",
+   "Pricing page says plans are flat priced with no per-user fees",
+   "Features page lists templates for bug reports and QA checklists"
+  ],
+  "logo_hint": "https://backlog.com/nuweb_assets/favicon.png",
+  "facts": [
+   {
+    "fact": "Backlog's homepage describes project management, issue tracking and team collaboration without per-user pricing, with built-in Git and SVN repositories and more than 4 million users worldwide.",
+    "url": "https://backlog.com/"
+   },
+   {
+    "fact": "Backlog's features page lists task hierarchy, custom fields, templates for bug reports and QA checklists, Kanban boards, Gantt charts and burndown charts.",
+    "url": "https://backlog.com/features/"
+   },
+   {
+    "fact": "Backlog's pricing page lists a Free plan at $0 with 10 users, 1 project and 100 MB storage, Starter at $35 per month for 30 users, Standard at $100 per month and Premium at $175 per month with unlimited users, plus custom Enterprise pricing.",
+    "url": "https://backlog.com/pricing/"
+   },
+   {
+    "fact": "The Backlog pricing FAQ says each plan has a flat price regardless of the number of users, annual billing saves 17%, and paid plans have a 30-day free trial with no credit card required.",
+    "url": "https://backlog.com/pricing/"
+   }
+  ]
+ }
+]

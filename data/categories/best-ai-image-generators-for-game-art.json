@@ -1,0 +1,603 @@
+{
+  "slug": "best-ai-image-generators-for-game-art",
+  "name": "AI image generators for game art",
+  "title": "Best AI Image Generators for Game Art in 2026",
+  "group": "Game development",
+  "hub": "games",
+  "published": "2026-12-16",
+  "reviewed": "2026-12-16",
+  "summary_line": "AI image generators for game art turn prompts, sketches and reference images into concept art, sprites, icons, textures and UI assets for game studios.",
+  "definition": "AI image generators for game art are services that turn text prompts, sketches or reference images into 2D and 3D production artwork: concept pieces, character designs, sprites, icons, textures, UI elements and marketing images. Some are built specifically for game studios with custom models trained on a project's own art, while general generators add style controls, vector export, character consistency tools and APIs that a studio can wire into its pipeline.",
+  "intro": "Game art has a particular set of jobs: matching an existing style guide, keeping a character recognizable from portrait to sprite, producing icons and UI pieces with readable lettering, and doing it across hundreds of small assets. A general-purpose image generator can make a striking concept, yet studios also need to know whether commercial rights cover a shipped game, whether a model can be trained on their own art, and how an API fits into tools like Blender or Photoshop. For this ranking we opened vendor homepages, pricing pages, license terms and API documentation for twelve generators, comparing published prices, free plan limits, model counts, editing and vector tools, licensing and deployment options. The order reflects how directly each serves a studio making game art.",
+  "criteria": [
+    {
+      "heading": "Custom models trained on your own art style",
+      "text": "Consistency across a game's assets matters more than one impressive image. Check whether a vendor lets a team train a model or style on its own concept art, character sheets and UI references. Scenario offers custom model training from the Pro plan at $45 per month. Leonardo.Ai sells personal AI models on paid tiers (10, 20 or 50) and team model training with team tokens. Krea offers style training, unlimited on Max and Business. Holding a house style saves art direction time."
+    },
+    {
+      "heading": "Assets that fit a game's production needs",
+      "text": "Concept paintings, sprite sheets, UI icons and 3D props are different jobs. Game-specific tools are clearest about them: Ludo.ai generates sprites, icons, UI and textures, Layer creates and rigs 3D assets among its 139 image and 48 3D models, and Scenario generates image, video, 3D and audio. Ideogram Vector makes editable SVG from a prompt or an image, Recraft is known for vector generation and reusable styles, and ChatGPT Images renders readable lettering and keeps a video game character coherent across iterations."
+    },
+    {
+      "heading": "Commercial rights and free plan limits",
+      "text": "Read the licensing fine print before an asset reaches a store page. Free tiers differ sharply. Recraft's FAQ says images made on its Free plan are owned by Recraft, publicly visible and not licensed for commercial use, while paid plans grant ownership and commercial rights. Playground attaches a world-wide, royalty free commercial license to every plan, including Free. Stability AI's Community License is free only for organizations under $1M in annual revenue, with an Enterprise license above that."
+    },
+    {
+      "heading": "How the generator plugs into your pipeline",
+      "text": "An asset tool earns its place when artwork moves into the rest of production. Programmatic routes differ: Scenario offers an MCP server, REST API and SDKs for TypeScript and Python; Layer pairs a REST API and TypeScript SDK with MCP access; Stability AI supports self-hosted deployment and a REST API; and Black Forest Labs publishes open weights, including FLUX 3 Image Klein for one consumer GPU. Krea ships plugins for Photoshop, Illustrator, Blender and Rhino, and Recraft integrates with Figma and Framer."
+    }
+  ],
+  "market_notes": [
+    "Of the twelve products here, nine show self-serve prices on the pages opened: Scenario, Ludo.ai, Leonardo.Ai, Black Forest Labs, Stability AI, Krea, ChatGPT Images, Runway and Playground. Ideogram publishes pay-as-you-go credit packs from $10 and a Plus plan with $24 in credits per month, Recraft's fetched pricing page did not display plan amounts, and Layer prices by usage without tier figures. Nine offer a free tier or free starting credits, while Layer, Black Forest Labs and Ideogram do not state one. Three vendors pitch game production directly: Scenario, Layer and Ludo.ai.",
+    "Buying splits three ways here. Subscription credits suit artists who work in a browser: Scenario bills from $15 per month, Leonardo.Ai from $12, Krea from $5 on yearly billing and Runway from $12. Pay-as-you-go and open-weight routes appeal to technical teams: Black Forest Labs charges per image from $0.008 for FLUX 3 Image Klein, and Stability AI offers self-hosted deployment and API credits at one cent. Free tiers differ: Recraft keeps ownership of free-plan images and bars commercial use, Playground licenses every plan royalty free for commercial use, and Stability's Community License stops at $1M in annual revenue."
+  ],
+  "how_to_choose": [
+    {
+      "title": "Match the model to the asset type you ship most",
+      "text": "Start with the assets that fill your backlog. If that is sprites, icons and UI, Ludo.ai builds those directly; if it is 3D props and characters, Layer covers 3D asset creation and rigging and Scenario generates 3D alongside images; if it is vector icons and logos, Ideogram Vector and Recraft are built for SVG output. For concept exploration and key art, Leonardo.Ai, Krea and ChatGPT Images iterate quickly. Choose one generator per asset class."
+    },
+    {
+      "title": "Test a style guide on free credits before you pay",
+      "text": "Load a character turnaround, a UI screenshot and two environment paintings from your game, then ask each trial to reproduce them in a new pose or scene. Scenario gives 50 free credits a day, Krea 100 units a day, Ludo.ai 30 generation credits, Runway 125 one-time credits and Leonardo.Ai a free tier with 150 fast tokens a day. Watch how each holds the palette, line weight and lettering, and whether the plan with the model or training you need fits the budget."
+    },
+    {
+      "title": "Settle licensing and pipeline access up front",
+      "text": "Confirm the commercial terms of the exact tier you will buy, because free plans vary from Recraft's non-commercial gallery to Playground's royalty free license on Free, and Stability AI's Community License depends on annual revenue. Then map the hand-off: does the tool offer an API, MCP access, plugins or self-hosting? Scenario, Layer, Recraft, Leonardo.Ai and Runway all publish APIs, Krea plugs into Blender and Photoshop, and Black Forest Labs and Stability AI let a studio run models on its own hardware."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the best AI image generator for game art in 2026?",
+      "a": "Scenario ranks first for most studios because it trains custom models on a team's own artwork and runs image, video, 3D and audio generation through workflows, from $15 to $75 per month with 50 free daily credits. Layer second suits teams wanting 139 image models, 48 3D models and rigging at $0 per seat. Ludo.ai third fits sprite, icon and UI work, with unlimited web app generation on Pro."
+    },
+    {
+      "q": "Which AI image generators are built specifically for game studios?",
+      "a": "Scenario, Layer and Ludo.ai sit closest to game production. Scenario trains models for production teams and names Scopely, Epic Games, Supercell and Tripledot Studios on its about page. Layer calls itself a creative AI platform for game studios, with image, video, 3D rigging, music, sound effects and voice cloning. Ludo.ai generates sprites, icons, UI, textures, music and 3D models. The other nine are broader tools art teams adapt."
+    },
+    {
+      "q": "Can I train an AI image generator on my studio's own art style?",
+      "a": "Yes, on several tools. Scenario lists custom model training from the Pro plan at $45 per month. Leonardo.Ai includes personal AI models on paid tiers (10, 20 or 50) and lets team plans train models using team tokens. Krea offers style training, with unlimited model training on Max and Business, which lists 2,000 images per LoRA. Ideogram sells a custom models API, and Black Forest Labs offers enterprises weight licensing and fine-tuning."
+    },
+    {
+      "q": "Which tools can produce vector, sprite or icon assets?",
+      "a": "Ideogram Vector creates scalable, editable SVG artwork from a prompt or an existing image, and Ideogram also lists an image-to-SVG tool and a character generator. Recraft has an AI Vector Generator and an AI Image Vectorizer. Ludo.ai generates sprites, icons and UI pieces directly. Playground offers SVG export for 20 credits, and Leonardo.Ai lists background removal. Start with Ideogram or Recraft for scalable icons, Ludo.ai for sprites."
+    },
+    {
+      "q": "Do free plans allow commercial use in a shipped game?",
+      "a": "It varies, so read the plan terms. Recraft says Free plan images are owned by Recraft, shown publicly and not licensed for commercial use, while paid plans grant ownership and commercial rights. Playground gives a world-wide, royalty free commercial license on Free, Pro and Pro Plus. Stability AI's Community License is free for organizations under $1M in annual revenue. Scenario's free tier gives 50 daily credits."
+    },
+    {
+      "q": "What does an AI image generator cost for game art?",
+      "a": "Self-serve plans start low: Scenario runs from $15 to $75 per month with 33 percent saved annually, Ludo.ai Indie is $15 monthly billed annually, Leonardo.Ai Essential is $12, Krea Basic is $9 monthly or $5 yearly, and Runway Standard is $12 billed annually. At scale, Black Forest Labs charges $0.008 per 768x768 FLUX 3 Image Klein image and Stability AI $0.01 per credit."
+    },
+    {
+      "q": "Can these tools run on studio hardware or inside our own tools?",
+      "a": "Several can. Black Forest Labs publishes open weights for FLUX 3 Image Klein, a 5.6B parameter model that runs on one consumer GPU, and offers self-hosted open weights. Stability AI sells a self-hosted license, a REST API and cloud partner deployment. For code pipelines, Layer offers REST API, TypeScript SDK and MCP, Scenario offers REST API, Python and TypeScript SDKs and MCP, and Recraft integrates with Figma and Framer."
+    }
+  ],
+  "related": [
+    "best-game-art-and-animation-software",
+    "best-ai-voice-generators-for-games",
+    "best-ai-npc-and-dialogue-platforms",
+    "best-no-code-game-makers",
+    "best-cloud-workstations-for-game-artists"
+  ],
+  "tools": [
+    {
+      "slug": "scenario",
+      "name": "Scenario",
+      "site": "https://www.scenario.com/",
+      "company": "",
+      "country": "",
+      "tagline": "Custom-trained AI art pipeline for game studios",
+      "best_for": "Studios with an established art style",
+      "pricing": "Free: 50 daily credits, no credit card required. Starter: $15/mo, 1,500 monthly credits, single user. Pro: $45/mo, 5,000 monthly credits, custom model training. Max: $75/mo, 10,000 monthly credits, workspace for up to 25 users. Enterprise: custom, contact sales. Annual billing saves 33%.",
+      "pricing_model": "Subscription",
+      "free_plan": "Free",
+      "platforms": "Web app; MCP and REST API with TypeScript and Python SDKs; integrations with Claude Code, Codex and Cursor",
+      "features": [
+        "Custom model training",
+        "Image, video, 3D and audio generation",
+        "Workflows and node canvas",
+        "Agents (Genie, Node Agent)",
+        "MCP and REST API",
+        "Skills"
+      ],
+      "summary": "The most complete game-art pipeline here, pairing custom models trained on a studio's own artwork with image, video and 3D generation, workflows and agent tools.",
+      "verdict": "Scenario fits the way a game studio works: define a visual style, train models on your own art, then run image, video, 3D and audio generation through shared workflows and agents. Starter costs $15, Pro $45 and Max $75 per month, with 33 percent saved annually; custom model training arrives on Pro. Its about page names Scopely, Epic Games, Supercell and Tripledot Studios; the free tier gives 50 daily credits. That earns first place for art teams protecting a style guide.",
+      "weaknesses": "Credit allowances run from 1,500 to 10,000 a month, so heavy iteration drains them quickly. Custom model training needs the $45 Pro plan, and single-user tiers leave larger teams looking at Max or sales.",
+      "wrong_for": "A solo developer who only needs a handful of sprites or icons a week should start with Ludo.ai or Leonardo.Ai's free tier before paying for a production pipeline.",
+      "sources": [
+        {
+          "fact": "Scenario is a creative AI platform for production teams that trains models on a team's own art and runs image, video, 3D and audio through workflows and agents.",
+          "url": "https://www.scenario.com/"
+        },
+        {
+          "fact": "Scenario's paid plans are Starter at $15 per month, Pro at $45 per month and Max at $75 per month, with Enterprise on custom pricing and annual billing saving 33 percent.",
+          "url": "https://www.scenario.com/pricing"
+        },
+        {
+          "fact": "Scenario offers 50 free daily credits with no credit card required.",
+          "url": "https://www.scenario.com/pricing"
+        },
+        {
+          "fact": "The Scenario about page names Scopely, Epic Games, Supercell and Tripledot Studios as studios whose creative pipelines it powers.",
+          "url": "https://www.scenario.com/about"
+        }
+      ]
+    },
+    {
+      "slug": "layer",
+      "name": "Layer",
+      "site": "https://layer.ai/",
+      "company": "",
+      "country": "",
+      "tagline": "Multi-model asset generation for game studios",
+      "best_for": "Studios needing 3D and many models",
+      "pricing": "Usage-based with unlimited members at $0 per seat; customers pay for what they create. The pricing page links to a calculator and to sales, and tier amounts were not in the opened text.",
+      "pricing_model": "Usage-based",
+      "free_plan": "Unknown",
+      "platforms": "Web app; REST API, TypeScript SDK and MCP for Claude, Claude Code and other agents",
+      "features": [
+        "Image generation and editing",
+        "Video generation and lip sync",
+        "3D asset creation and rigging",
+        "Music and sound effects",
+        "Voice cloning",
+        "REST API, SDK and MCP"
+      ],
+      "summary": "A game-studio platform placing 139 image models, 174 video models and 48 3D models in one workspace, with 3D rigging and no seat fee for unlimited members.",
+      "verdict": "Layer's draw is breadth: one workspace reaches 139 image models, 174 video models and 48 3D models, alongside image and video editing, lip sync, music, sound effects and voice cloning. It adds 3D asset creation and rigging. Pricing is usage-based with unlimited members at $0 per seat, so a team shares the account and pays for what it creates, though tier amounts sit behind a calculator or sales. Founded in July 2023 in San Francisco, it says 400+ studios use it.",
+      "weaknesses": "The opened text publishes no tier amounts, so budgeting means running the calculator or contacting sales. No free tier is stated, and usage-based billing is harder to forecast than a flat monthly plan.",
+      "wrong_for": "A team whose work stays in 2D, or one that wants fixed monthly credits and a free daily allowance, should look at Scenario or Ludo.ai first.",
+      "sources": [
+        {
+          "fact": "Layer is a creative AI platform for game studios that generates image, video, 3D, audio and playable assets.",
+          "url": "https://layer.ai/about"
+        },
+        {
+          "fact": "Layer was founded in July 2023 in San Francisco and is used by 400+ studios, according to its about page.",
+          "url": "https://layer.ai/about"
+        },
+        {
+          "fact": "Layer pricing is usage-based with unlimited members at $0 per seat, so customers pay for what they create.",
+          "url": "https://layer.ai/pricing"
+        },
+        {
+          "fact": "Layer lists 139 image models, 174 video models and 48 3D models on its homepage, and offers REST API, SDK and MCP access.",
+          "url": "https://layer.ai/"
+        }
+      ]
+    },
+    {
+      "slug": "ludo-ai",
+      "name": "Ludo.ai",
+      "site": "https://ludo.ai/",
+      "company": "",
+      "country": "",
+      "tagline": "AI game asset generator for sprites and UI",
+      "best_for": "Sprites, icons, UI and 2D assets",
+      "pricing": "Indie: $15/mo paid annually ($180 per year), 3,000 credits per year, 1 seat. Pro: $35/mo paid annually ($420 per year), 12,000 credits per year, unlimited image generation in the web app. Studio: $300/mo paid annually ($3,600 per year), 120,000 credits per year, 10 seats. Enterprise: contact sales. Start free with 30 generation credits.",
+      "pricing_model": "Subscription",
+      "free_plan": "Free trial",
+      "platforms": "Web app; API, MCP and CLI access",
+      "features": [
+        "Sprite generation",
+        "2D assets and styles",
+        "Image editor",
+        "Audio generation",
+        "3D assets",
+        "API, MCP and CLI access"
+      ],
+      "summary": "The most game-specific generator here: sprites, icons, UI, textures and 2D asset styles built for engines, with a 30-credit free start and plans from $15.",
+      "verdict": "Ludo.ai output is ready to drop into an engine rather than pin on a mood board. It generates sprites, icons, UI, textures, 2D assets in consistent styles, music, 3D models and video, and ships an image editor to tidy results. Indie costs $15 per month billed annually ($180 a year) for 3,000 yearly credits, Pro costs $35 per month billed annually and adds unlimited image generation in the web app, and Studio reaches 10 seats. API, MCP and CLI calls draw from that balance too.",
+      "weaknesses": "API, MCP and CLI calls always consume credits even on plans with unlimited web app generation. Studio, $300 per month paid annually, is a steep step from Pro for a small team.",
+      "wrong_for": "Studios that need custom models trained on their own concept art or 3D rigging should compare Scenario and Layer, which go deeper on those tasks.",
+      "sources": [
+        {
+          "fact": "Ludo.ai generates production-ready game assets, including sprites, icons, UI, textures, music, 3D and video, ready to drop into an engine.",
+          "url": "https://ludo.ai/"
+        },
+        {
+          "fact": "Ludo.ai lists an Indie plan at $15 per month paid annually, a Pro plan at $35 per month paid annually and a Studio plan at $300 per month paid annually.",
+          "url": "https://ludo.ai/pricing"
+        },
+        {
+          "fact": "On Ludo.ai, every API, MCP or CLI call, image generation included, draws from the monthly credit balance; unlimited generation applies to the web app only.",
+          "url": "https://ludo.ai/pricing"
+        },
+        {
+          "fact": "Ludo.ai offers a free start with 30 generation credits.",
+          "url": "https://ludo.ai/"
+        }
+      ]
+    },
+    {
+      "slug": "leonardo-ai",
+      "name": "Leonardo.Ai",
+      "site": "https://leonardo.ai/",
+      "company": "Leonardo.Ai",
+      "country": "",
+      "tagline": "Large image studio with custom models and API",
+      "best_for": "Concept art and consistent characters",
+      "pricing": "Free: $0/mo, 150 fast tokens per day. Essential: $12/mo, 8,500 fast tokens per month. Premium: $30/mo, 25,000 fast tokens per month. Ultimate: $60/mo, 60,000 fast tokens per month. Teams: Starter $24 per seat per month (25,000 fast tokens per seat), Growth $48 per seat per month (60,000 per seat). API: pay as you go, custom for higher volume. Yearly billing saves up to 20%.",
+      "pricing_model": "Subscription and usage-based",
+      "free_plan": "Free",
+      "platforms": "Web app; developer API; mobile app listed on Google Play",
+      "features": [
+        "Text-to-image",
+        "Image-to-image",
+        "Omni Editing",
+        "Consistent characters and styles",
+        "Custom AI models",
+        "Blueprints"
+      ],
+      "summary": "A broad image studio with 80+ models on paid plans, custom AI models, in-image editing and character consistency tools, starting with a free daily token allowance.",
+      "verdict": "Leonardo.Ai covers a concept artist's daily work: text-to-image, image-to-image, Omni Editing, background removal, image guidance, consistent characters and styles, upscaling and Blueprints templates. Paid plans advertise 80+ models and personal AI models, team plans add model training with team tokens, and unlimited relaxed image generation on selected models starts at Premium. Plans run: Free with 150 fast tokens daily, Essential $12, Premium $30, Ultimate $60, team seats at $24 or $48, and an API billed on usage.",
+      "weaknesses": "Tokens, not images, are the unit, so cost varies with model and settings; unlimited relaxed generation applies only to selected models and can slow at busy times. The API is billed separately, and the top models sit on higher tiers.",
+      "wrong_for": "Teams wanting sprites, UI kits and engine-ready 2D assets out of the box should inspect Ludo.ai; studios protecting a strict house style may prefer Scenario.",
+      "sources": [
+        {
+          "fact": "Leonardo.Ai describes itself as a creator-first generative AI platform for images and video, with text-to-image, image-to-image, editing, upscaling and custom models.",
+          "url": "https://leonardo.ai/"
+        },
+        {
+          "fact": "Leonardo's AI image generator page lists Text-to-Image, Image-to-Image, Omni Editing, Background Removal, Image Guidance, Consistent Characters and Styles, Upscaling and Blueprints.",
+          "url": "https://leonardo.ai/ai-image-generator"
+        },
+        {
+          "fact": "Leonardo's pricing page lists a Free tier with 150 fast tokens per day, Essential at $12 per month, Premium at $30 per month, Ultimate at $60 per month, team plans from $24 per seat per month, and API pay as you go.",
+          "url": "https://leonardo.ai/pricing"
+        },
+        {
+          "fact": "Paid Leonardo plans list 80+ models, personal AI models (10, 20 or 50 depending on the plan) and unlimited relaxed image generation on selected models from Premium upward.",
+          "url": "https://leonardo.ai/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "ideogram",
+      "name": "Ideogram",
+      "site": "https://ideogram.ai/",
+      "company": "Ideogram AI",
+      "country": "Canada",
+      "tagline": "Image generator with legible text and SVG output",
+      "best_for": "UI lettering, logos and vector assets",
+      "pricing": "Pay as you go from $10 in credits at 1 cent a credit, with credit packs from $10 to $1,000 that roll over and stay good for a full year; a Plus plan is listed with $24 in credits per month and yearly billing saves up to 20%. Amounts for other subscription tiers were not in the fetched page text; Teams and Enterprise go through sales.",
+      "pricing_model": "Subscription and pay as you go",
+      "free_plan": "Unknown",
+      "platforms": "Web app; API; MCP and CLI; Adobe Illustrator plugin; ChatGPT and Claude integrations; open weights for Ideogram 4.6 Dev",
+      "features": [
+        "Text rendering",
+        "Ideogram 4.6 generation and editing",
+        "Ideogram Vector SVG output",
+        "AI character generator",
+        "Precise Edit",
+        "Image to SVG"
+      ],
+      "summary": "The text and vector specialist: legible lettering, native SVG output, a character generator and Precise Edit, backed by an API, MCP and open weights for Ideogram 4.6 Dev.",
+      "verdict": "Where a game needs words to be right, Ideogram stands apart. The platform is built for prompt fidelity and readable text, with a logo generator, a character generator, Precise Edit, background removal and vector output. Ideogram Vector, released October 22, 2026, makes editable SVG from a prompt or an image. Ideogram 4.6, released November 19, 2026, outputs up to 4K, and 4.6 Dev carries open weights. Pay-as-you-go credits start at $10 (one cent each), plus a Plus plan at $24 in credits per month.",
+      "weaknesses": "The fetched pricing page lists credit packs and a Plus plan but not the full subscription ladder, so a team cannot compare every tier from that page. No free tier is stated, and enterprise licensing runs through sales.",
+      "wrong_for": "A studio that wants a predictable monthly price with unlimited web generation on a mid tier should compare Ludo.ai Pro or Leonardo.Ai; teams needing 3D should look at Layer.",
+      "sources": [
+        {
+          "fact": "Ideogram is a generative media platform for AI image generation and editing, built for prompt fidelity, readable text and reliable editing.",
+          "url": "https://ideogram.ai/"
+        },
+        {
+          "fact": "Ideogram was founded in 2023 by researchers from Google Brain and the University of Toronto and is headquartered in Toronto with an office in San Francisco.",
+          "url": "https://about.ideogram.ai/about"
+        },
+        {
+          "fact": "Ideogram's model release history lists Ideogram 4.6 (November 19, 2026, output up to 4K), Ideogram Vector (October 22, 2026, editable SVG from a prompt or an existing image) and Ideogram 4.0, its first open-weight model.",
+          "url": "https://about.ideogram.ai/about"
+        },
+        {
+          "fact": "Ideogram's pricing page shows credit packs from $10 to $1,000 whose unused credits roll over and stay good for a full year, and a Plus plan with $24 in credits per month.",
+          "url": "https://ideogram.ai/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "black-forest-labs",
+      "name": "Black Forest Labs",
+      "site": "https://bfl.ai/",
+      "company": "BFL GmbH",
+      "country": "Germany",
+      "tagline": "FLUX image models with API and open weights",
+      "best_for": "Cost-per-image API use and self-hosting",
+      "pricing": "Pay as you go with no subscriptions or seat fees. FLUX 3.1 Image Fast: $0.015 per 1K image (shown 50% off at $0.0075 until December 17). FLUX 3.1 Image Quality: $0.03 per 1K image (50% off until December 17). FLUX 3 Image Klein: $0.008 per 768x768 image. FLUX 3 Image: $0.041 per 768x768 image. Enterprise agreements from 200K generations per month.",
+      "pricing_model": "Pay as you go",
+      "free_plan": "Unknown",
+      "platforms": "FLUX Studio web app; FLUX API; open weights (self-hosted); ComfyUI",
+      "features": [
+        "FLUX 3.1 Image Fast and Quality",
+        "FLUX 3 Image Klein open weights",
+        "Text-to-image and image editing",
+        "Multi-reference composition",
+        "Bounding box control",
+        "Self-hosted open weights"
+      ],
+      "summary": "The lab behind FLUX, selling images from $0.008 and publishing open weights (Klein, 5.6B parameters) that run on a single consumer GPU, with no seat fees.",
+      "verdict": "Black Forest Labs builds the FLUX family and sells it three ways: in FLUX Studio, through the FLUX API, or as open weights. FLUX 3 Image Klein has 5.6B parameters, fits one consumer GPU and handles image editing, text-to-image and multi-reference composition. Rates start at $0.008 per 768x768 Klein image and $0.015 per 1K FLUX 3.1 Image Fast image. BFL GmbH is based in Freiburg, Germany, and enterprises can license weights and fine-tune on their own data.",
+      "weaknesses": "There is no free tier in the opened pricing text, only pay-as-you-go rates. FLUX Studio offers fewer hand-holding workflow features than a full asset platform, and enterprise licensing requires a sales conversation.",
+      "wrong_for": "An art team that wants a browser workspace with templates, sprite pipelines and plan pricing should use Scenario, Ludo.ai or Leonardo.Ai rather than a raw model API.",
+      "sources": [
+        {
+          "fact": "Black Forest Labs builds FLUX image and video models for creators through FLUX Studio and the API, and for enterprises through weight licensing and fine-tuning.",
+          "url": "https://bfl.ai/"
+        },
+        {
+          "fact": "Black Forest Labs' pricing page says pay as you go with no subscriptions or seat fees, listing FLUX 3.1 Image Fast at $0.015 per 1K image and FLUX 3.1 Image Quality at $0.03 per 1K image, with 50 percent discounts shown until December 17.",
+          "url": "https://bfl.ai/pricing"
+        },
+        {
+          "fact": "Black Forest Labs' pricing page lists FLUX 3 Image Klein from $0.008 per 768x768 image and FLUX 3 Image from $0.041 per 768x768 image.",
+          "url": "https://bfl.ai/pricing"
+        },
+        {
+          "fact": "FLUX 3 Image Klein is an open-weights model with 5.6B parameters that runs on a single consumer GPU, handles image editing, text-to-image and multi-reference composition, and has API output up to 4K.",
+          "url": "https://bfl.ai/models/flux-3-image-klein"
+        }
+      ]
+    },
+    {
+      "slug": "stability-ai",
+      "name": "Stability AI",
+      "site": "https://stability.ai/",
+      "company": "Stability AI Ltd",
+      "country": "",
+      "tagline": "Stable Diffusion models with self-hosting and API",
+      "best_for": "Self-hosted generation with an open license",
+      "pricing": "Community License is free for researchers, developers, small businesses and creators with less than $1M in annual revenue; the Enterprise license is custom priced for organizations above $1M. Stability API credits cost $0.01 each with 25 free credits at signup: Stable Image Ultra 8 credits, SD3.5 Large 6.5 credits and Stable Image Core 3 credits per generation.",
+      "pricing_model": "License plus usage-based API credits",
+      "free_plan": "Free",
+      "platforms": "Self-hosted deployment; REST API (Stable Image and Stable Audio); cloud partners; Brand Studio web app",
+      "features": [
+        "Stable Diffusion 3.5 Large, Turbo and Medium",
+        "SDXL and SDXL Turbo",
+        "Inpainting and outpainting",
+        "Background removal and relighting",
+        "Upscaling",
+        "Stable Image REST API"
+      ],
+      "summary": "Stable Diffusion 3.5 and SDXL with inpainting, outpainting and upscaling tools, a free community license under $1M revenue, self-hosting and an API at one cent per credit.",
+      "verdict": "Stability AI suits studios that want to own the stack. Its Stable Diffusion 3.5 family spans Large, Turbo and Medium, with editing tools for erase, inpaint, outpaint, relighting and upscaling. A Community License is free below $1M in annual revenue; larger companies negotiate an Enterprise license. Deployment can be self-hosted, via the REST API at $0.01 per credit, through cloud partners or Brand Studio. Its models have been downloaded more than 350 million times since August 2022.",
+      "weaknesses": "The Community License pivots on revenue: once a studio passes $1M a year it needs a custom-priced Enterprise license. The API documentation opened centers on Stable Audio and older Stable Image endpoints, so newer models need a closer look.",
+      "wrong_for": "Teams that prefer a managed, game-specific web pipeline with workflow tools and custom model training from $45 per month should put Scenario or Layer first.",
+      "sources": [
+        {
+          "fact": "Stability AI's image page presents Stable Diffusion 3.5 in Large, Turbo and Medium sizes plus SDXL and SDXL Turbo, with editing tools for erase, inpaint, outpaint, background removal, search and replace, relighting and upscaling.",
+          "url": "https://stability.ai/stable-image"
+        },
+        {
+          "fact": "Stability AI's license page says the Community License is free for researchers, developers, small businesses and creators with less than $1M in annual revenue and covers the Stable Diffusion 3.5 suite, SDXL Turbo and Stable Fast 3D, while the Enterprise license is custom priced.",
+          "url": "https://stability.ai/license"
+        },
+        {
+          "fact": "Stability's API documentation index says 1 credit equals $0.01, new accounts get 25 free credits, and image endpoints cost 8 credits for Stable Image Ultra, 6.5 credits for SD3.5 Large and 3 credits for Stable Image Core.",
+          "url": "https://platform.stability.ai/llms.txt"
+        },
+        {
+          "fact": "Stability AI's company page says Stable Diffusion was released in August 2022 and its models have been downloaded more than 350 million times.",
+          "url": "https://stability.ai/company"
+        }
+      ]
+    },
+    {
+      "slug": "krea",
+      "name": "Krea",
+      "site": "https://www.krea.ai/",
+      "company": "Krea",
+      "country": "",
+      "tagline": "Realtime AI image studio with style training",
+      "best_for": "Realtime ideation and style training",
+      "pricing": "Free: $0/mo with 100 units per day. Basic: $9/mo ($5/mo billed yearly), 5,000 units per month. Pro: $35/mo ($21/mo billed yearly), 20,000 units per month. Max: $105/mo ($63/mo billed yearly), 60,000 units per month. Business: $200/mo ($160/mo billed yearly), 80,000 units per month. Enterprise: custom pricing.",
+      "pricing_model": "Subscription",
+      "free_plan": "Free",
+      "platforms": "Web app; API and MCP; plugins for Photoshop, After Effects, Illustrator, Premiere Pro, DaVinci Resolve, Blender, Rhino and ChatGPT",
+      "features": [
+        "Krea 3 image model",
+        "Realtime canvas",
+        "Image editor with words",
+        "Style training",
+        "Upscaler up to 22K",
+        "3D objects from text or images"
+      ],
+      "summary": "A free-to-start studio built for speed: Krea 3, a realtime canvas, style training, 22K upscaling and 3D objects, with plugins that bring generation into Blender and Photoshop.",
+      "verdict": "Krea leans into live exploration. The realtime canvas renders as an artist draws, the image editor changes pictures with words, and the Krea 3 model sits beside other providers' models. Style training teaches Krea a look; Max and Business list unlimited model training. An upscaler goes to 22K, 3D objects come from text or images, and plugins reach Photoshop, Illustrator, Blender, Rhino and ChatGPT. Pricing opens free with 100 units per day, then Basic at $9 monthly ($5 yearly), Pro at $35 ($21) and Max at $105 ($63).",
+      "weaknesses": "Units are shared across image, video and other models, and the pricing page lists only limited training on Free, Basic and Pro. The cheaper yearly rates undercut monthly billing substantially, so month-to-month testing costs more.",
+      "wrong_for": "A studio that needs a documented sprite pipeline, engine-ready 2D assets or credit-based automation should lean toward Ludo.ai, Scenario or Layer instead.",
+      "sources": [
+        {
+          "fact": "Krea describes itself as a free AI video and image studio for pros, with an image generator, video generator, upscaler, API and MCP.",
+          "url": "https://www.krea.ai/"
+        },
+        {
+          "fact": "Krea's site lists Krea 3 as its most advanced image model alongside an image editor that edits with words, a realtime canvas, an upscaler for images and video up to 22K, 3D objects from text or images, and style training.",
+          "url": "https://www.krea.ai/pricing"
+        },
+        {
+          "fact": "Krea's pricing page lists Free at $0 per month with 100 units per day, Basic at $9 per month ($5 yearly) with 5,000 units per month, Pro at $35 ($21 yearly) with 20,000 units and Max at $105 ($63 yearly) with 60,000 units.",
+          "url": "https://www.krea.ai/pricing"
+        },
+        {
+          "fact": "Krea's pricing page says it is trusted by 40M+ creators, enterprises, agencies and studios, and lists plugins for Photoshop, After Effects, Illustrator, Premiere Pro, DaVinci Resolve, Blender, Rhino and ChatGPT.",
+          "url": "https://www.krea.ai/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "recraft",
+      "name": "Recraft",
+      "site": "https://www.recraft.ai/",
+      "company": "Recraft",
+      "country": "",
+      "tagline": "Design-focused generator with editable vector output",
+      "best_for": "Icons, vectors and consistent design styles",
+      "pricing": "Pricing page shows monthly and annual billing (annual saves 20 percent), subscription credits that reset each billing cycle and top-up credits that never expire; plan amounts were not present in the fetched page text. Images on the Free plan are owned by Recraft and not licensed for commercial use; paid plans grant full ownership and commercial rights. API usage is billed separately in prepaid API Units.",
+      "pricing_model": "Subscription and prepaid API units",
+      "free_plan": "Free",
+      "platforms": "Web app (Recraft Studio); API and MCP; integrations for Figma, Framer, Chrome, Google Docs and Google Slides",
+      "features": [
+        "AI image generator",
+        "AI vector generator",
+        "Image vectorizer",
+        "Custom styles from reference images",
+        "AI photo editor",
+        "Background remover"
+      ],
+      "summary": "A designer's generator where editable vectors, reusable styles made from a few reference images and a broad editing kit matter more than model count; its free plan is non-commercial.",
+      "verdict": "Recraft aims at graphic work that has to be edited afterwards. Its studio combines image generation, vector generation, vectorizing, a photo editor, mockups, upscaling and background removal, and builds a custom style by dropping in reference images. The API adds 100+ styles and integrations for Figma, Framer, Chrome and Google Docs. The catch is the free plan: images belong to Recraft, appear publicly and carry no commercial license. Paid plans grant ownership and commercial rights; annual billing saves 20 percent, and plan amounts were not in the page text.",
+      "weaknesses": "Free plan output is owned by Recraft, publicly visible and barred from commercial use, so shipped assets need a paid plan. The fetched pricing page does not show plan amounts, and API units are prepaid separately.",
+      "wrong_for": "A team that wants monthly prices spelled out and a free trial on day one should compare Leonardo.Ai or Krea before committing to Recraft.",
+      "sources": [
+        {
+          "fact": "Recraft describes its models as tastefully crafted AI image models with art direction, editable vector generation, and consistent styles created by dropping in reference images.",
+          "url": "https://www.recraft.ai/"
+        },
+        {
+          "fact": "Recraft's pricing FAQ says images generated on the Free plan are owned by Recraft, publicly visible in the community gallery and not licensed for commercial use, while paid plans grant full ownership and commercial rights.",
+          "url": "https://www.recraft.ai/pricing"
+        },
+        {
+          "fact": "Recraft's pricing page offers monthly or annual billing (annual saves 20 percent), subscription credits that do not roll over and top-up credits that never expire, with API usage billed separately in prepaid API Units.",
+          "url": "https://www.recraft.ai/pricing"
+        },
+        {
+          "fact": "Recraft's API page says its API generates, edits and scales images and vectors, offers 100+ styles for consistent visual systems, and lists integrations for Figma, Framer, Chrome, Google Docs and Google Slides.",
+          "url": "https://www.recraft.ai/api"
+        }
+      ]
+    },
+    {
+      "slug": "chatgpt-images",
+      "name": "ChatGPT Images",
+      "site": "https://openai.com/",
+      "company": "OpenAI",
+      "country": "",
+      "tagline": "ChatGPT's built-in generator for text-heavy images",
+      "best_for": "Fast concept iterations and UI mockups",
+      "pricing": "Included in ChatGPT plans: Free €0/mo with limited image creation, Go €8/mo with more image creation, Plus €23/mo with more complex and accurate image creation, Pro from €103/mo with faster image creation. The Go plan may include ads.",
+      "pricing_model": "Subscription",
+      "free_plan": "Free",
+      "platforms": "ChatGPT on web, iOS and Android",
+      "features": [
+        "Text rendering in images",
+        "Multi-turn refinement",
+        "Character consistency across iterations",
+        "In-context learning from uploaded images",
+        "Detailed prompt following",
+        "Photorealism and style control"
+      ],
+      "summary": "Image generation inside ChatGPT, strong at lettering and refining a design through conversation, with the 4o page using a video game character as its consistency example.",
+      "verdict": "ChatGPT Images is less a production pipeline than a fast sketchpad with good language understanding. Its 4o generation page highlights accurate text rendering, precise prompt following, handling 10 to 20 objects in a prompt, learning from uploaded images and refining an image through conversation; the example given is a video game character whose look stays coherent across iterations. All four ChatGPT tiers include image creation, rising from limited on Free (€0) through Go (€8) and Plus (€23) to Pro (from €103) with faster image creation.",
+      "weaknesses": "Image creation is capped or shaped by the ChatGPT plan, with Free described as limited and no per-image API pricing published. There are no custom models, vector export or asset workflow tools, and prices are shown in euros.",
+      "wrong_for": "A studio that needs style-trained models, sprites, vectors or engine pipelines should choose Scenario, Ludo.ai, Leonardo.Ai or Ideogram; ChatGPT is best for early concepts.",
+      "sources": [
+        {
+          "fact": "OpenAI's 4o image generation page says the model excels at accurately rendering text, following prompts precisely and using chat context plus uploaded images, and points to ChatGPT Images 2.5 as the current image experience.",
+          "url": "https://openai.com/index/introducing-4o-image-generation/"
+        },
+        {
+          "fact": "OpenAI's 4o image generation page says images can be refined through natural conversation, giving the example of a video game character whose appearance stays coherent across multiple iterations.",
+          "url": "https://openai.com/index/introducing-4o-image-generation/"
+        },
+        {
+          "fact": "OpenAI's 4o image generation page says the model can handle up to 10 to 20 different objects in a prompt and can analyze and learn from user-uploaded images.",
+          "url": "https://openai.com/index/introducing-4o-image-generation/"
+        },
+        {
+          "fact": "ChatGPT's pricing page lists Free at €0 per month with limited image creation, Go at €8 per month with more image creation, Plus at €23 per month with more complex and accurate image creation, and Pro from €103 per month with faster image creation.",
+          "url": "https://openai.com/chatgpt/pricing/"
+        }
+      ]
+    },
+    {
+      "slug": "runway",
+      "name": "Runway",
+      "site": "https://runwayml.com/",
+      "company": "Runway",
+      "country": "",
+      "tagline": "Video-first AI media platform with image tools",
+      "best_for": "Image work beside video and motion",
+      "pricing": "Free: $0/mo with 125 one-time credits. Standard: $15/mo or $12/mo billed annually, 625 credits per month (78 Gen-4 Images at 1080p). Pro: $35/mo or $28/mo billed annually, 2,250 credits (281 Gen-4 Images). Max: $95/mo or $76/mo billed annually, 9,500 credits (1,187 Gen-4 Images). Team, Enterprise and API plans are listed separately.",
+      "pricing_model": "Subscription credits",
+      "free_plan": "Free",
+      "platforms": "Web app; iOS and Android apps; developer platform and API; MCP; ChatGPT plugin",
+      "features": [
+        "Text to image",
+        "Edit with natural language",
+        "Expand images",
+        "Upscale",
+        "Model Router",
+        "Characters"
+      ],
+      "summary": "A video-first platform whose text-to-image, natural-language editing and image expansion tools suit stills beside motion work, though credits go quickly on images alone.",
+      "verdict": "Runway is best understood as an AI media workspace where images share the stage with video. From a prompt it generates video or still images, expands images past the frame, edits a shot by describing the change and upscales footage. The homepage lists Gaming and interactive among the industries it serves. Credits cover everything: Standard costs $12 monthly on annual billing ($15 monthly) for 625 credits, or 78 Gen-4 images at 1080p; Pro gives 2,250 credits, Max 9,500, and Free 125 one-time credits.",
+      "weaknesses": "Credits are shared across video and image models, and 625 credits buy only 78 Gen-4 images at 1080p on the Standard plan. The free tier is a one-time 125 credits rather than a recurring allowance.",
+      "wrong_for": "An art department generating hundreds of sprites, icons or style variations a month should use Ludo.ai, Scenario or Black Forest Labs' pay-per-image API instead.",
+      "sources": [
+        {
+          "fact": "Runway's homepage describes an all-in-one cloud creative platform to generate and edit video, images and audio, including text to image and editing an image by describing the change.",
+          "url": "https://runwayml.com/"
+        },
+        {
+          "fact": "Runway's pricing page lists Free with 125 one-time credits, Standard at $12 per month billed annually ($15 monthly) with 625 credits per month, Pro at $28 annually ($35 monthly) with 2,250 credits and Max at $76 annually ($95 monthly) with 9,500 credits.",
+          "url": "https://runwayml.com/pricing"
+        },
+        {
+          "fact": "Runway's pricing page equates 625 monthly credits to 78 Gen-4 Images at 1080p and 2,250 credits to 281 Gen-4 Images.",
+          "url": "https://runwayml.com/pricing"
+        },
+        {
+          "fact": "Runway's homepage lists Gaming and interactive among the industries it serves and shows apps for iPhone and Android.",
+          "url": "https://runwayml.com/"
+        }
+      ]
+    },
+    {
+      "slug": "playground",
+      "name": "Playground",
+      "site": "https://playground.com/",
+      "company": "Playground AI",
+      "country": "",
+      "tagline": "AI design studio bundling images, templates and models",
+      "best_for": "Stickers, logos and commercial-safe trials",
+      "pricing": "Free: $0 with 6 monthly credits and up to 5 Playground v3 images every 3 hours. Pro: $15/mo or $12/mo billed annually ($144/yr) with 1,500 monthly credits and up to 75 Playground v3 images every 3 hours. Pro Plus: $45/mo or $36/mo billed annually ($432/yr) with 6,000 monthly credits, unlimited Playground v3 images and API access. Credit packs: $8 for 800 credits.",
+      "pricing_model": "Subscription",
+      "free_plan": "Free",
+      "platforms": "Web app; iOS app; API for select partners",
+      "features": [
+        "Playground v3 image model",
+        "GPT Image 2 and 2.5",
+        "Nano Banana Pro",
+        "Templates across 24 categories",
+        "Background removal and upscaling",
+        "SVG export"
+      ],
+      "summary": "A design-led studio for stickers, merchandise, posters and social graphics that bundles several leading image models and gives every plan a commercial license.",
+      "verdict": "Playground is aimed at creators making stickers, merchandise, posters and social graphics, and that toolkit suits game logos, promo stickers and store art more than sprite sheets. Its studio bundles Playground v3 with GPT Image 2 and 2.5, Nano Banana Pro and Seedream, plus templates and editing up to 4K. Every plan, Free included, has a world-wide royalty free commercial license. Free allows 5 Playground v3 images every 3 hours and 6 monthly credits, Pro costs $12 per month billed annually ($15 monthly), Pro Plus $36 ($45 monthly).",
+      "weaknesses": "Free credits are thin at 6 per month and Playground v3 runs on a 3-hour window of 5 images. The template focus leaves no custom model training or engine workflow, and API access is limited to select partners.",
+      "wrong_for": "A studio producing sprites, textures or characters to a fixed art direction should look at Ludo.ai, Scenario or Layer rather than a general design studio.",
+      "sources": [
+        {
+          "fact": "Playground's homepage calls it an AI design studio for stickers, merchandise, posters, logos and social graphics, built on GPT Image 2, Nano Banana Pro, Seedream and its own Playground v3 model.",
+          "url": "https://playground.com/"
+        },
+        {
+          "fact": "Playground's homepage says it is trusted by 13m+ creators in 120 countries and offers thousands of templates across 24 categories.",
+          "url": "https://playground.com/"
+        },
+        {
+          "fact": "Playground's pricing page lists Free with 6 monthly credits and up to 5 Playground v3 images every 3 hours, Pro at $12 per month billed annually ($15 monthly) with 1,500 credits, and Pro Plus at $36 per month billed annually ($45 monthly) with 6,000 credits and unlimited Playground v3 images.",
+          "url": "https://playground.com/pricing"
+        },
+        {
+          "fact": "Playground's pricing page lists commercial use with a world-wide, royalty free license on Free, Pro and Pro Plus, and says credit packs cost $8 for 800 credits.",
+          "url": "https://playground.com/pricing"
+        }
+      ]
+    }
+  ]
+}

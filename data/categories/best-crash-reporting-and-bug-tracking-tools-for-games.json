@@ -1,0 +1,685 @@
+{
+  "slug": "best-crash-reporting-and-bug-tracking-tools-for-games",
+  "name": "Crash reporting and bug tracking tools for games",
+  "title": "Best Crash Reporting and Bug Tracking Tools for Games in 2026",
+  "group": "Game development",
+  "hub": "games",
+  "published": "2026-12-16",
+  "reviewed": "2026-12-16",
+  "summary_line": "Game studios compared on engine and console crash reporting, published pricing, free tiers and the bug trackers that hold triage work.",
+  "definition": "Crash reporting and bug tracking tools for games cover two layers of the same quality loop. Crash reporting SDKs capture exceptions, native dumps, hangs and out-of-memory events from players' builds, symbolicate them against uploaded debug files and group them into distinct issues. Bug trackers then hold those issues, assign owners and track fixes. In a game studio both layers matter because defects surface on thousands of hardware, driver and console combinations that no test lab can fully reproduce.",
+  "intro": "A studio finishing a game faces a practical problem: the first crashes arrive from machines nobody on the team owns, often on a Friday night after a build goes to storefronts or console certification. The fix depends on getting readable stack traces back from those players and routing them to the people who can patch the build. This ranking separates crash and error reporting services from the issue trackers that store triage work, then weighs engine support, console coverage, published prices, free tiers and tracker integrations. Each entry draws on vendor homepages, product and engine pages, pricing pages and about pages opened for this review; where a vendor shows no price or returns an error on its pricing link, the entry says so.",
+  "criteria": [
+    {
+      "heading": "Engine and console coverage",
+      "text": "Start with the builds you actually ship. Sentry lists purpose-built SDKs for Unity, Unreal Engine, Godot and a Native SDK for custom C/C++ engines; BugSplat lists Unreal Engine, Unity, Crashpad, Xbox, PlayStation and Nintendo Switch; Backtrace lists Unity, Unreal Engine, custom engines and the three console families; Crashlytics covers Unity alongside Android, Apple, Flutter and web. For any of them, check that unresolved crashes arrive with usable stack traces after symbol files are uploaded."
+    },
+    {
+      "heading": "Price you can see before launch",
+      "text": "A crash tool's bill usually has two parts: a base plan and a meter. Sentry includes 5,000 errors on its free Developer tier and charges per extra error above 50,000 on paid plans; BugSplat fixes crash counts per tier and sells console platforms as $299 a month add-ons on Pro; Raygun and Airbrake price by monthly error blocks; Bugzilla is open source. Backtrace's pricing link returned a 404, which makes budgeting harder. Look for a plan whose overage rate you can calculate before a bad patch hits."
+    },
+    {
+      "heading": "From dump to fix: symbolication and grouping",
+      "text": "Raw addresses from optimized retail builds mean little without symbols. Sentry says it symbolicates crashes against uploaded debug files and includes a built-in symbol server; BugSplat matches minidumps against uploaded symbols and groups reports by rules that decide which call stacks count as one bug; Backtrace offers symbol management and dump analysis; Bugsnag uploads mapping files such as source maps, dSYMs and ProGuard mappings. Good grouping turns ten thousand reports into a short list ranked by players affected."
+    },
+    {
+      "heading": "Where triage happens after the crash",
+      "text": "Crash reporters collect evidence; bug trackers hold the work. Crashlytics integrates with Jira, Slack and BigQuery, BugSplat files reports to Jira with the stack attached, and Raygun lists Slack, Teams, GitHub and Jira integrations. If your studio needs full workflow control, Jira adds automations and JQL; Linear keeps triage lean with cycles; YouTrack and Bugzilla can run on your own hardware; Shortcut and Backlog price flat or per user with free tiers. Pick the tracker before launch, not after."
+    }
+  ],
+  "market_notes": [
+    "The fourteen tools split into eight crash and error monitoring services (Sentry, BugSplat, Backtrace, Crashlytics, Bugsnag, Rollbar, Raygun, Airbrake) and six issue trackers (Jira, Linear, YouTrack, Shortcut, Backlog, Bugzilla). Ten records list a free plan, Bugzilla is open source under the MPL 2.0, Raygun and Airbrake sell trials, and Backtrace publishes no price. Eight records carry a dollar price from a pricing page opened. Six records name a country, five in the United States and Raygun Limited in New Zealand.",
+    "Trade-offs cluster around consoles and visibility. Sentry gates Xbox, PlayStation and Switch reporting behind Enterprise and platform-holder verification; BugSplat sells console platforms as add-ons at $299 a month each on Pro and includes one on Studio; Backtrace lists console platforms but does not show a price. Free tiers have ceilings: Crashlytics is free for mobile apps, while Sentry's Developer plan allows one user and 5,000 errors, BugSplat's free plan one login and 10,000 crashes, and Bugsnag's free plan one user and 7.5K events. Self-hosting is available through Backtrace, YouTrack and Bugzilla."
+  ],
+  "how_to_choose": [
+    {
+      "title": "Map your engines and target platforms",
+      "text": "Write down every engine and platform in the build before comparing vendors. A Unity mobile title can start on Crashlytics at no cost; an Unreal or Godot project on PC and console needs Sentry, BugSplat or Backtrace, because their pages name engine SDKs and console families. Sentry covers Unity, Unreal Engine, Godot and custom engines; BugSplat lists Xbox, PlayStation and Switch; Backtrace lists the same three console families with Unity, Unreal and custom engine support."
+    },
+    {
+      "title": "Pick a billing model you can forecast",
+      "text": "Crash volume spikes after a launch or a bad patch, so compare both the included amount and the overage. Sentry bills extra errors per unit above its plan quota, Raygun charges $0.001 per extra error and Airbrake charges $5 per 10K on-demand errors. BugSplat keeps extras at fixed prices and charges $299 a month for each console add-on. Flat-priced Backlog starts at $35 a month for 30 users, while Linear and Shortcut charge per user. Check retention days as well: Rollbar's free tier keeps 30 days."
+    },
+    {
+      "title": "Connect crash data to your triage board",
+      "text": "Decide where a bug lives once a crash is grouped. BugSplat files reports to Jira with the stack attached, Crashlytics integrates with Jira and Slack, Raygun lists Slack, Teams, GitHub and Jira, and Sentry names Jira among its integrations. A studio without Jira can pair the crash reporter with the tracker it keeps: Linear for lean cycles, YouTrack for on-premises hosting, Shortcut for agent-driven stories, Backlog for flat pricing, or Bugzilla for a free self-hosted system."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the best crash reporting and bug tracking tool for games in 2026?",
+      "a": "Sentry ranks first for most studios because it offers Unity, Unreal Engine, Godot and Native SDKs, release health and published prices, with console reporting on Enterprise. BugSplat is the easier second pick when predictable pricing and a free solo tier matter, and Backtrace suits console-heavy or custom-engine teams that can request a quote. For a free mobile-only start, Firebase Crashlytics costs nothing for mobile apps."
+    },
+    {
+      "q": "Which option is free for a small game studio?",
+      "a": "Firebase Crashlytics is free for mobile apps and covers Android, Apple, web, Flutter and Unity. Sentry's Developer plan gives one user 5,000 errors and 5M spans a month, BugSplat's free plan gives one login, 10,000 crashes a month and 60-day retention, and Bugzilla is open source at no charge if you can host it. Rollbar, Bugsnag, Jira, Linear, YouTrack, Shortcut and Backlog also list free plans with their own limits."
+    },
+    {
+      "q": "Do these crash tools support Unreal Engine, Unity and Godot?",
+      "a": "Sentry has purpose-built SDKs for Unity, Unreal Engine and Godot plus a Native SDK for custom C/C++ engines. BugSplat lists Unreal Engine and Unity along with Crashpad, Xbox, PlayStation and Nintendo Switch, and Backtrace lists Unity, Unreal Engine and custom engines with console support. Crashlytics covers Unity among Android, Apple, web and Flutter apps. The six bug trackers do not capture crashes; they receive issues from those services."
+    },
+    {
+      "q": "How much does console crash reporting cost?",
+      "a": "Sentry includes Xbox, PlayStation and Nintendo Switch reporting on its Enterprise plan, gated by platform holder verification, so pricing is custom. BugSplat sells up to three console platforms as add-ons at $299 a month each on Pro, and its Studio plan at $749 a month includes one console platform. Backtrace lists console platforms on its site but published no price on the pages opened."
+    },
+    {
+      "q": "Can I run bug tracking or crash collection on my own servers?",
+      "a": "Yes. Backtrace offers both on-premise and cloud-hosted deployment for crash and error data. YouTrack is available with cloud or on-premises hosting and is free for up to 10 users, and Bugzilla is a free open source tracker installed on your server under the Mozilla Public License 2.0. Backlog's pricing comparison also lists a self-hosted option. The other crash services on this page are cloud products."
+    },
+    {
+      "q": "What is the difference between a crash reporter and a bug tracker?",
+      "a": "A crash reporter runs inside the game, catches exceptions, native crashes or hangs, symbolicates them and groups them; it also shows how many players hit each issue. A bug tracker stores the resulting tickets, assigns owners and tracks status. The two connect: Crashlytics integrates with Jira, BugSplat files crashes to Jira with the stack attached, and Raygun lists Slack, GitHub and Jira integrations. Many studios run both."
+    },
+    {
+      "q": "Which tool shows crash-free rates and release stability?",
+      "a": "Sentry's Release Health shows crash-free sessions, failure rate, version adoption and new issues per release. Bugsnag uses stability scores, a 30-day stability view and release stability monitoring. Crashlytics provides realtime release monitoring for new release adoption and stability, and Raygun's crash reporting lists crash-free users and deployment tracking. Those signals tell a studio whether to roll back a build or patch forward."
+    }
+  ],
+  "related": [
+    "best-project-management-software-for-game-studios",
+    "best-game-qa-and-test-automation-tools",
+    "best-game-testing-and-qa-services",
+    "best-game-ci-cd-and-build-tools",
+    "best-playtesting-platforms"
+  ],
+  "tools": [
+    {
+      "slug": "sentry",
+      "name": "Sentry",
+      "site": "https://sentry.io/",
+      "company": "Functional Software, Inc.",
+      "country": "United States",
+      "tagline": "Crash and performance monitoring with game engine SDKs",
+      "best_for": "Console and PC studios shipping live games",
+      "pricing": "Free Developer plan for one user with 5,000 errors and 5M spans a month; Team $29/mo, Business $89/mo and custom Enterprise, with pay-as-you-go overage.",
+      "pricing_model": "Freemium with usage-based overage",
+      "free_plan": "Free plan",
+      "platforms": "Web console; Unity, Unreal Engine, Godot and Native SDKs; console support on Enterprise",
+      "features": [
+        "Unity, Unreal Engine and Godot SDKs",
+        "Sentry Native SDK with minidumps",
+        "Session replay and structured logs",
+        "Release health and crash-free sessions",
+        "Seer AI debugging agent",
+        "Console crash reporting on Enterprise"
+      ],
+      "summary": "Sentry pairs game engine SDKs with crash grouping, release health and performance data, and publishes a free tier alongside per-month team prices.",
+      "verdict": "Sentry leads because its game developer page names the workflows a shipped game needs: purpose-built SDKs for Unity, Unreal Engine and Godot, a Sentry Native SDK for in-house engines with Crashpad and Breakpad backends, and symbolication against uploaded debug files. Console crash reporting for Xbox, PlayStation and Nintendo Switch runs on Enterprise and requires platform holder verification, so a mid-size studio can start on the free Developer tier, move to Team at $29 or Business at $89, and add console access later. Release health tracks crash-free sessions and new issues per release.",
+      "weaknesses": "Console reporting sits behind the Enterprise plan and platform-holder approval, so smaller teams cannot buy it self-serve. The free Developer tier allows one user, 5,000 errors and 5M spans a month, and extra volume is billed per unit at published rates, which adds up during a bad launch.",
+      "wrong_for": "A solo mobile developer who never ships on console may prefer Crashlytics at no cost or BugSplat's single-user free plan instead.",
+      "sources": [
+        {
+          "fact": "The Sentry game developers page says it offers real-time crash and performance monitoring for any engine on any platform, with console crash reporting for Xbox, PlayStation and Nintendo Switch.",
+          "url": "https://sentry.io/solutions/game-developers/"
+        },
+        {
+          "fact": "Sentry has purpose-built SDKs for Unity, Unreal Engine and Godot, and its Sentry Native SDK covers custom engines with Crashpad and Breakpad backends and raw minidump uploads.",
+          "url": "https://sentry.io/solutions/game-developers/"
+        },
+        {
+          "fact": "The Sentry game page says console support is a paid feature on the Enterprise plan and access is gated by each platform holder's middleware verification.",
+          "url": "https://sentry.io/solutions/game-developers/"
+        },
+        {
+          "fact": "Sentry's pricing page lists a free Developer plan for solo devs with 5,000 errors and 5M spans per month, Team at $29 per month and Business at $89 per month, with custom Enterprise pricing.",
+          "url": "https://sentry.io/pricing/"
+        }
+      ]
+    },
+    {
+      "slug": "bugsplat",
+      "name": "BugSplat",
+      "site": "https://www.bugsplat.com/",
+      "company": "BugSplat",
+      "country": "",
+      "tagline": "Crash reporting built for games and native apps",
+      "best_for": "Small and mid-size game teams",
+      "pricing": "Free plan with 1 user, 10,000 crashes a month and 60-day retention; Starter $29/mo, Pro $149/mo and Studio $749/mo billed monthly; Enterprise quoted.",
+      "pricing_model": "Freemium subscription with add-ons",
+      "free_plan": "Free plan",
+      "platforms": "Unreal Engine, Unity, Windows C++, .NET, macOS, Crashpad, Xbox, PlayStation, Nintendo Switch, Electron, Java, Python, mobile and web",
+      "features": [
+        "Unreal Engine and Unity crash capture",
+        "Xbox, PlayStation and Switch support",
+        "Symbolication and stack grouping",
+        "Regression detection",
+        "Jira integration and MCP server",
+        "Console platform add-ons"
+      ],
+      "summary": "BugSplat handles crash reports for games and native builds with symbolication and grouping, and offers a free solo tier that grows into flat monthly plans.",
+      "verdict": "Second place goes to BugSplat because its pricing suits a studio that ships on a schedule: the free plan covers one login, 10,000 crashes a month and 60-day retention, Pro adds 365-day retention and up to three console add-ons at $299 each a month, and Studio includes one console platform. The service launched in 2005, started in game development in the mid-2010s, and groups crash reports by rules each studio writes, with Jira filing and an MCP server bringing stacks into an editor.",
+      "weaknesses": "Console platforms are paid add-ons on Pro at $299 a month each, and user logins are tiered (one free, five on Starter, ten on Pro, twenty-five on Studio). The pages read focus on crash reports and do not describe application performance tracing.",
+      "wrong_for": "A studio that wants performance tracing in the same bill, or a free tier shared by several developers, should compare Sentry or Bugsnag.",
+      "sources": [
+        {
+          "fact": "BugSplat's homepage describes cross-platform crash reporting built for games and native apps, with SDK support listed for Unreal Engine, Unity, Windows C++, .NET, macOS, Crashpad, Xbox, PlayStation and Nintendo Switch.",
+          "url": "https://www.bugsplat.com/"
+        },
+        {
+          "fact": "The BugSplat homepage says crash reports are grouped by rules that decide which call stacks count as the same bug, and crashes can be filed to Jira with the stack attached or pulled into an editor through an MCP server.",
+          "url": "https://www.bugsplat.com/"
+        },
+        {
+          "fact": "BugSplat's pricing page lists a free plan with 1 user login, 10,000 crashes a month, 60-day retention and 10 GB storage, and paid Starter, Pro and Studio plans at $29, $149 and $749 per month billed monthly.",
+          "url": "https://www.bugsplat.com/pricing/"
+        },
+        {
+          "fact": "The BugSplat pricing page says Pro plans can add up to three game console platforms as add-ons at $299 per month each, while Studio includes one console platform.",
+          "url": "https://www.bugsplat.com/pricing/"
+        }
+      ]
+    },
+    {
+      "slug": "backtrace",
+      "name": "Backtrace",
+      "site": "https://backtrace.io/",
+      "company": "Sauce Labs Inc.",
+      "country": "United States",
+      "tagline": "Games-first crash reporting with deep minidump support",
+      "best_for": "Studios with console and custom engine builds",
+      "pricing": "Pricing is not published on the opened pages; the pricing link returned a 404 and the product pages point to contact sales or account signup.",
+      "pricing_model": "Not published",
+      "free_plan": "Unknown",
+      "platforms": "Unity, Unreal Engine, custom engines, Android, iOS, Windows, Mac, Linux, web; Xbox, PlayStation and Nintendo Switch",
+      "features": [
+        "Unreal Engine and Unity SDKs",
+        "Custom engine support",
+        "Minidump processing and symbol management",
+        "Query and search",
+        "Cloud or on-premise deployment",
+        "PII data scrubbing"
+      ],
+      "summary": "Backtrace is a games-first crash and error platform with Unity, Unreal, custom engine and console support, but it hides pricing behind sales contact.",
+      "verdict": "Backtrace earns the third spot for console-heavy and custom-engine projects. Its homepage lists Sony PlayStation, Microsoft Xbox and Nintendo Switch beside Unity, Unreal Engine and custom engine SDKs, and the Unreal page says handled and unhandled exceptions, crashes and application not responding errors are captured with minidump support for Windows, macOS and Linux. Deployment can be cloud-hosted or on-premise, reports carry custom attributes such as level or server, and data scrubbing removes personal information. The obstacle is commercial: the pricing link returned a 404.",
+      "weaknesses": "The pricing link returned a 404 when opened, and the site offers no free tier or published starting price, only contact sales and account signup. A small studio must request a quote before it can budget for the service.",
+      "wrong_for": "A small team that needs a visible price and a self-serve free plan should look at Sentry or BugSplat first.",
+      "sources": [
+        {
+          "fact": "Backtrace's homepage describes error and crash reporting for games and mobile apps, with support listed for Unity, Unreal Engine, custom engines, Android, iOS, Windows, Mac, Linux, web, Xbox, PlayStation and Nintendo Switch.",
+          "url": "https://backtrace.io/"
+        },
+        {
+          "fact": "The Backtrace homepage lists custom attributes, built-in query and search, cloud-hosted and on-premise deployment, web debugging with symbol management, and PII data scrubbing.",
+          "url": "https://backtrace.io/"
+        },
+        {
+          "fact": "Backtrace's Unreal page says it captures handled and unhandled exceptions, crashes and application not responding errors, and has minidump support for .dmp files from Windows, macOS and Linux.",
+          "url": "https://backtrace.io/unreal"
+        },
+        {
+          "fact": "Backtrace's site footer names Sauce Labs Inc. and gives an address at 450 Sansome Street, San Francisco, California.",
+          "url": "https://backtrace.io/"
+        }
+      ]
+    },
+    {
+      "slug": "firebase-crashlytics",
+      "name": "Firebase Crashlytics",
+      "site": "https://firebase.google.com/products/crashlytics",
+      "company": "Google",
+      "country": "",
+      "tagline": "Free Firebase crash reporting for mobile and Unity apps",
+      "best_for": "Mobile and Unity teams already on Firebase",
+      "pricing": "No cost for mobile apps; web apps use Google Cloud pricing.",
+      "pricing_model": "Free for mobile apps",
+      "free_plan": "Free",
+      "platforms": "Android, Apple, web, Flutter and Unity apps",
+      "features": [
+        "Realtime crash reporting",
+        "Crash grouping by user impact",
+        "AI crash insights with Gemini",
+        "Breadcrumbs and custom logs",
+        "Release monitoring and alerts",
+        "Android Studio and Jira integrations"
+      ],
+      "summary": "Firebase Crashlytics collects realtime crashes for Android, Apple, web, Flutter and Unity apps at no cost for mobile, with Gemini insights included.",
+      "verdict": "Crashlytics is the natural first look for mobile studios already using Firebase. Its page lists Android, Apple, web, Flutter and Unity apps, crash grouping by impact on real users, release monitoring, custom logs and breadcrumbs, and alerts for new or regressed errors. AI crash insights draw on Gemini in Firebase, and reports connect to Jira, Slack, BigQuery, Cloud Observability and Android Studio. The Firebase pricing table marks Crashlytics for mobile apps as no-cost, which makes it hard to beat for a free-to-play phone title.",
+      "weaknesses": "The page read names no Unreal Engine, Godot, native minidump or console platform SDKs, so it does not cover a PC or console build. Web apps fall under Google Cloud pricing instead of the free mobile rate.",
+      "wrong_for": "A studio shipping on Steam or on home consoles should pick Sentry, BugSplat or Backtrace rather than relying on Crashlytics.",
+      "sources": [
+        {
+          "fact": "Firebase Crashlytics is described as realtime crash and error reporting for Android, Apple, Web, Flutter and Unity apps that groups crashes into issues based on impact on real users.",
+          "url": "https://firebase.google.com/products/crashlytics"
+        },
+        {
+          "fact": "The Crashlytics page says it provides AI crash insights powered by Gemini in Firebase and integrates with Jira, Slack, BigQuery, Cloud Observability and Android Studio.",
+          "url": "https://firebase.google.com/products/crashlytics"
+        },
+        {
+          "fact": "The Crashlytics page says logs, keys, non-fatal events and custom events can be instrumented as breadcrumbs, and alerts cover new errors, regressed errors and errors occurring at higher rates.",
+          "url": "https://firebase.google.com/products/crashlytics"
+        },
+        {
+          "fact": "The Crashlytics page says there is no cost to using Crashlytics for mobile apps, while web apps use Google Cloud pricing, and the Firebase pricing table lists Crashlytics mobile apps as no-cost.",
+          "url": "https://firebase.google.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "bugsnag",
+      "name": "BugSnag",
+      "site": "https://www.bugsnag.com/",
+      "company": "SmartBear Software",
+      "country": "",
+      "tagline": "Error monitoring with stability scores for mobile and web apps",
+      "best_for": "Mobile and web teams tracking stability",
+      "pricing": "Free plan with 1 user, 7.5K events and 1M spans a month; paid Preferred and Enterprise tiers add features such as SAML SSO and on-premises deployment.",
+      "pricing_model": "Freemium",
+      "free_plan": "Free plan",
+      "platforms": "50+ platforms across mobile, web, desktop and server applications",
+      "features": [
+        "Error monitoring",
+        "Stability scores",
+        "Error inbox by severity",
+        "Performance monitoring",
+        "Distributed tracing",
+        "Symbolicated stack traces"
+      ],
+      "summary": "BugSnag combines error monitoring, stability scores and distributed tracing for mobile, web, desktop and server apps, with a free single-user tier.",
+      "verdict": "BugSnag brings an error inbox ordered by severity and user impact, stability scores, breadcrumbs and symbolicated stack traces to mobile, web, desktop and server applications, with 50+ platforms named on the pricing page. The free plan gives one user 7.5K events and 1M spans a month, and paid tiers add unlimited users, automatic error assignment, SAML single sign-on and on-premises or SaaS deployment. SmartBear's MCP server sends error data to the IDE and suggests fixes, which helps a small team triage without leaving the editor.",
+      "weaknesses": "The free plan stops at one user, 7.5K events and 1M spans per month, and the opened pages do not name game engine or console SDKs. Paid prices are built from selectable event and span packs rather than one flat number.",
+      "wrong_for": "A studio that needs Unity, Unreal Engine or console crash dumps should choose Sentry, BugSplat or Backtrace for that job.",
+      "sources": [
+        {
+          "fact": "BugSnag's homepage describes error monitoring, performance monitoring and distributed tracing for mobile, web, desktop and server applications, with stability scores and an error inbox sorted by severity and user impact.",
+          "url": "https://www.bugsnag.com/"
+        },
+        {
+          "fact": "The BugSnag homepage says SmartBear's MCP server brings error data into an IDE and provides AI-powered fix suggestions, and lists breadcrumbs, stack traces, device and user info among captured diagnostics.",
+          "url": "https://www.bugsnag.com/"
+        },
+        {
+          "fact": "BugSnag's pricing page says the free plan includes 1 user, 7.5K events and 1M spans per month, 50+ platforms and 30+ third-party integrations, and paid plans add unlimited users, SAML single sign-on and on-premises or SaaS deployment.",
+          "url": "https://www.bugsnag.com/pricing/"
+        },
+        {
+          "fact": "The BugSnag pricing page says unhandled exceptions are automatically captured and handled exceptions can be reported, with symbolicated stack traces from source maps, dSYMs and ProGuard mappings.",
+          "url": "https://www.bugsnag.com/pricing/"
+        }
+      ]
+    },
+    {
+      "slug": "rollbar",
+      "name": "Rollbar",
+      "site": "https://rollbar.com/",
+      "company": "Rollbar Inc.",
+      "country": "",
+      "tagline": "Error tracking with session replay and an automated fix agent",
+      "best_for": "Web and backend teams wanting session context",
+      "pricing": "Free plan at $0 monthly with 5,000 occurrences, 1,000 replays and 30-day retention; Essentials, Advanced and custom Enterprise tiers add volume and up to 180-day retention.",
+      "pricing_model": "Freemium with usage-based tiers",
+      "free_plan": "Free plan",
+      "platforms": "SDKs for server, client and mobile applications; web dashboard",
+      "features": [
+        "Error monitoring",
+        "Session replay",
+        "Deploy tracking",
+        "Intelligent error grouping",
+        "RQL and Metrics API",
+        "Resolve AI fix agent"
+      ],
+      "summary": "Rollbar tracks production errors with session replay, deploy tracking and an AI agent that opens tested pull requests, starting from a free tier.",
+      "verdict": "Rollbar is strongest for the web and backend side of a studio, where its session replay, intelligent error grouping and deploy tracking show what a player clicked before an error. Resolve goes further by working out a fix in an isolated environment, running tests and opening a pull request, and an MCP server feeds errors, stack traces and replays to a coding agent. The free tier includes 5,000 occurrences, 1,000 replays and 30 days of retention with unlimited users, and the pricing page offers a 14-day trial with 200K occurrences and 10K replays.",
+      "weaknesses": "The pages opened mention SDKs for server, client and mobile apps but no game engine or console support. Paid tier prices did not appear in the page text retrieved, and the free tier keeps data for 30 days.",
+      "wrong_for": "A game team whose crash reports come from Unreal Engine, Unity or console builds should compare Sentry, BugSplat or Backtrace first.",
+      "sources": [
+        {
+          "fact": "Rollbar's homepage describes error monitoring, session replay, deploy tracking and Resolve, an agent that writes a tested pull request for selected errors.",
+          "url": "https://rollbar.com/"
+        },
+        {
+          "fact": "The Rollbar homepage says it offers a free plan with 5K occurrences and 1K replays per month and a 14-day full access trial, and is trusted by over 64,000 users.",
+          "url": "https://rollbar.com/"
+        },
+        {
+          "fact": "Rollbar's pricing page lists a Free plan at $0 monthly with 5,000 occurrences, 1,000 replays, unlimited users and 30-day data retention, alongside Essentials, Advanced and custom Enterprise tiers.",
+          "url": "https://rollbar.com/pricing/"
+        },
+        {
+          "fact": "The Rollbar pricing page says Essentials includes 4K credits and 90-day retention and Advanced adds RQL, the Metrics API and 180-day retention.",
+          "url": "https://rollbar.com/pricing/"
+        }
+      ]
+    },
+    {
+      "slug": "raygun",
+      "name": "Raygun",
+      "site": "https://raygun.com/",
+      "company": "Raygun Limited",
+      "country": "New Zealand",
+      "tagline": "Crash reporting with real user and performance monitoring",
+      "best_for": "Web and mobile teams with error budgets",
+      "pricing": "Crash Reporting Basic $40 per 100,000 errors/mo billed annually ($60 monthly), Team $80/$120 per 200,000 errors, Business $400/$600 per 1,000,000 errors; 14-day free trial.",
+      "pricing_model": "Subscription by monthly error volume",
+      "free_plan": "Free trial",
+      "platforms": "Web and mobile apps with SDKs for major languages and frameworks",
+      "features": [
+        "Crash reporting",
+        "Real user monitoring",
+        "Application performance monitoring",
+        "AI Error Resolution",
+        "Deployment tracking",
+        "Spike protection"
+      ],
+      "summary": "Raygun rents crash reporting by monthly error volume and adds real user monitoring, APM and AI Error Resolution for web and mobile teams.",
+      "verdict": "Raygun sells crash reporting alongside real user monitoring and application performance monitoring, priced by monthly error volume: Basic starts at $40 per 100,000 errors a month on annual billing ($60 monthly), Team at $80/$120 per 200,000 errors and Business at $400/$600 per 1,000,000 errors. Every crash plan lists unlimited apps and members, deployment tracking, spike protection and alerts to email, Slack or Teams. AI Error Resolution sends the stack trace, environment and affected code to an LLM, and extra errors cost $0.001 each.",
+      "weaknesses": "There is no free plan, only a 14-day trial, and the first paid tier starts at $40 a month with annual billing. The pages opened do not mention game engines or consoles, and usage beyond the quota is charged per error.",
+      "wrong_for": "An indie team that needs a no-cost tier should look at Sentry, BugSplat or Crashlytics before committing to pay per error.",
+      "sources": [
+        {
+          "fact": "Raygun's homepage describes crash reporting, real user monitoring and application performance monitoring, with AI Error Resolution that prompts an LLM with error context from the stack trace, environment and affected code.",
+          "url": "https://raygun.com/"
+        },
+        {
+          "fact": "The Raygun pricing page lists Crash Reporting Basic at $40 per 100,000 errors per month billed annually ($60 billed monthly), Team at $80/$120 per 200,000 errors and Business at $400/$600 per 1,000,000 errors, with a 14-day free trial.",
+          "url": "https://raygun.com/pricing/"
+        },
+        {
+          "fact": "Raygun's pricing page lists unlimited apps and members, deployment tracking and alerting on every Crash Reporting plan, with extra usage charged at $0.001 per error.",
+          "url": "https://raygun.com/pricing/"
+        },
+        {
+          "fact": "Raygun's privacy policy identifies Raygun Limited as a New Zealand company with company number 1899673, and the site footer names Raygun Limited as the trademark owner.",
+          "url": "https://raygun.com/privacy/"
+        }
+      ]
+    },
+    {
+      "slug": "airbrake",
+      "name": "Airbrake",
+      "site": "https://www.airbrake.io/",
+      "company": "Airbrake",
+      "country": "United States",
+      "tagline": "Error and performance monitoring for web, desktop and mobile apps",
+      "best_for": "Web and app teams with error quotas",
+      "pricing": "Monthly plans start at $19 for 25,000 errors, then $59 for 100,000, $129 for 300,000, $299 for 1 million and $799 for 5 million errors; annual billing saves 10%.",
+      "pricing_model": "Subscription tiers by error volume",
+      "free_plan": "Free trial",
+      "platforms": "Web, desktop and mobile apps; notifiers for JavaScript, Python, Ruby, Go, Java, .NET and more",
+      "features": [
+        "Error monitoring",
+        "Performance monitoring",
+        "Deployment tracking",
+        "Hotspots and insights",
+        "Usage caps",
+        "Open-source SDK notifiers"
+      ],
+      "summary": "Airbrake monitors errors and performance for web, desktop and mobile apps with tiered monthly pricing based on how many errors you send.",
+      "verdict": "Airbrake covers error monitoring, performance insights and deployment tracking for web, desktop and mobile apps, with notifiers for JavaScript, Python, Ruby, Angular, Django, Go, Java and .NET. Its pricing FAQ lists straightforward monthly tiers: $19 for 25,000 errors, $59 for 100,000, $129 for 300,000, $299 for 1 million and $799 for 5 million, with annual billing saving 10%. Hotspots flag high-risk files, usage caps limit what a runaway build can send, and the vendor says 1600+ organizations use the service.",
+      "weaknesses": "Starting a new account requires a valid email and credit card, and the pricing calculator shows 30-day data retention. The pages read name no game engine, handheld console or crash dump workflow for games.",
+      "wrong_for": "A studio that runs Unreal or Unity builds on consoles should pick Sentry, BugSplat or Backtrace rather than a web-focused notifier.",
+      "sources": [
+        {
+          "fact": "Airbrake's homepage describes error monitoring and performance monitoring for web, desktop and mobile apps, with notifiers for major languages and frameworks and real-time error alerts.",
+          "url": "https://www.airbrake.io/"
+        },
+        {
+          "fact": "The Airbrake homepage says hotspots and insights flag high-risk files and errors, deployment tracking correlates errors with deployments, and installation uses open-source SDK notifiers.",
+          "url": "https://www.airbrake.io/"
+        },
+        {
+          "fact": "Airbrake's pricing FAQ says monthly pricing plans start at $19 per month for 25,000 errors, with tiers at $59 for 100,000, $129 for 300,000, $299 for 1 million and $799 for 5 million errors.",
+          "url": "https://www.airbrake.io/pricing"
+        },
+        {
+          "fact": "The Airbrake pricing page says annual pricing gets a 10% discount, on-demand errors cost $5 per 10K, and starting a new account requires a valid email and credit card.",
+          "url": "https://www.airbrake.io/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "jira",
+      "name": "Jira",
+      "site": "https://www.atlassian.com/software/jira",
+      "company": "Atlassian",
+      "country": "",
+      "tagline": "Atlassian's issue and project tracker with workflow automations",
+      "best_for": "Studios that need configurable bug workflows",
+      "pricing": "Free plan with no credit card required; Free, Standard, Premium and Enterprise plans are named, with plan prices not in the page text retrieved.",
+      "pricing_model": "Freemium",
+      "free_plan": "Free plan",
+      "platforms": "Web and mobile",
+      "features": [
+        "Jira Planner and templates",
+        "Goals",
+        "Workflow automations",
+        "Capacity management",
+        "Formula fields and JQL",
+        "Rovo and third-party agents"
+      ],
+      "summary": "Jira is Atlassian's configurable issue and project tracker, used as the bug workflow layer behind several of the crash reporting tools on this page.",
+      "verdict": "Jira takes the highest place among pure bug trackers because crash services feed it directly: BugSplat files crashes to Jira with the stack attached, Crashlytics integrates with Jira, and Sentry's about page names Jira among its integrations. Jira adds preconfigured templates, Goals, workflow automations, capacity management, formula fields and JQL, and work can be assigned to Rovo or third-party agents such as Claude, GitHub Copilot, Replit and Figma. Atlassian says 85% of Fortune 500 companies use its products and more than 300,000 companies use Atlassian for team collaboration.",
+      "weaknesses": "Jira tracks work but does not capture crashes, so it needs a crash reporting service beside it. The pricing page named Free, Standard, Premium and Enterprise plans, yet plan prices were not in the page text retrieved.",
+      "wrong_for": "A tiny team that wants a shorter issue list with a 250-issue free tier may find Linear lighter, while a free standalone tracker is Bugzilla.",
+      "sources": [
+        {
+          "fact": "The Jira homepage says every Jira plan comes with AI tools and connects work through the Teamwork Graph, MCP and a CLI.",
+          "url": "https://www.atlassian.com/software/jira"
+        },
+        {
+          "fact": "The Jira homepage says 85% of Fortune 500 companies use Atlassian products and more than 300,000 companies power team collaboration with Atlassian.",
+          "url": "https://www.atlassian.com/software/jira"
+        },
+        {
+          "fact": "Jira's features page lists Jira Planner, preconfigured templates, Goals, workflow automations, capacity management and formula fields among its features.",
+          "url": "https://www.atlassian.com/software/jira/features"
+        },
+        {
+          "fact": "The Jira features page says work can be assigned to Rovo or third-party agents including Claude, GitHub Copilot, Replit and Figma.",
+          "url": "https://www.atlassian.com/software/jira/features"
+        }
+      ]
+    },
+    {
+      "slug": "linear",
+      "name": "Linear",
+      "site": "https://linear.app",
+      "company": "Linear Orbit, Inc.",
+      "country": "",
+      "tagline": "Issue tracking with projects, cycles and triage for lean teams",
+      "best_for": "Small product teams that want lean triage",
+      "pricing": "Free at $0 with unlimited members, 2 teams and 250 issues; Basic $10 per user/month and Business $16 per user/month billed yearly; Enterprise custom.",
+      "pricing_model": "Per user / month",
+      "free_plan": "Free plan",
+      "platforms": "macOS, Windows, iOS, Android and web",
+      "features": [
+        "Issues, projects and initiatives",
+        "Cycles",
+        "Triage",
+        "Documents",
+        "Linear Insights",
+        "Agent platform and MCP"
+      ],
+      "summary": "Linear is a fast issue tracker with projects, cycles, triage and an agent platform, sized for product teams that want lean bug triage.",
+      "verdict": "Linear fits studios that want triage work in a compact tool rather than a sprawling project suite. Its free plan at $0 includes unlimited members, 2 teams and 250 issues; Basic at $10 per user per month and Business at $16 per user per month, both billed yearly, raise limits and add features such as Triage Intelligence, Code Intelligence, Linear Insights and Zendesk and Intercom integrations. The homepage says it powers more than 50,000 companies, and an agent platform plus MCP connect coding agents to issues. It has no crash capture of its own.",
+      "weaknesses": "Linear does not collect crashes or crash dumps, so a game studio still needs a crash reporting SDK beside it. The free tier stops at 2 teams and 250 issues, and paid prices are per user per month on yearly billing.",
+      "wrong_for": "A studio that needs player crash reports should add Sentry, BugSplat or Backtrace, and one that needs configurable workflows may prefer Jira.",
+      "sources": [
+        {
+          "fact": "Linear's homepage says it is where teams plan, build and review software and that it powers more than 50,000 companies.",
+          "url": "https://linear.app"
+        },
+        {
+          "fact": "Linear's pricing page lists a Free plan at $0 with unlimited members, 2 teams and 250 issues, Basic at $10 per user per month and Business at $16 per user per month, both billed yearly.",
+          "url": "https://linear.app/pricing"
+        },
+        {
+          "fact": "The Linear pricing page says Business adds unlimited teams, private teams and guests, Triage Intelligence, Code Intelligence, Linear Insights, Linear Asks and Zendesk and Intercom integrations.",
+          "url": "https://linear.app/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "youtrack",
+      "name": "YouTrack",
+      "site": "https://www.jetbrains.com/youtrack/",
+      "company": "JetBrains",
+      "country": "",
+      "tagline": "JetBrains issue tracker with boards, reports and on-premises hosting",
+      "best_for": "Teams wanting self-hosted issue tracking",
+      "pricing": "Free for up to 10 users with cloud or on-premises hosting and a free trial; paid plan prices were not in the page text retrieved.",
+      "pricing_model": "Free for up to 10 users with paid tiers",
+      "free_plan": "Free plan",
+      "platforms": "Cloud or on-premises; web, iOS and Android",
+      "features": [
+        "Scrum and Kanban boards",
+        "Gantt charts and time tracking",
+        "20 configurable reports",
+        "Knowledge base and helpdesk",
+        "AI assistant and MCP",
+        "Apps and workflows"
+      ],
+      "summary": "JetBrains YouTrack offers issue tracking, Scrum and Kanban boards, reports and a knowledge base with cloud or on-premises hosting and a free tier for ten users.",
+      "verdict": "YouTrack appeals to studios that want bug tracking behind their own firewall or on a small budget. The features page says it is available with cloud or on-premises hosting, free for up to 10 users, and powers teams in more than 100,000 companies. It lists Scrum and Kanban boards, Gantt charts, time tracking, 20 configurable reports, unlimited dashboards, a knowledge base, helpdesk projects with unlimited reporters and three free support agents, and mobile apps on iOS and Android. External AI tools connect through MCP, and imports move data from other project tools.",
+      "weaknesses": "The paid plan prices were not in the page text retrieved; only the free tier for up to 10 users and the free trial are confirmed. It does not capture crashes or symbolicate dumps.",
+      "wrong_for": "A team whose main need is player crash collection should start with Sentry or BugSplat; a lighter per-user tracker is Linear.",
+      "sources": [
+        {
+          "fact": "JetBrains' YouTrack features page describes YouTrack as a project management and team collaboration tool available with cloud or on-premises hosting and free for up to 10 users.",
+          "url": "https://www.jetbrains.com/youtrack/features/"
+        },
+        {
+          "fact": "The YouTrack features page says its task management core powers teams in more than 100,000 companies worldwide and offers Scrum and Kanban board presets.",
+          "url": "https://www.jetbrains.com/youtrack/features/"
+        },
+        {
+          "fact": "YouTrack's features page lists 20 configurable reports, unlimited dashboards, Gantt charts, time tracking, helpdesk projects and a knowledge base.",
+          "url": "https://www.jetbrains.com/youtrack/features/"
+        },
+        {
+          "fact": "The YouTrack features page says external AI tools can connect through MCP and the mobile app is available on iOS and Android.",
+          "url": "https://www.jetbrains.com/youtrack/features/"
+        }
+      ]
+    },
+    {
+      "slug": "shortcut",
+      "name": "Shortcut",
+      "site": "https://shortcut.com/",
+      "company": "Shortcut Software Company",
+      "country": "United States",
+      "tagline": "Issue tracking and sprints for teams and AI agents",
+      "best_for": "Agile teams that assign work to AI agents",
+      "pricing": "Free at $0 per user/month for up to 10 users; Team $8.50 per user/month, Business $12 per user/month, Enterprise custom; 14-day free trial on paid plans.",
+      "pricing_model": "Freemium per user",
+      "free_plan": "Free plan",
+      "platforms": "Web app; MCP server for Claude Code, Codex, Cursor and VS Code",
+      "features": [
+        "Kanban boards",
+        "Sprints and iterations",
+        "Roadmaps and objectives",
+        "Docs",
+        "Automations",
+        "Shortcut Open Agents and MCP"
+      ],
+      "summary": "Shortcut combines issue tracking, sprints, roadmaps and docs with AI agents and an MCP server, aimed at software teams shipping continuously.",
+      "verdict": "Shortcut suits a mid-size studio that wants engineering issue tracking and AI agents in the same workspace. Boards, sprints, roadmaps, docs, automations, reporting and objectives cover the usual planning work, and Shortcut Open Agents plus an MCP server let tools such as Claude Code, Codex, Cursor and VS Code read and change Stories. Pricing runs from a free plan at $0 per user per month with up to 10 users to Team at $8.50 and Business at $12 per user per month, with custom Enterprise and a 14-day free trial on paid plans.",
+      "weaknesses": "Shortcut is a tracker, not a crash reporter, and its pages describe no game engine or console crash capture. The free plan caps a team at 10 users, and paid plans are billed per user.",
+      "wrong_for": "A studio that needs crash dumps from players should pick Sentry, BugSplat or Backtrace; for a flat-priced bug tracker, Backlog is an alternative.",
+      "sources": [
+        {
+          "fact": "Shortcut's homepage describes project management for software teams and AI agents, with boards, roadmaps, docs, sprints, automations, reporting, backlogs and objectives.",
+          "url": "https://shortcut.com/"
+        },
+        {
+          "fact": "The Shortcut homepage shows assigning work to AI agents through Shortcut Open Agents and an MCP server at mcp.shortcut.com that works with Claude Code, Codex, Cursor and VS Code.",
+          "url": "https://shortcut.com/"
+        },
+        {
+          "fact": "Shortcut's pricing page lists a Free plan at $0 per user per month with up to 10 users, Team at $8.50 per user per month, Business at $12 per user per month, and custom Enterprise pricing.",
+          "url": "https://shortcut.com/pricing"
+        },
+        {
+          "fact": "The Shortcut pricing page says paid plans include a 14-day free trial with no credit card required, and Free covers Kanban views, a Roadmap, Reports, Iterations and Docs.",
+          "url": "https://shortcut.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "backlog",
+      "name": "Backlog",
+      "site": "https://backlog.com/",
+      "company": "Nulab",
+      "country": "",
+      "tagline": "Flat-priced bug tracking with built-in Git and SVN",
+      "best_for": "Teams wanting flat pricing without per-user fees",
+      "pricing": "Free plan $0 with 10 users, 1 project and 100 MB storage; Starter $35/mo for 30 users, Standard $100/mo, Premium $175/mo with unlimited users; Enterprise custom; 30-day free trial.",
+      "pricing_model": "Flat monthly plans, no per-user fees",
+      "free_plan": "Free plan",
+      "platforms": "Web, iOS and Android; self-hosted option listed",
+      "features": [
+        "Issue and bug tracking",
+        "Kanban board",
+        "Gantt and burndown charts",
+        "Built-in Git and SVN",
+        "Custom fields and templates",
+        "AI Assistant"
+      ],
+      "summary": "Backlog pairs bug and issue tracking with built-in Git and SVN and flat monthly pricing that does not rise with headcount.",
+      "verdict": "Backlog targets teams that dislike per-user pricing. The free plan covers 10 users, 1 project and 100 MB of storage, Starter is $35 a month for 30 users, Standard $100 and Premium $175 a month both allow unlimited users, and Enterprise is quoted; annual billing saves 17%. Issues can be logged by email, templates cover bug reports and QA checklists, custom fields store device or customer details, and Kanban boards, Gantt charts and burndown charts show progress. Built-in Git and Subversion repositories keep commits beside the bug that caused them.",
+      "weaknesses": "The free tier allows only one project, 10 users and 100 MB of storage. Backlog tracks bugs but captures no crashes, and its pages mention no game engine or console integration.",
+      "wrong_for": "A studio that needs player crash reports must add Sentry, BugSplat or Backtrace; teams wanting deep workflow rules may prefer Jira.",
+      "sources": [
+        {
+          "fact": "Backlog's homepage describes project management, issue tracking and team collaboration without per-user pricing, with built-in Git and SVN repositories and more than 4 million users worldwide.",
+          "url": "https://backlog.com/"
+        },
+        {
+          "fact": "Backlog's features page lists task hierarchy, custom fields, templates for bug reports and QA checklists, Kanban boards, Gantt charts and burndown charts.",
+          "url": "https://backlog.com/features/"
+        },
+        {
+          "fact": "Backlog's pricing page lists a Free plan at $0 with 10 users, 1 project and 100 MB storage, Starter at $35 per month for 30 users, Standard at $100 per month and Premium at $175 per month with unlimited users, plus custom Enterprise pricing.",
+          "url": "https://backlog.com/pricing/"
+        },
+        {
+          "fact": "The Backlog pricing FAQ says each plan has a flat price regardless of the number of users, annual billing saves 17%, and paid plans have a 30-day free trial with no credit card required.",
+          "url": "https://backlog.com/pricing/"
+        }
+      ]
+    },
+    {
+      "slug": "bugzilla",
+      "name": "Bugzilla",
+      "site": "https://www.bugzilla.org/",
+      "company": "Zarro Boogs Corporation",
+      "country": "United States",
+      "tagline": "Self-hosted open source defect tracking under MPL 2.0",
+      "best_for": "Teams that must host bug tracking themselves",
+      "pricing": "Free and open source under the Mozilla Public License 2.0.",
+      "pricing_model": "Open source",
+      "free_plan": "Open source",
+      "platforms": "Web-based on your own server; Windows, Mac and Linux",
+      "features": [
+        "Advanced search",
+        "Products and components",
+        "Milestones",
+        "Workflow management",
+        "Bug visibility and security controls",
+        "Custom fields"
+      ],
+      "summary": "Bugzilla is a free, self-hosted open source defect tracker under the Mozilla Public License 2.0, relied on by large open source projects.",
+      "verdict": "Bugzilla closes the list as the open source option for studios that must keep bug data on their own servers. The about page says it is free as in freedom and price, installs on Windows, Mac and Linux, and is chosen for workflow management, bug visibility control and custom fields. Its feature list names Advanced Search, Products and Components, and Milestones, and the homepage names Mozilla, Red Hat, the Linux Kernel, LibreOffice and KDE among users. Releases follow the 5.2 stable series, with a 5.9.1 development snapshot available.",
+      "weaknesses": "Bugzilla has to be installed and maintained on your own server, and it offers no crash capture, minidump handling or SDKs for game builds. The latest stable series is 5.2, so upgrades are a manual task for whoever runs it.",
+      "wrong_for": "A studio without server staff should use BugSplat or Sentry for crash collection in the cloud, and Linear or Shortcut for hosted tracking.",
+      "sources": [
+        {
+          "fact": "Bugzilla's about page describes Bugzilla as a web-based defect-tracking system that is free as in freedom and free as in price, and needs to be installed on your own server.",
+          "url": "https://www.bugzilla.org/about/"
+        },
+        {
+          "fact": "The Bugzilla about page says organizations turn to Bugzilla for workflow management, bug visibility control and custom fields, and that it is installable on Windows, Mac and Linux.",
+          "url": "https://www.bugzilla.org/about/"
+        },
+        {
+          "fact": "Bugzilla's download page says it is licensed under the Mozilla Public License 2.0, with the latest stable release series at 5.2 and a 5.9.1 development snapshot.",
+          "url": "https://www.bugzilla.org/download/"
+        },
+        {
+          "fact": "The Bugzilla about page says the project is managed by Zarro Boogs Corporation, a non-profit based in the United States founded in 2023, and that Bugzilla was first deployed publicly in 1998.",
+          "url": "https://www.bugzilla.org/about/"
+        }
+      ]
+    }
+  ]
+}

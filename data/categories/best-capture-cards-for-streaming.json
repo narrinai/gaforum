@@ -1,0 +1,518 @@
+{
+  "slug": "best-capture-cards-for-streaming",
+  "name": "Capture cards for streaming",
+  "title": "Best Capture Cards for Streaming in 2026",
+  "group": "Game hardware",
+  "hub": "livestreaming",
+  "published": "2026-12-16",
+  "reviewed": "2026-12-16",
+  "summary_line": "Ten HDMI capture cards compared on capture resolution, passthrough, interface and audio, using manufacturer specifications from product pages opened on 16 December 2026.",
+  "definition": "A capture card converts an HDMI video signal from a console, camera or second PC into a format a computer can read over USB or a PCI Express slot. Streamers use one to bring console gameplay into OBS or another encoder, to pass the picture through to a monitor without delay, or both. Cards differ in maximum capture resolution and frame rate, passthrough support, audio inputs, interface and software compatibility.",
+  "intro": "Streaming from a console or a second machine raises the same set of questions: what resolution the card actually captures, whether the monitor still runs at full refresh rate, how audio from a headset gets in, and which port on the PC it needs. This page ranks ten capture devices, one per brand, chosen from current products whose manufacturer pages were opened on 16 December 2026. We read the vendor specification sheets: capture and passthrough resolutions, frame rates, connection type, audio handling, supported operating systems and the price displayed where there was one. Every performance figure is the manufacturer's published claim, not a result from our own lab. Five pages showed a readable price, five did not, and the list spans USB-C dongles, USB capture boxes and one internal PCIe card.",
+  "criteria": [
+    {
+      "heading": "Capture resolution and frame rate",
+      "text": "The headline number is what the card records, not what it lets the monitor show. AVerMedia quotes capture up to 2160p144 on Windows with Streaming Center and 2160p60 on macOS, Elgato lists 2160p60, 1440p60 and 1080p120 for the 4K S, and Blackmagic rates Intensity Pro 4K at 2160p30 or 1080p60. ClonerAlliance, Hauppauge, AJA and Osprey stop at 1080p60 capture, Epiphan lists 1080p capture without a frame rate, and Genki markets ShadowCast 3 as a 4K60 card without a fuller table on the page. Magewell lists capture up to 2048x2160 at up to 120fps."
+    },
+    {
+      "heading": "Passthrough and latency",
+      "text": "Passthrough decides whether the gameplay monitor keeps its refresh rate. Elgato says the 4K S passes through 2160p60, 1440p120 and 1080p240 over HDMI 2.0, and AVerMedia's HDMI 2.1 port reaches 2160p144, 1440p240 and 1080p360. Hauppauge keeps 4K60 in and out while capturing at 1080p60, and Genki lists zero latency passthrough on ShadowCast 3. Blackmagic Intensity Pro 4K offers HDMI in and out as a capture and playback card, while the small USB devices from ClonerAlliance, Magewell, AJA, Epiphan and Osprey list an HDMI input that feeds the computer, with no passthrough output described."
+    },
+    {
+      "heading": "Interface, drivers and operating systems",
+      "text": "USB cards split by port and driver needs. AVerMedia asks for USB 3.2 Gen 2 Type-C and Elgato uses USB-C 3.2 Gen1 at 5Gbps; ClonerAlliance, AJA, Osprey, Magewell, Epiphan and Hauppauge work over USB 3.x, and AJA, ClonerAlliance, Epiphan and Osprey say no drivers are required. Magewell lists Windows, Linux, Mac and Chrome OS, Osprey lists Windows, Linux and macOS, and ClonerAlliance adds Android. Elgato supports Windows 11 or later, macOS 14.2 or later and iPadOS 18. Blackmagic Intensity Pro 4K is the odd one out: an internal PCIe card for desktop Mac, Windows and Linux systems."
+    },
+    {
+      "heading": "Audio inputs and recording extras",
+      "text": "Audio paths vary across the group. AVerMedia puts 3.5 mm headset and gamepad jacks on the card and supports 5.1 channel capture, with LPCM limited to stereo. Hauppauge builds an audio mixer into HD PVR Pro 60 for game sound, chat and commentary, and it can record standalone to an SD card. AJA captures 2-channel 24-bit HDMI audio, Epiphan takes HDMI or 3.5 mm audio (or both), and Osprey adds an analog stereo input alongside embedded audio. ClonerAlliance lists YUY2 and MJPEG output on the Chert 4KC, and Blackmagic bundles DaVinci Resolve and Media Express with its PCIe card."
+    }
+  ],
+  "market_notes": [
+    "Five of the ten product pages showed a readable price, in mixed currencies: Elgato lists the Game Capture 4K S at $159.99, ClonerAlliance the Chert 4KC at $156.59 (reduced from $173.99), Blackmagic Design sets Intensity Pro 4K at $305, Epiphan the AV.io HD+ at $449.95, and Genki displays €93.95 EUR for ShadowCast 3. AVerMedia, Hauppauge, Magewell, AJA and Osprey showed no readable figure on their product pages, so buyers there need a reseller quote. The highest price here, $449.95, belongs to a 1080p card, while the $159.99 Elgato captures at 4K60.",
+    "Form factor splits the list sharply: nine of the ten devices are external USB boxes or dongles, from the stick-sized ClonerAlliance Chert 4KC to the 90 g Elgato 4K S, and only Blackmagic Design Intensity Pro 4K is an internal PCIe card. Capture ceilings divide the group five and five: AVerMedia, Elgato, Genki, Magewell and Blackmagic list something above 1080p60, while ClonerAlliance, Hauppauge, Epiphan, AJA and Osprey stop at 1080p60. Only Hauppauge mentions a built-in hardware encoder and standalone SD recording, and only Blackmagic includes editing software in the box."
+  ],
+  "how_to_choose": [
+    {
+      "title": "Decide what you need to capture",
+      "text": "If the stream targets 1080p60, the Chert 4KC, AV.io HD+, U-TAP HDMI, VB-HDMI and HD PVR Pro 60 all cover it with different extras. For 4K60 capture, narrow the list to Elgato Game Capture 4K S, Genki ShadowCast 3 or AVerMedia Live Gamer ULTRA 2.1, the last of which lists 2160p144 on Windows. Blackmagic Intensity Pro 4K tops out at 2160p30. Match the card's capture ceiling to the output you really broadcast, not to the console's maximum."
+    },
+    {
+      "title": "Check the monitor passthrough you want",
+      "text": "Look at passthrough separately from capture. The 4K S passes 2160p60, 1440p120 and 1080p240; Live Gamer ULTRA 2.1 lists 2160p144, 1440p240 and 1080p360 over HDMI 2.1; HD PVR Pro 60 keeps 4K60; ShadowCast 3 advertises zero latency passthrough. If your display is 1440p or 1080p at high refresh, confirm the card lists that mode. Magewell, AJA, Epiphan and Osprey describe an HDMI input with no passthrough output."
+    },
+    {
+      "title": "Count your audio sources and PC ports",
+      "text": "Console streamers who bring in headset chat should consider Live Gamer ULTRA 2.1 with its 3.5 mm headset and gamepad jacks, or HD PVR Pro 60 with its built-in mixer. AV.io HD+ and VB-HDMI accept a 3.5 mm stereo source, while U-TAP HDMI and Magewell capture embedded HDMI audio. Then check the port: Live Gamer ULTRA 2.1 wants USB 3.2 Gen 2, 4K S uses USB-C 3.2 Gen1, and Intensity Pro 4K needs a PCIe slot on a desktop."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the best capture card for streaming in 2026?",
+      "a": "AVerMedia Live Gamer ULTRA 2.1 takes first place for its HDMI 2.1 input, USB 3.2 Gen 2 connection, capture up to 2160p144 on Windows and pass-through up to 2160p144, 1440p240 and 1080p360. Choose Elgato Game Capture 4K S if you want 4K60 capture with HDR10 and iPad support at $159.99, or Hauppauge HD PVR Pro 60 if a built-in H.264 encoder, audio mixer and standalone SD recording matter more than 4K capture."
+    },
+    {
+      "q": "Which capture card handles 4K60 capture from a console?",
+      "a": "Elgato Game Capture 4K S lists capture resolutions up to 2160p60, with HDR10 capture up to 1080p60 on Windows only, and sells for $159.99. Genki markets ShadowCast 3 as a 4K60 capture card for €93.95. AVerMedia Live Gamer ULTRA 2.1 captures 2160p60 on macOS and up to 2160p144 on Windows with Streaming Center software. Hauppauge HD PVR Pro 60 passes 4K60 through to the TV but records at 1080p60."
+    },
+    {
+      "q": "Do I need a PCIe card or a USB capture device?",
+      "a": "A USB device such as the Elgato 4K S, Live Gamer ULTRA 2.1 or Chert 4KC moves between laptops and desktops, and several of the USB cards here say they need no driver installation. Blackmagic Intensity Pro 4K is the only PCIe card in this ranking; it fits a desktop tower and combines HDMI with analog YUV, S-Video and NTSC/PAL connections. For a laptop or a console desk, a USB box is the simpler fit; a tower used for capture and editing can host the PCIe card."
+    },
+    {
+      "q": "Which capture cards include audio inputs for headset chat?",
+      "a": "AVerMedia Live Gamer ULTRA 2.1 provides 3.5 mm headset and gamepad audio jacks and supports 5.1 channel audio, with LPCM in stereo only. Hauppauge HD PVR Pro 60 has a built-in audio mixer for game audio, chat and commentary. Epiphan AV.io HD+ and Osprey VB-HDMI both add a 3.5 mm analog input, alone or alongside HDMI audio. AJA U-TAP HDMI and Magewell USB Capture HDMI Gen 2 capture embedded HDMI audio in two channels."
+    },
+    {
+      "q": "Which capture cards work without installing drivers?",
+      "a": "AJA says U-TAP HDMI is UVC and UAC compliant with no additional drivers on Mac, Windows and Linux. Epiphan says AV.io HD+ works as a plug-and-play webcam on Windows, Mac or Linux with no driver installation, ClonerAlliance says the Chert 4KC is driverless, and Osprey calls VB-HDMI plug-and-play. Elgato, AVerMedia and Hauppauge point to their own studio, Streaming Center or Capture software for some features, while OBS Studio is named across several vendor pages."
+    },
+    {
+      "q": "Can a capture card pass 4K or high refresh to my monitor while recording?",
+      "a": "Yes, when the model lists passthrough. Elgato 4K S passes up to 2160p60, 1440p120 and 1080p240 over HDMI 2.0, and AVerMedia Live Gamer ULTRA 2.1 lists 2160p144, 1440p240 and 1080p360 over HDMI 2.1. Hauppauge HD PVR Pro 60 provides lag-free 4K60 in and out, and Genki lists zero latency passthrough on ShadowCast 3. The USB devices from Magewell, AJA, Epiphan and Osprey list an HDMI input with no passthrough output."
+    },
+    {
+      "q": "What is the cheapest capture card in this ranking?",
+      "a": "On the pages opened, Genki showed the lowest figure at €93.95 EUR for ShadowCast 3, followed by ClonerAlliance Chert 4KC at $156.59 and Elgato Game Capture 4K S at $159.99. Blackmagic Intensity Pro 4K is $305 and Epiphan AV.io HD+ is $449.95. Five of the ten pages, AVerMedia, Hauppauge, Magewell, AJA and Osprey, displayed no readable price, so those need a reseller quote and cannot be ranked on cost."
+    }
+  ],
+  "related": [
+    "best-live-streaming-software-for-creators",
+    "best-game-capture-and-recording-software",
+    "best-streaming-microphones",
+    "best-gaming-headsets",
+    "best-stream-overlay-and-alert-tools",
+    "best-multistreaming-platforms"
+  ],
+  "tools": [
+    {
+      "slug": "avermedia-live-gamer-ultra-2-1",
+      "name": "AVerMedia Live Gamer ULTRA 2.1",
+      "site": "https://www.avermedia.com/us/product-detail/GC553G2",
+      "company": "AVerMedia",
+      "country": "",
+      "tagline": "HDMI 2.1 USB capture card with 4K144 capture on Windows",
+      "best_for": "Current-gen console and PC streamers",
+      "pricing": "No price was readable in the text of the product page opened for this review.",
+      "pricing_model": "One-time purchase",
+      "free_plan": "None",
+      "platforms": "USB 3.2 Gen 2 Type-C; HDMI 2.1; Windows and macOS",
+      "features": [
+        "USB 3.2 Gen 2 Type-C (10Gbps) interface",
+        "HDMI 2.1 input and pass-through",
+        "Capture up to 2160p144 on Windows, 2160p60 on macOS",
+        "Pass-through up to 2160p144, 1440p240, 1080p360",
+        "HDR10 and VRR recording support",
+        "5.1 multi-channel audio support"
+      ],
+      "summary": "Top pick: HDMI 2.1 pass-through up to 2160p144, capture up to 2160p144 on Windows and 2160p60 on macOS, plus 5.1 audio and VRR recording.",
+      "verdict": "AVerMedia leads because the Live Gamer ULTRA 2.1 covers the widest range of current displays and consoles. Its HDMI 2.1 port passes through 2160p144, 3440x1440p120, 1440p240 and 1080p360 with HDR and VRR, and the USB 3.2 Gen 2 Type-C link captures 2160p144 on Windows with Streaming Center in MJPEG or 2160p60 on macOS. Headset and gamepad 3.5 mm jacks, 5.1 channel audio and ultrawide support round it out. No price appears on the page.",
+      "weaknesses": "No price was shown, so value is hard to judge. Full 4K144 capture depends on Windows and Streaming Center software, and the page says 5.1 capture is Windows only with LPCM capped at stereo. The card needs a USB 3.2 Gen 2 port, and HDR and VRR recording are tied to specific listed modes.",
+      "wrong_for": "Streamers who want a 4K60 card with a published price should look at Elgato Game Capture 4K S, or at ClonerAlliance Chert 4KC for a cheaper 1080p60 path.",
+      "sources": [
+        {
+          "fact": "AVerMedia's GC553G2 product page lists a USB 3.2 Gen 2 Type-C (10Gbps) interface with HDMI 2.1 input and pass-through output.",
+          "url": "https://www.avermedia.com/us/product-detail/GC553G2"
+        },
+        {
+          "fact": "The specifications list maximum pass-through resolutions of 2160p144, 3440x1440p120, 1440p240 and 1080p360 with HDR and VRR.",
+          "url": "https://www.avermedia.com/us/product-detail/GC553G2"
+        },
+        {
+          "fact": "AVerMedia states maximum capture resolution of 2160p144 on Windows with Streaming Center software and 2160p60 on macOS.",
+          "url": "https://www.avermedia.com/us/product-detail/GC553G2"
+        },
+        {
+          "fact": "The spec sheet lists video formats YUY2, NV12, RGB24, P010 (HDR) and MJPEG, plus 5.1 multi-channel audio with LPCM limited to stereo.",
+          "url": "https://www.avermedia.com/us/product-detail/GC553G2"
+        }
+      ]
+    },
+    {
+      "slug": "elgato-game-capture-4k-s",
+      "name": "Elgato Game Capture 4K S",
+      "site": "https://www.elgato.com/us/en/p/game-capture-4k-s",
+      "company": "Elgato",
+      "country": "",
+      "tagline": "USB-C capture card with 4K60 capture and HDR10 passthrough",
+      "best_for": "Console streamers who want 4K60 capture",
+      "pricing": "Elgato lists the Game Capture 4K S at $159.99 on the US product page opened for this review.",
+      "pricing_model": "One-time purchase",
+      "free_plan": "None",
+      "platforms": "USB-C 3.2 Gen1; HDMI 2.0; Windows 11 or later, macOS 14.2 or later, iPadOS 18 with USB-C",
+      "features": [
+        "Capture resolutions up to 2160p60",
+        "Passthrough up to 2160p60, 1440p120, 1080p240",
+        "HDMI 2.0 input and lag-free passthrough output",
+        "HDR10 passthrough up to 2160p60",
+        "USB-C 3.2 Gen1 5Gbps connection",
+        "Windows, Mac and iPad support"
+      ],
+      "summary": "Best value pick: $159.99 buys 2160p60 capture, passthrough to 1440p120 and 1080p240, HDR10 pass-through and a USB-C 3.2 Gen1 link that also works with iPadOS 18.",
+      "verdict": "Elgato's successor to the HD60 X is the most affordable route to 4K60 capture here. The tech specs list capture at 2160p60, 1440p60, 1080p120 and 1080p60, passthrough at 2160p60, 1440p120 and 1080p240 over HDMI 2.0, and HDR10 passthrough up to 2160p60. It connects over USB-C 3.2 Gen1 at 5Gbps and is supported on Windows 11 or later, macOS 14.2 or later and iPadOS 18 with USB-C. It lists at $159.99.",
+      "weaknesses": "HDR10 capture is capped at 1080p60 and works on Windows only. The passthrough port is HDMI 2.0, so 4K120 or 4K144 signals do not pass at full rate, while AVerMedia lists higher capture and pass-through ceilings. Elgato also notes HDR cannot be captured at every resolution and frame rate.",
+      "wrong_for": "Buyers who need HDMI 2.1 pass-through at 4K120 or 4K144 should choose AVerMedia Live Gamer ULTRA 2.1; anyone wanting an internal card can look at Blackmagic Intensity Pro 4K.",
+      "sources": [
+        {
+          "fact": "Elgato lists the Game Capture 4K S at $159.99 on its US product page.",
+          "url": "https://www.elgato.com/us/en/p/game-capture-4k-s"
+        },
+        {
+          "fact": "The 4K S tech specs list capture resolutions of 2160p60, 1440p60, 1080p120, 1080p60, 720p60, 576p and 480p.",
+          "url": "https://www.elgato.com/us/en/p/game-capture-4k-s"
+        },
+        {
+          "fact": "Elgato says 4K S passes through up to 2160p60, 1440p120 and 1080p240 over HDMI 2.0 with lag-free passthrough.",
+          "url": "https://www.elgato.com/us/en/p/game-capture-4k-s"
+        },
+        {
+          "fact": "The tech specs list a USB-C 3.2 Gen1 5Gbps computer interface and system requirements of Windows 11 or later, macOS 14.2 or later and iPadOS 18 with USB-C.",
+          "url": "https://www.elgato.com/us/en/p/game-capture-4k-s"
+        }
+      ]
+    },
+    {
+      "slug": "hauppauge-hd-pvr-pro-60",
+      "name": "Hauppauge HD PVR Pro 60",
+      "site": "https://www.hauppauge.com/pages/products/data_hdpvrpro60.html",
+      "company": "Hauppauge",
+      "country": "",
+      "tagline": "USB HDMI recorder with built-in H.264 encoder and 4K60 passthrough",
+      "best_for": "Streamers who want an onboard encoder and mixer",
+      "pricing": "No price was readable in the text of the product page opened for this review.",
+      "pricing_model": "One-time purchase",
+      "free_plan": "None",
+      "platforms": "USB 3.0 Type-C; HDMI in and out; Windows software; standalone SD card recording",
+      "features": [
+        "Built-in H.264 1080p60 encoder",
+        "4K 60 fps HDMI pass-through",
+        "Hardware 4K to 1080p60 downscale",
+        "Built-in audio mixer",
+        "Standalone SD card recording up to 256GB",
+        "USB 3.0 bus powered"
+      ],
+      "summary": "Third place for its built-in H.264 1080p60 encoder, 4K60 pass-through, audio mixer and standalone SD recording up to 256GB, all over bus-powered USB 3.0.",
+      "verdict": "HD PVR Pro 60 suits streamers who would rather let the card do the encoding. Hauppauge puts a hardware H.264 1080p60 encoder and a 4K to 1080p60 downscaler inside the box, so a modest PC can stream 1080p60 while the TV still receives lag-free 4K60 passthrough. An internal audio mixer blends game sound, chat and commentary from the headset and controller ports, and the unit records standalone to an SD card up to 256GB. OBS, XSplit and Streamlabs are named as compatible software.",
+      "weaknesses": "Capture is fixed at 1080p60 with no 4K recording, even though 4K60 passes through. No price appears on the page. Standalone recording needs a full-size SD card formatted exFAT or FAT32, and the Hauppauge Capture application is described for Windows.",
+      "wrong_for": "Anyone who needs 4K60 capture or HDMI 2.1 should pick Elgato Game Capture 4K S or AVerMedia Live Gamer ULTRA 2.1; for a cheaper 1080p60 dongle, ClonerAlliance Chert 4KC fits.",
+      "sources": [
+        {
+          "fact": "Hauppauge's HD PVR Pro 60 page describes a USB 3.0 bus-powered HDMI recorder and streamer for 4K game consoles that records and streams at 1080p60.",
+          "url": "https://www.hauppauge.com/pages/products/data_hdpvrpro60.html"
+        },
+        {
+          "fact": "The page states the HD PVR Pro 60 supports lag-free 4K 60 fps in and out pass-through while it records or streams at 1080p60.",
+          "url": "https://www.hauppauge.com/pages/products/data_hdpvrpro60.html"
+        },
+        {
+          "fact": "According to the page, the HD PVR Pro 60 has a built-in H.264 1080p60 encoder and downscales 4K input to 1080p60 in hardware.",
+          "url": "https://www.hauppauge.com/pages/products/data_hdpvrpro60.html"
+        },
+        {
+          "fact": "Hauppauge says the HD PVR Pro 60 can record standalone to a full-size SD card up to 256GB formatted exFAT or FAT32 and includes a built-in audio mixer.",
+          "url": "https://www.hauppauge.com/pages/products/data_hdpvrpro60.html"
+        }
+      ]
+    },
+    {
+      "slug": "cloneralliance-chert-4kc",
+      "name": "ClonerAlliance Chert 4KC",
+      "site": "https://www.cloneralliance.com/cloneralliance-chert-4kc/",
+      "company": "ClonerAlliance",
+      "country": "",
+      "tagline": "USB-C capture dongle with 4K30 input and 1080p60 capture",
+      "best_for": "Budget console and laptop capture",
+      "pricing": "ClonerAlliance lists the Chert 4KC at $156.59, reduced from $173.99, and marks it in stock on the product page opened for this review.",
+      "pricing_model": "One-time purchase",
+      "free_plan": "None",
+      "platforms": "USB Type-C; HDMI; Windows, Mac, Linux and Android",
+      "features": [
+        "HDMI to USB-C mini dongle",
+        "4K30 input, 1080p60 capture",
+        "UVC plug-and-play, no driver",
+        "Latency under 90 ms claimed",
+        "MJPEG and YUY2 output",
+        "Windows, Mac, Linux and Android"
+      ],
+      "summary": "In-stock $156.59 dongle that accepts 4K30 input and captures 1080p60 over USB-C, with a claimed latency under 90 ms and support for Windows, Mac, Linux and Android.",
+      "verdict": "Chert 4KC is the least expensive device with a readable dollar price on this list, at $156.59 down from $173.99. The HDMI to USB-C dongle accepts input up to 3840x2160 at 30fps and captures up to 1080p60 in MJPEG or YUY2. ClonerAlliance says it needs no driver and works on Windows, Mac, Linux and Android, with claimed latency under 90 ms. It weighs 1.76 oz and ships with a USB-C to USB-A connector and a USB 2.0 adapter. It is useful for playing a console on a laptop screen too.",
+      "weaknesses": "Capture stops at 1080p60 and there is no passthrough output for a TV. The 4K input is limited to 30fps, and the vendor latency figure is a claim without an independent measurement. ClonerAlliance advises using a USB 3.0 port to avoid pixelation.",
+      "wrong_for": "Streamers capturing 4K or wanting passthrough should step up to Elgato Game Capture 4K S or AVerMedia Live Gamer ULTRA 2.1; Hauppauge HD PVR Pro 60 adds a mixer.",
+      "sources": [
+        {
+          "fact": "ClonerAlliance lists the Chert 4KC (CA-10804KC) at $156.59, reduced from $173.99, and marks it in stock.",
+          "url": "https://www.cloneralliance.com/cloneralliance-chert-4kc/"
+        },
+        {
+          "fact": "The page describes the Chert 4KC as a UVC HDMI to USB 3.0 video capture device that supports 4K@30fps input and captures up to 1080p@60fps.",
+          "url": "https://www.cloneralliance.com/cloneralliance-chert-4kc/"
+        },
+        {
+          "fact": "ClonerAlliance states the Chert 4KC needs no driver and works with Windows, Mac, Linux and Android.",
+          "url": "https://www.cloneralliance.com/cloneralliance-chert-4kc/"
+        },
+        {
+          "fact": "The page claims ultra low latency lower than 90 ms and lists output formats MJPEG and YUY2.",
+          "url": "https://www.cloneralliance.com/cloneralliance-chert-4kc/"
+        }
+      ]
+    },
+    {
+      "slug": "genki-shadowcast-3",
+      "name": "Genki ShadowCast 3",
+      "site": "https://genkithings.com/products/shadowcast-3-pro",
+      "company": "Genki",
+      "country": "",
+      "tagline": "Pocket 4K60 capture card with zero latency passthrough",
+      "best_for": "Portable console streaming and travel setups",
+      "pricing": "The Genki product page shows a sale price of €93.95 EUR for the ShadowCast 3.",
+      "pricing_model": "One-time purchase",
+      "free_plan": "None",
+      "platforms": "USB-C; HDMI; PC, tablets, smartphones and iPad",
+      "features": [
+        "4K60 capture card",
+        "USB-C connectivity",
+        "Zero latency passthrough",
+        "HDMI to USB-C input for PC, tablets and smartphones",
+        "Portable travel design",
+        "1-year limited warranty"
+      ],
+      "summary": "The lowest displayed price here at €93.95: a USB-C HDMI capture card Genki calls 4K60, with zero latency passthrough for laptops, iPads and smartphones.",
+      "verdict": "ShadowCast 3 is aimed at players who carry a console between rooms or hotels. Genki calls it the smallest 4K60 capture card and lists USB-C connectivity, zero latency passthrough and the ability to turn HDMI output into USB-C input for PC, tablets and smartphones. The page presents it with Covert Dock 3 and describes using a laptop or iPad as the gaming display. At €93.95 EUR it is the cheapest product in this ranking, and it carries a 1-year limited warranty.",
+      "weaknesses": "The page gives few technical specifics: no capture resolution table, codec list or supported operating systems appears in the text opened. Capture is described as 4K60 without frame rate detail per resolution. Only a 1-year limited warranty is listed, against 2 years at ClonerAlliance and Magewell and 3 years at AJA.",
+      "wrong_for": "Buyers who need documented frame rate tables, 5.1 audio or HDMI 2.1 passthrough should look at Elgato Game Capture 4K S or AVerMedia Live Gamer ULTRA 2.1 instead.",
+      "sources": [
+        {
+          "fact": "Genki's ShadowCast 3 product page describes it as a 4K60 capture card and shows a sale price of €93.95 EUR.",
+          "url": "https://genkithings.com/products/shadowcast-3-pro"
+        },
+        {
+          "fact": "The page lists USB-C connectivity and zero latency passthrough among the ShadowCast 3 key features.",
+          "url": "https://genkithings.com/products/shadowcast-3-pro"
+        },
+        {
+          "fact": "According to the page, ShadowCast 3 turns HDMI output into USB-C input for PC, tablets and smartphones.",
+          "url": "https://genkithings.com/products/shadowcast-3-pro"
+        },
+        {
+          "fact": "The page lists a 1-year limited warranty covering hardware defects.",
+          "url": "https://genkithings.com/products/shadowcast-3-pro"
+        }
+      ]
+    },
+    {
+      "slug": "blackmagic-intensity-pro-4k",
+      "name": "Blackmagic Design Intensity Pro 4K",
+      "site": "https://www.blackmagicdesign.com/products/intensitypro4k",
+      "company": "Blackmagic Design",
+      "country": "",
+      "tagline": "PCIe capture and playback card with HDMI and analog inputs",
+      "best_for": "Desktop streamers and archival capture",
+      "pricing": "Blackmagic Design lists the Intensity Pro 4K at $305 on the product page opened for this review.",
+      "pricing_model": "One-time purchase",
+      "free_plan": "None",
+      "platforms": "PCIe; HDMI in and out; analog YUV, S-Video, NTSC/PAL; Mac, Windows and Linux",
+      "features": [
+        "PCI Express capture and playback card",
+        "HDMI and analog YUV, S-Video, NTSC/PAL connections",
+        "Capture up to 2160p30 and 1080p60",
+        "10-bit YUV capture",
+        "ProRes, DNxHD and uncompressed recording",
+        "Includes DaVinci Resolve and Media Express"
+      ],
+      "summary": "At $305, the only internal PCIe card here: 2160p30 or 1080p60 capture in 10-bit, HDMI plus analog inputs, and DaVinci Resolve bundled.",
+      "verdict": "Intensity Pro 4K is the pick for a desktop used for both streaming and archiving. Blackmagic rates it for 2160p30 and 1080p60, with 10-bit YUV capture and recording to ProRes, DNxHD or uncompressed files. It carries HDMI in and out plus analog YUV, S-Video and NTSC/PAL connections, which matters if older consoles or tapes are part of the plan. The card works in Mac, Windows and Linux systems and ships with Media Express and DaVinci Resolve. It costs $305.",
+      "weaknesses": "It is an internal PCIe card, so laptops and small-form-factor PCs are out. Capture tops out at 2160p30 rather than 4K60, and the page presents HDMI In and Out for capture and playback rather than a game passthrough mode. No console VRR or HDR support is listed on the page.",
+      "wrong_for": "Laptop streamers and anyone wanting 4K60 capture should choose Elgato Game Capture 4K S or AVerMedia Live Gamer ULTRA 2.1 instead of a PCIe card.",
+      "sources": [
+        {
+          "fact": "Blackmagic Design lists the Intensity Pro 4K at $305 on the product page opened.",
+          "url": "https://www.blackmagicdesign.com/products/intensitypro4k"
+        },
+        {
+          "fact": "The page states Intensity Pro 4K is a PCIe card for Mac, Windows and Linux computers with HDMI and analog YUV, S-Video and NTSC/PAL connections.",
+          "url": "https://www.blackmagicdesign.com/products/intensitypro4k"
+        },
+        {
+          "fact": "Blackmagic says the card supports video formats up to 1080p60 and 2160p30.",
+          "url": "https://www.blackmagicdesign.com/products/intensitypro4k"
+        },
+        {
+          "fact": "The page says Intensity Pro 4K can capture full 10-bit YUV video and save files as ProRes, DNxHD or uncompressed 10-bit video.",
+          "url": "https://www.blackmagicdesign.com/products/intensitypro4k"
+        }
+      ]
+    },
+    {
+      "slug": "magewell-usb-capture-hdmi-gen-2",
+      "name": "Magewell USB Capture HDMI Gen 2",
+      "site": "https://www.magewell.com/products/usb-capture-hdmi-gen-2",
+      "company": "Nanjing Magewell Electronics Co., Ltd.",
+      "country": "China",
+      "tagline": "One-channel USB 3.0 HDMI capture box for up to 2048x2160",
+      "best_for": "Meeting rooms, pro AV and high-frame-rate capture",
+      "pricing": "No price was readable in the text of the product page opened for this review.",
+      "pricing_model": "One-time purchase",
+      "free_plan": "None",
+      "platforms": "USB 3.0, compatible with USB 2.0; HDMI; Windows, Linux, Mac and Chrome OS",
+      "features": [
+        "One HDMI input with embedded audio",
+        "Input and capture up to 2048x2160",
+        "Frame rates up to 120fps",
+        "USB 3.0, compatible with USB 2.0",
+        "Windows, Linux, Mac and Chrome OS",
+        "2-channel audio capture"
+      ],
+      "summary": "No price shown: a one-channel HDMI capture device rated to 2048x2160 and 120fps over USB 3.0, with Windows, Linux, Mac and Chrome OS support.",
+      "verdict": "Magewell's USB Capture HDMI Gen 2 is a single-channel box with one HDMI input and embedded audio, rated for input and capture resolutions up to 2048x2160 and frame rates up to 120fps. USB 3.0 is the host interface and it stays compatible with USB 2.0. The vendor lists Windows, Linux, Mac and Chrome OS plus named compatibility with OBS Studio, XSplit, Zoom Rooms and Microsoft Teams Rooms. A 2-year warranty and a 24/7 continuous operation claim are listed. No price appears on the page.",
+      "weaknesses": "The page shows no price. It is a capture-only input with no passthrough output described and no 3.5 mm audio input listed, and the top resolution is 2048x2160 rather than a named 4K60 mode. The box is aimed at conferencing and pro AV, so consumer console extras are absent.",
+      "wrong_for": "Console streamers wanting 4K60 HDR capture or passthrough should choose Elgato Game Capture 4K S or AVerMedia Live Gamer ULTRA 2.1; a cheaper 1080p60 start is ClonerAlliance Chert 4KC.",
+      "sources": [
+        {
+          "fact": "Magewell's product page lists USB Capture HDMI Gen 2 (part number 32060) as a one-channel HD capture device with one HDMI input and embedded audio.",
+          "url": "https://www.magewell.com/products/usb-capture-hdmi-gen-2"
+        },
+        {
+          "fact": "The interface section states input resolution support up to 2048x2160 pixels over USB 3.0, compatible with USB 2.0.",
+          "url": "https://www.magewell.com/products/usb-capture-hdmi-gen-2"
+        },
+        {
+          "fact": "Magewell lists capture resolutions up to 2048x2160 and capture frame rates up to 120fps, with 2-channel audio streams.",
+          "url": "https://www.magewell.com/products/usb-capture-hdmi-gen-2"
+        },
+        {
+          "fact": "The page lists Windows, Linux, Mac and Chrome OS support, with compatibility for OBS Studio, XSplit, Zoom Rooms, Microsoft Teams Rooms and VLC.",
+          "url": "https://www.magewell.com/products/usb-capture-hdmi-gen-2"
+        }
+      ]
+    },
+    {
+      "slug": "epiphan-av-io-hd-plus",
+      "name": "Epiphan AV.io HD+",
+      "site": "https://www.epiphan.com/products/av-io-hd-plus/",
+      "company": "Epiphan Systems Inc.",
+      "country": "",
+      "tagline": "Plug-and-play 1080p HDMI to USB capture card",
+      "best_for": "Driver-free 1080p capture with 3.5 mm audio",
+      "pricing": "Epiphan lists the AV.io HD+ at $449.95 on the product page opened for this review, marked in stock.",
+      "pricing_model": "One-time purchase",
+      "free_plan": "None",
+      "platforms": "USB; HDMI; Windows, Mac and Linux",
+      "features": [
+        "HDMI to USB capture at 1080p",
+        "Plug-and-play, no driver installation",
+        "HDMI or 3.5 mm audio, or both",
+        "Config Tool for EDID and output resolution",
+        "Works with OBS, Wirecast, Zoom and Teams",
+        "Hardware scaling and deinterlacing"
+      ],
+      "summary": "The priciest card here at $449.95: 1080p HDMI to USB capture with no drivers, HDMI or 3.5 mm audio, and a Config Tool for EDID and labels.",
+      "verdict": "AV.io HD+ is built for reliability rather than high frame rates. Epiphan describes an HDMI-to-USB card that captures 1080p as a plug-and-play webcam on Windows, Mac or Linux with no driver installation. Audio can come from HDMI, a 3.5 mm input, or both at once, and the hardware handles scaling and deinterlacing. A Config Tool sets EDID, output resolution and device labels. Zoom, Microsoft Teams, Wirecast and OBS are named as compatible applications. It is listed at $449.95 and in stock.",
+      "weaknesses": "The page does not state a frame rate beyond 1080p capture, so 1080p60 is not confirmed in the text opened, and no passthrough output is described. At $449.95 it costs more than any card here while capturing at 1080p, against $159.99 for the 4K60 Elgato Game Capture 4K S.",
+      "wrong_for": "Value-focused streamers should pick Elgato Game Capture 4K S or ClonerAlliance Chert 4KC; anyone wanting 1080p60 with a three-year warranty can compare AJA U-TAP HDMI.",
+      "sources": [
+        {
+          "fact": "Epiphan lists the AV.io HD+ at $449.95 on its product page, marked in stock.",
+          "url": "https://www.epiphan.com/products/av-io-hd-plus/"
+        },
+        {
+          "fact": "The page describes AV.io HD+ as an HDMI-to-USB capture card that captures 1080p video on Windows, Mac or Linux as a plug-and-play webcam with no driver installation required.",
+          "url": "https://www.epiphan.com/products/av-io-hd-plus/"
+        },
+        {
+          "fact": "Epiphan says audio can come from the HDMI source, a 3.5 mm input, or both at once.",
+          "url": "https://www.epiphan.com/products/av-io-hd-plus/"
+        },
+        {
+          "fact": "The page lists compatibility with Zoom, Microsoft Teams, Wirecast and OBS, and says AV.io HD+ handles scaling and deinterlacing in hardware.",
+          "url": "https://www.epiphan.com/products/av-io-hd-plus/"
+        }
+      ]
+    },
+    {
+      "slug": "aja-u-tap-hdmi",
+      "name": "AJA U-TAP HDMI",
+      "site": "https://www.aja.com/products/u-tap-hdmi",
+      "company": "AJA Video Systems",
+      "country": "",
+      "tagline": "Driverless USB 3.0 HDMI capture up to 1080p60",
+      "best_for": "Broadcast and pro AV 1080p60 capture",
+      "pricing": "No price was readable in the text of the product page opened for this review.",
+      "pricing_model": "One-time purchase",
+      "free_plan": "None",
+      "platforms": "USB 3.0; HDMI v1.4a; Mac, Windows and Linux",
+      "features": [
+        "HDMI v1.4a input up to 1080p60",
+        "USB 3.0 UVC and UAC compliant",
+        "No additional drivers on Mac, Windows and Linux",
+        "Automatic scaling and aspect ratio conformity",
+        "2-channel 24-bit HDMI embedded audio",
+        "USB bus powered, three-year warranty"
+      ],
+      "summary": "No price shown: a pocket USB 3.0 device capturing HDMI up to 1080p60 with UVC and UAC support, automatic scaling and a three-year warranty.",
+      "verdict": "AJA's U-TAP HDMI is a compact, fanless capture device for 1080p60 HDMI sources. The spec sheet lists HDMI v1.4a input, capture up to 1920x1080p 60 in 16-bit YUV, 2-channel 24-bit embedded audio and automatic scaling with aspect ratio conformity. It is UVC and UAC compliant over USB 3.0, with no additional drivers on Mac, Windows or Linux, and it is USB bus powered at 3.5W. AJA backs it with a three-year warranty, the longest here.",
+      "weaknesses": "It captures only up to 1080p60 and does not list a passthrough output or a 3.5 mm analog audio input. No price is shown on the page. AJA notes that USB 2.0 ports or hubs may not deliver enough power for the device.",
+      "wrong_for": "Streamers capturing 4K should look at Elgato Game Capture 4K S or AVerMedia Live Gamer ULTRA 2.1; for a 1080p60 card with analog audio, Epiphan AV.io HD+ or Osprey VB-HDMI.",
+      "sources": [
+        {
+          "fact": "AJA's U-TAP HDMI tech specs list HDMI v1.4a input and capture video formats up to 1920x1080p 60, plus 1080i and 720p.",
+          "url": "https://www.aja.com/products/u-tap-hdmi"
+        },
+        {
+          "fact": "The spec sheet states the U-TAP device interface is USB 3.0 (USB 3.2 Gen 1) and UVC/UAC compliant, and the page says no additional drivers are needed on Mac, Windows and Linux.",
+          "url": "https://www.aja.com/products/u-tap-hdmi"
+        },
+        {
+          "fact": "AJA lists 2-channel 24-bit HDMI embedded audio input and 2-channel 16-bit, 48 kHz capture audio.",
+          "url": "https://www.aja.com/products/u-tap-hdmi"
+        },
+        {
+          "fact": "The page says U-TAP is USB bus powered and covered by a three-year warranty.",
+          "url": "https://www.aja.com/products/u-tap-hdmi"
+        }
+      ]
+    },
+    {
+      "slug": "osprey-usb-capture-vb-hdmi",
+      "name": "Osprey USB Capture VB-HDMI",
+      "site": "https://www.ospreyvideo.com/usb-capture",
+      "company": "Osprey Video Inc",
+      "country": "United States",
+      "tagline": "USB 3.x HDMI Video Bridge capture up to 1080p60",
+      "best_for": "Pro AV installs needing 1080p60 capture",
+      "pricing": "No price was readable in the text of the product page opened for this review.",
+      "pricing_model": "One-time purchase",
+      "free_plan": "None",
+      "platforms": "USB 3.x; HDMI; Windows 8/10/11, Linux and macOS 10.8 and above",
+      "features": [
+        "HDMI input up to 1080p60",
+        "USB 3.x plug-and-play, no drivers",
+        "3.5 mm analog stereo audio input",
+        "Embedded 2-channel 16-bit PCM audio",
+        "Windows, Linux and macOS support",
+        "USB bus powered, 3.5W max"
+      ],
+      "summary": "No price shown: a plug-and-play USB 3.x HDMI capture box for 1080p60 with a 3.5 mm analog stereo input for embedding external audio.",
+      "verdict": "Osprey's Video Bridge VB-HDMI is a small capture box for installs where reliability and analog audio matter. It accepts HDMI input up to 1920x1080P60, including 1080i, 720p and SD formats, and outputs scaled USB video up to 1920x1200. Audio can be embedded 2-channel 16-bit PCM from HDMI or brought in through a 3.5 mm analog stereo input. No drivers are required on Windows 8/10/11, Linux kernel 2.6.38 and above, or macOS 10.8 and above. It measures 92 x 58 x 18 mm and draws 3.5W.",
+      "weaknesses": "Capture tops out at 1080p60 with no 4K support and no passthrough output, and the page shows no price. Osprey lists driverless plug-and-play operation, but no consumer console features such as HDR, VRR or bundled software appear in the product text.",
+      "wrong_for": "Streamers who need 4K or a passthrough output should choose Elgato Game Capture 4K S or AVerMedia Live Gamer ULTRA 2.1, or AJA U-TAP HDMI for a comparable 1080p60 device with a three-year warranty.",
+      "sources": [
+        {
+          "fact": "Osprey's USB Capture page lists the Video Bridge VB-HDMI model (SKU 97-00008) with HDMI video input formats up to 1920x1080P60.",
+          "url": "https://www.ospreyvideo.com/usb-capture"
+        },
+        {
+          "fact": "The page says the Video Bridge connects to a computer's USB 3.x port and is plug-and-play with no drivers required in Windows, Linux or Mac OS X.",
+          "url": "https://www.ospreyvideo.com/usb-capture"
+        },
+        {
+          "fact": "Osprey lists embedded 2-channel 16-bit PCM 48 kHz audio and an external analog stereo audio input on a 3.5 mm jack.",
+          "url": "https://www.ospreyvideo.com/usb-capture"
+        },
+        {
+          "fact": "The page lists OS support for Windows 8/10/11, Linux kernel 2.6.38 and above, and macOS 10.8 and above.",
+          "url": "https://www.ospreyvideo.com/usb-capture"
+        }
+      ]
+    }
+  ]
+}

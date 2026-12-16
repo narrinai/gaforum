@@ -1,0 +1,554 @@
+{
+  "slug": "best-video-conferencing-software",
+  "name": "Video conferencing software",
+  "title": "Best Video Conferencing Software in 2026",
+  "group": "Live streaming (business)",
+  "hub": "livestreaming",
+  "published": "2026-12-16",
+  "reviewed": "2026-12-16",
+  "summary_line": "Video conferencing software runs live meetings over the internet, from free browser calls to self-hosted servers and room-system interoperability.",
+  "definition": "Video conferencing software lets people join a live audio and video meeting from a browser, desktop app or mobile app, with screen sharing, chat and recording. Business editions add calendars, waiting rooms, AI notes, transcripts, webinar features and admin controls. Some vendors run cloud services, others license self-hosted servers, and several connect room systems from different brands.",
+  "intro": "Distributed teams, game studios and event crews need meetings that guests can join without installing anything, yet the bills and limits differ widely once participant caps, recording and AI notes enter the picture. Privacy rules and IT policies also push some organizations toward self-hosted servers or European providers. This ranking read vendor homepages along with their pricing and plans pages, compared published free-tier limits, deployment choices, interoperability and transcription options, and placed tools for a business audience that mixes internal standups with external guests. Every figure below comes from those pages, and no tool was installed or benchmarked. Where a page hides prices behind a script or a sales call, the entry says so rather than guessing.",
+  "criteria": [
+    {
+      "heading": "Free meeting caps on time and headcount",
+      "text": "Check the free tier against your normal meeting size. Zoom's Basic plan caps meetings at 40 minutes with 100 participants, while Google Meet allows 100 participants for 60 minutes and drops the time limit for 1:1s and mobile calls. Zoho Meeting also gives 60 minutes and 100 participants on its free tier. Open-source paths differ: TrueConf Server Free is free for 1,000 users but caps each conference at 10 participants, and self-hosted Jitsi, Jami and BigBlueButton carry no vendor-imposed member cap."
+    },
+    {
+      "heading": "Where the meeting server sits",
+      "text": "Ask who stores the video streams. TrueConf Server installs inside a private network and does not need a permanent internet connection. Nextcloud Talk is self-hosted inside Nextcloud Hub, Jitsi can launch on your own servers, and BigBlueButton can be downloaded or bought as commercial hosting. Jami goes further and relays nothing through a central server. On the cloud side, Whereby says it is European owned and built in Europe, with GDPR and HIPAA compliance and ISO 27001 certification, while Pexip can run in a private cloud or on premises."
+    },
+    {
+      "heading": "Joining rooms and rival platforms",
+      "text": "Meeting rooms often outlive the software that first served them. Pexip Connect links Teams Rooms, Zoom Rooms, Google Meet hardware and SIP/H.323 endpoints to Teams, Google, Zoom and Webex meetings through One-Touch Join and Cloud Video Interop. TrueConf Server includes a built-in SIP/H.323 gateway, and its pricing page notes compatibility with third-party platforms for one guest connection. Google's Meet page says Google Meet hardware devices can join Cisco Webex and Zoom meetings through built-in interoperability. Zoom Rooms serves the equivalent role inside Zoom's own ecosystem."
+    },
+    {
+      "heading": "Notes, transcription and recording terms",
+      "text": "AI summaries have become a deciding feature. RingCentral Video includes in-meeting transcriptions, post-meeting notes, action items and translated transcripts at no extra cost, and Zoom says Zoom AI is included at no additional cost. Google bundles Gemini notes and translations, recordings and transcripts into premium Google One and Workspace tiers. Zoho Meeting puts transcripts and meeting keynotes in its Professional plan. Nextcloud Talk offers optional AI summaries while keeping transcription local, and TrueConf sells AI transcription as a separate TrueConf AI Server product."
+    }
+  ],
+  "market_notes": [
+    "Across the eleven tools here, eight offer a free or open-source entry point: Zoom, Google Meet, Zoho Meeting and TrueConf publish a free tier, while BigBlueButton, Jami, Jitsi and Nextcloud Talk are open source that you can self-host. Only TrueConf and Nextcloud Enterprise printed firm price figures on the pages opened, with TrueConf Server starting at $10 per user per year and Nextcloud Standard at 71.29 EUR per user per year. Zoom named its plan tiers and limits but loads the plan amounts by script, Zoho listed tiers without visible numbers, and Pexip and RingCentral route buyers to sales or a linked pricing page.",
+    "Geography and deployment split the list. BigBlueButton is the only tool whose page names a home base, Ottawa, Canada, where Carleton University developed it in 2007. Whereby calls itself European owned and built in Europe, Jami is a GNU project backed by the Free Software Foundation, and the other vendor pages opened do not state a headquarters. Buyers therefore choose mostly on deployment model: cloud suites such as Zoom, Google Meet and Zoho Meeting are quick to start, TrueConf, Nextcloud Talk, Jitsi and BigBlueButton trade convenience for control, and Pexip exists to bridge the room systems those organizations already own."
+  ],
+  "how_to_choose": [
+    {
+      "title": "Test the guest join path first",
+      "text": "Open the tool's join link on a phone and on a laptop that has never installed it. Google Meet and Whereby advertise browser joining with no download, Zoom offers desktop, mobile and browser routes, and RingCentral Video says guests can join from a supported browser. If most of your calls include clients, players or contractors, send them a link before you compare admin dashboards."
+    },
+    {
+      "title": "Match the deployment to your IT policy",
+      "text": "If recordings and participant data cannot leave your network, shortlist TrueConf Server, Nextcloud Talk, Jitsi or BigBlueButton and confirm who administers updates. TrueConf and Nextcloud charge per user for enterprise support, while Jitsi and Jami are free software maintained by their communities. When a hosted service is acceptable, check Whereby's European positioning or the cloud regions listed by Pexip before you commit."
+    },
+    {
+      "title": "Count the paid features you will enable",
+      "text": "Free tiers cover small standups, but recordings, transcripts, AI notes, larger participant counts and long meetings usually cost extra. Compare how each vendor packages them: RingCentral includes its AI assistant, Zoom bundles AI with pro plans, Google reserves 1080p and recordings for premium plans, and Zoho places breakout rooms and transcripts in Professional. Add the per-user prices for the exact participant tier you expect."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the best video conferencing software in 2026?",
+      "a": "Zoom Meetings leads this ranking for its free Basic tier with 100 participants and 40-minute meetings, plus Pro and Business plans that lift limits to 300 participants and 30-hour meetings. Google Meet is better for organizations already on Google Workspace that want browser join and Gemini notes. Whereby is better for European privacy-focused teams that rely on simple browser room links and embedding."
+    },
+    {
+      "q": "Which video conferencing tools have a free plan?",
+      "a": "Zoom's Basic plan is free with a 40-minute, 100-participant cap. Google Meet allows 100 participants for 60 minutes at no cost, with no time limit for 1:1s and mobile calls. Zoho Meeting offers 60 minutes and 100 participants for free. TrueConf Server Free is free for up to 1,000 users but caps each conference at 10 participants. BigBlueButton, Jami, Jitsi and Nextcloud Talk are open source and free to self-host."
+    },
+    {
+      "q": "Can a small studio self-host its own video conferencing?",
+      "a": "Yes. TrueConf Server Free is a self-hosted server for up to 1,000 users with 10 participants per conference, and Nextcloud Talk is fully self-hosted inside Nextcloud Hub. Jitsi can be launched on your own servers, BigBlueButton can be downloaded and run on your own server or through commercial hosting, and Jami works peer-to-peer with no relay server for data between users."
+    },
+    {
+      "q": "Which tool connects Microsoft Teams, Zoom and room hardware?",
+      "a": "Pexip Connect is the room interoperability specialist here. Its plans page lists One-Touch Join for Teams, Google, Zoom and Webex meetings, Cloud Video Interop for Microsoft Teams, SIP/H.323 support and a FedRAMP Authorized government option. Google's Meet page says Meet hardware devices can join Cisco Webex and Zoom meetings, and TrueConf Server includes a built-in SIP/H.323 gateway."
+    },
+    {
+      "q": "Which video conferencing software includes AI meeting notes?",
+      "a": "RingCentral Video says its personal AI assistant provides transcriptions, post-meeting notes, action items and translated transcripts at no extra cost. Zoom says Zoom AI is included at no additional cost, and Google Meet offers Gemini notes and translations through premium Google Workspace and Google One plans. Zoho Meeting includes transcripts and keynotes in Professional, Nextcloud Talk offers optional AI summaries, and TrueConf sells AI transcription as a separate AI Server."
+    },
+    {
+      "q": "Is there a European video conferencing provider?",
+      "a": "Whereby describes itself as European owned and privacy-first by design, with products that are GDPR and HIPAA compliant and ISO 27001 certified. Nextcloud Talk is self-hosted open-source software from Nextcloud GmbH, Jitsi and Jami are free software projects, and Pexip offers private cloud and on-premises deployments. For strict data control, TrueConf Server runs on a private network without a permanent internet connection."
+    },
+    {
+      "q": "Which option fits online classes or training sessions better than a sales call?",
+      "a": "BigBlueButton was designed as a virtual classroom and lists breakout rooms, polling, a multi-user whiteboard, shared notes, hand raise and document upload, with embedding in Canvas, Moodle Cloud and other learning systems. Zoho Meeting adds webinars with registration and YouTube livestreaming, while Zoom Business raises the participant cap to 300 and Google Meet premium plans allow up to 1,000 participants and 24-hour calls."
+    }
+  ],
+  "related": [
+    "best-webinar-platforms-for-product-launches",
+    "best-virtual-event-streaming-platforms-for-hybrid-events",
+    "best-enterprise-live-streaming-platforms",
+    "best-live-streaming-apis-and-sdks",
+    "best-team-chat-and-collaboration-software-for-game-studios"
+  ],
+  "tools": [
+    {
+      "slug": "zoom",
+      "name": "Zoom Meetings",
+      "site": "https://zoom.us/meetings",
+      "company": "Zoom Communications, Inc.",
+      "country": "",
+      "tagline": "Zoom's core video meeting product inside Zoom Workplace",
+      "best_for": "Teams that want a free entry point",
+      "pricing": "Workplace Basic is free for 1 user; Pro covers 1 to 99 users and Business 1 to 250 users, billed per user per month with figures loaded on the page.",
+      "pricing_model": "Freemium (free Basic plus paid Pro and Business per user)",
+      "free_plan": "Free",
+      "platforms": "Desktop, mobile, browser and Zoom Rooms meeting systems",
+      "features": [
+        "HD audio and video meetings",
+        "Noise suppression and backgrounds",
+        "Zoom AI and My Notes",
+        "Caption translations",
+        "Continuous meeting chat",
+        "Zoom Rooms"
+      ],
+      "summary": "Zoom takes first place because its free Basic tier covers 100 participants and the paid ladder is simple to read.",
+      "verdict": "Zoom Meetings pairs a free Basic tier (100 participants, 40 minutes) with Pro and Business plans that raise the meeting length to 30 hours, participant caps to 300 and add unlimited AI note-taking. HD video, noise suppression, backgrounds, caption translations and continuous meeting chat sit in the core product, and Zoom AI is included at no extra cost. For a studio or event team that needs one room link for internal standups and external guests, the published tier structure makes budgeting predictable.",
+      "weaknesses": "The 40-minute cap and 100-participant ceiling on the free plan push regular group calls onto a paid plan, and plan amounts are loaded by script rather than printed in the page text, so buyers should check the currency selector.",
+      "wrong_for": "Skip Zoom if your organization already runs Google Workspace and wants meetings inside Gmail and Calendar without a second vendor; look at Google Meet.",
+      "sources": [
+        {
+          "fact": "The Zoom Meetings page presents Workplace Basic as a free plan for 1 user with meetings capped at 40 minutes and 100 participants.",
+          "url": "https://zoom.us/meetings"
+        },
+        {
+          "fact": "The Zoom Meetings page lists Workplace Pro for 1 to 99 users with meetings up to 30 hours, 100 participants, unlimited AI note-taking and 10 GB of cloud storage.",
+          "url": "https://zoom.us/meetings"
+        },
+        {
+          "fact": "The Zoom Meetings page lists Workplace Business for 1 to 250 users with meetings up to 300 participants and unlimited whiteboards.",
+          "url": "https://zoom.us/meetings"
+        },
+        {
+          "fact": "The Zoom Meetings page names Zoom Communications, Inc. in its copyright notice and says Zoom AI is included at no additional cost.",
+          "url": "https://zoom.us/meetings"
+        }
+      ]
+    },
+    {
+      "slug": "google-meet",
+      "name": "Google Meet",
+      "site": "https://workspace.google.com/intl/en/products/meet/",
+      "company": "Google LLC",
+      "country": "United States",
+      "tagline": "Browser-based video meetings inside Google Workspace",
+      "best_for": "Workspace teams and guests without installs",
+      "pricing": "No plan prices appear on the Meet page; premium features sit in Google Workspace and Google One Premium plans.",
+      "pricing_model": "Freemium (free version plus Google Workspace or Google One Premium)",
+      "free_plan": "Free",
+      "platforms": "Computer browser, iOS and Android apps, certified Meet hardware",
+      "features": [
+        "Browser meeting join",
+        "Live captions",
+        "AI background noise reduction (premium)",
+        "Gemini meeting notes (premium)",
+        "Recordings and transcripts (premium)",
+        "Google Workspace integrations"
+      ],
+      "summary": "Google Meet lands second for its generous free hour, zero-install browser join and tight Google Workspace links.",
+      "verdict": "Google Meet asks nothing to install: guests open a browser or the mobile app and join. The free tier allows 100 participants for 60 minutes, with no time limit on mobile calls and 1:1s. Paid Workspace and Google One Premium tiers unlock 1080p video, studio lighting, AI noise reduction, live captions, 24-hour calls, recordings and transcripts, and rooms of up to 1,000 participants. Gemini in Meet writes notes, translates conversations and surfaces action items. Studios already paying for Workspace get the most value because Meet sits next to Gmail, Calendar and Docs.",
+      "weaknesses": "Recordings, transcripts, noise reduction and 1,000-participant calls require a paid Workspace or Google One Premium plan, and the Meet page shows no prices of its own, so the Workspace pricing table decides the bill.",
+      "wrong_for": "Teams that want a standalone tool with a visible paid ladder and a free 40-minute group call outside the Google ecosystem should compare Zoom Meetings or Zoho Meeting.",
+      "sources": [
+        {
+          "fact": "Google's Meet page says anyone with a Google Account can create a video meeting, invite up to 100 participants and meet for up to 60 minutes per meeting at no cost, while mobile calls and 1:1s have no time limit.",
+          "url": "https://workspace.google.com/intl/en/products/meet/"
+        },
+        {
+          "fact": "The Meet page says premium features available on certain Google One, Google Workspace Business and Enterprise plans include studio look and studio lighting, up to 1080p video, AI background noise reduction and live captions.",
+          "url": "https://workspace.google.com/intl/en/products/meet/"
+        },
+        {
+          "fact": "The Meet page says premium features include group calls up to 24 hours, recordings and transcripts, and meetings of up to 1,000 participants.",
+          "url": "https://workspace.google.com/intl/en/products/meet/"
+        },
+        {
+          "fact": "The Meet page says Gemini in Google Meet can automate notes, translate conversations and surface key insights.",
+          "url": "https://workspace.google.com/intl/en/products/meet/"
+        }
+      ]
+    },
+    {
+      "slug": "whereby",
+      "name": "Whereby",
+      "site": "https://whereby.com/",
+      "company": "",
+      "country": "",
+      "tagline": "Browser video rooms with a European privacy focus",
+      "best_for": "Small teams wanting browser room links",
+      "pricing": "The homepage links to separate pricing pages for Meetings and Embedded but shows no figures; its FAQ asks whether you can try it for free.",
+      "pricing_model": "",
+      "free_plan": "Unknown",
+      "platforms": "Web browser via WebRTC; API and SDK for embedded calls",
+      "features": [
+        "Instant video calls",
+        "Permanent room links",
+        "Transcriptions",
+        "File sharing and chat",
+        "Screen sharing",
+        "Virtual whiteboard"
+      ],
+      "summary": "Whereby is the European pick: browser rooms, no download, and privacy certifications stated right on its front page.",
+      "verdict": "Whereby runs video calls over WebRTC in the browser and describes itself as European owned and privacy-first by design, with GDPR and HIPAA compliance and ISO 27001 certification. Its Meetings product gives individuals and teams instant calls and permanent room links, while the Embedded product supplies API and SDK tooling and programmatic room creation for builders who want calling inside their own product. Transcriptions, file sharing, chat, screen sharing, a virtual whiteboard and custom branding cover everyday collaboration. The vendor also says the service is built to hold up on low bandwidth and mobile devices.",
+      "weaknesses": "No prices appear on the homepage and the FAQ only asks whether a free trial exists, so a buyer must open the linked Meetings and Embedded pricing pages before committing; the page also gives little detail on participant limits.",
+      "wrong_for": "Groups that need very large meetings or AI note-taking bundled into a unified phone and messaging suite should look at RingCentral Video or Zoom Meetings.",
+      "sources": [
+        {
+          "fact": "Whereby's homepage describes it as European owned and privacy-first by design, with products that are GDPR and HIPAA compliant and ISO 27001 certified.",
+          "url": "https://whereby.com/"
+        },
+        {
+          "fact": "Whereby's homepage says its Meetings product offers instant video calls and permanent room links for individuals and teams.",
+          "url": "https://whereby.com/"
+        },
+        {
+          "fact": "Whereby's homepage says its Embedded product offers API integration and SDK tooling, programmatic room creation and transcriptions for product builders.",
+          "url": "https://whereby.com/"
+        },
+        {
+          "fact": "Whereby's homepage lists transcriptions, file sharing, chat, screen sharing, a virtual whiteboard and custom branding as features.",
+          "url": "https://whereby.com/"
+        }
+      ]
+    },
+    {
+      "slug": "ringcentral-video",
+      "name": "RingCentral Video",
+      "site": "https://www.ringcentral.com/video/",
+      "company": "RingCentral, Inc.",
+      "country": "",
+      "tagline": "Video meetings inside RingCentral's RingEX communications suite",
+      "best_for": "Businesses already using RingCentral RingEX",
+      "pricing": "The page shows no plan figures; RingCentral Video is included with RingEX and RingEX customers can add free and paid meetings licenses.",
+      "pricing_model": "Subscription (included in RingEX)",
+      "free_plan": "Unknown",
+      "platforms": "Supported desktop and mobile browsers, mobile app, device switching between desktop and mobile",
+      "features": [
+        "AI transcripts, notes and recaps",
+        "Browser join without download",
+        "Whiteboards and annotations",
+        "Breakout rooms",
+        "Team huddles",
+        "Dynamic end-to-end encryption"
+      ],
+      "summary": "RingCentral Video bundles AI transcripts, notes and recaps at no extra cost and joins from a browser or mobile app.",
+      "verdict": "RingCentral Video builds its case around a personal AI assistant that produces in-meeting transcriptions, post-meeting notes, action items and translated transcripts at no extra cost. Guests join from a supported browser with no download, or from the mobile app with whiteboards, AR annotations and content sharing. The feature list also covers breakout rooms, annotations, team huddles, recording sharing, waiting rooms, live captions translated into 15+ languages and dynamic end-to-end encryption. It fits companies that want meetings inside a broader phone and messaging subscription, because the FAQ says RingCentral Video is included as part of RingEX.",
+      "weaknesses": "RingCentral Video is tied to RingEX: the page says it is included as part of that platform and that RingEX customers add meetings licenses, with no standalone prices visible. Companies outside RingCentral telephony have to contact sales.",
+      "wrong_for": "A small team that simply needs a free browser meeting room should look at Whereby or Google Meet rather than a RingEX bundle.",
+      "sources": [
+        {
+          "fact": "RingCentral's Video page says its video meetings come with a personal AI assistant that provides in-meeting transcriptions, post-meeting notes, action items and translated transcripts at no extra cost.",
+          "url": "https://www.ringcentral.com/video/"
+        },
+        {
+          "fact": "The RingCentral Video page says participants can join from a supported desktop or mobile browser with no download, or use the mobile app with whiteboards, AR annotations and live content sharing.",
+          "url": "https://www.ringcentral.com/video/"
+        },
+        {
+          "fact": "The RingCentral Video FAQ says RingCentral Video is included as part of RingEX and that RingEX customers can add free and paid meetings licenses.",
+          "url": "https://www.ringcentral.com/video/"
+        },
+        {
+          "fact": "The RingCentral Video page says live transcripts and captions include live translations in 15+ languages and that the service is GDPR, HIPAA and HITRUST certified.",
+          "url": "https://www.ringcentral.com/video/"
+        }
+      ]
+    },
+    {
+      "slug": "zoho-meeting",
+      "name": "Zoho Meeting",
+      "site": "https://www.zoho.com/meeting/",
+      "company": "Zoho",
+      "country": "",
+      "tagline": "Meetings and webinars from Zoho with a free 60-minute plan",
+      "best_for": "Budget teams that also host webinars",
+      "pricing": "The pricing page lists a free subscription and Meeting Standard and Professional plans by participant count from 10 to 250, with a 14-day free trial that needs no credit card.",
+      "pricing_model": "Freemium (free plan plus subscription by participant count)",
+      "free_plan": "Free",
+      "platforms": "Web browser, desktop app, iOS and Android apps",
+      "features": [
+        "Screen sharing and whiteboard",
+        "Meeting recording",
+        "Polls and Q&A",
+        "Breakout rooms (Professional)",
+        "Webinars and YouTube livestream",
+        "AI transcripts and keynotes"
+      ],
+      "summary": "Zoho Meeting gives budget teams 60 free minutes, 100 participants and a webinar track in one affordable product.",
+      "verdict": "Zoho Meeting is the value option: the free plan allows 60-minute meetings and webinars with 100 participants, and the pricing page splits paid plans into Standard and Professional with participant tiers from 10 to 250, a 14-day free trial and monthly or annual billing. Professional adds breakout rooms, multiple co-hosts, advanced analytics, API access, transcripts and keynotes. Meetings can be locked, participants muted and two-factor authentication enabled, and the page describes DTLS-SRTP encryption with TLS 1.2. Webinars with registration and YouTube livestreaming make it useful for training and launches, not only internal calls.",
+      "weaknesses": "The pricing page lists plan names and participant tiers but the fetched text carried no plan figures, so buyers should pick a currency and billing period on the page. Zoho Meeting Calls are limited to US and EU datacenters according to the homepage.",
+      "wrong_for": "A studio that needs a self-hosted server on its own network should look at TrueConf or Nextcloud Talk instead of a cloud-only suite.",
+      "sources": [
+        {
+          "fact": "Zoho Meeting's homepage says the free plan allows meetings and webinars of up to 60 minutes with 100 participants.",
+          "url": "https://www.zoho.com/meeting/"
+        },
+        {
+          "fact": "Zoho Meeting's pricing page lists Meeting Standard and Professional plans with participant tiers from 10 to 250 and a 14-day free trial that requires no credit card.",
+          "url": "https://www.zoho.com/meeting/pricing.html"
+        },
+        {
+          "fact": "The Zoho Meeting pricing page lists recording storage of 5 GB per host, meetings up to 24 hours and two co-hosts in Standard, and breakout rooms, multiple co-hosts, advanced analytics, API access, transcripts and meeting keynotes in Professional.",
+          "url": "https://www.zoho.com/meeting/pricing.html"
+        },
+        {
+          "fact": "Zoho Meeting's homepage says meetings can be locked, participants muted and two-factor authentication enabled, and that traffic is protected with DTLS-SRTP encryption and TLS 1.2.",
+          "url": "https://www.zoho.com/meeting/"
+        }
+      ]
+    },
+    {
+      "slug": "trueconf",
+      "name": "TrueConf",
+      "site": "https://trueconf.com/",
+      "company": "TrueConf LLC",
+      "country": "",
+      "tagline": "Self-hosted video conferencing and messenger for private networks",
+      "best_for": "Organizations that must keep meetings on premises",
+      "pricing": "TrueConf Server Free is free for up to 1,000 users; TrueConf Server for up to 2,000 users starts at $10 per user per year, and TrueConf Cluster is quoted on request.",
+      "pricing_model": "Free tier plus perpetual license per user, quote for larger deployments",
+      "free_plan": "Free",
+      "platforms": "Windows, Linux, macOS, iOS, Android and Android TV clients; on-premises server",
+      "features": [
+        "On-premises server",
+        "Video conferences up to 2,000 participants (paid)",
+        "Team messenger",
+        "SIP/H.323 gateway",
+        "Screen and content sharing",
+        "AI transcription server add-on"
+      ],
+      "summary": "TrueConf ranks highest among self-hosted options, with a free server for 1,000 users and published per-user pricing.",
+      "verdict": "TrueConf Server runs inside a private network and works without a permanent internet connection, which suits studios, public bodies and firms that cannot move meetings to a public cloud. The free edition covers up to 1,000 users with 10 participants per conference, while paid TrueConf Server licenses support up to 2,000 participants starting at $10 per user per year. TrueConf Cluster scales to 1 million users on request. Clients exist for Windows, Linux, macOS, iOS, Android and Android TV, and the server includes a built-in SIP/H.323 gateway.",
+      "weaknesses": "The free server caps a conference at 10 participants, so a team that meets in larger groups quickly needs the paid license; cluster pricing is only available on request, and AI transcription requires the separate TrueConf AI Server.",
+      "wrong_for": "Teams without an IT administrator to run a server should choose a cloud service like Zoom Meetings or Google Meet.",
+      "sources": [
+        {
+          "fact": "TrueConf's homepage says TrueConf Server Free is a self-hosted corporate messenger and video conferencing server that is free for up to 1,000 users.",
+          "url": "https://trueconf.com/"
+        },
+        {
+          "fact": "TrueConf's pricing page says TrueConf Server Free allows UltraHD video conferences for up to 10 participants, and TrueConf Server paid licenses support up to 2,000 participants starting at $10 per user per year.",
+          "url": "https://trueconf.com/pricing.html"
+        },
+        {
+          "fact": "TrueConf's pricing page says TrueConf Cluster supports up to 1 million users with the price upon request, and that TrueConf Server works on-premises without a permanent internet connection.",
+          "url": "https://trueconf.com/pricing.html"
+        },
+        {
+          "fact": "TrueConf's homepage says client apps are available for Windows, Linux, macOS, iOS, Android and Android TV, and that TrueConf Server includes a built-in SIP/H.323 gateway.",
+          "url": "https://trueconf.com/"
+        }
+      ]
+    },
+    {
+      "slug": "nextcloud-talk",
+      "name": "Nextcloud Talk",
+      "site": "https://nextcloud.com/talk/",
+      "company": "Nextcloud GmbH",
+      "country": "",
+      "tagline": "Self-hosted chat, video calls and webinars inside Nextcloud Hub",
+      "best_for": "Nextcloud users who want GDPR self-hosting",
+      "pricing": "Nextcloud Enterprise pricing lists Standard, Premium and Ultimate plans from 100 users, with Standard at 71.29 EUR per user per year, and lists Nextcloud Talk as an optional component.",
+      "pricing_model": "Open source self-hosted plus paid enterprise subscription",
+      "free_plan": "Open source",
+      "platforms": "Self-hosted server with web, desktop and mobile apps",
+      "features": [
+        "Self-hosted video calls",
+        "Threaded chat",
+        "Webinars",
+        "End-to-end encrypted calls",
+        "Live transcription and translation",
+        "Federated chat and video"
+      ],
+      "summary": "Nextcloud Talk fits teams already running Nextcloud who want video, chat and webinars on their own self-hosted server.",
+      "verdict": "Nextcloud Talk is a fully self-hosted audio, video and chat service inside Nextcloud Hub. It combines chat, video calls and webinars with file sharing and document editing, and supports end-to-end encrypted calls. The product page names threaded conversations, live transcription with translation, AI chat and call summaries, polls, a whiteboard, federated chats and calls with other Nextcloud servers, and a High Performance Backend available through Nextcloud GmbH with a 30-day hosted trial. Enterprise pricing starts at 100 users with Standard from 71.29 EUR per user per year. It suits organizations already storing files on Nextcloud.",
+      "weaknesses": "Talk appears in the Enterprise feature table as an optional component, so the plan price may not include it, and the vendor notes that the High Performance Backend carries significant bandwidth and processing needs. Small teams without Nextcloud gain little.",
+      "wrong_for": "A company with no self-hosted infrastructure should pick a managed cloud service such as Whereby or Google Meet instead.",
+      "sources": [
+        {
+          "fact": "Nextcloud's Talk page describes Nextcloud Talk as a privacy-respecting communication platform for meetings, chat and webinars that is fully self-hosted and on-premises.",
+          "url": "https://nextcloud.com/talk/"
+        },
+        {
+          "fact": "Nextcloud's Talk page says Talk combines chat, video calls, webinars, file sharing and document editing, and supports end-to-end encrypted calls.",
+          "url": "https://nextcloud.com/talk/"
+        },
+        {
+          "fact": "Nextcloud's Enterprise pricing page lists Standard, Premium and Ultimate plans starting at 100 users, with Standard from 71.29 EUR per user per year and Premium from 104.99 EUR per user per year.",
+          "url": "https://nextcloud.com/pricing/"
+        },
+        {
+          "fact": "Nextcloud's Talk page says the High Performance Backend is available through Nextcloud GmbH, with a free 30 day test of the hosted HPB offering in Talk settings.",
+          "url": "https://nextcloud.com/talk/"
+        }
+      ]
+    },
+    {
+      "slug": "pexip",
+      "name": "Pexip",
+      "site": "https://www.pexip.com/",
+      "company": "Pexip AS",
+      "country": "",
+      "tagline": "Meeting room interoperability and secure meetings for regulated networks",
+      "best_for": "Enterprises connecting Teams, Zoom and SIP rooms",
+      "pricing": "The plans page lists Pexip Connect plans without prices and routes buyers to buy now or contact sales.",
+      "pricing_model": "Subscription or license sold on quote",
+      "free_plan": "Unknown",
+      "platforms": "SaaS, on-premises, private cloud, Azure, Google Cloud, AWS and Oracle Cloud",
+      "features": [
+        "One-Touch Join for Teams, Google, Zoom and Webex",
+        "Cloud Video Interop for Teams",
+        "SIP/H.323 interoperability",
+        "Up to 1080p Full HD join option",
+        "Room monitoring and management",
+        "SaaS, on-premises or cloud deployment"
+      ],
+      "summary": "Pexip is the specialist for joining Teams, Zoom and Google meetings from SIP rooms and legacy video hardware.",
+      "verdict": "Pexip does not try to replace the meeting platform you already use. Pexip Connect lets Microsoft Teams Rooms, Zoom Rooms, Google Meet hardware and SIP/H.323 endpoints join meetings hosted on Teams, Google, Zoom and Webex through One-Touch Join, Cloud Video Interop for Teams and a SIP/H.323 gateway. Pexip Secure Meetings covers organizations with stricter requirements, and Pexip Government is listed as FedRAMP Authorized Teams CVI. Deployment spans SaaS, Azure, Google Cloud, AWS, Oracle Cloud, private cloud and on-premises. Pexip Control Center provides room monitoring and management.",
+      "weaknesses": "The plans page shows no prices at all and sends buyers to contact sales or a buy route, and the product assumes you already have meeting platforms or room endpoints to connect. Small teams with only laptops get little from it.",
+      "wrong_for": "A company that just needs desktop and mobile meetings should buy Zoom Meetings, Google Meet or RingCentral Video rather than an interoperability layer.",
+      "sources": [
+        {
+          "fact": "Pexip's homepage describes Pexip Secure Meetings for secure environments and Pexip Connect for meeting room interoperability with Teams, Zoom and Google Meet.",
+          "url": "https://www.pexip.com/"
+        },
+        {
+          "fact": "Pexip's plans page lists Pexip Connect Premium plans for Teams Rooms, Zoom Rooms and Google Rooms with one-touch join to Teams, Google, Zoom, Webex and other meetings and up to 1080p Full HD.",
+          "url": "https://www.pexip.com/plans"
+        },
+        {
+          "fact": "Pexip's plans page says deployment options include SaaS, Microsoft Azure, Google Cloud, AWS, Oracle Cloud, Pexip Private Cloud and on-premises, and lists Pexip Government as FedRAMP Authorized Teams CVI.",
+          "url": "https://www.pexip.com/plans"
+        },
+        {
+          "fact": "Pexip's plans page lists Pexip Connect Standard with SIP/H.323 room support, One-Touch Join, custom calling domain and branding, and secure authentication with OIDC/SAML.",
+          "url": "https://www.pexip.com/plans"
+        }
+      ]
+    },
+    {
+      "slug": "bigbluebutton",
+      "name": "BigBlueButton",
+      "site": "https://bigbluebutton.org/",
+      "company": "BigBlueButton Inc.",
+      "country": "Canada",
+      "tagline": "Open-source virtual classroom for online teaching",
+      "best_for": "Schools and training sessions with breakout work",
+      "pricing": "BigBlueButton is an open-source project offering a free download and self-hosted server alongside commercial hosting; the pages opened show no prices.",
+      "pricing_model": "Open source with commercial hosting",
+      "free_plan": "Open source",
+      "platforms": "Web browser; self-hosted server or commercial hosting; embedded in learning management systems",
+      "features": [
+        "Multi-user whiteboard",
+        "Breakout rooms",
+        "Polling",
+        "Screen sharing",
+        "Shared notes",
+        "Hand raise and emojis"
+      ],
+      "summary": "Open-source BigBlueButton is built for teaching rather than business meetings, with classroom tools and broad learning management system embedding.",
+      "verdict": "BigBlueButton is a purpose-built virtual classroom that began in 2007 at Carleton University in Ottawa, Canada. Its homepage lists lesson tools: a multi-user whiteboard, breakout rooms, polling, shared notes, hand raise, emojis, document upload, screen share and webcam video. It is open source, so a school can run it on its own server or use commercial hosting, and it says Canvas, Moodle Cloud, Sakai, Jenzabar, D2L and Schoology adopt it as their default virtual classroom, and that the platform is used in over 65 languages. That makes it a natural fit for training rather than sales calls.",
+      "weaknesses": "The pages opened show no prices for commercial hosting, and the product centers on classroom interaction rather than calendar, phone or enterprise admin features. Organizations wanting a general business meeting tool will find less fit here.",
+      "wrong_for": "A studio holding client and production meetings should use Zoom Meetings or Google Meet instead of a teaching and classroom platform.",
+      "sources": [
+        {
+          "fact": "BigBlueButton's homepage says it is a purpose-built virtual classroom for teachers and learners, available as an open-source project you can set up on your own server or use through commercial hosting.",
+          "url": "https://bigbluebutton.org/"
+        },
+        {
+          "fact": "BigBlueButton's homepage says the project was developed by the Technology Innovation Management program at Carleton University's Institute for Technology Entrepreneurship and Commercialization in Ottawa, Canada, in 2007.",
+          "url": "https://bigbluebutton.org/"
+        },
+        {
+          "fact": "BigBlueButton's homepage says it has been adopted by Canvas, Moodle Cloud, Sakai, Jenzabar, D2L and Schoology as their default virtual classroom.",
+          "url": "https://bigbluebutton.org/"
+        },
+        {
+          "fact": "BigBlueButton's homepage lists document upload, whiteboard, breakout rooms, video, chat, polling, multi-user whiteboard, shared notes, screen share, hand raise and emojis as features.",
+          "url": "https://bigbluebutton.org/"
+        }
+      ]
+    },
+    {
+      "slug": "jami",
+      "name": "Jami",
+      "site": "https://jami.net/",
+      "company": "",
+      "country": "",
+      "tagline": "Free peer-to-peer communication app with encrypted video calls",
+      "best_for": "Privacy-focused users who want no central server",
+      "pricing": "Jami is free software under the GNU GPLv3 license and the project asks for donations.",
+      "pricing_model": "Free and open source (GPLv3)",
+      "free_plan": "Open source",
+      "platforms": "Linux, Android, Android TV, Windows, macOS and iOS",
+      "features": [
+        "Peer-to-peer calls",
+        "Video conferences and rendezvous points",
+        "End-to-end encryption",
+        "Screen sharing and media streaming",
+        "Group chats",
+        "SIP client support"
+      ],
+      "summary": "Jami is the free, peer-to-peer option: no server is required to relay calls, and accounts carry no personal information.",
+      "verdict": "Jami is a GNU project backed by the Free Software Foundation under the GNU GPLv3 license. Its homepage says it is completely peer-to-peer and needs no server to relay data between users, with no limits on file size, bandwidth, features, accounts or storage. It handles instant messaging, audio and video calls, group chats, video conferences with rendezvous points, screen sharing and media streaming, and can act as a SIP client. Client apps cover Linux, Android, Android TV, Windows, macOS and iOS. Direct end-to-end encrypted calls suit small groups without a hosted account.",
+      "weaknesses": "Every participant needs the Jami app, and the project has no commercial support or room hardware ecosystem on the pages opened. Features lean on peer-to-peer connections, so large formal meetings are not its target, and the project survives on donations.",
+      "wrong_for": "A business that needs dial-in numbers, webinar registration or room hardware systems should choose Zoom Meetings or Zoho Meeting.",
+      "sources": [
+        {
+          "fact": "Jami's homepage describes it as free/libre, end-to-end encrypted and private communication software that is a GNU project backed by the Free Software Foundation and licensed under GNU GPLv3 or later.",
+          "url": "https://jami.net/"
+        },
+        {
+          "fact": "Jami's homepage says Jami is completely peer-to-peer and does not require a server for relaying data between users, with no limits on file size, bandwidth, features, accounts or storage.",
+          "url": "https://jami.net/"
+        },
+        {
+          "fact": "Jami's homepage says Jami is available on Linux, Android, Android TV, Windows, macOS and iOS and can also function as a SIP client.",
+          "url": "https://jami.net/"
+        },
+        {
+          "fact": "Jami's homepage lists instant messaging, audio and video calls, group chats, video conferences and rendezvous points with no third-party hosting, screen sharing and a built-in extension platform among its features.",
+          "url": "https://jami.net/"
+        }
+      ]
+    },
+    {
+      "slug": "jitsi",
+      "name": "Jitsi",
+      "site": "https://jitsi.org/",
+      "company": "",
+      "country": "",
+      "tagline": "Free open-source video conferencing you can self-host or embed",
+      "best_for": "Developers and admins who want free self-hosting",
+      "pricing": "Free open-source software; the homepage also offers JaaS, a hosted version run by the Jitsi team.",
+      "pricing_model": "Open source",
+      "free_plan": "Open source",
+      "platforms": "Web and mobile; self-hosted or embedded",
+      "features": [
+        "Video conferencing",
+        "Self-hosting",
+        "Embedding in apps",
+        "JaaS hosted service"
+      ],
+      "summary": "Jitsi takes the last spot because its homepage offers little detail, though the free self-hosted and embeddable core is genuinely open.",
+      "verdict": "Jitsi is free open-source video conferencing software for web and mobile that can be launched on your own servers or integrated into an app. The homepage promotes JaaS, a hosted service run by the team that builds Jitsi,. For a developer who wants to embed video calling in a product or a studio that prefers to run its own meeting service, the open-source core is the draw. The vendor page gives fewer product details than the commercial competitors here, so its placement reflects what the opened page supports rather than a lack of capability.",
+      "weaknesses": "The homepage is sparse: it states the open-source basis and the JaaS hosted service but lists no pricing, plan limits or platform details, so buyers need to dig into documentation before planning a rollout.",
+      "wrong_for": "Teams that want a ready commercial service with published support terms and prices should pick Zoom Meetings or Google Meet.",
+      "sources": [
+        {
+          "fact": "Jitsi is free open-source video conferencing software for web and mobile that can be launched on your own servers or integrated into your app.",
+          "url": "https://jitsi.org/"
+        },
+        {
+          "fact": "The homepage promotes JaaS, a hosted service run by the team that builds Jitsi.",
+          "url": "https://jitsi.org/"
+        },
+        {
+          "fact": "The homepage is powered by Jitsi and links to an About page.",
+          "url": "https://jitsi.org/"
+        }
+      ]
+    }
+  ]
+}

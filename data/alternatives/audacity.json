@@ -1,0 +1,316 @@
+{
+  "slug": "audacity",
+  "subject": "Audacity",
+  "subject_site": "https://www.audacityteam.org/",
+  "title": "Audacity Alternatives in 2026",
+  "published": "2026-12-16",
+  "description": "Audacity alternatives in 2026: REAPER, Soundly, Krotos Studio, Wwise, FMOD, Elias, Steam Audio and more for sound design, multitrack editing and game audio.",
+  "category": "best-audio-editing-and-sound-design-software-for-games",
+  "intro": "Audacity is a free, open source audio editor and recorder that runs on Windows, macOS and Linux. Its vendor page says Audacity has always been and will always remain free, and reports more than 100 million downloads since 2000. Because it is built for recording and editing audio, game teams needing multitrack production, large sound libraries, sound design plugins or adaptive middleware often add or switch to specialized tools. The ten picks below cover DAWs, libraries, game audio middleware, spatial audio SDKs, code libraries and voice generation.",
+  "why_switch": [
+    "Games need adaptive playback, mixing and spatialization that middleware such as Wwise, FMOD or Elias provides, which a recording editor does not orchestrate.",
+    "Composers and sound designers who need multitrack recording, mixing and mastering move to a DAW such as REAPER.",
+    "Designers building layered effects for cinematics or games want dedicated tools such as Krotos Studio and its weapon, creature and vehicle plugins.",
+    "Finding and organizing sound effects across a project pushes teams to a library platform with cloud storage such as Soundly.",
+    "Programmers who want playback code without middleware look at SoLoud, miniaudio or the spatial audio SDK Steam Audio, and prototyping voices leads to ElevenLabs."
+  ],
+  "picks": [
+    {
+      "slug": "reaper",
+      "name": "REAPER",
+      "site": "https://www.reaper.fm/",
+      "best_for": "Full multitrack DAW for sound teams",
+      "pricing": "No license price stated on the vendor page. The page describes the license as affordably priced and DRM-free, with unlimited free updates through REAPER version 8.99 for a REAPER 7 license. Full evaluation for 60 days.",
+      "free_plan": "Free trial",
+      "note": "REAPER is a full digital audio production application for computers, covering multitrack recording, editing, processing, mixing and mastering, and it runs on Windows, macOS and Linux. It can be evaluated in full for 60 days. A REAPER 7 license is described as DRM-free and includes unlimited free updates through REAPER version 8.99, with no license price stated on the page; the current release listed is 7.86, dated November 13, 2026. It supports LV2 and CLAP plugins and portable or network drive installs, making it the natural upgrade when single-track editing is no longer enough.",
+      "sources": [
+        {
+          "fact": "REAPER is a full digital audio production application for computers covering multitrack recording, editing, processing, mixing and mastering.",
+          "url": "https://www.reaper.fm/"
+        },
+        {
+          "fact": "REAPER runs on Windows, macOS and Linux.",
+          "url": "https://www.reaper.fm/"
+        },
+        {
+          "fact": "A REAPER 7 license is described as DRM-free and includes unlimited free updates through REAPER version 8.99; no license price is stated on the page.",
+          "url": "https://www.reaper.fm/"
+        },
+        {
+          "fact": "The page lists REAPER 7.86 as the current version, dated November 13, 2026.",
+          "url": "https://www.reaper.fm/"
+        }
+      ]
+    },
+    {
+      "slug": "soundly",
+      "name": "Soundly",
+      "site": "https://getsoundly.com/",
+      "best_for": "Cloud sound library with drag and drop",
+      "pricing": "Annual plans advertised as 14 months for the price of 12 in the first year. Monthly and yearly billing shown without prices. Free plan available. Enterprise is custom pricing via a contact form, with volume discounts for teams.",
+      "free_plan": "Free plan",
+      "note": "Soundly is a sound effects platform from Norway's Soundly AS in Oslo, with a cloud sound library, search and organization for local audio files, and drag-and-drop transfer of sounds into editors and DAWs. Its free plan includes access to the free cloud library, 10,000 local files and 10 GB of cloud storage. The Pro plan adds the Soundly Pro Library with 250,000 sounds, with no Pro price shown on the page, and Enterprise is custom priced with volume discounts for teams. It supports Mac and PC. It feeds Audacity or a DAW rather than editing audio itself.",
+      "sources": [
+        {
+          "fact": "Soundly AS is the company, listed at Sagveien 23F, 0459 Oslo, Norway.",
+          "url": "https://getsoundly.com/"
+        },
+        {
+          "fact": "Soundly is a sound effects platform with a cloud sound library and drag-and-drop transfer of sounds into editors and DAWs.",
+          "url": "https://getsoundly.com/"
+        },
+        {
+          "fact": "Soundly has a free plan with access to the free cloud library, 10,000 local files and 10GB cloud storage.",
+          "url": "https://getsoundly.com/"
+        },
+        {
+          "fact": "The Pro plan includes the Soundly Pro Library with 250,000 sounds; no Pro price is shown on the page.",
+          "url": "https://getsoundly.com/"
+        }
+      ]
+    },
+    {
+      "slug": "krotos-studio",
+      "name": "Krotos Studio",
+      "site": "https://krotos.studio/",
+      "best_for": "Layered sound design plugins and libraries",
+      "pricing": "Plans are listed on a pricing page whose amounts were not readable in the opened text.",
+      "free_plan": "Free trial",
+      "note": "Krotos Studio makes sound design software and libraries, with plugins including Dehumaniser 2 for creature voices, Weaponiser for weapon layering, Reformer Pro for real-time transformation, Igniter for vehicle sounds and Simple Monsters, and Pro and Max platforms. The site offers Video to Sound for Premiere Pro, DaVinci Resolve and a browser version, and says its software has powered titles such as Stranger Things, Game of Thrones and countless AAA games. The pricing page has Start Free Trial buttons but shows no readable amounts. It fits designers layering effects that plain editing cannot morph.",
+      "sources": [
+        {
+          "fact": "Krotos Studio offers Pro and Max platforms plus iconic plugins: Dehumaniser 2, Weaponiser, Reformer Pro, Igniter and Simple Monsters.",
+          "url": "https://krotos.studio/"
+        },
+        {
+          "fact": "The site offers Video to Sound for Premiere Pro, DaVinci Resolve and a browser version.",
+          "url": "https://krotos.studio/"
+        },
+        {
+          "fact": "Krotos says its software has powered titles such as Stranger Things, Game of Thrones and countless AAA games.",
+          "url": "https://krotos.studio/about"
+        },
+        {
+          "fact": "The pricing page has Start Free Trial buttons, but the opened text shows no amounts.",
+          "url": "https://krotos.studio/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "wwise",
+      "name": "Wwise",
+      "site": "https://www.audiokinetic.com/en/",
+      "best_for": "Interactive audio middleware for shipped games",
+      "pricing": "Indie plan: free for projects with a production budget up to $250K, unlimited sound files, first platform free. Pro (budget up to $2M): $8,000 first platform, $4,000 each extra platform. Premium (no budget cap): $25,000 first platform, $17,000 each extra. Platinum: $45,000 first platform, $23,000 each extra. Starting prices shown on the pricing page.",
+      "free_plan": "Free",
+      "note": "Wwise is Audiokinetic's interactive audio middleware for multi-platform games. The Indie plan is free for projects with a production budget up to $250K, with unlimited sound files and the first platform free; Pro starts at $8,000 for the first platform and $4,000 per extra platform for projects up to $2M, Premium at $25,000 and Platinum at $45,000. Licences are required per platform used. Features include the full engine feature set, continuous updates, a royalty-free 0% license option and source code access for the sound engine. It is middleware that runs inside a game, not an editor.",
+      "sources": [
+        {
+          "fact": "Audiokinetic offers Wwise for Games with an Indie plan that is free for projects with a production budget up to $250K.",
+          "url": "https://www.audiokinetic.com/en/wwise/pricing/for-games/"
+        },
+        {
+          "fact": "Wwise Pro licenses start at $8,000 for the first platform and $4,000 for each extra platform, for projects with a production budget up to $2M.",
+          "url": "https://www.audiokinetic.com/en/wwise/pricing/for-games/"
+        },
+        {
+          "fact": "Wwise Premium and Platinum licenses start at $25,000 and $45,000 for the first platform, with no production budget cap for Premium and Platinum.",
+          "url": "https://www.audiokinetic.com/en/wwise/pricing/for-games/"
+        },
+        {
+          "fact": "Audiokinetic's pricing page lists Indie, Pro, Premium and Platinum plans, each with a starting price on the page.",
+          "url": "https://www.audiokinetic.com/en/wwise/pricing/"
+        }
+      ]
+    },
+    {
+      "slug": "fmod",
+      "name": "FMOD",
+      "site": "https://fmod.com/",
+      "best_for": "Adaptive game audio middleware with indie tier",
+      "pricing": "Free Indie License for developers with under $200k revenue per year and a development budget under $600k. Basic: $6,000 per game (budget $600k to $1.8M). Premium: $18,000 per game (budget over $1.8M). All pricing is in USD; non-game pricing is by quote.",
+      "free_plan": "Free",
+      "note": "FMOD is Firelight Technologies' audio middleware for games, made in Melbourne and described as 'the solution for adaptive audio', with FMOD Studio, FMOD for Unity, FMOD Core and FMOD.io. The licensing page offers a Free Indie License for developers with less than $200k revenue per year and a development budget under $600k, then Basic at $6,000 per game for budgets from $600k to $1.8M and Premium at $18,000 above $1.8M, all in USD; non-game pricing is by quote. Small teams can add adaptive audio at no cost beneath those limits.",
+      "sources": [
+        {
+          "fact": "The FMOD site footer names Firelight Technologies Pty Ltd and reads 'Made in Melbourne'.",
+          "url": "https://fmod.com/"
+        },
+        {
+          "fact": "The licensing page offers a Free Indie License for developers with less than $200k revenue per year and a development budget under $600k.",
+          "url": "https://fmod.com/licensing"
+        },
+        {
+          "fact": "The licensing page lists a Basic fee of $6,000 per game for development budgets between $600k and $1.8M, and a Premium fee of $18,000 for budgets over $1.8M.",
+          "url": "https://fmod.com/licensing"
+        },
+        {
+          "fact": "The licensing page states that all pricing is in USD.",
+          "url": "https://fmod.com/licensing"
+        }
+      ]
+    },
+    {
+      "slug": "elias",
+      "name": "Elias",
+      "site": "https://elias.audio/",
+      "best_for": "Adaptive music and audio with visual scripting",
+      "pricing": "Scout (production budget below EUR 300k): license EUR 0 to EUR 1,500 per game, no console support. Explorer (EUR 300k to EUR 1.5M): EUR 5,850 per game, consoles EUR 5,000 per platform. Colonizer (over EUR 1.5M): EUR 15,000 per game, consoles EUR 15,000 per platform. Premium support starts at EUR 9,000.",
+      "free_plan": "Free trial",
+      "note": "Elias is adaptive game audio and music middleware for Unity, Godot, Unreal and custom engines, designed with visual scripting and no sound banks. Licences are priced per game by production budget: EUR 0 to EUR 1,500 below EUR 300k, EUR 5,850 between EUR 300k and EUR 1.5M, and EUR 15,000 above EUR 1.5M. Console licences are charged per platform at EUR 5,000 or EUR 15,000, premium support starts at EUR 9,000, and the pricing page offers a free evaluation. Features include adaptive music segments, transitions and stingers, spatialized audio, an API, Python wrapper and source code access.",
+      "sources": [
+        {
+          "fact": "Elias is adaptive game audio and music middleware for Unity, Godot, Unreal and custom engines, designed with visual scripting and no sound banks.",
+          "url": "https://elias.audio/"
+        },
+        {
+          "fact": "Elias licenses are priced per game by production budget: EUR 0 to EUR 1,500 below EUR 300k, EUR 5,850 between EUR 300k and EUR 1.5M, and EUR 15,000 above EUR 1.5M.",
+          "url": "https://elias.audio/pricing/"
+        },
+        {
+          "fact": "Elias console licenses are charged per platform, at EUR 5,000 for Explorer and EUR 15,000 for Colonizer.",
+          "url": "https://elias.audio/pricing/"
+        },
+        {
+          "fact": "Elias offers a free evaluation through a Start free evaluation button on its pricing page.",
+          "url": "https://elias.audio/pricing/"
+        }
+      ]
+    },
+    {
+      "slug": "steam-audio",
+      "name": "Steam Audio",
+      "site": "https://valvesoftware.github.io/steam-audio/",
+      "best_for": "Spatial audio SDK for games and VR",
+      "pricing": "Free to all developers under the license agreement.",
+      "free_plan": "Free",
+      "note": "Steam Audio is Valve's spatial audio API and SDK for games and VR, offering realtime sound propagation, occlusion, reflection and HRTF-based 3D audio, with ambisonics and baked propagation. It is free to all developers under its license agreement, ships plugins for Unity, Unreal Engine, FMOD Studio and Wwise plus a C API, and its GitHub repository is published under Apache-2.0. It works across PC and mobile. For a game built on an engine or middleware, Steam Audio adds positional realism to the clips that Audacity records and edits.",
+      "sources": [
+        {
+          "fact": "Steam Audio is a spatial audio API for games and VR offering realtime sound propagation, occlusion, reflection and HRTF-based 3D audio.",
+          "url": "https://valvesoftware.github.io/steam-audio/"
+        },
+        {
+          "fact": "Steam Audio is available for free to all developers under its license agreement.",
+          "url": "https://valvesoftware.github.io/steam-audio/downloads.html"
+        },
+        {
+          "fact": "Steam Audio ships plugins for Unity, Unreal Engine, FMOD Studio and Wwise, plus a C API.",
+          "url": "https://valvesoftware.github.io/steam-audio/downloads.html"
+        },
+        {
+          "fact": "The Steam Audio GitHub repository is published under the Apache-2.0 license.",
+          "url": "https://github.com/ValveSoftware/steam-audio"
+        }
+      ]
+    },
+    {
+      "slug": "miniaudio",
+      "name": "miniaudio",
+      "site": "https://miniaud.io/",
+      "best_for": "Single-file C audio library",
+      "pricing": "Free; public domain or MIT No Attribution, at your choice.",
+      "free_plan": "Open source",
+      "note": "miniaudio is an audio playback and capture library for C and C++, made of a single source file with no external dependencies. It is released into the public domain, with MIT No Attribution as an alternative license, and works on Windows, macOS, iOS, Linux, BSD, Android and Web through Emscripten. Its high-level engine places sounds in a 3D scene with spatialization, built on a node graph and resource manager, with built-in decoders and a low-level device API. Programmers who want audio without a heavy runtime can drop it straight into a project.",
+      "sources": [
+        {
+          "fact": "miniaudio is an audio playback and capture library for C and C++ made of a single source file with no external dependencies.",
+          "url": "https://miniaud.io/"
+        },
+        {
+          "fact": "miniaudio is released into the public domain, with MIT No Attribution as an alternative license.",
+          "url": "https://miniaud.io/"
+        },
+        {
+          "fact": "The high level engine places sounds in a 3D scene with spatialization, built on a node graph and resource manager.",
+          "url": "https://miniaud.io/"
+        },
+        {
+          "fact": "miniaudio works on Windows, macOS, iOS, Linux, BSD, Android and Web through Emscripten.",
+          "url": "https://miniaud.io/"
+        }
+      ]
+    },
+    {
+      "slug": "soloud",
+      "name": "SoLoud",
+      "site": "https://solhsa.com/soloud/",
+      "best_for": "Lightweight C++ game audio engine",
+      "pricing": "Free; ZLib/LibPNG license.",
+      "free_plan": "Open source",
+      "note": "SoLoud is a free, easy-to-use C and C++ audio engine for games, released under the ZLib/LibPNG license for free or commercial applications, with C-API bindings for Python, Ruby, C#, D and others and Emscripten support. Features include voices, faders and mixing busses, filters such as echo and low and high pass, 3D positional audio, up to 8 speaker surround, and sound effect and speech synthesizers. The author is candid that it has no artist tools, limited engine integration and no vendor support compared with FMOD or Wwise, and console backends are left out because of SDK licence issues.",
+      "sources": [
+        {
+          "fact": "SoLoud is released under the ZLib/LibPNG license and can be used in free or commercial applications.",
+          "url": "https://solhsa.com/soloud/"
+        },
+        {
+          "fact": "The author says SoLoud has no artist tools, limited engine integration, and no vendor support compared with FMOD or Wwise.",
+          "url": "https://solhsa.com/soloud/"
+        },
+        {
+          "fact": "Console backends are not included in the package because of SDK license issues, though the author says software using SoLoud has shipped on current-gen consoles as of 2018.",
+          "url": "https://solhsa.com/soloud/"
+        },
+        {
+          "fact": "The license page states SoLoud proper is a clean-room implementation under the ZLib/LibPNG license, with bundled parts under Unlicense, CC0, WTFPL or public domain terms.",
+          "url": "https://solhsa.com/soloud/legal.html"
+        }
+      ]
+    },
+    {
+      "slug": "elevenlabs",
+      "name": "ElevenLabs",
+      "site": "https://elevenlabs.io/",
+      "best_for": "AI voice and sound effect generation",
+      "pricing": "Free: $0/mo with 10k credits per month. Starter: $1 first month, then $6/mo. Creator: $11 first month, then $22/mo (30k credits). Pro: $99/mo (121k credits). Scale: $299/mo. Business: $990/mo. Enterprise: custom pricing.",
+      "free_plan": "Free",
+      "note": "ElevenLabs is an AI research and product company working through ElevenAgents, ElevenCreative and ElevenAPI, offering text to speech, speech to text, voice cloning, dubbing, music generation, sound effects and voice agents, with APIs and SDKs for developers. The free plan includes 10k credits per month, Starter costs $1 for the first month then $6 per month, Creator runs to $22 per month after the first month, and paid plans reach Business at $990 per month with Enterprise on custom pricing. It generates voices and effects for prototypes, which Audacity can then trim and arrange.",
+      "sources": [
+        {
+          "fact": "ElevenLabs describes itself as an AI research and product company with three platforms: ElevenAgents, ElevenCreative and ElevenAPI.",
+          "url": "https://elevenlabs.io/about"
+        },
+        {
+          "fact": "The ElevenLabs free plan includes 10k credits per month; the Starter plan is $1 for the first month, then $6 per month.",
+          "url": "https://elevenlabs.io/pricing"
+        },
+        {
+          "fact": "ElevenLabs paid plans run from Creator at $22 per month after the first month to Business at $990 per month, with Enterprise on custom pricing.",
+          "url": "https://elevenlabs.io/pricing"
+        },
+        {
+          "fact": "ElevenLabs offers text to speech, speech to text, voice cloning, dubbing and sound effects, and provides APIs and SDKs for developers.",
+          "url": "https://elevenlabs.io/"
+        }
+      ]
+    }
+  ],
+  "how_to_pick": "Map the job first. If you produce and edit audio in one place, REAPER adds multitrack recording, mixing and mastering, while Soundly stocks the library and Krotos Studio layers effects. If the game needs adaptive audio, compare budgets: Wwise's Indie plan is free up to $250K, FMOD's Free Indie License applies under $200k revenue and a $600k development budget, and Elias starts at EUR 0 for projects below EUR 300k. For code-level playback, SoLoud and miniaudio are open source, and Steam Audio adds spatialization to Unity, Unreal, FMOD or Wwise. Voice generation sits apart in ElevenLabs.",
+  "faqs": [
+    {
+      "q": "Is Audacity still free?",
+      "a": "Yes. The vendor page says Audacity has always been and will always remain free, and describes it as the world's most popular free, open source audio editor and recorder. It runs on Windows, macOS and Linux and reports more than 100 million downloads since 2000. Paid routes such as REAPER and Wwise exist for multitrack production or game middleware, but Audacity's core editor stays free."
+    },
+    {
+      "q": "What replaces Audacity for game audio?",
+      "a": "Game teams typically add middleware: Wwise has a free Indie plan for projects with a production budget up to $250K, FMOD offers a Free Indie License for developers with less than $200k revenue a year and a development budget under $600k, and Elias prices per game by budget starting at EUR 0 below EUR 300k. For a DAW, REAPER covers multitrack recording, editing, processing, mixing and mastering with a 60-day full evaluation."
+    },
+    {
+      "q": "Which Audacity alternatives are open source?",
+      "a": "SoLoud is released under the ZLib/LibPNG license, and miniaudio is in the public domain with MIT No Attribution as an alternative. Steam Audio is free to all developers under its license agreement, and its GitHub repository is published under Apache-2.0. These are code libraries and SDKs for games rather than audio editors, so they play the sounds a game outputs instead of replacing an editing interface."
+    },
+    {
+      "q": "Can I use AI voices with Audacity workflows?",
+      "a": "ElevenLabs offers text to speech, speech to text, voice cloning, dubbing, music generation, sound effects and voice agents through ElevenAgents, ElevenCreative and ElevenAPI. Its free plan includes 10k credits per month, Starter costs $1 for the first month then $6 per month, and Business runs to $990 per month. Generated files can then be edited in Audacity or a DAW like any other recording."
+    },
+    {
+      "q": "Does REAPER cost more than Audacity?",
+      "a": "Audacity is free, while REAPER is a paid DAW whose vendor page does not state a license price. The page describes the license as affordably priced and DRM-free, with unlimited free updates through REAPER version 8.99 for a REAPER 7 license, and offers a full 60-day evaluation. Check the vendor's purchase page for current figures before choosing between the two."
+    },
+    {
+      "q": "What is Steam Audio used for?",
+      "a": "Steam Audio is a spatial audio API and SDK for games and VR, with realtime sound propagation, occlusion, reflection and HRTF-based 3D audio, ambisonics and baked propagation. It ships plugins for Unity, Unreal Engine, FMOD Studio and Wwise plus a C API, and is free to all developers under its license agreement. It is useful when a game needs positional audio, a different task from recording or trimming clips."
+    }
+  ]
+}
