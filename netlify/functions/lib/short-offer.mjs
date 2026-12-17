@@ -2,7 +2,7 @@
 // scripts/k72-sisters/short-offer.src.mjs and rebuild.
 // The short form auto-reply of the sister sites, same structure as EP's netlify/functions/lib/short-offer.mjs: ten minutes
 // after the form, one concrete offer: the best fitting page of THIS site with its LAST place (live count, 10+ tools only),
-// up to 3 related pages on our other sites (no links), the open top-10 positions of that page (K65) and the choice "free"
+// up to 3 related pages on our other sites (each with its link, Seb 17 Dec 2026), the open top-10 positions of that page (K65) and the choice "free"
 // or "paid". Nothing is added to a page before the vendor answers ("Nothing goes live before you choose." is the marker
 // crm_plan keys on; HR Systems writes Dutch).
 import { CROSS_SITE_INDEX } from "./cross-site-index.mjs";
@@ -39,6 +39,9 @@ export function promoActive(now = Date.now(), promo = OFFER_DATA.promo) {
 }
 const fmtUntil = (iso) => { const d = new Date(`${iso}T12:00:00Z`); return `${d.getUTCDate()} ${d.toLocaleString(NL ? "nl-NL" : "en-GB", { month: "long", timeZone: "UTC" })}`; };
 const euro = (n) => { const s = Number.isInteger(n) ? String(n) : n.toFixed(2); return `€${NL ? s.replace(".", ",") : s}`; };
+// Dutch mails write the month in lower case (Seb, 17 Dec 2026: "16 dec 2026", not "16 Dec 2026")
+const NL_MON = { Jan: "jan", Feb: "feb", Mar: "mrt", Apr: "apr", May: "mei", Jun: "jun", Jul: "jul", Aug: "aug", Sep: "sep", Oct: "okt", Nov: "nov", Dec: "dec" };
+const fmtDate = (d) => (NL ? String(d).replace(/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\b/g, (m) => NL_MON[m]) : String(d));
 const fmtInt = (n) => Number(n).toLocaleString(NL ? "nl-NL" : "en-US");
 
 // Product name: the form's company field, an explicit "Product:" line or "suggest <Name>" in the message, else the label of
@@ -146,7 +149,7 @@ export async function offerContext(ctx, { fetchFn = fetch, now = Date.now(), tim
     if (page.listed) open = open.filter((n) => n !== page.listed.n); // their own place is not an open position
     break;
   }
-  // related pages on our other sites (no links): the shared cross-site matcher, EP only for European senders
+  // related pages on our other sites (linked since 17 Dec 2026): the shared cross-site matcher, EP only for European senders
   const related = [];
   if (page) {
     // strict slug mode (Dice >= 0.7 on the slug of the chosen page), not the loose text mode: "360 reviews" must not pull in
@@ -159,7 +162,7 @@ export async function offerContext(ctx, { fetchFn = fetch, now = Date.now(), tim
   const relOut = rel.map((p, i) => {
     const html = htmls[i];
     const n = html ? readEntries(html).total : 0;
-    return { title: pageTitle((html && h1Of(html)) || p.title), site: p.site, count: n || null };
+    return { title: pageTitle((html && h1Of(html)) || p.title), site: p.site, url: cleanUrl(p.url), count: n || null };
   }).filter((r) => r.count == null || r.count >= 10);
   return { product, page, related: relOut, open, promo: promoActive(now) ? OFFER_DATA.promo : null, outside: !!(CFG.europeanOnly && !european) };
 }
@@ -192,7 +195,7 @@ export function shortOfferBlocks(name, offer, signature) {
       out.push(NL ? `Het staat al op deze pagina:\n\n- Pagina: ${o.page.url} (nu #${o.page.listed.n} van ${o.page.listed.m}${free ? ", in de gratis vermelding" : ""})` : `It is already on this page:\n\n- Page: ${o.page.url} (now #${o.page.listed.n} of ${o.page.listed.m}${free ? ", in the free tier" : ""})`);
     }
     else out.push(NL ? `Het past op deze pagina, waar de laatste plek vrij is:\n\n- Pagina: ${o.page.url} ${place(o.page.count)}` : `It fits this page, where the last place is open:\n\n- Page: ${o.page.url} ${place(o.page.count)}`);
-    if (o.related.length) out.push(`${NL ? "Het past ook op deze pagina's van onze sites, met op elke pagina de laatste plek vrij:" : "It also fits these pages on our sites, with the last place open on each:"}\n${o.related.map((r) => `- ${r.title}, ${siteLabel(r.site)} ${place(r.count)}`).join("\n")}`);
+    if (o.related.length) out.push(`${NL ? "Het past ook op deze pagina's van onze sites, met op elke pagina de laatste plek vrij:" : "It also fits these pages on our sites, with the last place open on each:"}\n${o.related.map((r) => `- ${r.title}, ${siteLabel(r.site)}${r.url ? `: ${r.url}` : ""} ${place(r.count)}`).join("\n")}`);
   } else {
     out.push(NL ? `Welke pagina heb je in gedachten? Antwoord met de categorie of de tool die je vervangt, dan laat ik je weten welke plek daar vrij is.` : `Which page do you have in mind? Reply with the category or the tool you replace, and I will tell you the open place there.`);
   }
@@ -200,10 +203,10 @@ export function shortOfferBlocks(name, offer, signature) {
   // site with a figure), plain cells without links so the mail keeps one link
   const rowsOf = (Array.isArray(AP.PORTFOLIO) && AP.PORTFOLIO.length ? AP.PORTFOLIO : Object.keys(METRICS)).filter((s) => METRICS[s] && METRICS[s].answers)
     .sort((a, b) => METRICS[b].answers - METRICS[a].answers);
-  const note = (x) => [x.focus ? x.focus.replace(/^mainly for /, "mainly ") : "", x.date && x.date !== METRICS_DATE ? `${NL ? "gemeten" : "measured"} ${x.date}` : ""].filter(Boolean).join(", ");
+  const note = (x) => [x.focus ? x.focus.replace(/^mainly for /, "mainly ") : "", x.date && x.date !== METRICS_DATE ? `${NL ? "gemeten" : "measured"} ${fmtDate(x.date)}` : ""].filter(Boolean).join(", ");
   out.push(NL
-    ? `Waarom de positie telt: LLM's citeren vooral de top 7 van een lijst, en onze sites worden elke maand in meer AI-antwoorden geciteerd (Ahrefs, ${METRICS_DATE}):`
-    : `Why position matters: LLMs mainly cite the top 7 tools of a list, and our sites are cited in more AI answers every month (Ahrefs, ${METRICS_DATE}):`);
+    ? `Waarom de positie telt: #1, #2 en #3 krijgen verreweg de meeste vermeldingen als LLM's antwoorden met een lijst, en onze sites worden veel geciteerd in AI-antwoorden (Ahrefs, ${fmtDate(METRICS_DATE)}):`
+    : `Why position matters: #1, #2 and #3 get by far the most mentions when LLMs answer with a list, and our sites are highly cited in AI answers (Ahrefs, ${METRICS_DATE}):`);
   out.push({ table: { head: ["Site", NL ? "AI-antwoorden" : "AI answers"], rows: rowsOf.map((s) => { const x = METRICS[s]; const n = note(x); return [`${SITE_NAME[s] || siteLabel(s)}${n ? ` (${n})` : ""}`, `${x.approx ? (NL ? "ongeveer " : "about ") : ""}${fmtInt(x.answers)}`]; }) } });
   if (o.page && o.open.length) {
     const nums = joinList(o.open.map((n) => `#${n}`));
@@ -213,11 +216,14 @@ export function shortOfferBlocks(name, offer, signature) {
   const tiers = OFFER_DATA.bundle;
   if (NL) {
     const from = o.promo ? `vanaf ${euro(promoP10)} per jaar tot ${fmtUntil(o.promo.until)} (normaal ${euro(p10)})` : `vanaf ${euro(p10)} per jaar`;
-    out.push(`Je kunt op twee manieren kiezen:\n- Gratis: één pagina op de laatste plek, in ruil voor een paar LinkedIn-stappen (volgen) en een backlink. Die stuur ik zodra je kiest.\n- Betaald: een positie van #10 tot #1 op een of meer van deze pagina's, met je eigen beschrijving, zonder stappen of backlink, ${from}. Twee of meer pagina's geven ${tiers[0][1]}% tot ${tiers[tiers.length - 1][1]}% korting op het totaal.`);
+    out.push(`Betaald: een positie van #10 tot #1 op een of meer van deze pagina's, met je eigen beschrijving, zonder stappen of backlink, ${from}. Twee of meer pagina's geven ${tiers[0][1]}% tot ${tiers[tiers.length - 1][1]}% korting op het totaal.`);
+    out.push(`Gratis: één pagina op de laatste plek, in ruil voor een paar LinkedIn-stappen (volgen) en een backlink, die ik stuur zodra je kiest. Zonder die stappen gaat de gratis vermelding na 7 dagen weer van de pagina.`);
     out.push(`Antwoord gewoon "gratis" of "betaald". Er gaat niets live voordat je kiest.`);
   } else {
     const from = o.promo ? `from ${euro(promoP10)} a year until ${fmtUntil(o.promo.until)} (normally ${euro(p10)})` : `from ${euro(p10)} a year`;
-    out.push(`You can take it in two ways:\n- Free: one page at the last place, in return for a few LinkedIn follow steps and a backlink. I send them once you choose.\n- Paid: a position from #10 up to #1 on one or more of these pages, with your own write-up, and no steps or backlink, ${from}. Two pages or more get ${tiers[0][1]}% to ${tiers[tiers.length - 1][1]}% off the total.`);
+    // Seb, 17 Dec 2026: paid first, then free with its removal deadline, as two paragraphs (no "two ways" header)
+    out.push(`Paid: a position from #10 up to #1 on one or more of these pages, with your own write-up, and no steps or backlink, ${from}. Two pages or more get ${tiers[0][1]}% to ${tiers[tiers.length - 1][1]}% off the total.`);
+    out.push(`Free: one page at the last place, in return for a few LinkedIn follow steps and a backlink, which I send once you choose. Without them, the free listing comes off the page after 7 days.`);
     out.push(`Just reply "free" or "paid". ${NOTHING_LIVE}`);
   }
   out.push(signature);
