@@ -1050,7 +1050,7 @@ def build_core():
 <button class="btn" type="submit">Send</button>
 </form>
 <p>Or email {e(SITE['email'])}. Postal address: {e(SITE['company'])}, {e(SITE['address'])}.</p>''', '/about')
-    simple('/thanks', 'Thanks, we received your message', 'Your message reached GA Forum.', '<p class="lede">Thanks. Your message is in, and a confirmation is on its way to your inbox. We usually reply within two working days.</p><p><a href="/">Back to the homepage</a></p>', index=False)
+    simple('/thanks', 'Thanks, we received your message', 'Your message reached GA Forum.', '<p class="lede">Thanks. Your message is in, and a confirmation is on its way to your inbox. We usually reply within two working days.</p><p><strong>Please check your spam folder if you do not see our reply.</strong> It usually arrives within 10 to 15 minutes.</p><p><a href="/">Back to the homepage</a></p>', index=False)
 
     cards = ''
     for a in AUTHORS:
