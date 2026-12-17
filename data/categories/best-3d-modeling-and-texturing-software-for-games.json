@@ -1,0 +1,583 @@
+{
+  "slug": "best-3d-modeling-and-texturing-software-for-games",
+  "name": "3D modeling and texturing software for games",
+  "title": "Best 3D Modeling and Texturing Software for Games in 2026",
+  "group": "Game development",
+  "hub": "games",
+  "published": "2026-12-17",
+  "reviewed": "2026-12-17",
+  "summary_line": "3D modeling and texturing tools for game art teams, ranked by pipeline fit, sculpting and painting depth, licensing terms and listed prices from twelve vendors.",
+  "definition": "3D modeling and texturing software for games covers the tools artists use to build, sculpt, unwrap, bake and paint game-ready assets. A typical stack spans polygon or subdivision modeling, high-poly sculpting, retopology, UV work, texture baking, PBR material painting and procedural material authoring, with exports sized for real-time game engines.",
+  "intro": "Game art teams rarely buy one program and stop. Blockout happens in a modeler, high-poly detail in a sculpting app, surface work in a painter or baker, and tileable materials in a node tool, so the stack must share file formats and behave under a deadline. This ranking covers twelve programs that game artists use across those stages, from open-source suites to studio subscriptions. We read vendor product pages, manuals, purchase pages and license terms opened on 17 December 2026, and recorded prices only where a page displayed them. No art tests or benchmark exports were run, so every capability, platform and price claim comes from the vendor. Placement weighs pipeline coverage, licensing cost, platform support and price transparency.",
+  "criteria": [
+    {
+      "heading": "Modeling stack: box modeling, sculpting and retopology",
+      "text": "A game asset usually starts as a blockout, passes through a high-poly sculpt or precise hard-surface pass, then returns to a clean game mesh. Blockbench covers boxy, low-poly forms with cuboids and mesh tools, while ZBrush, 3D-Coat and Nomad Sculpt handle sculpting through dynamic brushes, voxel tools or a painting-focused app. Blender bundles modeling into a general 3D suite, and Houdini approaches geometry procedurally. Plasticity adds direct solid and surface modeling for props. Check retopology, UV workflow and export formats before committing."
+    },
+    {
+      "heading": "Texture painting and material authoring",
+      "text": "Surfaces separate the specialists. Substance 3D Painter paints textures in real time, Mari handles 3D texture and digital painting for studio workflows, and ArmorPaint offers stand-alone physically-based painting with node materials, fill layers and brush nodes. Marmoset Toolbag combines baking with texturing and rendering, while Material Maker generates procedural PBR materials from graphs of more than 200 nodes. Blockbench paints textures inside its modeler, including a 2D editor and automatic UV map creation, and 3D-Coat adds a GPU node system for texturing."
+    },
+    {
+      "heading": "Baking, rendering and engine handoff",
+      "text": "Between painter and engine sits a handoff stage. Marmoset Toolbag bakes, textures and renders in one package and lists Toolbag 5 with UDIMs and a Bevel shader, plus a viewer and asset library. Houdini lists its Karma renderer and Houdini Engine along with look development, lighting and rendering, while Plasticity provides FBX import and a Blender bridge and Blockbench relies on plugins to add export formats. Confirm the file formats your engine accepts before standardizing."
+    },
+    {
+      "heading": "Licensing cost and price transparency",
+      "text": "Cost models range from zero to studio subscriptions. Blender is open source with a manual section on free software and the GPL, Material Maker is open source, and Blockbench is free for any project under the GPL. Perpetual licenses include 3D-Coat at EUR 379, Plasticity Indie at $175 or Studio at $299, and Nomad Sculpt at about $35. ZBrush and Mari run on subscriptions, with Mari listed at EUR 629 per year. Four of the twelve pages opened displayed a readable price."
+    }
+  ],
+  "market_notes": [
+    "Three of the twelve tools are free and open source on the pages opened: Blender under the GPL, Material Maker, and Blockbench, which is free for any project. Six offer a free trial or free try-out: Houdini, Marmoset Toolbag, Substance 3D Painter, Mari, Plasticity and Nomad Sculpt. Four pages displayed a readable price: 3D-Coat at EUR 379, Mari at EUR 629 per year or EUR 78 per month, Plasticity at $175 or $299, and Nomad Sculpt at about $35.",
+    "License shape splits the group sharply. Perpetual options such as 3D-Coat, Plasticity and Nomad Sculpt cap long-term cost, while ZBrush and Mari run on subscriptions; ZBrush bundles desktop, iPad and Windows on Arm access with Redshift CPU, and Mari lists an Individual version and a non-commercial option. Platform disclosure is uneven: Blender covers Linux, macOS, Windows and Steam, Plasticity runs on macOS, Windows and Linux and Nomad Sculpt reaches iOS and Android, while Houdini, Marmoset Toolbag, Mari and ArmorPaint state no platforms."
+  ],
+  "how_to_choose": [
+    {
+      "title": "Choose a modeler before a painter",
+      "text": "Decide how your assets begin. Low-poly and stylized work fits Blockbench's cuboids and mesh tools, hard-surface weapons and props suit Plasticity's direct solid and surface modeling, procedural environments point to Houdini, and a generalist team can stay inside Blender. Then pick a surface tool: Substance 3D Painter or Mari for hand-painted PBR textures, Marmoset Toolbag for baking and rendering, ArmorPaint for stand-alone painting, Material Maker for procedural graphs. Keeping the list short avoids paying twice for overlapping features."
+    },
+    {
+      "title": "Budget for licenses that match how you hire",
+      "text": "Compare total cost over two years, not the first invoice. Free and open-source picks, Blender, Blockbench and Material Maker, carry no license fee. Perpetual licenses from 3D-Coat at EUR 379, Plasticity at $175 or $299 and Nomad Sculpt at about $35 suit teams with steady headcount; Plasticity requires Studio or Enterprise for companies above 10 employees. Subscriptions such as ZBrush and Mari at EUR 629 per year spread cost monthly. Six tools offer a free trial."
+    },
+    {
+      "title": "Check platforms, memory and export formats",
+      "text": "Confirm the software runs on your workstations: Blender installs on Linux, macOS and Windows and via Steam, 3D-Coat and Plasticity cover the three desktop systems, Nomad Sculpt adds iOS and Android, while Houdini, Marmoset Toolbag, Mari and ArmorPaint do not state platforms. ArmorPaint recommends 6 GB of video memory. For handoff, Plasticity lists FBX and a Blender bridge, Blockbench relies on plugins for export formats and Houdini ships Houdini Engine."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the best 3D modeling and texturing software for games in 2026?",
+      "a": "Blender is the best overall pick: a free, open-source 3D creation suite under the GPL with an official Blender 5.3 manual, builds for Linux, macOS, Windows and Steam, and an official GitHub mirror. Pick Substance 3D Painter for dedicated real-time texture painting with a 30-day trial, or Marmoset Toolbag when baking, texturing and rendering should share one package."
+    },
+    {
+      "q": "Is Blender free for commercial game work?",
+      "a": "The pages opened show no price for Blender. The official manual is titled Blender 5.3 Manual, has a section called About Free Software and the GPL, and documents installation on Linux, macOS, Windows and Steam, while the GitHub repository blender/blender is described as the official mirror. Studios should read that license section and the GPL terms directly, since the manual does not summarize commercial obligations."
+    },
+    {
+      "q": "Which tool should I use for painting PBR textures on game models?",
+      "a": "Substance 3D Painter is the dedicated choice, with real-time texture painting, the Substance 3D Collection, Painter 11.0 features and a 30-day free trial. Mari from The Foundry covers 3D texture and digital painting at EUR 629 per year or EUR 78 per month with a free trial, and ArmorPaint handles stand-alone PBR painting with node-based materials. For procedural materials, Material Maker builds graphs of over 200 nodes."
+    },
+    {
+      "q": "What is the best free tool for low-poly game models?",
+      "a": "Blockbench is free for any project forever, open source under the GPL, and runs as a desktop download or a web app. It builds boxy models from cuboids or detailed shapes with mesh tools, paints textures in 3D or a 2D editor, generates a UV map, and includes an animation editor with a graph editor. Its homepage names Mojang Studios, Hytale and Noxcrew among users."
+    },
+    {
+      "q": "Do I need ZBrush to sculpt game characters?",
+      "a": "Not necessarily. ZBrush offers a dynamic brush system, base mesh creation and remeshing, and one subscription includes desktop, iPad and Windows on Arm versions plus Redshift CPU access, but its price is not readable on the page opened. 3D-Coat combines voxel sculpting, retopology and texturing for EUR 379 one-time, and Nomad Sculpt costs about $35 USD for a desktop license on two computers."
+    },
+    {
+      "q": "Which 3D tools handle baking and rendering before a game engine?",
+      "a": "Marmoset Toolbag is built for that stage: the homepage describes an all-in-one package to bake, texture and render, with Toolbag 5 adding UDIMs, a Bevel shader and new painting tools, plus a viewer and asset library. Substance 3D Painter covers real-time texturing, and Houdini includes look development, the Karma renderer and Houdini Engine for procedural pipelines."
+    },
+    {
+      "q": "What does Mari cost compared with other texture painters?",
+      "a": "The Foundry's Mari page lists EUR 629 per year, EUR 78 per month, EUR 859 per quarter to rent and EUR 1,009 to subscribe, with a free trial, an Individual version and a non-commercial option. By comparison, 3D-Coat is a one-time EUR 379, Plasticity's perpetual Indie license is $175 USD, and Substance 3D Painter lists a 30-day trial without a readable price."
+    }
+  ],
+  "related": [
+    "best-game-art-and-animation-software",
+    "best-2d-animation-software-for-games",
+    "best-cloud-workstations-for-game-artists",
+    "best-digital-asset-management-software-for-game-studios",
+    "best-game-asset-marketplaces"
+  ],
+  "tools": [
+    {
+      "slug": "blender",
+      "name": "Blender",
+      "site": "https://docs.blender.org/manual/en/latest/",
+      "company": "",
+      "country": "",
+      "tagline": "Open-source 3D suite for modeling, sculpting and rendering",
+      "best_for": "Studios that want a free full pipeline",
+      "pricing": "No price shown on the manual pages opened; the manual has a section titled 'About Free Software and the GPL'.",
+      "pricing_model": "Open source",
+      "free_plan": "Open source",
+      "platforms": "Linux, macOS, Windows (installation guides); Steam (installation guide)",
+      "features": [
+        "Official manual for Blender 5.3",
+        "Installs on Linux, macOS and Windows",
+        "Steam installation",
+        "GPL free software",
+        "Official GitHub mirror"
+      ],
+      "summary": "Blender takes first place as a free, open-source 3D suite with a GPL notice, an official Blender 5.3 manual and builds for Linux, macOS, Windows and Steam.",
+      "verdict": "Blender takes first place for teams that want the widest no-fee entry point. The official manual, titled Blender 5.3, documents installation on Linux, macOS, Windows and Steam, and an official source mirror sits on GitHub. A manual section called About Free Software and the GPL states the license openly. For game art it is the natural default for modeling, sculpting and texturing. No price appears on the manual pages.",
+      "weaknesses": "The pages opened here were the manual and the GitHub mirror, not a pricing page, so brushes, bakers and engine exporters are not documented in them. No paid support tier or trial is listed either.",
+      "wrong_for": "Studios that need a supported commercial license, a dedicated texture painter or a scheduled trial should start with Substance 3D Painter, Marmoset Toolbag or ZBrush instead.",
+      "sources": [
+        {
+          "fact": "The official Blender Manual is titled Blender 5.3 Manual and documents installation on Linux, macOS, Windows and Steam.",
+          "url": "https://docs.blender.org/manual/en/latest/"
+        },
+        {
+          "fact": "The Blender Manual has a section titled 'About Free Software and the GPL'.",
+          "url": "https://docs.blender.org/manual/en/latest/getting_started/about/license.html"
+        },
+        {
+          "fact": "The GitHub repository blender/blender is described as the official mirror of Blender.",
+          "url": "https://github.com/blender/blender"
+        }
+      ]
+    },
+    {
+      "slug": "substance-3d-painter",
+      "name": "Substance 3D Painter",
+      "site": "https://adobe.com/products/substance3d-painter",
+      "company": "Adobe",
+      "country": "",
+      "tagline": "Adobe's real-time 3D texture painting software",
+      "best_for": "Dedicated PBR texturing and material painting",
+      "pricing": "30 day free trial, then Buy now; the page says businesses can call for a consultation. Prices were not in the readable text.",
+      "pricing_model": "",
+      "free_plan": "Free trial",
+      "platforms": "Not stated in the readable text.",
+      "features": [
+        "Real-time texture painting",
+        "Substance 3D Collection",
+        "Painter 11.0 features",
+        "30-day free trial",
+        "Buy now option"
+      ],
+      "summary": "Second place is Adobe's dedicated texture painter, which lets artists paint game textures in real time and offers a 30-day free trial before purchase.",
+      "verdict": "Substance 3D Painter ranks second because it does one job deeply: real-time texturing. Adobe's page calls it 3D painting software for texturing, describes painting textures in real time, and names Painter 11.0 features and the Substance 3D Collection. A 30-day free trial lets an artist run a full asset through it before buying. It sits behind Blender because the page lists no prices or platforms.",
+      "weaknesses": "Prices are not readable on the opened page, which shows only a 30-day trial and a Buy now button, and supported operating systems are not stated. Comparing cost against 3D-Coat or Mari requires a quote or store page.",
+      "wrong_for": "Studios that need one-time pricing, a full modeling suite or platform details on the product page should compare 3D-Coat, Blender or Mari instead.",
+      "sources": [
+        {
+          "fact": "The Adobe product page is titled '3D painting software for texturing' and describes Substance 3D Painter.",
+          "url": "https://adobe.com/products/substance3d-painter"
+        },
+        {
+          "fact": "The page says 'Paint game-changing textures in real time' and offers Try Painter and the Substance 3D Collection.",
+          "url": "https://adobe.com/products/substance3d-painter"
+        },
+        {
+          "fact": "The page says 'Get started with a 30 day free trial' and has a Buy now button.",
+          "url": "https://adobe.com/products/substance3d-painter"
+        }
+      ]
+    },
+    {
+      "slug": "marmoset-toolbag",
+      "name": "Marmoset Toolbag",
+      "site": "https://marmoset.co",
+      "company": "Marmoset LLC",
+      "country": "",
+      "tagline": "All-in-one baking, texturing and rendering toolkit for 3D artists",
+      "best_for": "Baking, texturing and rendering game assets",
+      "pricing": "Homepage links to a free trial and a Buy Now page; prices were not in the text captured.",
+      "pricing_model": "",
+      "free_plan": "Free trial",
+      "platforms": "Not stated on the pages opened",
+      "features": [
+        "Bake",
+        "Texture",
+        "Render",
+        "Asset library",
+        "Viewer",
+        "Painting tools"
+      ],
+      "summary": "Marmoset Toolbag lands third as an all-in-one package for baking, texturing, rendering and viewing 3D artwork, with Toolbag 5 and a free trial linked from the homepage.",
+      "verdict": "Marmoset Toolbag takes third for game asset finishing. The homepage presents Toolbag as an all-in-one package to bake, texture and render, and lists Toolbag 5 with UDIMs, a Bevel shader and new painting tools. It also offers a viewer, an asset library and pages for schools and studios. A free trial and a Buy Now page are linked. The missing price keeps it below the two leaders.",
+      "weaknesses": "No price appears in the readable text of the homepage opened, only Free Trial and Buy Now links, and the page names no supported operating systems or hardware. Buyers must open the purchase page or contact Marmoset LLC.",
+      "wrong_for": "Artists who mainly need high-poly sculpting or texture painting alone should look at ZBrush or Substance 3D Painter, and budget-first teams can start with Blender.",
+      "sources": [
+        {
+          "fact": "Marmoset's homepage describes Toolbag as the all-in-one creative software package for 3D artists to bake, texture and render.",
+          "url": "https://marmoset.co"
+        },
+        {
+          "fact": "Marmoset's homepage says Toolbag 5 is available now, with UDIMs, a Bevel shader and new painting tools.",
+          "url": "https://marmoset.co"
+        },
+        {
+          "fact": "Marmoset's homepage has Free Trial and Buy Now links.",
+          "url": "https://marmoset.co"
+        },
+        {
+          "fact": "Marmoset's homepage footer states copyright Marmoset LLC.",
+          "url": "https://marmoset.co"
+        }
+      ]
+    },
+    {
+      "slug": "zbrush",
+      "name": "ZBrush",
+      "site": "https://www.maxon.net/en/zbrush",
+      "company": "Maxon",
+      "country": "",
+      "tagline": "Digital sculpting app with dynamic brushes and remeshing",
+      "best_for": "High-poly character and creature sculpting",
+      "pricing": "Sold as a subscription; every ZBrush subscription includes ZBrush on desktop and iPad with premium features, and Redshift rendering; prices not in the text captured.",
+      "pricing_model": "Subscription",
+      "free_plan": "Unknown",
+      "platforms": "Desktop, ZBrush on iPad, Windows on Arm (per Maxon page)",
+      "features": [
+        "Sculpting",
+        "Dynamic brush system",
+        "Base mesh creation",
+        "Remeshing",
+        "ZBrush on iPad",
+        "Redshift CPU access"
+      ],
+      "summary": "ZBrush places fourth as a subscription sculpting tool whose license adds desktop, iPad and Windows on Arm builds plus Redshift CPU access.",
+      "verdict": "ZBrush occupies fourth as the dedicated sculpting choice. Maxon's page describes a dynamic brush system, base mesh creation tools and remeshing for digital sculpting, the stage before retopology. One subscription covers ZBrush on desktop, iPad and Windows on Arm devices with premium features, and the plan lists free access to Redshift CPU and ZBrush Classroom. Studios already on a Maxon pipeline get extra value, while occasional sculptors may prefer a perpetual license.",
+      "weaknesses": "The page does not display a price in readable text, so subscription cost must be checked at checkout. Sculpting alone does not cover texture painting or baking, and Maxon's page lists no operating system versions.",
+      "wrong_for": "Teams without a recurring software budget should consider 3D-Coat at EUR 379 one-time or Nomad Sculpt at about $35, while full-pipeline beginners can use Blender.",
+      "sources": [
+        {
+          "fact": "Maxon's ZBrush page describes a dynamic brush system, base mesh creation tools and remeshing for sculpting.",
+          "url": "https://www.maxon.net/en/zbrush"
+        },
+        {
+          "fact": "Maxon's ZBrush page says every ZBrush subscription includes ZBrush on desktop, iPad and Windows on Arm devices with premium features.",
+          "url": "https://www.maxon.net/en/zbrush"
+        },
+        {
+          "fact": "Maxon's ZBrush page lists free access to Redshift CPU and ZBrush Classroom as subscription inclusions.",
+          "url": "https://www.maxon.net/en/zbrush"
+        }
+      ]
+    },
+    {
+      "slug": "3d-coat",
+      "name": "3D-Coat",
+      "site": "https://3dcoat.com",
+      "company": "",
+      "country": "",
+      "tagline": "Voxel sculpting, retopology and texturing with a perpetual license",
+      "best_for": "Sculpting and retopology on a one-time budget",
+      "pricing": "Licence listed at EUR 379; subsequent update at EUR 45 (from month 13) or EUR 90 (from month 25) with 12 months of free updates; a 3DCoatTextura version is also offered.",
+      "pricing_model": "One-time license",
+      "free_plan": "Unknown",
+      "platforms": "Windows, macOS, Linux (buy page)",
+      "features": [
+        "Voxel sculpting",
+        "Retopology",
+        "Texturing",
+        "GPU node system for texturing",
+        "Photogrammetry",
+        "Voronoi voxel lattices"
+      ],
+      "summary": "3D-Coat ranks fifth because one EUR 379 license bundles voxel sculpting, retopology, texturing and photogrammetry across Windows, macOS and Linux.",
+      "verdict": "3D-Coat earns fifth for studios that prefer to buy once. Its homepage describes a tool combining voxels and polygons for 3D model creation, with voxel sculpting, retopology, texturing, a GPU node system for texturing and photogrammetry. The buy page lists a license at EUR 379 with 12 months of free updates, then EUR 45 from month 13 or EUR 90 from month 25, for Windows, macOS and Linux. A 3DCoatTextura edition covers texturing work.",
+      "weaknesses": "Prices are in euros and updates cost EUR 45 from month 13 or EUR 90 from month 25 after the included 12 months, so long-term cost exceeds the headline figure. The pages opened list no free trial.",
+      "wrong_for": "Studios that want a free evaluation or a straightforward real-time PBR painter should compare Marmoset Toolbag's free trial or Substance 3D Painter instead.",
+      "sources": [
+        {
+          "fact": "3DCoat's homepage describes the application as combining voxels and polygons for 3D model creation.",
+          "url": "https://3dcoat.com"
+        },
+        {
+          "fact": "3DCoat's buy page lists a licence at EUR 379.",
+          "url": "https://3dcoat.com/buy/"
+        },
+        {
+          "fact": "3DCoat's buy page says the subsequent update costs EUR 45 from month 13 or EUR 90 from month 25, each with 12 months of free updates.",
+          "url": "https://3dcoat.com/buy/"
+        },
+        {
+          "fact": "3DCoat's buy page says Professional, Educational and Floating licences are available for Windows, macOS and Linux.",
+          "url": "https://3dcoat.com/buy/"
+        }
+      ]
+    },
+    {
+      "slug": "houdini",
+      "name": "Houdini",
+      "site": "https://www.sidefx.com/products/houdini/",
+      "company": "SideFX",
+      "country": "",
+      "tagline": "Procedural 3D software for modeling, VFX and look development",
+      "best_for": "Procedural assets and technical art pipelines",
+      "pricing": "Free trial available; the licensing menu lists Commercial, Indie and Education licences (prices not readable in the text captured).",
+      "pricing_model": "",
+      "free_plan": "Free trial",
+      "platforms": "Not stated on the pages opened",
+      "features": [
+        "Procedural modelling",
+        "Characters and CFX",
+        "VFX",
+        "Lookdev",
+        "Karma renderer",
+        "Houdini Engine"
+      ],
+      "summary": "Houdini ranks sixth for procedural modeling and technical art, with a free trial and Commercial, Indie and Education license tiers.",
+      "verdict": "Houdini is the procedural specialist here. SideFX describes it as 3D procedural software for modeling, rigging, animation, VFX, look development, lighting and rendering in film, TV, advertising and video game pipelines. Its features span characters and CFX, lookdev, the Karma renderer and Houdini Engine, which matters when a studio builds reusable environment tools or simulation rigs. The licensing menu lists Commercial, Indie and Education licenses, and the homepage offers a free trial.",
+      "weaknesses": "License prices are not readable in the captured page text, and the opened pages do not state supported operating systems. Its procedural graph approach serves technical artists best; character sculptors and texture painters find better-matched tools elsewhere.",
+      "wrong_for": "Small art teams without a technical artist should skip Houdini and use Blender, ZBrush or Substance 3D Painter, which cover modeling, sculpting and painting more directly.",
+      "sources": [
+        {
+          "fact": "SideFX's Houdini page describes Houdini as 3D procedural software for modelling, rigging, animation, VFX, look development, lighting and rendering in film, TV, advertising and video game pipelines.",
+          "url": "https://www.sidefx.com/products/houdini/"
+        },
+        {
+          "fact": "SideFX's Houdini page offers a free trial with the call to action 'Try Houdini for FREE'.",
+          "url": "https://www.sidefx.com/products/houdini/"
+        },
+        {
+          "fact": "SideFX's Houdini licensing menu lists Commercial, Indie and Education licences.",
+          "url": "https://www.sidefx.com/products/houdini/"
+        },
+        {
+          "fact": "SideFX's site footer states copyright 2026 SideFX.",
+          "url": "https://www.sidefx.com/"
+        }
+      ]
+    },
+    {
+      "slug": "mari",
+      "name": "Mari",
+      "site": "https://www.foundry.com/products/mari",
+      "company": "The Foundry Visionmongers Limited",
+      "country": "",
+      "tagline": "High-end 3D texture and digital painting from Foundry",
+      "best_for": "Feature-film and AAA texture painting",
+      "pricing": "Subscribe EUR 1,009 (per the page), rent EUR 859 per quarter, subscribe EUR 629 per year or EUR 78 per month; free trial available.",
+      "pricing_model": "Subscription",
+      "free_plan": "Free trial",
+      "platforms": "Not stated on the pages opened",
+      "features": [
+        "3D texture painting",
+        "Digital painting",
+        "Individual version",
+        "Non-commercial version",
+        "Free trial download"
+      ],
+      "summary": "Foundry's Mari ranks seventh as a 3D texture painting package with an Individual edition, a non-commercial option and a free trial.",
+      "verdict": "Mari sits seventh as the studio-grade painter from The Foundry. The vendor page describes 3D painting software that handles all aspects of 3D texture and digital painting, and lists an Individual version, a non-commercial option and a free trial download. Pricing is visible: EUR 629 per year, EUR 78 per month, EUR 859 per quarter to rent, or EUR 1,009 to subscribe. The annual figure is far above one-time options such as 3D-Coat.",
+      "weaknesses": "At EUR 629 per year or EUR 78 per month it is the costliest paid tool in this ranking, and the product page does not list supported operating systems. Studios must budget for a paid seat.",
+      "wrong_for": "Indie teams that need texture painting at lower cost should compare Substance 3D Painter's 30-day trial or ArmorPaint's stand-alone desktop package, or 3D-Coat's one-time license.",
+      "sources": [
+        {
+          "fact": "The Foundry's Mari page describes Mari as 3D painting software that handles all aspects of 3D texture and digital painting.",
+          "url": "https://www.foundry.com/products/mari"
+        },
+        {
+          "fact": "The Foundry's Mari page lists subscribe at EUR 629 per year or EUR 78 per month, rent at EUR 859 per quarter and subscribe at EUR 1,009.",
+          "url": "https://www.foundry.com/products/mari"
+        },
+        {
+          "fact": "The Foundry's Mari page offers a free trial download.",
+          "url": "https://www.foundry.com/products/mari"
+        },
+        {
+          "fact": "The Foundry's Mari page footer names The Foundry Visionmongers Limited.",
+          "url": "https://www.foundry.com/products/mari"
+        }
+      ]
+    },
+    {
+      "slug": "blockbench",
+      "name": "Blockbench",
+      "site": "https://blockbench.net/",
+      "company": "Blockbench",
+      "country": "",
+      "tagline": "Free low-poly 3D editor with built-in texturing and animation",
+      "best_for": "Low-poly and stylized game assets",
+      "pricing": "Free to use for any type of project forever with no strings attached, according to the homepage; the project is open source under the GPL license.",
+      "pricing_model": "Open source",
+      "free_plan": "Free",
+      "platforms": "Web app in the browser and a desktop download (per the homepage)",
+      "features": [
+        "Cuboid and mesh modeling",
+        "Built-in texturing and UV map generation",
+        "3D and 2D texture painting",
+        "Animation editor with graph editor",
+        "Plugin store",
+        "GPL open-source code"
+      ],
+      "summary": "Blockbench lands eighth as a free, GPL-licensed low-poly model editor with built-in texturing, animation and a plugin store used by Mojang Studios.",
+      "verdict": "Blockbench is the fitting choice for stylized and low-poly work. It is free for any project forever and open source under the GPL, with a desktop download and a web app. Artists can block out cuboid forms for a Minecraft look or use mesh modeling, paint textures in 3D or a 2D editor, and let it generate a UV map. An animation editor with keyframes and a graph editor is included, and plugins add export formats. The homepage names Mojang Studios and Hytale as users.",
+      "weaknesses": "The homepage states no paid tier, support plan or desktop system requirements, and the editor targets low-poly shapes rather than high-poly sculpting or film-grade baking. Detailed characters need another sculpting or texturing tool.",
+      "wrong_for": "Studios building realistic characters or hard-surface hero assets should look at ZBrush, 3D-Coat or Plasticity instead, while painters need Substance 3D Painter or Mari.",
+      "sources": [
+        {
+          "fact": "Blockbench's homepage describes it as a low-poly 3D model editor available as a desktop download and as an open web app.",
+          "url": "https://blockbench.net/"
+        },
+        {
+          "fact": "The Blockbench homepage says cuboids give models a Minecraft aesthetic while mesh modeling tools create complex low-poly shapes.",
+          "url": "https://blockbench.net/"
+        },
+        {
+          "fact": "The homepage says textures can be painted in 3D space, in a 2D texture editor or in an external image editor, and that Blockbench can generate a UV map and template automatically.",
+          "url": "https://blockbench.net/"
+        },
+        {
+          "fact": "Blockbench's homepage states it is free to use for any type of project forever and open source under the GPL license, and names Mojang Studios, Hytale and Noxcrew among its users.",
+          "url": "https://blockbench.net/"
+        }
+      ]
+    },
+    {
+      "slug": "plasticity",
+      "name": "Plasticity",
+      "site": "https://plasticity.xyz/",
+      "company": "Plasticity",
+      "country": "",
+      "tagline": "Perpetual hard-surface and surface modeling for game props",
+      "best_for": "Hard-surface props, weapons and vehicles",
+      "pricing": "Perpetual licenses: Indie $175 USD and Studio $299 USD plus local taxes, with a 30-day free trial; companies with more than 10 employees require Studio or Enterprise.",
+      "pricing_model": "One-time license",
+      "free_plan": "Free trial",
+      "platforms": "macOS (Intel and M-series), Windows and Linux (Ubuntu)",
+      "features": [
+        "Solid and surface modeling",
+        "Direct editing without a history tree",
+        "Fillets and edge control",
+        "XNURBS surface blending",
+        "Boolean operations",
+        "Blender bridge and FBX import"
+      ],
+      "summary": "Plasticity takes ninth as a perpetual hard-surface modeler for weapons, vehicles and props, with a Blender bridge, FBX import and a 30-day trial.",
+      "verdict": "Plasticity fills the hard-surface slot. The vendor positions its solid and surface modeling for vehicle design, industrial design and video game art, with direct editing that skips a history tree, boolean operations and curvature-aware fillets. Indie costs $175 USD and Studio $299 USD plus local taxes, both perpetual; companies with more than 10 employees need Studio or Enterprise. Studio adds STEP, IGES, ACIS, OBJ, STL and Parasolid import and export, Rhino and FBX import, and a Blender bridge. A 30-day trial covers evaluation.",
+      "weaknesses": "No free version is listed, only the 30-day trial, and companies above 10 employees must pay the Studio tier even for one seat. FBX appears as an import format on the pricing list, so check export formats.",
+      "wrong_for": "General 3D suites, sculptors or texture painters should choose Blender, ZBrush or Substance 3D Painter; Plasticity only models hard-surface geometry.",
+      "sources": [
+        {
+          "fact": "Plasticity's homepage describes it as solid and surface modeling software with direct editing, dimensioning, surfacing, materials and export tools.",
+          "url": "https://plasticity.xyz/"
+        },
+        {
+          "fact": "The Plasticity homepage says it is used from vehicle design and industrial design to video game art, and that it runs on macOS (Intel and M-series), Windows and Linux (Ubuntu).",
+          "url": "https://plasticity.xyz/"
+        },
+        {
+          "fact": "Plasticity's homepage lists Indie at $175 USD and Studio at $299 USD plus local taxes, and says companies with more than 10 employees require Studio or Enterprise.",
+          "url": "https://plasticity.xyz/"
+        },
+        {
+          "fact": "The Plasticity homepage says the software is available with a perpetual license, with no subscription and no internet connection required, and offers a 30-day free trial.",
+          "url": "https://plasticity.xyz/"
+        }
+      ]
+    },
+    {
+      "slug": "armorpaint",
+      "name": "ArmorPaint",
+      "site": "https://armorpaint.org",
+      "company": "",
+      "country": "",
+      "tagline": "Stand-alone PBR texture painting with node-based materials",
+      "best_for": "Independent PBR painters on desktop",
+      "pricing": "No price shown on the pages opened; the homepage says its AI models are published under open source licences.",
+      "pricing_model": "",
+      "free_plan": "Unknown",
+      "platforms": "Stand-alone desktop software",
+      "features": [
+        "3D painting",
+        "2D painting",
+        "Node-based materials",
+        "Fill layers",
+        "Brush nodes",
+        "Scripting and animation"
+      ],
+      "summary": "ArmorPaint ranks tenth as stand-alone desktop software for physically-based texture painting, using node-based materials, fill layers and brush nodes with local AI models.",
+      "verdict": "ArmorPaint is a focused desktop painter for teams that want PBR materials without a large suite. The homepage describes stand-alone software for physically based texture painting on 3D models, with node-based materials, fill layers, brush nodes, scripting and animation. Its AI node processing uses open source models and runs on the user's own machine, with at least 6 GB of video memory recommended. The pages opened list no price or trial, which holds it to tenth.",
+      "weaknesses": "No price is shown on the pages opened, and the site gives no free trial or paid tiers for evaluation. The homepage recommends at least 6 GB of video memory and lists stand-alone desktop delivery only.",
+      "wrong_for": "Studios wanting published pricing or a web-based workflow should pick Substance 3D Painter's 30-day trial, 3D-Coat's EUR 379 license or Mari's listed subscription.",
+      "sources": [
+        {
+          "fact": "ArmorPaint's homepage describes it as stand-alone software for physically-based texture painting on 3D models.",
+          "url": "https://armorpaint.org"
+        },
+        {
+          "fact": "ArmorPaint's homepage says it uses node-based materials, fill layers and brush nodes.",
+          "url": "https://armorpaint.org"
+        },
+        {
+          "fact": "ArmorPaint's homepage says its AI models are published under open source licences and run locally, with a recommended minimum of 6 GB of video memory.",
+          "url": "https://armorpaint.org"
+        }
+      ]
+    },
+    {
+      "slug": "material-maker",
+      "name": "Material Maker",
+      "site": "https://materialmaker.org",
+      "company": "",
+      "country": "",
+      "tagline": "Open-source node tool for procedural PBR materials",
+      "best_for": "Procedural tileable materials and texture graphs",
+      "pricing": "Open source; the site has a Donate link (Patreon).",
+      "pricing_model": "Open source",
+      "free_plan": "Open source",
+      "platforms": "Available on itch.io and Steam (per homepage)",
+      "features": [
+        "Node-based material graphs",
+        "Over 200 nodes",
+        "PBR material export",
+        "Procedural textures",
+        "Downloads on itch.io and Steam"
+      ],
+      "summary": "Material Maker ranks eleventh as a free open-source authoring tool that builds PBR materials from graphs of more than 200 nodes and exports for game engines.",
+      "verdict": "Material Maker covers procedural materials rather than models. Its homepage describes the open-source tool for authoring materials with graphs of more than 200 nodes, producing PBR materials for game engines and movie assets. Builds are distributed through itch.io and Steam, and donations run through Patreon. For environment artists who need tiling surfaces or parameterized materials at no license cost, it pairs well with Blender or Substance 3D Painter. It handles materials only.",
+      "weaknesses": "Limited to procedural material generation, with no modeling, sculpting or texture painting in the records opened. It is open source with donations, with no commercial support tier or trial described, and platform requirements are not stated.",
+      "wrong_for": "Studios that need to paint unique details onto a finished mesh, or model the mesh itself, should use Substance 3D Painter, ArmorPaint or Blender.",
+      "sources": [
+        {
+          "fact": "Material Maker's homepage describes it as the open source procedural materials authoring tool.",
+          "url": "https://materialmaker.org"
+        },
+        {
+          "fact": "Material Maker's homepage says it creates PBR materials using graphs of over 200 nodes.",
+          "url": "https://materialmaker.org"
+        },
+        {
+          "fact": "Material Maker's homepage says materials can be exported for use in game engines and movie assets.",
+          "url": "https://materialmaker.org"
+        },
+        {
+          "fact": "Material Maker's homepage links to downloads on itch.io and Steam and a Donate on Patreon option.",
+          "url": "https://materialmaker.org"
+        }
+      ]
+    },
+    {
+      "slug": "nomad-sculpt",
+      "name": "Nomad Sculpt",
+      "site": "https://nomadsculpt.com/",
+      "company": "Hexanomad",
+      "country": "",
+      "tagline": "Sculpting and painting app for desktop, web and mobile",
+      "best_for": "Sculpting on tablets and lightweight desktops",
+      "pricing": "The desktop purchase window lists one license, one key for two computers, at about $35 USD; mobile versions are sold separately through the App Store, Google Play and AppGallery.",
+      "pricing_model": "One-time license",
+      "free_plan": "Free trial",
+      "platforms": "Windows and macOS desktop, web browser with a desktop license, iOS and Android mobile app stores",
+      "features": [
+        "Sculpting",
+        "Painting",
+        "Windows and macOS desktop apps",
+        "Browser use with a desktop license",
+        "iOS and Android apps",
+        "Offline license use"
+      ],
+      "summary": "Nomad Sculpt closes the list as a low-cost sculpting and painting app working on Windows, macOS, in the browser and on iOS and Android.",
+      "verdict": "Nomad Sculpt is a compact sculpting and painting option at the end of the list. The homepage describes a sculpting and painting application with desktop builds for Windows and macOS, browser use with a desktop license, and separate mobile apps on the App Store, Google Play and AppGallery. A desktop license costs about $35 USD one-time for one key on two computers, with volume seats and classroom keys available, and works offline for 15 days. Mobile and desktop purchases are separate.",
+      "weaknesses": "Desktop and mobile versions are separate purchases, and the homepage does not state which file formats the app imports or exports for games. The opened page lists no dedicated texture baking or retopology features.",
+      "wrong_for": "Teams producing game-ready assets through a full pipeline should use Blender, ZBrush or 3D-Coat; Nomad Sculpt suits quick sculpting and painting on tablets or a spare desktop.",
+      "sources": [
+        {
+          "fact": "Nomad Sculpt's homepage describes it as a sculpting and painting application.",
+          "url": "https://nomadsculpt.com/"
+        },
+        {
+          "fact": "The Nomad Sculpt homepage lists desktop versions for Windows and macOS plus mobile versions on the App Store, Google Play and AppGallery, noting each store is a separate purchase.",
+          "url": "https://nomadsculpt.com/"
+        },
+        {
+          "fact": "Nomad Sculpt's purchase window lists one license, one key for two computers, at about $35 USD for Windows and macOS desktop.",
+          "url": "https://nomadsculpt.com/"
+        },
+        {
+          "fact": "The homepage says Nomad Sculpt is free to download and try with no account needed, and that a desktop license also works in the web browser.",
+          "url": "https://nomadsculpt.com/"
+        }
+      ]
+    }
+  ]
+}

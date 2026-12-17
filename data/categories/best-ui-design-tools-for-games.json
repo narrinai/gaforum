@@ -1,0 +1,549 @@
+{
+  "slug": "best-ui-design-tools-for-games",
+  "name": "UI design tools for games",
+  "title": "Best UI Design Tools for Games in 2026",
+  "group": "Game development",
+  "hub": "games",
+  "published": "2026-12-17",
+  "reviewed": "2026-12-17",
+  "summary_line": "UI design tools for games compared by vector layout, clickable prototyping, pixel asset work and licensing, covering menus, HUDs and icons.",
+  "definition": "UI design tools for games are programs for crafting menus, HUD layouts, icons, buttons and interface mockups and then sharing them with programmers. Some focus on vector layout and prototyping, some on raster painting and image editing, and some on clickable prototypes with interaction logic. Many export assets or inspectable specifications that the game team can implement.",
+  "intro": "Game interface work mixes three jobs that rarely live in one program: painting icons and illustrations, laying out menus and HUD frames, and proving how a screen responds before an engineer codes it. This page covers eleven tools, four established graphics editors plus seven design and prototyping products researched from vendor pages opened on 17 December 2026. Each entry draws on documentation, pricing pages and license terms as published. Products were weighed on vector layout, clicked-through prototypes, pixel editing, file imports and what a free or paid plan includes for a small studio. Entries are ordered for a studio building menus, HUDs and icons for games, not for general web or print design.",
+  "criteria": [
+    {
+      "heading": "Vector layouts for menus and HUDs",
+      "text": "Screen layouts need artboards, components and clean shapes. Figma Design, Penpot and Sketch run component-based vector work with prototyping beside it; Affinity keeps vector, pixel and page layout in one app; Inkscape takes a drawing-first route centred on SVG standards. Photopea includes vector graphics and opens thirty-plus formats, while raster editors such as Krita and GIMP hold painted backgrounds. Studios that reuse button states and frames across menus benefit most from libraries and components."
+    },
+    {
+      "heading": "Clickable prototypes and developer handoff",
+      "text": "A menu that looks right may still feel wrong in motion. Figma combines prototyping with Dev Mode and an MCP server, Penpot offers interactive prototypes and open-standard code inspection, and Sketch includes prototyping plus free developer handoff and an MCP server. ProtoPie adds interaction logic and hardware integration, while Axure RP goes further with conditions, variables, dynamic panels, repeaters and publishing to Axure Cloud. That range decides whether a designer can test timing and state changes before code exists."
+    },
+    {
+      "heading": "Pixel, paint and asset cleanup",
+      "text": "Most game UIs still need raster art: icons, frames, portraits, textures and mockup fills. Krita is built for digital painting, and GIMP handles photo retouching, composition and graphic design elements such as icons and UI mockups under the GPL. Affinity imports PSD, AI, IDML and DWG files with layers preserved and includes pixel tools. Photopea processes PSD, RAW and other files in the browser on the device, and Canva supplies quick templates for promotional art and simple graphic pieces."
+    },
+    {
+      "heading": "Cost, licenses and hosting for a studio",
+      "text": "Budgets vary widely across this list. Krita, GIMP, Inkscape and Penpot are open source, and Penpot also offers self-hosting or a private server at $50k year. Affinity is free for individuals, while Figma Starter, Canva Free, Photopea and ProtoPie Free cost nothing to start. Sketch starts with a 30-day trial before plans at $12 to $44 per editor per month billed yearly, and Axure RP offers a 30-day trial before $29 or $49 per user per month. Check which of these terms cover commercial game work."
+    }
+  ],
+  "market_notes": [
+    "Nine of the eleven tools can be used or tried without paying: Canva's Free plan, Photopea, Krita, GIMP, Inkscape, Penpot's $0 Professional cloud plan, Affinity's free individual licence, Figma Starter and ProtoPie's Free tier. Sketch and Axure RP offer 30-day trials only. Four are open source: Krita, GIMP, Inkscape and Penpot. Per-seat prices appear on five pricing pages: Figma at $16 for a full Professional seat, Penpot Unlimited at $7 per editor capped at $175 per month, Sketch Standard at $12 per editor per month billed yearly, ProtoPie Pro at $47 per editor per month and Axure RP Pro at $29 per user per month.",
+    "Where the tools differ is workflow. Figma, Penpot, Sketch, ProtoPie and Axure RP each include prototyping, while the graphics programs concentrate on making assets: Krita paints, GIMP retouches, Inkscape edits SVG and Photopea opens and saves PSD files in a browser on the device. Import paths matter too: Affinity opens PSD, AI, IDML and DWG files, Photopea handles PSD, Figma, SVG, PDF and 40 other formats, and Axure RP imports frames from Figma, Adobe XD and Sketch. Recent releases include Krita 5.3.4.1, GIMP 3.2.8 dated 2026-11-02 and Inkscape 1.4.4 from May 6, 2026."
+  ],
+  "how_to_choose": [
+    {
+      "title": "Split interface layout from asset painting",
+      "text": "Decide which part of the work needs structure and which needs brushwork. Choose Figma, Penpot, Sketch, Affinity or Inkscape for vector layout, components and icons; add Krita or GIMP when an artist paints characters, textures or detailed frames by hand. If layered Photoshop files already exist, Photopea opens and saves PSD in a browser, and Affinity imports PSD, AI, IDML and DWG files with structure preserved, so nobody has to rebuild old artwork."
+    },
+    {
+      "title": "Decide how interactive the prototype must be",
+      "text": "A static screen is enough for early reviews in Figma, Penpot, Sketch or Canva. When stakeholders need to click through transitions, Figma, Penpot, Sketch and ProtoPie all handle interaction. Axure RP adds conditions, variables, repeaters and adaptive views for logic-heavy flows, while ProtoPie targets multi-device and hardware-driven prototypes with gaming named among its industries. Match the tool to the questions reviewers will ask, not to the longest feature list."
+    },
+    {
+      "title": "Check licensing against how the studio works",
+      "text": "Open-source projects Krita, GIMP, Inkscape and Penpot can run on studio hardware, and Penpot can be self-hosted. Affinity is free for individuals, Figma Starter and Canva Free cover small beginnings, and Photopea needs no install. Sketch is built for macOS Sequoia 15.0.0 or newer, so Windows and Linux teams should skip its desktop app. Budget per seat for Figma Professional, Penpot Unlimited, ProtoPie Pro or Axure RP, and confirm that free tiers permit commercial game production."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the best UI design tool for games in 2026?",
+      "a": "Figma ranks first for game interface teams because design, prototyping and Dev Mode handoff share one workspace, with a free Starter plan and per-seat pricing from $16 per month. Choose Affinity if you want free vector, pixel and layout tools in one app, or Penpot if open-source code and self-hosting matter more than a large plugin ecosystem."
+    },
+    {
+      "q": "Is there a free UI design tool for game interfaces?",
+      "a": "Several exist. Affinity is free for individuals and combines vector, pixel and layout work; Penpot has a fully featured Professional plan at $0; Figma Starter is free with unlimited drafts; Canva and Photopea cost nothing to start; and Krita, GIMP and Inkscape are open source. ProtoPie also has a Free tier, though it limits prototypes to 2 with 8 scenes each."
+    },
+    {
+      "q": "Which tool can prototype interactive game menus?",
+      "a": "ProtoPie is built for interactive prototypes with interaction logic, multi-device support and hardware integration, and it names gaming among its industries. Axure RP handles conditional logic, variables, dynamic panels and repeaters. Figma, Penpot and Sketch include clickable prototyping too, with Sketch adding developer handoff and a free MCP server."
+    },
+    {
+      "q": "Can I open Photoshop files when making game UI assets?",
+      "a": "Yes. Photopea fully supports opening and saving PSD files in a browser, alongside PNG, JPG, SVG, PDF, Figma and 40 other formats. Affinity imports PSD files with layers and structure preserved, and also reads AI, IDML and DWG. GIMP is available as a free desktop alternative for retouching and composition."
+    },
+    {
+      "q": "Does Sketch run on Windows?",
+      "a": "No. Sketch's Mac app requires macOS Sequoia 15.0.0 or newer, and pricing says all subscriptions include the native Mac app plus a web app on any browser for viewers, version history and developer handoff. Windows and Linux designers should look at Figma or Penpot instead."
+    },
+    {
+      "q": "Which vector tool suits SVG icons for a game UI?",
+      "a": "Inkscape is a free vector editor built around SVG standards, with stable version 1.4.4 released May 6, 2026 for GNU/Linux, Windows and macOS. Penpot works with open standards including CSS, HTML, SVG and JSON, Photopea lists SVG among the formats it opens or edits, and Affinity offers symbols and constraints for consistent components across artboards."
+    },
+    {
+      "q": "How do designs move from a UI tool into an engine?",
+      "a": "Handoff features are the path. Figma provides Dev Mode, MCP server support and design libraries; Penpot offers code inspection with CSS, HTML, SVG and JSON; Sketch includes developer handoff and a free MCP server; Axure RP publishes to Axure Cloud with automated redlines and CSS inspection; and ProtoPie provides developer handoff specs on its Pro plan."
+    }
+  ],
+  "related": [
+    "best-game-art-and-animation-software",
+    "best-thumbnail-makers-for-youtube",
+    "best-3d-modeling-and-texturing-software-for-games",
+    "best-game-development-courses-and-learning-platforms",
+    "best-project-management-software-for-game-studios"
+  ],
+  "tools": [
+    {
+      "slug": "figma",
+      "name": "Figma",
+      "site": "https://www.figma.com/",
+      "company": "Figma",
+      "country": "",
+      "tagline": "Collaborative interface design and prototyping with developer handoff",
+      "best_for": "Design and engineering teams shipping UI together",
+      "pricing": "Figma prices in USD: Starter is free, Professional costs $16 per month for a full seat, $12 for a dev seat and $3 for a collab seat, Organization starts at $55 per month billed annually and Enterprise at $90 per month billed annually.",
+      "pricing_model": "Freemium with per-seat plans",
+      "free_plan": "Free plan",
+      "platforms": "Web app with downloads listed on the Figma site",
+      "features": [
+        "Interface design and prototyping in one place",
+        "Dev Mode for design-to-code handoff",
+        "Figma Draw vector illustration tools",
+        "Figma Make prompt-to-code tools",
+        "Plugins, UI kits and templates",
+        "FigJam whiteboard and Figma Slides"
+      ],
+      "summary": "The shared hub for interface work: design and prototyping in one place, Dev Mode for engineers, a free Starter tier and per-seat pricing that scales per role.",
+      "verdict": "Figma takes first place because it joins interface layout, prototyping and developer handoff in one workspace that designers and programmers open together. Figma Design covers design and prototyping, while Dev Mode, an MCP server and design libraries help turn mockups into engine or app UI. Figma Draw adds vector illustration. Starter is free with unlimited drafts and 500 AI credits per month at most; Professional full seats cost $16 per month, dev seats $12 and collab seats $3, with Organization at $55 and Enterprise at $90 per full seat billed annually.",
+      "weaknesses": "Prices are quoted per seat role alongside AI credits, so a studio must read the plan table carefully before inviting contributors. The pages read do not promise self-hosting, leaving studios with data residency rules to look at Penpot or desktop tools.",
+      "wrong_for": "Studios that must keep design files on their own servers should choose Penpot; artists painting icons or textures by hand will be faster in Krita or GIMP.",
+      "sources": [
+        {
+          "fact": "Figma's homepage lists Figma Design for designing and prototyping in one place, Figma Make, Figma Weave, Dev Mode, Figma Motion, FigJam, Figma Slides, Figma Draw and Figma Buzz among its products.",
+          "url": "https://www.figma.com/"
+        },
+        {
+          "fact": "Figma's pricing page says prices are in USD, with a free Starter plan and a Professional full seat at $16 per month, a dev seat at $12 per month and a collab seat at $3 per month.",
+          "url": "https://www.figma.com/pricing/"
+        },
+        {
+          "fact": "Figma's pricing page lists Organization full seats at $55 per month and Enterprise full seats at $90 per month, billed annually.",
+          "url": "https://www.figma.com/pricing/"
+        },
+        {
+          "fact": "Figma's pricing page says Professional includes unlimited files and projects, team-wide design libraries, advanced Dev Mode inspection and an MCP server.",
+          "url": "https://www.figma.com/pricing/"
+        }
+      ]
+    },
+    {
+      "slug": "affinity",
+      "name": "Affinity",
+      "site": "https://affinity.serif.com/en-us/",
+      "company": "Canva",
+      "country": "",
+      "tagline": "Vector, pixel and layout tools in one free app",
+      "best_for": "Studios that want free vector and raster tools",
+      "pricing": "Affinity is free for individuals, with a separate enterprise option; the pricing URL tested returned a 404, so plan details beyond that were not read.",
+      "pricing_model": "Free for individuals; enterprise license",
+      "free_plan": "Free",
+      "platforms": "Desktop app; files export to Canva for live collaboration",
+      "features": [
+        "Vector, pixel and layout tools in one app",
+        "PSD, AI, IDML and DWG import with layers preserved",
+        "Canva AI integration",
+        "Optional AI tools with Canva premium plans",
+        "Export assets to Canva",
+        "Symbols, constraints and non-destructive editing"
+      ],
+      "summary": "Free for individuals, with vector, pixel and layout tools in a single application that imports PSD, AI, IDML and DWG files and exports straight to Canva.",
+      "verdict": "Affinity lands second because it replaces several single-purpose programs with one application and asks nothing from individual users. The homepage says the app handles professional design, photo editing and page layout, with vector, pixel and layout studios plus Canva AI. Files arrive from PSD, AI, IDML and DWG formats with layers and structure preserved, and assets export to Canva for live collaboration. Designers get symbols, constraints, non-destructive editing, snapping and real-time pixel previews. Optional AI tools unlock through a Canva premium plan; businesses take an enterprise license.",
+      "weaknesses": "Plan details beyond free use for individuals and an enterprise option were unavailable: the pricing URL tested returned a 404. Advanced AI features sit behind a Canva premium plan, so the free app is not self-contained for every workflow.",
+      "wrong_for": "Teams that rely on live multiplayer editing across roles should pick Figma or Penpot; complex clickable prototypes with variables belong in Axure RP or ProtoPie.",
+      "sources": [
+        {
+          "fact": "Affinity's homepage describes it as professional design, photo editing and page layout in one app, free for individuals with an enterprise option.",
+          "url": "https://affinity.serif.com/en-us/"
+        },
+        {
+          "fact": "Affinity's homepage says the app combines vector, pixel and layout tools with Canva AI.",
+          "url": "https://affinity.serif.com/en-us/"
+        },
+        {
+          "fact": "Affinity's homepage says PSD, AI, IDML and DWG files can be brought into Affinity with layers and structure preserved.",
+          "url": "https://affinity.serif.com/en-us/"
+        },
+        {
+          "fact": "Affinity's homepage says assets can be exported to Canva to collaborate with teammates, and that a Canva premium plan unlocks optional AI tools inside Affinity.",
+          "url": "https://affinity.serif.com/en-us/"
+        }
+      ]
+    },
+    {
+      "slug": "penpot",
+      "name": "Penpot",
+      "site": "https://penpot.app/",
+      "company": "Penpot",
+      "country": "",
+      "tagline": "Open-source UI design and prototyping with self-hosting",
+      "best_for": "Teams that need to self-host design files",
+      "pricing": "Penpot's cloud pricing lists a Professional plan at $0 per user per month, Unlimited at $7 per editor per month capped at $175 per month, Enterprise at $25 per member per month and Private Server at $50k year.",
+      "pricing_model": "Open source; free cloud plan with paid tiers and self-hosting",
+      "free_plan": "Free plan",
+      "platforms": "Cloud hosted or self-hosted; open standards including CSS, HTML, SVG and JSON",
+      "features": [
+        "Open-source design platform",
+        "Self-host option",
+        "Wireframes and interactive prototypes",
+        "CSS Grid and Flex layouts",
+        "Design components and native design tokens",
+        "Open file format and CSS, HTML, SVG and JSON code output"
+      ],
+      "summary": "An open-source design platform with a fully featured free cloud plan, self-hosting, CSS Grid and Flex layouts, design tokens and open-standard code output.",
+      "verdict": "Penpot ranks third as the open-source choice for studios that want control over their design stack. It calls itself an open-source platform for teams with a free cloud sign-up and a self-host install. UI work includes wireframes, interactive prototypes and CSS Grid and Flex layouts, while design systems use components, native design tokens and shared libraries. Inspected output uses CSS, HTML, SVG and JSON. Pricing is transparent: Professional costs $0 per user per month, Unlimited $7 per editor per month capped at $175, Enterprise $25 per member per month and a Private Server $50k year.",
+      "weaknesses": "Self-hosting and private server infrastructure demand technical upkeep, and the Private Server plan lists at $50k year. The pages read describe a broad feature set but do not mention game-engine export plugins.",
+      "wrong_for": "Designers wanting a Mac-native desktop editor may prefer Sketch; studios already tied to Figma's plugin ecosystem and Dev Mode should weigh migration effort before switching.",
+      "sources": [
+        {
+          "fact": "Penpot's homepage describes it as the open-source design platform for teams, offering a free cloud sign-up and a self-host install option.",
+          "url": "https://penpot.app/"
+        },
+        {
+          "fact": "Penpot's homepage says its UI design features include wireframes, interactive prototypes and CSS Grid and Flex layouts, and that design systems use components, native design tokens and shared libraries.",
+          "url": "https://penpot.app/"
+        },
+        {
+          "fact": "The Penpot homepage says it works with open standards such as CSS, HTML, SVG and JSON as well as Penpot's open file format.",
+          "url": "https://penpot.app/"
+        },
+        {
+          "fact": "Penpot's pricing page lists Professional at $0 per user per month, Unlimited at $7 per editor per month capped at $175 per month, Enterprise at $25 per member per month and Private Server at $50k year.",
+          "url": "https://penpot.app/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "sketch",
+      "name": "Sketch",
+      "site": "https://www.sketch.com/",
+      "company": "Sketch",
+      "country": "",
+      "tagline": "Mac design toolkit for vector work and prototyping",
+      "best_for": "Mac designers who want a native app",
+      "pricing": "Sketch offers a 30-day free trial and yearly billed plans: Standard at $12 per editor per month, Professional at $24 per editor per month and Enterprise at $44 per editor per month, with a choice of subscription or one-time license.",
+      "pricing_model": "Subscription or one-time license; yearly per-editor plans",
+      "free_plan": "Free trial",
+      "platforms": "Native Mac app requiring macOS Sequoia (15.0.0) or newer; web app on any browser; iPhone and iPad app for viewers",
+      "features": [
+        "Native Mac vector editor",
+        "Prototyping",
+        "Real-time collaboration",
+        "Developer handoff and free MCP server",
+        "Web app for viewers and version history",
+        "Hundreds of free templates and component libraries"
+      ],
+      "summary": "A Mac-native design and prototyping toolkit with real-time collaboration, a web viewer, a free MCP server and plans from $12 per editor per month billed yearly.",
+      "verdict": "Sketch keeps fourth place for Mac-based designers who like a dedicated desktop application. Its Mac app requires macOS Sequoia 15.0.0 or newer and covers design, prototyping, collaboration and developer handoff, backed by a web app on any browser. Standard costs $12 per editor per month billed yearly, Professional $24 and Enterprise $44, and a 30-day free trial without a credit card precedes any commitment; a one-time license is also offered. Standard includes real-time collaboration, unlimited documents and version history, and Professional adds SSO and project archiving.",
+      "weaknesses": "The Mac app requires macOS Sequoia 15.0.0 or newer, so Windows and Linux designers cannot use the full editor. The headline rates on the pricing page are billed yearly per editor, so monthly costs need checking on the page.",
+      "wrong_for": "Windows or Linux teams should take Figma or Penpot; a studio that needs conditional logic in a prototype should add Axure RP or ProtoPie.",
+      "sources": [
+        {
+          "fact": "Sketch's homepage says the Mac app requires macOS Sequoia (15.0.0) or newer and covers design, prototyping, collaboration and developer handoff.",
+          "url": "https://www.sketch.com/"
+        },
+        {
+          "fact": "Sketch's pricing page says users can start with a 30-day free trial without a credit card and pick a subscription or one-time license when the trial ends.",
+          "url": "https://www.sketch.com/pricing/"
+        },
+        {
+          "fact": "Sketch's pricing page lists Standard at $12, Professional at $24 and Enterprise at $44 per editor per month billed yearly.",
+          "url": "https://www.sketch.com/pricing/"
+        },
+        {
+          "fact": "Sketch's pricing page says all subscriptions include the native Mac app, a web app on any browser, free viewers, version history and developer handoff.",
+          "url": "https://www.sketch.com/pricing/"
+        }
+      ]
+    },
+    {
+      "slug": "photopea",
+      "name": "Photopea",
+      "site": "https://www.photopea.com/",
+      "company": "",
+      "country": "",
+      "tagline": "Free browser editor that opens PSD and Figma files",
+      "best_for": "Quick edits when Photoshop files arrive",
+      "pricing": "Free to use; the homepage says all premium features are available without spending anything, and an API is documented for developers.",
+      "pricing_model": "Free (browser editor)",
+      "free_plan": "Free",
+      "platforms": "Web browser on desktop, laptop, tablet or phone (files are processed on the device)",
+      "features": [
+        "PSD opening and saving",
+        "Layers, masks and smart objects",
+        "AI background removal",
+        "Vector graphics",
+        "RAW file support",
+        "Works offline in the browser"
+      ],
+      "summary": "A free browser image editor that opens and saves PSD files plus Figma, SVG, PDF and 40 other formats, with layers, masks, smart objects and background removal.",
+      "verdict": "Photopea is the practical bridge when a studio inherits layered artwork. It runs in a browser on desktop, laptop, tablet or phone without downloads, and its homepage says files are processed on the device and never uploaded, with offline work possible after loading. It supports opening and saving PSD files and lists PNG, JPG, SVG, PDF, Figma and 40 other formats. Essential tools include layers, masks, layer styles, smart objects, adjustment layers, channels and paths, plus AI background removal, and an API can start the editor with files and scripts.",
+      "weaknesses": "It is a browser application first, so the pages read do not describe a native desktop build or a team library system. Advanced retouching for print or large texture atlases may need a desktop editor such as GIMP or Krita.",
+      "wrong_for": "Artists doing heavy hand-painted illustration should choose Krita; teams needing shared components and developer specs belong in Figma or Penpot.",
+      "sources": [
+        {
+          "fact": "Photopea describes itself as a free online photo editor that runs in the browser without downloads, with files processed on the device and never uploaded.",
+          "url": "https://www.photopea.com/"
+        },
+        {
+          "fact": "Photopea's homepage says it fully supports the PSD format for both opening and saving files, and lists PNG, JPG, SVG, PDF, Figma and 40 other formats it can open or edit.",
+          "url": "https://www.photopea.com/"
+        },
+        {
+          "fact": "Photopea's homepage lists layers, masks, layer styles, smart objects, adjustment layers, channels and paths among its essential features.",
+          "url": "https://www.photopea.com/"
+        },
+        {
+          "fact": "The Photopea Learn introduction says the editor works in a web browser on desktop, laptop, tablet or phone and can keep working after the internet connection is disconnected, because files never leave the computer.",
+          "url": "https://www.photopea.com/learn/"
+        }
+      ]
+    },
+    {
+      "slug": "krita",
+      "name": "Krita",
+      "site": "https://krita.org/en/",
+      "company": "",
+      "country": "",
+      "tagline": "Open-source painting program for icons and illustrations",
+      "best_for": "Hand-painted icons, portraits and textures",
+      "pricing": "Free and open source.",
+      "pricing_model": "Open source",
+      "free_plan": "Open source",
+      "platforms": "Desktop download (download page lists the current release)",
+      "features": [
+        "Digital painting",
+        "Multilingual interface",
+        "Free and open source",
+        "Current release 5.3.4.1 (7 October 2026)"
+      ],
+      "summary": "A free, open-source painting program for digital artists, available in more than 25 interface languages and current at version 5.3.4.1 from October 2026.",
+      "verdict": "Krita serves the painting side of game UI work: hand-drawn icons, character portraits, ornate frames and illustrated menu backgrounds. The project describes it as a professional, free and open source painting program made by artists, and the download page lists an interface in more than 25 languages. Version 5.3.4.1 is the current download as of 7 October 2026. With no license fee and desktop builds offered from the download page, it fits concept work before assets are cleaned up or sliced for an engine,.",
+      "weaknesses": "The vendor pages read describe a painting program rather than a UI layout or prototyping tool, so screens, buttons and specs still need Figma, Penpot or Axure. No cloud collaboration or per-seat support plans are listed.",
+      "wrong_for": "Designers laying out menu screens or clickable prototypes need Figma or ProtoPie; photo retouching and compositing on layers fits GIMP or Photopea.",
+      "sources": [
+        {
+          "fact": "Krita's site describes it as a professional, free and open source painting program made by artists.",
+          "url": "https://krita.org/en/"
+        },
+        {
+          "fact": "Krita's download page lists more than 25 interface languages.",
+          "url": "https://krita.org/en/download/"
+        },
+        {
+          "fact": "Krita's download page lists Krita 5.3.4.1 as the current download, released on 7 October 2026.",
+          "url": "https://krita.org/en/download/"
+        }
+      ]
+    },
+    {
+      "slug": "inkscape",
+      "name": "Inkscape",
+      "site": "https://inkscape.org/",
+      "company": "Inkscape project",
+      "country": "",
+      "tagline": "Free SVG vector editor for icons and interface art",
+      "best_for": "Clean SVG icons and scalable vector art",
+      "pricing": "Inkscape is a free design tool; the current stable release is 1.4.4 and a 1.5 alpha is in testing.",
+      "pricing_model": "Free and open source",
+      "free_plan": "Open source",
+      "platforms": "GNU/Linux, Windows (including Windows on Arm) and macOS",
+      "features": [
+        "Vector graphics editor",
+        "SVG standards support",
+        "Extensions repository",
+        "Releases for GNU/Linux, Windows and macOS",
+        "Windows on Arm installation files in 1.4.4",
+        "Translations in many languages"
+      ],
+      "summary": "A free vector graphics editor for GNU/Linux, Windows and macOS that works with SVG standards and extensions, currently at stable version 1.4.4.",
+      "verdict": "Inkscape is the free vector option for clean, scalable interface art. It is presented as a free design tool for vector graphics, with stable version 1.4.4 released on May 6, 2026 as a maintenance update carrying 20 crash fixes and more than 25 bug fixes, alongside a 1.5 alpha for testing. Downloads cover GNU/Linux, Windows and macOS, including installation files for Windows on Arm. The project links to its SVG standards work and an extensions section, which matters for scalable icons and UI shapes.",
+      "weaknesses": "The site describes a vector drawing tool, not prototyping or developer handoff, so interaction specs and clickable flows need another product. Version 1.5 remains at alpha, and the pages read list no paid support plan.",
+      "wrong_for": "Teams that want clickable prototypes inside the drawing tool should choose Figma or Penpot; raster painting is better handled in Krita or GIMP.",
+      "sources": [
+        {
+          "fact": "Inkscape's homepage presents it as a free design tool for vector graphics, with stable version 1.4.4 available to download and a 1.5 alpha in testing.",
+          "url": "https://inkscape.org/"
+        },
+        {
+          "fact": "Inkscape's download page says Inkscape 1.4.4 was released on May 6, 2026 as a maintenance and bugfix release with 20 crash fixes and more than 25 bug fixes.",
+          "url": "https://inkscape.org/release/"
+        },
+        {
+          "fact": "Inkscape's download page lists downloads for GNU/Linux, Windows and macOS, including installation files for Windows on Arm.",
+          "url": "https://inkscape.org/release/"
+        },
+        {
+          "fact": "Inkscape's site links to its SVG standards work and an extensions section.",
+          "url": "https://inkscape.org/"
+        }
+      ]
+    },
+    {
+      "slug": "protopie",
+      "name": "ProtoPie",
+      "site": "https://www.protopie.io/",
+      "company": "ProtoPie",
+      "country": "",
+      "tagline": "Interactive prototyping for game and multi-device interfaces",
+      "best_for": "Testing interactive menus and sensor-driven UI",
+      "pricing": "ProtoPie's pricing page lists Free at $0 with 2 cloud prototypes and 8 scenes per prototype, Basic at $25 per month, Pro at $47 per editor per month and Enterprise with custom pricing for a minimum of 3 seats.",
+      "pricing_model": "Freemium with individual and per-editor plans",
+      "free_plan": "Free plan",
+      "platforms": "macOS and Windows desktops",
+      "features": [
+        "Interaction logic and variables",
+        "Multi-device prototyping",
+        "Hardware and system integration",
+        "Developer handoff",
+        "ProtoPie AI and MCP",
+        "Figma, Sketch and Adobe XD plugins"
+      ],
+      "summary": "An interactive prototyping platform with interaction logic, multi-device support, hardware integration and gaming among its listed industries, free to start and $47 per editor for Pro.",
+      "verdict": "ProtoPie is the specialist for testing how a menu or HUD responds before code exists. Its homepage calls it an AI-driven prototyping platform covering interaction logic, multi-device prototyping, hardware and system integration, user testing and developer handoff, with studio plugins for Figma, Sketch and Adobe XD. Desktop builds run on macOS and Windows, and gaming is named among the industries served. Free includes 2 cloud prototypes with 8 scenes each and 50MB storage, Basic costs $25 per month, Pro $47 per editor per month, and Enterprise is custom-priced from 3 seats.",
+      "weaknesses": "The free tier is small for real projects, capping prototypes at 2 and scenes at 8 per prototype, so a studio evaluating it will likely pay for Pro. The desktop app is listed for macOS and Windows only, and Enterprise requires at least 3 seats.",
+      "wrong_for": "Simple screen mockups with no interaction logic are cheaper to build in Figma or Penpot; logic-driven interface prototypes with data belong in Axure RP.",
+      "sources": [
+        {
+          "fact": "ProtoPie's homepage calls it an AI-driven prototyping platform and lists interaction logic, multi-device prototyping, hardware and system integration, user testing and developer handoff as product areas.",
+          "url": "https://www.protopie.io/"
+        },
+        {
+          "fact": "The ProtoPie homepage lists Gaming among the industries it serves alongside automotive, aviation, finance, MedTech and IoT, and lists Figma, Sketch and Adobe XD studio plugins.",
+          "url": "https://www.protopie.io/"
+        },
+        {
+          "fact": "ProtoPie's pricing page lists Free at $0 with 2 prototypes saved in the cloud, 8 scenes per prototype and 50MB of cloud storage, Basic at $25 per month and Pro at $47 per editor per month.",
+          "url": "https://www.protopie.io/pricing"
+        },
+        {
+          "fact": "ProtoPie's pricing page lists Enterprise with custom pricing and a minimum of 3 seats, and Pro with MCP Core, unlimited prototypes, unlimited handoff recordings and team libraries.",
+          "url": "https://www.protopie.io/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "gimp",
+      "name": "GIMP",
+      "site": "https://www.gimp.org/",
+      "company": "GIMP Team (community project)",
+      "country": "",
+      "tagline": "Open-source image editor for retouching and mockups",
+      "best_for": "Retouching and compositing on a budget",
+      "pricing": "Free software under the GNU General Public License; current stable release is GIMP 3.2.8 (2026-11-02).",
+      "pricing_model": "Free and open source (GNU GPL)",
+      "free_plan": "Open source",
+      "platforms": "GNU/Linux, macOS, Windows and more operating systems",
+      "features": [
+        "Photo retouching",
+        "Image composition",
+        "Graphic design elements",
+        "Layer masks",
+        "Scripting and plug-ins",
+        "Color management"
+      ],
+      "summary": "The GNU Image Manipulation Program, a free cross-platform GPL editor at version 3.2.8, used for retouching, composition and design elements such as icons and UI mockups.",
+      "verdict": "GIMP is the free desktop workhorse for raster touch-ups. Its about page calls it the GNU Image Manipulation Program, a freely distributed package for photo retouching, image composition and image authoring under the GNU General Public License. The downloads page lists GIMP 3.2.8 dated 2026-11-02 for GNU/Linux, macOS and Microsoft Windows, while the homepage names graphic design elements such as icons and UI mockups among its uses. Scripting comes in C, C++, Python and Scheme. No license fee applies.",
+      "weaknesses": "The pages read do not present GIMP as a layout or prototyping tool, so interface structure and flows need Figma, Penpot or Sketch. It also requires a desktop install rather than running in a browser like Photopea.",
+      "wrong_for": "A designer who prefers working in a browser tab should use Photopea; hand-painted icons and illustrations come more naturally from Krita.",
+      "sources": [
+        {
+          "fact": "GIMP's homepage describes it as a cross-platform image editor available for GNU/Linux, macOS, Windows and more operating systems, and as free software whose source code can be changed and distributed.",
+          "url": "https://www.gimp.org/"
+        },
+        {
+          "fact": "GIMP's about page says the name stands for GNU Image Manipulation Program, a freely distributed program for photo retouching, image composition and image authoring, developed under the GNU General Public License.",
+          "url": "https://www.gimp.org/about/"
+        },
+        {
+          "fact": "The GIMP downloads page lists GIMP 3.2.8 (2026-11-02) as the current stable release, with downloads for GNU/Linux, macOS and Microsoft Windows.",
+          "url": "https://www.gimp.org/downloads/"
+        },
+        {
+          "fact": "GIMP's homepage lists graphic design elements such as icons, design elements and UI mockups among its uses, and notes multi-language scripting in C, C++, Python and Scheme.",
+          "url": "https://www.gimp.org/"
+        }
+      ]
+    },
+    {
+      "slug": "axure",
+      "name": "Axure RP",
+      "site": "https://www.axure.com/",
+      "company": "Axure",
+      "country": "",
+      "tagline": "Logic-heavy UX prototypes with conditions and variables",
+      "best_for": "Prototypes with conditional logic and data",
+      "pricing": "Axure's pricing page lists Axure RP Pro at $29 per user per month and Team at $49 per user per month, with monthly or annual billing and a free 30-day trial.",
+      "pricing_model": "Per-user subscription; free trial",
+      "free_plan": "Free trial",
+      "platforms": "Desktop app; prototypes published to Axure Cloud in a browser",
+      "features": [
+        "Interaction events, conditions and variables",
+        "Multi-state containers and dynamic panels",
+        "Repeaters for data-driven tables and grids",
+        "Adaptive views for desktop, tablet and phone",
+        "Publish to Axure Cloud for comments",
+        "Figma, Adobe XD and Sketch imports"
+      ],
+      "summary": "A desktop UX tool for prototypes with conditional logic, variables, dynamic panels and repeaters, priced at $29 per user per month for Pro and $49 for Team.",
+      "verdict": "Axure RP handles interaction cases other design tools leave out. The vendor describes Axure RP 11 as a UX tool for building realistic, functional prototypes using event triggers, conditions, variables, multi-state containers, repeaters and adaptive views. Wireframes, flow diagrams and notes sit beside the prototype, which publishes to Axure Cloud for comments and can be embedded in Jira, Confluence, Slack or Microsoft Teams. Frames import from Figma, Adobe XD and Sketch. Pro costs $29 per user per month and Team $49, with a free 30-day trial and free Team licences for qualified educators and students.",
+      "weaknesses": "Pricing starts at $29 per user per month with only a 30-day trial, and there is no free tier for a studio to keep using. The pages read describe UX prototyping for apps and websites rather than game-specific features.",
+      "wrong_for": "Teams that only need static screens or light click-throughs can save money with Figma, Penpot or Sketch; sensor and hardware-driven game prototypes fit ProtoPie.",
+      "sources": [
+        {
+          "fact": "Axure's homepage describes Axure RP 11 as a UX tool for building realistic, functional prototypes with interaction events, conditional logic, variables, multi-state containers, repeaters and adaptive views.",
+          "url": "https://www.axure.com/"
+        },
+        {
+          "fact": "Axure's homepage says Axure RP can be downloaded as a free 30-day trial and that prototypes can be published to Axure Cloud for comments and feedback.",
+          "url": "https://www.axure.com/"
+        },
+        {
+          "fact": "Axure's pricing page lists Axure RP Pro at $29 per user per month and Team at $49 per user per month, with monthly or annual billing.",
+          "url": "https://www.axure.com/pricing"
+        },
+        {
+          "fact": "Axure's homepage says frames can be copied from Figma, layers imported from Adobe XD and artboards brought in from Sketch.",
+          "url": "https://www.axure.com/"
+        }
+      ]
+    },
+    {
+      "slug": "canva",
+      "name": "Canva",
+      "site": "https://www.canva.com/",
+      "company": "",
+      "country": "",
+      "tagline": "Template-driven online design for fast visual assets",
+      "best_for": "Fast social assets and simple layouts",
+      "pricing": "Free, Pro, Business and Enterprise plans (compare on the pricing page; amounts not present in the extracted text).",
+      "pricing_model": "Freemium",
+      "free_plan": "Free plan",
+      "platforms": "",
+      "features": [
+        "Social media posts",
+        "Presentations",
+        "Posters",
+        "Video editing",
+        "Logo design"
+      ],
+      "summary": "A free-to-use online graphic design tool with paid Pro, Business and Enterprise tiers, suited to quick promotional art, icons and simple layouts rather than engine-ready specs.",
+      "verdict": "Canva closes the list as the quick-template option. It describes itself as a free-to-use online graphic design tool for social media posts, presentations, posters, videos and logos, and its homepage links to a Docs section and a Contact Sales page. Its pricing page compares Free, Pro, Business and Enterprise plans, though no amounts appeared in the text extracted for this review. For game teams it covers store banners, stream overlays, simple icon sheets and placeholder art at speed, while HUD layouts, components and developer specs stay with the tools above.",
+      "weaknesses": "The pricing page text extracted listed plan names without dollar amounts, so per-seat costs could not be compared here. The vendor pages checked do not describe prototyping, vector components for design systems or engine handoff features.",
+      "wrong_for": "A team building component libraries, interactive menus or developer handoff should choose Figma, Penpot or Affinity; painted game icons fit Krita.",
+      "sources": [
+        {
+          "fact": "Canva describes itself as a free-to-use online graphic design tool for social media posts, presentations, posters, videos and logos.",
+          "url": "https://www.canva.com/"
+        },
+        {
+          "fact": "Canva's pricing page compares Free, Pro, Business and Enterprise plans.",
+          "url": "https://www.canva.com/pricing/"
+        },
+        {
+          "fact": "Canva's homepage links to a Docs section and a Contact Sales page.",
+          "url": "https://www.canva.com/"
+        }
+      ]
+    }
+  ]
+}

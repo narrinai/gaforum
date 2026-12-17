@@ -1,0 +1,185 @@
+{
+  "slug": "how-to-set-up-a-two-pc-streaming-setup",
+  "title": "How to Set Up a Two-PC Streaming Setup",
+  "description": "A step-by-step playbook for a two-PC streaming setup: split the roles, pick a capture card, plan passthrough and audio routing, add a webcam and run a test.",
+  "kind": "Playbook",
+  "topic": "Livestreaming",
+  "published": "2026-12-17",
+  "intro": "A two-PC streaming setup splits one job between two machines: the gaming PC runs the game and nothing else, while a second computer handles encoding, overlays, camera, microphone and chat. The payoff is a game that keeps its frame rate while the broadcast gets its own hardware; the cost is a capture card, cables and an audio plan. This playbook walks through the build in assembly order, using the published specifications of capture cards, audio interfaces, webcams and streaming software.",
+  "key_takeaways": [
+    "Give the gaming PC one job: move encoding, overlays, camera, microphone and chat to the streaming PC.",
+    "Check passthrough resolution and refresh rate first so the gaming monitor keeps its frame rate.",
+    "Match the capture card to the USB and HDMI versions on both computers, and to your operating system.",
+    "Plan game audio early: through the card's HDMI audio, a mixer with two computer connections or routing software.",
+    "Plug the microphone and webcam into the streaming PC to keep the gaming PC clean.",
+    "Run a full private test, watching refresh rate, audio sync and dropped frames before going live."
+  ],
+  "sections": [
+    {
+      "h2": "Split the jobs between the two computers",
+      "paras": [
+        "Start by writing down which program runs where. The gaming PC should run the game and its launcher; the streaming PC carries OBS Studio or another encoder, the webcam, the microphone, overlays, alerts and recording. OBS is free and open source software for video recording and live streaming, and its homepage describes scenes built from multiple sources, including window captures, browser windows, webcams and capture cards.",
+        "That division is the reason to build the second machine. Browser overlays and alerts that would cost the gaming PC GPU time run elsewhere, and an encoder crash does not end the match. The trade is hardware: a capture card for the gaming PC's HDMI signal, a second machine beside the desk, and a plan for moving audio between the boxes. Video can travel by capture card over HDMI or across a network; that choice shapes the shopping list."
+      ]
+    },
+    {
+      "h2": "Choose the capture card for the resolution you send",
+      "paras": [
+        "The capture card turns the gaming PC's HDMI output into a USB video feed for the streaming computer. Two USB cards show the differences. Elgato's Game Capture 4K S lists capture resolutions of 2160p60, 1440p60, 1080p120, 1080p60, 720p60, 576p and 480p over a USB-C 3.2 Gen1 5Gbps interface. AVerMedia's Live Gamer ULTRA 2.1 uses USB 3.2 Gen 2 Type-C at 10Gbps and states a maximum capture resolution of 2160p144 on Windows with Streaming Center software and 2160p60 on macOS.",
+        "Other cards aim at simpler jobs. Magewell's USB Capture HDMI Gen 2 lists one HDMI input and capture up to 2048x2160 at up to 120fps with two audio streams, and works with OBS Studio, XSplit and VLC on Windows, Linux, Mac and Chrome OS. Epiphan's AV.io HD+ captures 1080p on Windows, Mac or Linux as a plug-and-play webcam with no driver installation, and Osprey's Video Bridge VB-HDMI takes HDMI input up to 1920x1080P60. If your broadcast is 1080p60, a 1080p card is enough; for 4K local recordings, look higher."
+      ]
+    },
+    {
+      "h2": "Read the passthrough spec so the monitor keeps its frame rate",
+      "paras": [
+        "A capture card between the gaming PC and the monitor depends on passthrough to play at full speed. On the AVerMedia GC553G2, pass-through output reaches maximum resolutions of 2160p144, 3440x1440p120, 1440p240 and 1080p360 with HDR and VRR, while capture tops out lower. Elgato's 4K S passes through up to 2160p60, 1440p120 and 1080p240 over HDMI 2.0 with lag-free passthrough.",
+        "HDR needs its own check. Elgato lists HDR10 passthrough up to 2160p60 and HDR10 capture up to 1080p60 on Windows only, and AVerMedia says 5.1 surround sound capture is available for Windows only, with LPCM limited to stereo. For a 240 Hz monitor, pick a card whose passthrough reaches that rate and let the card downscale for the encoder."
+      ]
+    },
+    {
+      "h2": "Route game audio from the gaming PC to the streaming PC",
+      "paras": [
+        "Video is the easy half; audio decides whether the stream sounds right. The simplest route is the HDMI cable itself. Osprey's VB-HDMI carries embedded 2-channel 16-bit PCM 48 kHz audio and adds an analog stereo input on a 3.5 mm jack. Magewell lists two audio streams with its video capture, AVerMedia lists 5.1 multi-channel audio with LPCM limited to stereo, and Epiphan says its AV.io HD+ can take audio from the HDMI source, a 3.5 mm input, or both at once.",
+        "For more control, put a mixer or interface between the machines. RØDE's RØDECaster Pro II has dual USB-C interfaces for two computers or mobile devices, four Neutrik combo inputs, four headphone outputs, Bluetooth and microSD recording. Focusrite's Scarlett 2i2 lists loopback inputs. In software, Elgato's Wave Link 3.5 adds Wave Cast for dual-PC audio and is free for Windows and Mac, Voicemeeter is a Windows audio mixer with a virtual audio device, and NDI Tools for Windows and macOS includes NDI Free Audio. Keep the voice microphone on the streaming PC and send only game sound across."
+      ]
+    },
+    {
+      "h2": "Connect the hardware, step by step",
+      "paras": [
+        "With the parts on the desk, this order keeps the troubleshooting short."
+      ],
+      "list": [
+        "Connect the gaming PC's graphics card HDMI output to the capture card input, and the card output to the gaming monitor for passthrough.",
+        "Set the gaming PC display to the resolution and refresh rate the monitor supports.",
+        "Plug the card into a USB port of the generation its spec sheet names: USB-C 3.2 Gen1 for the Elgato 4K S, USB 3.2 Gen 2 for the AVerMedia GC553G2, USB 3.0 for Magewell, USB 3.x for the Osprey VB-HDMI.",
+        "Check the streaming PC against the vendor's system list: Windows 11 or later, macOS 14.2 or later or iPadOS 18 with USB-C for the Elgato 4K S; Windows and macOS for the AVerMedia GC553G2; Windows, Linux, Mac or Chrome OS for Magewell.",
+        "Install vendor software where named, such as AVerMedia Streaming Center, or rely on plug-and-play operation where Epiphan and Osprey promise it.",
+        "Open OBS Studio on the streaming PC, add a Video Capture Device source and pick the card, then choose a format it publishes: AVerMedia names YUY2, NV12, RGB24, P010 for HDR and MJPEG, and says 4K144 recording uses MJPEG.",
+        "Add the card's audio as a source, or use your separate audio route, and play a known sound to confirm the meter moves. Check the preview for sharpness and listen for echo."
+      ],
+      "ordered": true
+    },
+    {
+      "h2": "Choose the streaming software for the second machine",
+      "paras": [
+        "The encoder on the streaming PC takes the capture feed as a scene source. OBS Studio is free and open source, runs on Windows 10 and 11, macOS 13 or newer and Linux, and builds scenes from window captures, browser windows, webcams and capture cards. Streamlabs Desktop is another option for Twitch, YouTube and Facebook with alerts, overlays and tipping; its pricing page states that the company takes zero cut of donations.",
+        "Paid and hosted tools have their own terms. vMix is a Windows live production mixer whose homepage shows a purchase from $50 per month and a free 60-day trial. XSplit Broadcaster lists a free tier at $0 and Premium at $14.99 per month or $59.99 per year, with Premium adding higher-resolution output and commercial use. Lightstream runs in the browser, with a free tier at 720p, a 10-hour limit per stream and up to 3 scenes, and Premium at $12 or $9 per month on annual billing. Our [live streaming software ranking](/software/best-live-streaming-software-for-creators) compares more."
+      ]
+    },
+    {
+      "h2": "Add the webcam and microphone to the streaming PC",
+      "paras": [
+        "Put the camera and microphone on the streaming computer so the gaming PC stays free of that traffic. Elgato's Facecam 4K captures 2160p60 over USB 3.0 and falls back to 1080p60 on USB 2.0, has no built-in microphone and uses a fixed focus 90-degree lens. Logitech's Brio 4K is a 4K UHD camera with RightLight 3, HDR, up to 90 fps for asynchronous sharing and recording, and 65, 78 and 90 degree field of view presets through Logi Options+.",
+        "Others add movement or light. OBSBOT's Tiny 2 records 4K at 30 fps and 1080p at 60 fps, with a two-axis gimbal that pans plus or minus 140 degrees and tilts from 30 degrees down to 70 degrees up, plus gesture and voice control. AVerMedia's PW513 lists a 4K Sony Exmor R sensor at 30 fps or 1080p at 60 fps, a 94-degree field of view and a note that 4K needs USB 3.0. Sandberg's Streamer Webcam Pro Elite 4K lists 3840x2160 at 30 fps, a built-in ring light, privacy shutter and remote control over USB 2.0, at USD 68.99 suggested retail price excluding VAT. For the voice, the [streaming microphone guide](/guides/how-to-choose-a-streaming-microphone) explains USB, XLR and interface choices."
+      ]
+    },
+    {
+      "h2": "Keep load off the gaming PC once the stream is live",
+      "paras": [
+        "The two-PC plan works only if nothing creeps back onto the gaming machine. Run chat, alerts, browser dashboards and recording on the streaming PC. On the gaming PC, close overlays and background recording tools and keep the HDMI output clean, since the capture card sees whatever reaches that output.",
+        "NDI Tools can replace some cables. It is a set of tools and plugins for setting up, testing and managing NDI streams on Windows and macOS, including Discovery, Studio Monitor and NDI Free Audio; no price is shown on the vendor page. An HDMI capture card keeps video on a direct cable, while NDI sends it over the network, which can suit a second room."
+      ]
+    },
+    {
+      "h2": "Run this test checklist before going live",
+      "paras": [
+        "Record a private test at your planned stream settings and check each item."
+      ],
+      "list": [
+        "Gaming monitor: confirm refresh rate and HDR still arrive through passthrough.",
+        "Capture preview: check resolution, sharpness and frame rate against the card's spec sheet.",
+        "Audio: listen for echo, delay or missing game sound, and confirm voice comes from the streaming PC.",
+        "Webcam: check the camera runs at the resolution its USB connection supports.",
+        "Streaming PC load: watch CPU and GPU usage with every scene and alert active.",
+        "Network: if video travels over NDI, test it on the same network path you will use live.",
+        "Recording: record a few minutes locally on the streaming PC and play it back."
+      ],
+      "ordered": false,
+      "after": [
+        "For encoding settings that keep a recording smooth, see the guide to [recording gameplay without FPS loss](/guides/how-to-record-gameplay-without-fps-loss); the [capture card guide](/guides/how-to-choose-a-capture-card) compares card specifications in more detail."
+      ]
+    },
+    {
+      "h2": "Decide when two PCs are one too many",
+      "paras": [
+        "A second computer adds a capture card, a cable run, an audio route and another machine to update. If you play on a single PC and your frame rate holds while OBS Studio records or streams, the simpler setup may serve you better: OBS scenes already include window captures and game capture sources, and our [guide to starting streams on Twitch and YouTube](/guides/how-to-start-streaming-games-on-twitch-and-youtube) covers first-stream settings.",
+        "Build the two-PC setup when the game stutters under recording, when you want overlays and alerts isolated from play, or when the gaming machine is a console or a second PC without room for encoding. Before buying, read the card's specification rows, check the vendor price and confirm that capture rate and passthrough rate both match your stream and your display."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do I need a capture card for a two-PC streaming setup?",
+      "a": "For video over HDMI, yes. Cards such as the Elgato Game Capture 4K S, AVerMedia Live Gamer ULTRA 2.1 and Osprey VB-HDMI turn an HDMI feed into a USB connection to a computer. The alternative is sending video across a network with NDI Tools, which runs on Windows and macOS and includes Discovery, Studio Monitor and NDI Free Audio. A capture card gives a direct connection; NDI depends on your network."
+    },
+    {
+      "q": "How do I get game audio from the gaming PC to the streaming PC?",
+      "a": "HDMI carries audio into the capture card: Osprey lists embedded 2-channel 16-bit PCM 48 kHz audio, and Epiphan says the AV.io HD+ can take audio from HDMI, a 3.5 mm input, or both. A mixer with two computer connections, such as the RØDECaster Pro II with dual USB-C interfaces, can serve both machines. Or software can mix and route sound, such as Elgato's Wave Link 3.5 with Wave Cast for dual-PC audio and VB-Audio's Voicemeeter on Windows."
+    },
+    {
+      "q": "Can I keep a 240 Hz or 360 Hz monitor with a capture card?",
+      "a": "Only if the card's passthrough supports it. AVerMedia lists pass-through resolutions of 2160p144, 3440x1440p120, 1440p240 and 1080p360 with HDR and VRR on the GC553G2. Elgato's Game Capture 4K S passes through up to 2160p60, 1440p120 and 1080p240 over HDMI 2.0. Check the passthrough row separately from the capture row, then confirm the cable and monitor support the same rate."
+    },
+    {
+      "q": "Which computer should the microphone and webcam plug into?",
+      "a": "The streaming PC is the usual home for both, so the gaming PC only runs the game and sends video and game audio across, keeping USB traffic off it. A mixer with two USB-C host connections, such as the RØDECaster Pro II, can serve both computers if you need it, and Elgato's Wave Link software includes Wave Cast for dual-PC audio. Record a test to check for echo."
+    },
+    {
+      "q": "Is free software enough for the streaming PC?",
+      "a": "OBS Studio is free and open source, runs on Windows 10 and 11, macOS 13 or newer and Linux, and handles scenes with window captures, browser windows, webcams and capture cards. Meld Studio lists a free plan at $0 per month, and XSplit Broadcaster has a free tier at $0. Paid options include vMix from $50 per month, XSplit Premium at $14.99 per month or $59.99 per year, and Meld Pro at $17 per month."
+    }
+  ],
+  "related_categories": [
+    "best-capture-cards-for-streaming",
+    "best-live-streaming-software-for-creators",
+    "best-streaming-microphones",
+    "best-webcams-for-streaming"
+  ],
+  "related_guides": [
+    "how-to-choose-a-capture-card",
+    "how-to-record-gameplay-without-fps-loss",
+    "how-to-start-streaming-games-on-twitch-and-youtube"
+  ],
+  "sources": [
+    {
+      "title": "Elgato Game Capture 4K S product page",
+      "url": "https://www.elgato.com/us/en/p/game-capture-4k-s",
+      "publisher": "Elgato"
+    },
+    {
+      "title": "AVerMedia Live Gamer ULTRA 2.1 product page",
+      "url": "https://www.avermedia.com/us/product-detail/GC553G2",
+      "publisher": "AVerMedia"
+    },
+    {
+      "title": "Epiphan AV.io HD+ product page",
+      "url": "https://www.epiphan.com/products/av-io-hd-plus/",
+      "publisher": "Epiphan Systems Inc."
+    },
+    {
+      "title": "Elgato Wave Link app page",
+      "url": "https://www.elgato.com/us/en/s/wave-link-app",
+      "publisher": "Elgato"
+    },
+    {
+      "title": "RØDECaster Pro II product page",
+      "url": "https://rode.com/en-us/interfaces-and-mixers/rodecaster-series/rodecaster-pro-ii",
+      "publisher": "RØDE Microphones"
+    },
+    {
+      "title": "Voicemeeter page",
+      "url": "https://vb-audio.com/Voicemeeter/",
+      "publisher": "VB-Audio"
+    },
+    {
+      "title": "NDI Tools page",
+      "url": "https://ndi.video/tools/",
+      "publisher": "NDI"
+    },
+    {
+      "title": "Elgato Facecam 4K product page",
+      "url": "https://www.elgato.com/us/en/p/facecam-4k",
+      "publisher": "Elgato"
+    }
+  ]
+}

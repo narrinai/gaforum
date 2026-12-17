@@ -1,0 +1,673 @@
+{
+  "slug": "best-game-engines-for-beginners",
+  "name": "Game engines for beginners",
+  "title": "Best Game Engines for Beginners in 2026",
+  "group": "Game development",
+  "hub": "games",
+  "published": "2026-12-17",
+  "reviewed": "2026-12-17",
+  "summary_line": "Game engines for a first project, ranked by free access, no-code options, learning resources, export targets and the published terms a newcomer can check.",
+  "definition": "A game engine is the software where a developer builds a game: it supplies an editor, a scripting or logic system, asset handling, physics and tools to export the finished project to desktop, web, mobile or consoles. Engines aimed at newcomers trade depth for a quick start, offering no-code logic, templates, tutorials and free tiers so a first small game can be finished before any payment.",
+  "intro": "Choosing a first engine can stall a project before the first level exists. This page covers fourteen engines and game makers that publish material for newcomers, and for each one we read the vendor's own pages: pricing tiers, free editions, export targets, editor platforms and the tools they advertise. Vendor pages were opened on 17 December 2026. We did not run tutorials or benchmark the engines, so every claim about included tools and targets comes from the vendor. Placement weighs how much a beginner can try without paying, whether the workflow asks for code at the start, where finished games can go and how clearly the terms are published.",
+  "criteria": [
+    {
+      "heading": "What the free edition allows you to finish",
+      "text": "Try before paying matters most for a first game. Godot, LÖVE, Solar2D and KAPLAY describe themselves as free and open source, and Defold says it is free forever with no royalties or runtime fee. Unreal Engine is free below $1 million USD in gross product revenue. GameMaker offers a free tier with no credit card, yet commercial release and consoles sit in higher tiers. Construct's free edition stops at 50 events, 2 layers and 2 effects, and GDevelop keeps Silver and Gold plans behind unnamed prices."
+    },
+    {
+      "heading": "How much code the first project requires",
+      "text": "Code-free starts exist on Construct, whose page says no programming is required, on GDevelop with its event system, on Stencyl with Scratch-style blocks, on GB Studio with drag-and-drop scripting and on Buildbox, which says it needs no scripting or programming. RPG Maker specializes in role-playing games without general code. Other engines expect text early: GameMaker uses GML, LÖVE and Solar2D use Lua, KAPLAY uses JavaScript or TypeScript, and Godot offers GDScript, C#, C++ or GDExtension."
+    },
+    {
+      "heading": "Editors, templates and learning aids included",
+      "text": "A newcomer benefits from tooling that explains itself. GameMaker advertises tutorials, asset bundles, a marketplace and education licenses. GDevelop lists ready-made behaviors plus an AI tutor and AI-assisted building. Construct bundles royalty-free asset packs and unlimited events on paid plans. Defold packs visual, code and scene editors alongside ParticleFX, Tilemap and Live Update tools. Stencyl separates Scene Designer and Actor Editor, RPG Maker adds TilesetBuilder and a 3D character converter, and GB Studio includes music tools in piano roll and tracker modes."
+    },
+    {
+      "heading": "Where a first finished game can be published",
+      "text": "Release targets range widely. Ten entries list HTML5 or web export: GameMaker, Godot, Unity, Construct, GDevelop, Defold, Stencyl, GB Studio, Solar2D and KAPLAY, the last one web only. Mobile output appears on GameMaker, Godot, Unity, Construct, GDevelop, Defold, Stencyl, Solar2D and LÖVE. Consoles are named by GameMaker through Enterprise, Unity, Construct and Defold, though Godot sends console work through third-party publishers. Desktop builds cover most of the group, while Buildbox leaves targets unstated."
+    }
+  ],
+  "market_notes": [
+    "Six of the fourteen entries are open source or free with source available: Godot, GDevelop, Defold, LÖVE, Solar2D and KAPLAY. Unreal Engine uses a revenue threshold instead, free below $1 million USD in gross product revenue. Almost no concrete price appears in the pages read: GameMaker hides Professional and Enterprise figures, GDevelop names Silver and Gold without amounts, Construct's Personal price was not captured, Unity shows no plan figures, and RPG Maker, Stencyl, GB Studio and Buildbox state no price at all. Only Defold, LÖVE, Solar2D and KAPLAY commit plainly to zero cost.",
+    "Web or HTML5 is the most common first release path, listed by ten of the fourteen vendors. Consoles split the group: Defold names Xbox, PlayStation and Switch, GameMaker places console release in Enterprise, Unity lists Nintendo Switch, PlayStation and Xbox, and Construct mentions consoles without naming them. Editor support is less uniform than targets: Godot's homepage links only a Windows editor download, GB Studio and LÖVE run on Windows, Mac and Linux, Solar2D covers eight build targets, and Buildbox does not state platforms on the page opened."
+  ],
+  "how_to_choose": [
+    {
+      "title": "Decide whether text code is welcome",
+      "text": "If writing scripts sounds fun, Godot with GDScript or GameMaker with GML gives a clear first language, while LÖVE and Solar2D teach Lua and KAPLAY teaches JavaScript or TypeScript. If blocks feel safer, Construct, GDevelop, Stencyl, GB Studio and Buildbox were built for that style. RPG Maker narrows the work further to role-playing games. Picking the wrong side of this line is the most common reason a first project stalls."
+    },
+    {
+      "title": "Check where friends will play the result",
+      "text": "A shareable browser link is the quickest way to get feedback: ten entries list web or HTML5 output, and KAPLAY targets the web alone. For phones, GameMaker, Godot, Unity, Construct, GDevelop, Defold, Stencyl and Solar2D list mobile builds. Console ambitions point to Defold, Unity or GameMaker's Enterprise tier, with Godot relying on outside publishers. Match this step before learning an editor you may outgrow."
+    },
+    {
+      "title": "Read the free tier limits before investing weeks",
+      "text": "Free sounds good until a cap appears. Construct's free edition allows 50 events, 2 layers and 2 effects, and GameMaker's commercial release sits above the free tier. Open-source engines such as Godot, LÖVE, Solar2D and KAPLAY publish their licenses, and Defold promises no royalties or runtime fee. Unreal Engine changes terms once gross product revenue passes $1 million USD. Check the vendor pricing page directly for amounts the homepage leaves out."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the best game engine for beginners in 2026?",
+      "a": "Godot ranks first: it is free and open source, handles 2D and 3D, supports GDScript, C#, C++ or GDExtension and exports to desktop, mobile and web. Choose GameMaker if you want a 2D-focused engine with a free tier and named indie games on its homepage, or Construct if you prefer a browser editor with no programming and accept its free edition limits."
+    },
+    {
+      "q": "Which game engine is free even after I publish?",
+      "a": "Godot, GDevelop, LÖVE, Solar2D and KAPLAY are free and open source, and Defold states it is free forever with no royalties or runtime fee. LÖVE uses the zlib/libpng license and allows commercial use without limitations; Solar2D uses the MIT license with no fees or royalties. Unreal Engine is free only until gross product revenue passes $1 million USD."
+    },
+    {
+      "q": "Which beginner game engine needs no programming?",
+      "a": "Construct says no programming is required and offers a browser-based editor. GDevelop provides a drag-and-drop interface and no-code event system, Stencyl uses Scratch-inspired blocks, GB Studio uses drag-and-drop visual scripting, and Buildbox states it needs no scripting, programming or software design experience. RPG Maker targets role-playing games with its own toolset across MZ, MV and newer products."
+    },
+    {
+      "q": "Can a first game be exported to the web?",
+      "a": "Yes. GameMaker, Godot, Unity, Construct, GDevelop, Defold, Stencyl, GB Studio and Solar2D list HTML5 or web output, and KAPLAY is a JavaScript and TypeScript library for web games only. GB Studio exports web builds with mobile controls alongside real Game Boy ROM files. LÖVE's homepage, by contrast, lists Windows, macOS, Linux, Android and iOS builds but no web target."
+    },
+    {
+      "q": "Which engine suits a first 3D project?",
+      "a": "Godot describes itself as a 2D and 3D engine with OpenXR and WebXR support. Unity lists desktop, iOS, Android, Nintendo Switch, PlayStation, Xbox, Meta Quest, web and Apple Vision Pro, with Unity 6.6 available and Unity 7 announced. Unreal Engine is a real-time 3D creation tool free below $1 million USD in gross product revenue, with royalties after that. Unity and Unreal show no pricing figures on their homepages."
+    },
+    {
+      "q": "Can a beginner publish on consoles?",
+      "a": "Several routes exist. Defold lists Xbox, PlayStation 5, PlayStation 4 and Nintendo Switch targets, saying Xbox support arrives in version 1.14.0 free for approved Xbox developers. GameMaker places release on major consoles in its Enterprise tier, Unity lists Nintendo Switch, PlayStation and Xbox among 25+ platforms, and Construct says games can be made for consoles. Godot relies on third-party publishers for consoles."
+    },
+    {
+      "q": "Which engine fits a first role-playing or retro game?",
+      "a": "RPG Maker lists MZ, MV, RPG Tsukuru U2U, UNITE and ACTION GAME MAKER, with TilesetBuilder and a P2D map editor; its site shows no prices, though a trial exists. UNITE runs on Unity and ACTION GAME MAKER on Godot. GB Studio is the retro option, building real Game Boy ROM files and web builds with drag-and-drop scripting on Windows, Mac and Linux, with no price stated."
+    }
+  ],
+  "related": [
+    "best-2d-game-engines",
+    "best-3d-game-engines-for-small-studios",
+    "best-open-source-game-engines",
+    "best-web-game-engines",
+    "best-no-code-game-makers",
+    "best-game-jam-tools"
+  ],
+  "tools": [
+    {
+      "slug": "godot",
+      "name": "Godot",
+      "site": "https://godotengine.org/",
+      "company": "Godot Foundation",
+      "country": "",
+      "tagline": "Free open-source 2D and 3D engine for first games",
+      "best_for": "A first 2D or 3D game at no cost",
+      "pricing": "Godot is free and open source, and the homepage makes no other pricing statement.",
+      "pricing_model": "Open source",
+      "free_plan": "Open source",
+      "platforms": "The homepage links only a Windows editor download; exports cover desktop, mobile and web, with consoles through third-party publishers.",
+      "features": [
+        "Dedicated 2D engine",
+        "Node and Scene system",
+        "GDScript, C#, C++ or GDExtension",
+        "3D engine with OpenXR and WebXR support",
+        "Export to desktop, mobile and web"
+      ],
+      "summary": "First place goes to this free, open-source engine with genuine 2D and 3D tooling, a scene system and wide export targets.",
+      "verdict": "Godot leads because a beginner can install it, learn one workflow and pay nothing at any stage. The current download shown is Godot 4.7.2, worked on by creators Juan Linietsky and Ariel Manzur and hosted by the Godot Foundation. Scripting spans GDScript, C#, C++ or GDExtension, a dedicated 2D renderer sits beside the 3D side, and OpenXR and WebXR cover VR experiments. Exports reach desktop, mobile and web, with consoles handled by third-party publishers.",
+      "weaknesses": "The homepage's only editor download link was for Windows, console export depends on outside publishers, and C# on the web needs Godot 3 according to the page. No paid support plan is described on the opened page.",
+      "wrong_for": "Anyone who wants to publish on consoles without outside publishers should compare Defold or GameMaker Enterprise; a block-based start points to Construct or GDevelop.",
+      "sources": [
+        {
+          "fact": "Godot is described on the vendor homepage as a free, open-source 2D and 3D game engine.",
+          "url": "https://godotengine.org/"
+        },
+        {
+          "fact": "The homepage makes no pricing statement beyond calling Godot a free, open-source game engine.",
+          "url": "https://godotengine.org/"
+        },
+        {
+          "fact": "The latest download listed on the homepage is Godot 4.7.2.",
+          "url": "https://godotengine.org/"
+        },
+        {
+          "fact": "The homepage names Juan Linietsky and Ariel Manzur as creators and says the project is hosted by the Godot Foundation.",
+          "url": "https://godotengine.org/"
+        }
+      ]
+    },
+    {
+      "slug": "gamemaker",
+      "name": "GameMaker",
+      "site": "https://gamemaker.io/",
+      "company": "",
+      "country": "",
+      "tagline": "2D game engine with a free tier and tutorials",
+      "best_for": "A first 2D game with code",
+      "pricing": "The free tier is completely free with no credit card required; Professional and Enterprise prices are not shown on the homepage.",
+      "pricing_model": "Freemium",
+      "free_plan": "Free plan",
+      "platforms": "Game targets listed on the homepage: Windows, Mac, Linux, Android, iOS, HTML5, Xbox Series X|S, PlayStation 5 and Nintendo Switch; editor platforms are not stated.",
+      "features": [
+        "GML programming language",
+        "Tutorials",
+        "Asset Bundles",
+        "Marketplace",
+        "Upload to GX.games",
+        "Education licenses"
+      ],
+      "summary": "Second place: a 2D-focused engine with a no-card free tier, named indie titles on its homepage and a long list of game targets.",
+      "verdict": "GameMaker earns second spot for learners drawn to 2D. Its homepage calls itself a free 2D game engine and The Friendly Indie Game Engine, pointing to UNDERTALE, Hyper Light Drifter and Chicory: A Colorful Tale as backed titles. The free tier requires no credit card, paid tiers unlock commercial release and console release, and the marketing covers tutorials, asset bundles, a marketplace and uploads to GX.games. Nine game targets are listed.",
+      "weaknesses": "Professional and Enterprise prices are absent from the homepage even though commercial and console release sit behind them. The page also does not say which operating systems run the editor, and the free tier's own publishing terms are only partly described.",
+      "wrong_for": "No-code beginners may progress faster with Construct or GDevelop; projects needing 3D should compare Godot, which costs nothing under an open-source model.",
+      "sources": [
+        {
+          "fact": "GameMaker is described on the vendor homepage as a free 2D game engine, 'The Friendly Indie Game Engine'.",
+          "url": "https://gamemaker.io/"
+        },
+        {
+          "fact": "The free tier is described as completely free with no credit card required; no trial is mentioned on the homepage.",
+          "url": "https://gamemaker.io/"
+        },
+        {
+          "fact": "Professional allows commercial release and Enterprise adds release on major console platforms; the homepage gives no prices for either.",
+          "url": "https://gamemaker.io/"
+        },
+        {
+          "fact": "The homepage lists Windows, Mac, Linux, Android, iOS, HTML5, Xbox Series X|S, PlayStation 5 and Nintendo Switch as game targets.",
+          "url": "https://gamemaker.io/"
+        }
+      ]
+    },
+    {
+      "slug": "construct",
+      "name": "Construct",
+      "site": "https://www.construct.net/",
+      "company": "Scirra",
+      "country": "",
+      "tagline": "Browser-based 2D game maker with no coding",
+      "best_for": "No-code 2D games without an install",
+      "pricing": "Personal, Startup, Business and Educational plans exist; the free edition is limited to 50 events, 2 layers and 2 effects, and the Personal price was not captured in page text.",
+      "pricing_model": "Subscription",
+      "free_plan": "Free plan",
+      "platforms": "Browser-based editor; games for mobiles, desktops, consoles and web.",
+      "features": [
+        "No programming required",
+        "Unlimited events, layers and effects on paid plans",
+        "Bundled royalty-free asset packs",
+        "Free Construct Game Services plan on non-education paid plans",
+        "Zero royalties"
+      ],
+      "summary": "Third place for pure beginners: a browser editor with no programming and clear plan rules, though its free edition has strict caps.",
+      "verdict": "Construct 3 suits a newcomer who wants to open a tab and start moving sprites. Scirra sells it by subscription with Personal, Startup, Business and Educational plans and promises zero royalties on anything created. Paid versions lift the caps, and the startup tier is defined by revenue, asset and staff limits. Bundled royalty-free asset packs cut the art work, while the browser editor needs no download before a lesson begins.",
+      "weaknesses": "The free edition caps projects at 50 events, 2 layers and 2 effects, the Personal license cannot be bought by registered businesses, and the Personal price did not appear in the page text opened. Startup requires a registered business with up to $50,000 USD revenue, $100,000 USD assets and three employees.",
+      "wrong_for": "A hobbyist who wants a free open-source route should pick GDevelop; anyone wanting text code and no subscription should compare Godot or LÖVE.",
+      "sources": [
+        {
+          "fact": "The Construct buy page describes Construct 3 as a video game maker for building games for mobiles, desktops, consoles and web.",
+          "url": "https://www.construct.net/en/make-games/buy-construct"
+        },
+        {
+          "fact": "The free edition is limited to 50 events, 2 layers and 2 effects; paid versions are unlimited.",
+          "url": "https://www.construct.net/en/make-games/buy-construct"
+        },
+        {
+          "fact": "The page lists Personal, Startup, Business and Educational plans, with zero royalties on anything created.",
+          "url": "https://www.construct.net/en/make-games/buy-construct"
+        },
+        {
+          "fact": "The Startup Plan is for registered businesses with up to $50,000 USD annual revenue, up to $100,000 USD assets and no more than 3 employees; the Business Plan is required for other registered businesses.",
+          "url": "https://www.construct.net/en/make-games/buy-construct"
+        }
+      ]
+    },
+    {
+      "slug": "gdevelop",
+      "name": "GDevelop",
+      "site": "https://gdevelop.io/",
+      "company": "",
+      "country": "",
+      "tagline": "Open-source no-code engine for 2D and 3D",
+      "best_for": "Free no-code builds for web and mobile",
+      "pricing": "The engine is free and open source; Silver and Gold paid plans are named on the homepage, where no prices appear.",
+      "pricing_model": "Subscription",
+      "free_plan": "Open source",
+      "platforms": "Desktop, web and mobile export; publishing to web, Android, Steam and iOS, with iOS listed on a higher-tier plan.",
+      "features": [
+        "Drag and drop interface",
+        "No-code event system",
+        "Ready-made behaviors",
+        "One-click exporting",
+        "Multiplayer and player services",
+        "AI-assisted building and AI tutor"
+      ],
+      "summary": "Fourth slot: an open-source, no-code engine that exports to phones, web and Steam, with paid tiers that lack published prices.",
+      "verdict": "GDevelop combines a free open-source core with a no-code event system and ready-made behaviors, so a first game can be assembled from drag-and-drop logic. Publishing options include web, Android, Steam and iOS, and the homepage points to AI-assisted building and an AI tutor. Multiplayer and player services cover the next step. Its homepage names the games SPECTRUM, played over five million times on the web, and Vai Juliette as examples.",
+      "weaknesses": "Silver and Gold prices are missing from the homepage text, iOS publishing sits on a higher-tier plan, and the page does not name the open-source license. It also does not explain what the paid tiers add beyond plan names.",
+      "wrong_for": "Learners who prefer writing code from lesson one should use Godot or LÖVE; a fully managed 3D path points toward Unity or Unreal Engine.",
+      "sources": [
+        {
+          "fact": "GDevelop is described on the vendor homepage as a free, open-source, no-code game engine for 2D and 3D games.",
+          "url": "https://gdevelop.io/"
+        },
+        {
+          "fact": "The homepage lists Silver and Gold paid plans, but the prices are not shown in the page text.",
+          "url": "https://gdevelop.io/"
+        },
+        {
+          "fact": "The homepage says games can be published to web, Android, Steam and iOS, with one-click exporting.",
+          "url": "https://gdevelop.io/"
+        }
+      ]
+    },
+    {
+      "slug": "unity",
+      "name": "Unity",
+      "site": "https://unity.com/",
+      "company": "",
+      "country": "",
+      "tagline": "Real-time 2D and 3D engine for ambitious learners",
+      "best_for": "Learners aiming at 3D and many platforms",
+      "pricing": "The homepage shows no figures or named paid tiers, saying only that users can get started for free or find a plan.",
+      "pricing_model": "Not stated on the homepage",
+      "free_plan": "Unknown",
+      "platforms": "Desktop, iOS, Android, Nintendo Switch, PlayStation, Xbox, Meta Quest, web and Apple Vision Pro; the page says 25+ platforms.",
+      "features": [
+        "Unity Engine",
+        "Collaboration",
+        "Multiplatform",
+        "LiveOps",
+        "In-App Purchase",
+        "Monetization"
+      ],
+      "summary": "Fifth for breadth: a real-time engine covering 2D and 3D with the longest platform list here, placed mid-table for hidden pricing.",
+      "verdict": "Unity ranks fifth because its reach is hard to match: 25+ platforms on its homepage include consoles, Meta Quest, web and Apple Vision Pro, and the editor handles 2D and 3D work. Unity 6.6 is listed as available while Unity 7 is announced as the next major version, and the Unity Fellowship backs 10 indie teams with $50K and no recoup. LiveOps, monetization and in-app purchase tools extend beyond the editor.",
+      "weaknesses": "No plan names, free-tier limits or dollar figures appear on the homepage; visitors are sent to a separate pricing page. The free plan is not defined there either, so a beginner cannot tell from this page what publishing with Unity costs.",
+      "wrong_for": "Budget-first beginners will get clearer terms from Godot, Defold or LÖVE; if you want a browser no-code start, choose Construct or GDevelop.",
+      "sources": [
+        {
+          "fact": "Unity is described on its homepage as the world's leading game engine for developing, deploying and growing games.",
+          "url": "https://unity.com/"
+        },
+        {
+          "fact": "The homepage says you can get started for free or find a plan, and links to Plans and pricing without showing figures.",
+          "url": "https://unity.com/"
+        },
+        {
+          "fact": "The homepage lists desktop, iOS, Android, Nintendo Switch, PlayStation, Xbox, Meta Quest, web and Apple Vision Pro as platforms.",
+          "url": "https://unity.com/"
+        },
+        {
+          "fact": "The homepage says Unity 6.6 is available and announces Unity 7 as the next major version.",
+          "url": "https://unity.com/"
+        }
+      ]
+    },
+    {
+      "slug": "defold",
+      "name": "Defold",
+      "site": "https://defold.com/",
+      "company": "",
+      "country": "",
+      "tagline": "Free cross-platform engine with no royalties",
+      "best_for": "Free desktop, mobile and console exports",
+      "pricing": "Defold is free forever, with source available under a developer-friendly license, and charges no up-front cost, licensing cost, royalties or runtime fee.",
+      "pricing_model": "Free",
+      "free_plan": "Free",
+      "platforms": "Xbox, PlayStation 5, PlayStation 4, Nintendo Switch, Steam, Linux, Windows, macOS, iOS, Android, HTML5, Poki and Facebook.",
+      "features": [
+        "Visual Editor",
+        "Code Editor",
+        "Scene Editor",
+        "ParticleFX and Tilemap editors",
+        "Live Update",
+        "Hot reload, profiler and debugger"
+      ],
+      "summary": "Sixth and the most generous free terms: no royalties or runtime fee, with console targets including Xbox and Switch.",
+      "verdict": "Defold earns sixth for licensing clarity: free forever, source available, no royalties and no runtime fee. The target list is unusually long for a free engine, taking in Xbox, PlayStation 5 and 4, Nintendo Switch, Steam, Linux, Windows, macOS, iOS, Android, HTML5, Poki and Facebook. Editors for scenes, particles and tilemaps join hot reload, a profiler, a debugger and Live Update. Xbox support arrives from version 1.14.0 free for approved Xbox developers.",
+      "weaknesses": "Xbox publishing requires approval from the platform holder, the editor is localized only in English, Russian, Chinese and Portuguese per the homepage, and the page does not point to beginner tutorials or templates.",
+      "wrong_for": "Someone who wants guided lessons and ready assets from day one may prefer GameMaker or GDevelop; a no-code start points to Construct or Stencyl.",
+      "sources": [
+        {
+          "fact": "Defold is described on the homepage as a free, powerful, all-in-one game engine for cross-platform 2D and 3D games.",
+          "url": "https://defold.com/"
+        },
+        {
+          "fact": "The homepage states Defold is free forever, source available under a developer-friendly license, with no royalties and no runtime fee.",
+          "url": "https://defold.com/"
+        },
+        {
+          "fact": "The homepage lists targets including Xbox, PlayStation 5, PlayStation 4, Nintendo Switch, Steam, iOS, Android and HTML5.",
+          "url": "https://defold.com/"
+        },
+        {
+          "fact": "The homepage says Xbox support is available from Defold 1.14.0, free of charge for approved Xbox developers.",
+          "url": "https://defold.com/"
+        }
+      ]
+    },
+    {
+      "slug": "rpg-maker",
+      "name": "RPG Maker",
+      "site": "https://www.rpgmakerofficial.com/",
+      "company": "",
+      "country": "",
+      "tagline": "Series of tools dedicated to role-playing games",
+      "best_for": "A first role-playing game",
+      "pricing": "No prices are listed on the official site for any product, including MZ and MV; a trial section exists.",
+      "pricing_model": "Not stated",
+      "free_plan": "Free trial",
+      "platforms": "Products span Steam and home consoles; UNITE runs on Unity and ACTION GAME MAKER is built on Godot Engine.",
+      "features": [
+        "3D character converter",
+        "Pixel scaler",
+        "P2D map editor",
+        "TilesetBuilder",
+        "ISEKAI CREATORS asset collection",
+        "Official DLC"
+      ],
+      "summary": "Seventh for a narrow goal: a family of RPG-specific makers with asset tools and trials, but no prices on the official site.",
+      "verdict": "RPG Maker fits a newcomer whose dream project is a role-playing game, because the series ships genre tools rather than a blank canvas. The lineup covers MZ, MV, RPG Tsukuru U2U, UNITE and ACTION GAME MAKER. UNITE runs on Unity and ACTION GAME MAKER is built on Godot Engine, so skills can carry onward. TilesetBuilder, a P2D map editor, a 3D character converter and pixel scaler speed up building worlds.",
+      "weaknesses": "The official site lists no prices for MZ, MV or any other product, so cost needs checking elsewhere. The lineup is fragmented across different host engines, and trial details on the page cover only a P2D map editor for U2U at the time of reading.",
+      "wrong_for": "Anyone hoping to build a shooter, platformer or 3D action game should pick GameMaker, Godot or Construct; for retro handheld games, GB Studio is more direct.",
+      "sources": [
+        {
+          "fact": "The official RPG Maker site lists MZ and MV among its products, with no prices shown for any product on the page.",
+          "url": "https://www.rpgmakerofficial.com/"
+        },
+        {
+          "fact": "The site says RPG Tsukuru U2U has a Steam store page published 2026.08.27 and a P2D map editor trial released 2026.10.20.",
+          "url": "https://www.rpgmakerofficial.com/"
+        },
+        {
+          "fact": "The site says UNITE runs on Unity and ACTION GAME MAKER is built on Godot Engine.",
+          "url": "https://www.rpgmakerofficial.com/"
+        },
+        {
+          "fact": "The site says RPG Tsukuru U2U is set for release on January 28, 2027.",
+          "url": "https://www.rpgmakerofficial.com/"
+        }
+      ]
+    },
+    {
+      "slug": "gb-studio",
+      "name": "GB Studio",
+      "site": "https://gbstudio.dev/",
+      "company": "",
+      "country": "",
+      "tagline": "Drag-and-drop creator for real Game Boy games",
+      "best_for": "Retro handheld games on a first try",
+      "pricing": "No price is stated; the homepage links to a download on Itch.io and to Patreon for supporting development.",
+      "pricing_model": "Not stated",
+      "free_plan": "Unknown",
+      "platforms": "Windows, Mac and Linux; exports Game Boy ROM files and web builds with mobile controls.",
+      "features": [
+        "Drag-and-drop visual scripting",
+        "Built-in debugger",
+        "Multiple game types",
+        "Music tools with piano roll and tracker modes",
+        "Build ROMs",
+        "Export for web with mobile controls"
+      ],
+      "summary": "Eighth as a focused niche pick: it turns drag-and-drop projects into Game Boy ROMs and browser games, without a listed price.",
+      "verdict": "GB Studio narrows game making to retro handheld titles, and that focus helps beginners finish something small. The editor runs on Windows, Mac and Linux and produces real ROM files playable on Game Boy emulators, plus web builds with mobile controls. Drag-and-drop visual scripting, a debugger, several game types and music tools in piano roll and tracker modes are included. The homepage claims over 1000 games made with it.",
+      "weaknesses": "Output is tied to Game Boy style hardware limits, the homepage states no price and links to Itch.io and Patreon instead, and the editor is desktop only with no browser version listed. The page names no tutorials or templates.",
+      "wrong_for": "A first game for modern browsers or phones should use GDevelop, Construct or GameMaker; anyone wanting 3D will not find it here.",
+      "sources": [
+        {
+          "fact": "GB Studio is described on its homepage as a quick and easy drag-and-drop retro game creator for handheld video game systems.",
+          "url": "https://gbstudio.dev/"
+        },
+        {
+          "fact": "The homepage says GB Studio is available on Windows, Mac and Linux.",
+          "url": "https://gbstudio.dev/"
+        },
+        {
+          "fact": "The homepage says you can create real ROM files to play on any Game Boy emulator, and export for web.",
+          "url": "https://gbstudio.dev/"
+        },
+        {
+          "fact": "The homepage links to a download on Itch.io and to Patreon for supporting development; no price is stated.",
+          "url": "https://gbstudio.dev/"
+        }
+      ]
+    },
+    {
+      "slug": "stencyl",
+      "name": "Stencyl",
+      "site": "https://stencyl.com/",
+      "company": "Stencyl, LLC",
+      "country": "",
+      "tagline": "Block-based game maker for mobile and web",
+      "best_for": "Scratch-style blocks to a first game",
+      "pricing": "The homepage links to a pricing section but states no prices or plan names.",
+      "pricing_model": "Not stated",
+      "free_plan": "Unknown",
+      "platforms": "iOS, Android, Windows, Mac, Linux and HTML5.",
+      "features": [
+        "Scratch-inspired drag-and-drop block builder",
+        "Scene Designer world editor",
+        "Actor Editor",
+        "Custom blocks and code extensions",
+        "In-app purchases and ad support",
+        "Sponsorship and store-sales options"
+      ],
+      "summary": "Ninth for learners raised on Scratch: blocks, a scene editor and six export targets, held back by unpublished pricing.",
+      "verdict": "Stencyl makes its pitch to beginners through a Scratch-inspired block builder, paired with a Scene Designer world editor and an Actor Editor. Custom blocks and code extensions let a project grow past visual logic, and monetization paths mention in-app purchases, ad networks iAds, AdMob and Newgrounds, sponsorship and store sales. Export targets cover iOS, Android, Windows, Mac, Linux and HTML5, and the homepage claims 500,000 developers have adopted it.",
+      "weaknesses": "The pricing section is linked but contains no prices or plan names in the page text, so the free tier boundary is unknown. The page also gives no editor operating system list and few details on learning material.",
+      "wrong_for": "Buyers who need a published price and license should look at GDevelop, Godot or Solar2D; for 3D work, Unity covers more ground.",
+      "sources": [
+        {
+          "fact": "Stencyl is described on its homepage as the easiest way to create games for mobile, web and desktop without code.",
+          "url": "https://stencyl.com/"
+        },
+        {
+          "fact": "The homepage links to a pricing section but states no prices or plan names.",
+          "url": "https://stencyl.com/"
+        },
+        {
+          "fact": "The homepage lists iOS, Android, Windows, Mac, Linux and HTML5 as export targets.",
+          "url": "https://stencyl.com/"
+        },
+        {
+          "fact": "The homepage claims 500,000 developers have adopted Stencyl.",
+          "url": "https://stencyl.com/"
+        }
+      ]
+    },
+    {
+      "slug": "love",
+      "name": "LÖVE",
+      "site": "https://love2d.org/",
+      "company": "",
+      "country": "",
+      "tagline": "Lua framework for 2D games under zlib/libpng",
+      "best_for": "Learners ready to write Lua code",
+      "pricing": "LÖVE is free under the zlib/libpng license and can be used commercially without limitations.",
+      "pricing_model": "Open source",
+      "free_plan": "Open source",
+      "platforms": "Windows, macOS, Linux, Android and iOS; packages include Windows installers and zip builds, macOS 64-bit zip, Linux Ubuntu PPA and AppImage, Android APK, and iOS source and libraries.",
+      "features": [
+        "Graphics",
+        "Audio",
+        "Physics",
+        "Input including touch",
+        "Filesystem",
+        "Thread"
+      ],
+      "summary": "Tenth: a lightweight Lua framework with a permissive license and shipped games to its name, but no editor for beginners.",
+      "verdict": "LÖVE suits a learner comfortable typing code from the first minute. Version 11.5 is current, the framework covers graphics, audio, physics, input including touch, filesystem, threads and video, and the zlib/libpng license permits commercial use without limitations. Its homepage cites Balatro, Arco and Moonring as games built with it. Donations through PayPal support the project, and builds span five platforms.",
+      "weaknesses": "No visual editor or template library appears on the homepage, the language is Lua throughout, and HTML5 or web export is absent from the listed builds. Mobile support arrives as an Android APK and iOS source with libraries rather than a guided export menu.",
+      "wrong_for": "Complete beginners wanting a visual editor should choose Godot or Construct; a browser-first learner who knows JavaScript may prefer KAPLAY.",
+      "sources": [
+        {
+          "fact": "LÖVE is described on the homepage as a free, open-source framework for making 2D games in Lua.",
+          "url": "https://love2d.org/"
+        },
+        {
+          "fact": "The homepage says LÖVE is licensed under the liberal zlib/libpng license and costs nothing, with commercial use without limitations.",
+          "url": "https://love2d.org/"
+        },
+        {
+          "fact": "The homepage lists the current version as 11.5.",
+          "url": "https://love2d.org/"
+        },
+        {
+          "fact": "The homepage lists builds for Windows, macOS, Linux, Android (APK) and iOS (source and libraries).",
+          "url": "https://love2d.org/"
+        }
+      ]
+    },
+    {
+      "slug": "solar2d",
+      "name": "Solar2D",
+      "site": "https://solar2d.com/",
+      "company": "Solar2D LLC",
+      "country": "United States",
+      "tagline": "Lua-based open-source 2D engine with fast builds",
+      "best_for": "Mobile 2D games written in Lua",
+      "pricing": "Solar2D is free under the MIT license, with no hidden fees, charges or royalties.",
+      "pricing_model": "Open source",
+      "free_plan": "Open source",
+      "platforms": "iOS, tvOS, Android, Android TV, macOS, Windows, Linux and HTML5.",
+      "features": [
+        "Lua-based",
+        "Cross-platform from one code base",
+        "Build Fast simulator and live builds",
+        "Plugins",
+        "Call any native library",
+        "Privacy aware"
+      ],
+      "summary": "Eleventh: an MIT-licensed Lua engine for mobile and desktop targets, including a fast simulator for quick experiments.",
+      "verdict": "Solar2D is a fork of the Corona SDK aimed at Lua coders building 2D games across mobile, TV, desktop and web. Its homepage promises the MIT license with no hidden fees, charges or royalties, and the editor includes a Build Fast simulator and live builds. Plugins and the ability to call native libraries handle device features, and projects can run from one code base across eight targets. Solar2D LLC is listed in Sheridan, Wyoming.",
+      "weaknesses": "The project inherits from Corona SDK, which the homepage says is no longer commercially supported, and funding comes from GitHub Sponsors and Patreon rather than a company support contract. Writing Lua is mandatory and the page names no beginner course.",
+      "wrong_for": "Visual learners are better served by Construct, GDevelop or Stencyl; free 2D code with a larger export list is available from Godot.",
+      "sources": [
+        {
+          "fact": "Solar2D is described on the homepage as a Lua-based, open source 2D game engine, forked from the Corona SDK.",
+          "url": "https://solar2d.com/"
+        },
+        {
+          "fact": "The homepage states Solar2D is released under the MIT license with no hidden fees, charges or royalties.",
+          "url": "https://solar2d.com/"
+        },
+        {
+          "fact": "The homepage lists Solar2D LLC at 30 N Gould St Ste R, Sheridan, WY 82801.",
+          "url": "https://solar2d.com/"
+        },
+        {
+          "fact": "The homepage lists iOS, tvOS, Android, Android TV, macOS, Windows, Linux and HTML5 as build targets.",
+          "url": "https://solar2d.com/"
+        }
+      ]
+    },
+    {
+      "slug": "kaplay",
+      "name": "KAPLAY",
+      "site": "https://kaplayjs.com/",
+      "company": "",
+      "country": "",
+      "tagline": "JavaScript and TypeScript library for web games",
+      "best_for": "Web-first learners who know JavaScript",
+      "pricing": "KAPLAY is open source and free, with optional donations through Open Collective and Cafecito.",
+      "pricing_model": "Open source",
+      "free_plan": "Open source",
+      "platforms": "HTML5 games and the web.",
+      "features": [
+        "Friendly, easy-to-learn API",
+        "Strong TypeScript support",
+        "Built-in physics and collision helpers",
+        "Effects such as shake() and flash()",
+        "KAPLAYGROUND online playground",
+        "Examples and assets"
+      ],
+      "summary": "Twelfth for web coders: a free JavaScript and TypeScript library with a playground, physics helpers and a small API surface.",
+      "verdict": "KAPLAY targets learners who already write JavaScript or TypeScript and want to publish a game on the web. The homepage promises an open-source library that is free and always will be, with a friendly API, strong TypeScript support, built-in physics and collision helpers, effects such as shake() and flash(), an online KAPLAYGROUND playground plus examples and assets. The footer shows website version 1.5.12, and sponsors include Colyseus, Wavedash and RD Consultance.",
+      "weaknesses": "Output is limited to HTML5 games on the web, so desktop packages and app stores need separate work. Users must code in JavaScript or TypeScript, the page does not name its open-source license, and donations are the stated funding path.",
+      "wrong_for": "Learners who want mobile or console packages should choose Solar2D, Godot or Defold; anyone who wants no code at all should try Construct or GDevelop.",
+      "sources": [
+        {
+          "fact": "KAPLAY is described on its homepage as a JavaScript and TypeScript game library for creating games for the web.",
+          "url": "https://kaplayjs.com/"
+        },
+        {
+          "fact": "The homepage says KAPLAY is open source, free and always will be, with optional donations through Open Collective and Cafecito.",
+          "url": "https://kaplayjs.com/"
+        },
+        {
+          "fact": "The homepage lists Colyseus, Wavedash and RD Consultance as sponsors.",
+          "url": "https://kaplayjs.com/"
+        },
+        {
+          "fact": "The homepage links to the project's GitHub repository at github.com/kaplayjs/kaplay.",
+          "url": "https://kaplayjs.com/"
+        }
+      ]
+    },
+    {
+      "slug": "buildbox",
+      "name": "Buildbox",
+      "site": "https://buildbox.com/",
+      "company": "",
+      "country": "",
+      "tagline": "No-code game creation software for non-programmers",
+      "best_for": "Would-be makers who avoid scripting",
+      "pricing": "The Buildbox games page states no price and no free trial; a Get Buildbox link leads to a download page.",
+      "pricing_model": "Not stated",
+      "free_plan": "Unknown",
+      "platforms": "Not stated on the opened games page; a recent post title mentions Android improvements.",
+      "features": [
+        "No scripting required",
+        "No programming required",
+        "No software design experience needed",
+        "Download from the vendor site"
+      ],
+      "summary": "Thirteenth on weak published information: a no-code promise, but no price, platform list or feature detail on the page opened.",
+      "verdict": "Buildbox appears on this list because its vendor markets it to complete non-programmers. The games page calls it the world's first software that truly allows anyone to create amazing games regardless of technical skill, and says users need no scripting, programming or software design experience. A Get Buildbox link leads to a download page. That is nearly all the opened page explains, so its rank stays low pending clearer documentation.",
+      "weaknesses": "The page opened gives no price, no free trial terms, no export platforms and no feature list. Editor system requirements and the product's current version are also absent, which makes comparison against rivals impractical from vendor material alone.",
+      "wrong_for": "Beginners who want transparent terms should choose GDevelop or Construct, both of which publish plan structures; a free route is Godot or LÖVE.",
+      "sources": [
+        {
+          "fact": "Buildbox's games page describes it as the world's first software that truly allows anyone to create amazing games regardless of technical skill.",
+          "url": "https://buildbox.com/games"
+        },
+        {
+          "fact": "The games page says Buildbox needs no scripting, programming or software design experience.",
+          "url": "https://buildbox.com/games"
+        },
+        {
+          "fact": "The games page shows a Get Buildbox link to a download page and states no price or free trial.",
+          "url": "https://buildbox.com/games"
+        }
+      ]
+    },
+    {
+      "slug": "unreal-engine",
+      "name": "Unreal Engine",
+      "site": "https://unrealengine.com/",
+      "company": "",
+      "country": "",
+      "tagline": "Real-time 3D tool free below $1 million revenue",
+      "best_for": "Learners set on high-end 3D later",
+      "pricing": "Unreal Engine is free for game developers below $1 million USD in gross product revenue, with royalties after that, per the license page.",
+      "pricing_model": "Revenue share",
+      "free_plan": "Free",
+      "platforms": "Not read on the opened pages.",
+      "features": [
+        "Real-time 3D creation",
+        "Game development",
+        "Free category under $1 million USD annual gross revenue",
+        "Royalties after $1 million USD gross product revenue",
+        "Licensing tiers"
+      ],
+      "summary": "Last for a first game: a real-time 3D tool with a clear revenue threshold, but nothing on the opened pages about beginner onboarding.",
+      "verdict": "Unreal Engine closes the list because it is aimed at real-time 3D production rather than a first small project. The license page places individuals and small businesses below $1 million USD in annual gross revenue in a free category, with royalties applying after $1 million USD gross product revenue. That threshold is the clearest pricing rule in this group. Its homepage title calls it a real-time 3D creation tool, while platforms and learning material were not read on the opened pages.",
+      "weaknesses": "Export platforms were not read on the opened pages, and nothing there describes tutorials, templates or a beginner path. The revenue-share model adds a royalty once gross product revenue passes $1 million USD, so terms change as a project grows.",
+      "wrong_for": "A first 2D game or a small 3D prototype will be quicker to start in Godot or Unity; no-code beginners should pick Construct or GDevelop.",
+      "sources": [
+        {
+          "fact": "The Unreal Engine homepage is titled 'The most powerful real-time 3D creation tool - Unreal Engine'.",
+          "url": "https://unrealengine.com/"
+        },
+        {
+          "fact": "The license page says game developers are free under $1 million USD in revenue, and royalties apply after $1 million USD gross product revenue.",
+          "url": "https://unrealengine.com/en-US/license"
+        },
+        {
+          "fact": "The license page lists individuals and small businesses with less than $1 million USD in annual gross revenue as a free category.",
+          "url": "https://unrealengine.com/en-US/license"
+        }
+      ]
+    }
+  ]
+}

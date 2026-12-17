@@ -1,0 +1,277 @@
+{
+  "slug": "elgato-stream-deck",
+  "subject": "Elgato Stream Deck",
+  "subject_site": "https://www.elgato.com/eu/en/p/stream-deck",
+  "title": "Elgato Stream Deck Alternatives in 2026",
+  "published": "2026-12-17",
+  "description": "Elgato Stream Deck alternatives in 2026: ten stream automation, macro pad and broadcast control tools compared on price, platforms, plugins and triggers.",
+  "category": "best-stream-deck-and-stream-automation-software",
+  "intro": "The Elgato Stream Deck is a hardware control surface with 15 customizable LCD keys that trigger actions in apps and tools. Elgato sells several models in its EU store, including Mini, Classic, XL, Neo and Stream Deck +, and its Stream Deck Mobile app gives six keys for free with plugin and hotkey support. Buyers who do not want another device on the desk, or who want automation that runs without pressing a key, look at software control surfaces, on-screen panels and stream bots. The ten tools below cover those routes, with what each vendor page says about cost and platform.",
+  "why_switch": [
+    "Stream Deck is a physical device, so adding keys across several computers means buying hardware for each desk.",
+    "Stream Deck Mobile offers six keys for free, but people who want a larger on-screen pad look at desktop and browser tools.",
+    "Free and open-source automation tools can cover chat commands, alerts and OBS scene changes without hardware.",
+    "Broadcasters who already own a Stream Deck sometimes run third-party software to reach presentation switchers and video playback.",
+    "Creators on Windows, macOS and Linux may want a cross-platform macro pad instead of a hardware-only route.",
+    "Some channels need event-driven logic, such as a chat command that edits channel point rewards, rather than manual button presses."
+  ],
+  "picks": [
+    {
+      "slug": "bitfocus-companion",
+      "name": "Bitfocus Companion",
+      "site": "https://bitfocus.io/companion",
+      "best_for": "Broadcast control for Stream Deck hardware",
+      "pricing": "The Companion page opened does not show a price.",
+      "free_plan": "Unknown",
+      "note": "Companion is software that turns an Elgato Stream Deck and similar devices into professional control surfaces, so a Stream Deck owner keeps the hardware and swaps the software stack. Its reach goes past streaming: Bitfocus says it supports presentation switchers, broadcast equipment, video playback software and home automation systems. The page checked for this review does not show a price, so teams should confirm licensing with Bitfocus. It is the pick for live production desks running ATEM-style switchers or playback machines rather than a plain gaming stream.",
+      "sources": [
+        {
+          "fact": "Companion turns the Elgato Stream Deck and similar devices into professional control surfaces.",
+          "url": "https://bitfocus.io/companion"
+        },
+        {
+          "fact": "Companion supports control of presentation switchers, broadcast equipment, video playback software and home automation systems.",
+          "url": "https://bitfocus.io/companion"
+        },
+        {
+          "fact": "The Companion page opened does not show a price.",
+          "url": "https://bitfocus.io/companion"
+        }
+      ]
+    },
+    {
+      "slug": "macro-deck",
+      "name": "Macro Deck",
+      "site": "https://macro-deck.app/",
+      "best_for": "Phone or browser macro pad",
+      "pricing": "Free and open source.",
+      "free_plan": "Open source",
+      "note": "Macro Deck is a free, open-source macro pad for Windows, macOS and Linux that builds control surfaces from buttons, sliders and widgets. The part that separates it from a Stream Deck purchase is where the surface appears: Macro Deck says its controls can be operated from a phone, tablet or web browser, so a spare handset can act as the pad. Its docs site includes guides and a plugin tutorial. A streamer who wants buttons without adding a USB device should start here, though the project depends on community plugins rather than Elgato's store.",
+      "sources": [
+        {
+          "fact": "Macro Deck is the free, open-source macro pad for Windows, macOS and Linux.",
+          "url": "https://macro-deck.app/"
+        },
+        {
+          "fact": "Macro Deck control surfaces can be operated from a phone, tablet or web browser.",
+          "url": "https://macro-deck.app/"
+        },
+        {
+          "fact": "Macro Deck has documentation with guides and a plugin tutorial on its docs site.",
+          "url": "https://macro-deck.app/"
+        }
+      ]
+    },
+    {
+      "slug": "lioranboard",
+      "name": "LioranBoard",
+      "site": "https://lioranwaters.github.io/lioranboard2docs/",
+      "best_for": "Customizable OBS control layouts",
+      "pricing": "The LioranBoard 2 docs pages opened do not state a price.",
+      "free_plan": "Unknown",
+      "note": "LioranBoard 2 is a closed-source app made in GameMaker Studio 2 that its documentation describes as one of the most popular customizable OBS Stream Decks. It works with Stream Deck hardware, so it is another route for existing owners who want deeper OBS layouts, and it can be used without the deck as an on-screen control panel. The docs include a download page, a step-by-step tutorial and a migration guide from LioranBoard 1. The pages opened do not state a price. Windows users coming from an older LB1 install have the clearest upgrade path.",
+      "sources": [
+        {
+          "fact": "LioranBoard 2 is a closed source app made in GameMaker Studio 2 and described as one of the most popular customizable OBS Stream Decks.",
+          "url": "https://lioranwaters.github.io/lioranboard2docs/about"
+        },
+        {
+          "fact": "The LioranBoard 2 documentation has a download page, a step by step tutorial and a guide for migrating from LB1.",
+          "url": "https://lioranwaters.github.io/lioranboard2docs/about"
+        },
+        {
+          "fact": "The LioranBoard 2 docs pages opened do not state a price.",
+          "url": "https://lioranwaters.github.io/lioranboard2docs/about"
+        }
+      ]
+    },
+    {
+      "slug": "sammi",
+      "name": "SAMMI",
+      "site": "https://sammi.solutions/",
+      "best_for": "Free stream automation with panels",
+      "pricing": "Described by the vendor as completely free; license details are on a separate license page.",
+      "free_plan": "Free",
+      "note": "SAMMI is billed by its maker as a completely free tool to automate streams, with a free Core app and a SAMMI Panel that runs on desktop and in web browsers. Visual programming drives OBS WebSocket, Twitch and YouTube Live events, chat messages and channel point rewards, so a button press can become a multi-step routine. The documentation lists integrations including Elgato Stream Deck, Meld Studio, Mix It Up, Voicemod and Crowd Control. It fits channels that want one free tool to cover both button surfaces and event automation instead of paying for separate pieces.",
+      "sources": [
+        {
+          "fact": "The homepage calls SAMMI a completely free tool to automate your streams, with a free Core app.",
+          "url": "https://sammi.solutions/"
+        },
+        {
+          "fact": "It connects to OBS WebSocket, listens to Twitch and YouTube Live events, sends chat messages and edits channel point rewards, using visual programming.",
+          "url": "https://sammi.solutions/"
+        },
+        {
+          "fact": "The documentation lists integrations with Crowd Control, Elgato Stream Deck, Meld Studio, Mix It Up, OBS Studio, Pulsoid, Twitch, Voicemod and YouTube Live.",
+          "url": "https://sammi.solutions/docs"
+        }
+      ]
+    },
+    {
+      "slug": "streamer-bot",
+      "name": "Streamer.bot",
+      "site": "https://streamer.bot",
+      "best_for": "Event-driven Twitch and YouTube automation",
+      "pricing": "Free for everyone, portable with nothing to install.",
+      "free_plan": "Free",
+      "note": "Streamer.bot is a free Windows application that connects Twitch, YouTube, Kick, OBS Studio and Streamlabs and runs actions when something happens on stream. It is portable with nothing to install, and the homepage says it also runs on Linux through Wine. Deck features let it drive Stream Deck hardware alongside its event triggers. Compared with a Stream Deck alone, this is a logic layer: alerts, chat responses and scene changes fire from stream events, while buttons stay available for manual cues. There is no price to weigh.",
+      "sources": [
+        {
+          "fact": "Streamer.bot is a free Windows app that connects Twitch, YouTube, Kick, OBS Studio and Streamlabs.",
+          "url": "https://streamer.bot"
+        },
+        {
+          "fact": "Streamer.bot is free for everyone and portable, with nothing to install.",
+          "url": "https://streamer.bot"
+        },
+        {
+          "fact": "The homepage says Streamer.bot also runs on Linux via Wine.",
+          "url": "https://streamer.bot"
+        }
+      ]
+    },
+    {
+      "slug": "aitum",
+      "name": "Aitum",
+      "site": "https://aitum.tv/",
+      "best_for": "Stream Deck triggers with multistreaming plugin",
+      "pricing": "All for £4.99 per month with a 14-day free trial, per the homepage. The homepage also has a free Presets section.",
+      "free_plan": "Free trial",
+      "note": "Aitum is a paid automation toolkit. Its homepage says all features cost £4.99 per month with a 14-day free trial, and it offers free presets. The automation side can trigger any action on a Stream Deck, while Stream Suite is a plugin for OBS Studio 32 or newer that combines vertical and multistream plugins. That pairing suits a broadcaster who wants button automation and multistreaming from one subscription. The main trade-off against the free picks is the monthly fee and the OBS Studio 32 requirement for Stream Suite.",
+      "sources": [
+        {
+          "fact": "The Aitum homepage describes it as the best automation tool for streamers.",
+          "url": "https://aitum.tv/"
+        },
+        {
+          "fact": "The homepage describes Stream Suite as a plugin for OBS Studio 32+ that combines vertical and multistream plugins.",
+          "url": "https://aitum.tv/"
+        },
+        {
+          "fact": "The homepage says 'All for £4.99 per month' with a 14 day free trial.",
+          "url": "https://aitum.tv/"
+        },
+        {
+          "fact": "The homepage offers automation that 'Automatically trigger[s] ANY action on Stream Deck'.",
+          "url": "https://aitum.tv/"
+        }
+      ]
+    },
+    {
+      "slug": "nodecg",
+      "name": "NodeCG",
+      "site": "https://www.nodecg.dev/",
+      "best_for": "Browser-based broadcast graphics",
+      "pricing": "No pricing is shown on the opened pages.",
+      "free_plan": "Unknown",
+      "note": "NodeCG is a framework for building broadcast graphics with Node.js and a browser, where graphics are ordinary web pages and controls run in the browser too. It is compatible with OBS Studio, vMix, XSplit and CasparCG, and version 2.6.0 was shown on the home page. It is not a Stream Deck replacement for one-touch scene switching, but it is a fit for esports and event productions that need operator-controlled overlays, scoreboards or lower thirds. No pricing is shown on the pages opened. Expect to write or install bundles rather than rely on a plugin marketplace.",
+      "sources": [
+        {
+          "fact": "NodeCG is a framework for creating broadcast graphics with Node.js and a browser.",
+          "url": "https://www.nodecg.dev/"
+        },
+        {
+          "fact": "NodeCG is compatible with OBS Studio, vMix, xSplit and CasparCG.",
+          "url": "https://www.nodecg.dev/"
+        },
+        {
+          "fact": "The NodeCG home page shows version 2.6.0 and links to installation and bundle-creation docs.",
+          "url": "https://www.nodecg.dev/"
+        }
+      ]
+    },
+    {
+      "slug": "firebot",
+      "name": "Firebot",
+      "site": "https://firebot.app",
+      "best_for": "Open-source Twitch bot with effects",
+      "pricing": "Free and open source.",
+      "free_plan": "Open source",
+      "note": "Firebot is a free, open-source, all-in-one bot for Twitch with an effects system, chat moderation features and a desktop app interface. Its wiki, issue tracker and source code live on GitHub. Where the Stream Deck handles hardware buttons, Firebot covers the chat and interactive side: moderation, commands and effects that respond to channel activity. It is a narrow fit if you stream mainly to YouTube or Kick, since the vendor describes it as a Twitch bot, but Twitch channels that want open-source tooling can inspect and extend the code.",
+      "sources": [
+        {
+          "fact": "Firebot is a free, open source, all-in-one bot for Twitch.",
+          "url": "https://firebot.app"
+        },
+        {
+          "fact": "Firebot's wiki, issue tracking and source code are on GitHub.",
+          "url": "https://firebot.app"
+        },
+        {
+          "fact": "Firebot includes an effects system and several chat moderation features.",
+          "url": "https://firebot.app"
+        }
+      ]
+    },
+    {
+      "slug": "streamlabs-desktop",
+      "name": "Streamlabs Desktop",
+      "site": "https://streamlabs.com/",
+      "best_for": "Streaming app with alerts and overlays",
+      "pricing": "Plans are not recorded here because the Streamlabs Desktop product page could not be read in full; the Streamlabs pricing page states the company takes zero cut of your donations.",
+      "free_plan": "Unknown",
+      "note": "Streamlabs Desktop is the broadcasting app inside a platform that also sells alerts, overlays, tipping and merch tools for Twitch, YouTube and Facebook. For someone eyeing a Stream Deck, the relevant part is that scene control, alerts and donations sit in one account ecosystem, and the pricing page says Streamlabs takes zero cut of donations. The desktop product page is rendered with JavaScript and could not be read in full, so its plan details are not recorded here. Confirm current tiers with Streamlabs before budgeting, and note that this is a streaming app rather than a macro pad.",
+      "sources": [
+        {
+          "fact": "Streamlabs describes itself as a streaming platform for Twitch, YouTube and Facebook, offering Streamlabs Desktop, alerts, overlays, tipping and merch.",
+          "url": "https://streamlabs.com/"
+        },
+        {
+          "fact": "The Streamlabs pricing page states that the company takes zero cut of your donations.",
+          "url": "https://streamlabs.com/pricing"
+        },
+        {
+          "fact": "The Streamlabs Desktop product page on the vendor site could not be read in full because the page is rendered by JavaScript, so its plans are not recorded here.",
+          "url": "https://streamlabs.com/streamlabs-desktop/tip"
+        }
+      ]
+    },
+    {
+      "slug": "streamelements",
+      "name": "StreamElements",
+      "site": "https://streamelements.com/",
+      "best_for": "Cloud overlays, alerts and chatbot",
+      "pricing": "Pricing is not stated on the home page opened.",
+      "free_plan": "Unknown",
+      "note": "StreamElements is a cloud-based platform for Twitch, YouTube and Facebook Gaming with overlays, alerts, a chatbot, tipping and merchandise tools. Its desktop reach comes through SE.Live, a plugin for OBS Studio, and Ground Control, an all-in-one multistreaming management companion app. The home page opened for this review does not show a price. It is a fit for channels that want browser-managed alerts and chat moderation alongside their streaming setup, while people who mainly need physical buttons will still want a pad such as the Stream Deck or Macro Deck.",
+      "sources": [
+        {
+          "fact": "StreamElements lists overlays, tipping, chatbot, alerts and merchandise among its features for Twitch, YouTube and Facebook Gaming.",
+          "url": "https://streamelements.com/"
+        },
+        {
+          "fact": "SE.Live is a plugin for OBS Studio, and Ground Control is a multistreaming stream management companion app.",
+          "url": "https://streamelements.com/"
+        },
+        {
+          "fact": "The StreamElements home page opened does not show a price.",
+          "url": "https://streamelements.com/"
+        }
+      ]
+    }
+  ],
+  "how_to_pick": "Ask what the buttons and automation need to touch. If you already own Stream Deck hardware and want it to drive broadcast gear, Bitfocus Companion and LioranBoard are the software routes, while Aitum adds Stream Deck triggers to a paid bundle with multistreaming. For a pad without buying hardware, Macro Deck runs on a phone, tablet or browser, and SAMMI offers a free panel beside its event automation. Streamer.bot and Firebot are free automation and bot layers for Twitch and YouTube, NodeCG is for browser-built broadcast graphics, and Streamlabs Desktop and StreamElements bring overlays, alerts and tipping from an account. Several pages showed no price, so confirm licensing before committing.",
+  "faqs": [
+    {
+      "q": "Can I get Stream Deck buttons without buying the hardware?",
+      "a": "Yes. Macro Deck is a free, open-source macro pad for Windows, macOS and Linux whose control surfaces can be operated from a phone, tablet or web browser. SAMMI also offers a SAMMI Panel on desktop and in web browsers. Stream Deck Mobile itself gives six keys for free with plugin and hotkey support, so a phone plus a software tool is a route to buttons without a USB device."
+    },
+    {
+      "q": "Which tool lets an existing Stream Deck control broadcast equipment?",
+      "a": "Bitfocus Companion turns the Elgato Stream Deck and similar devices into professional control surfaces and supports presentation switchers, broadcast equipment, video playback software and home automation systems. The Companion page opened does not show a price. LioranBoard 2 is another option for people who mainly need OBS control with Stream Deck hardware."
+    },
+    {
+      "q": "Which alternatives are free?",
+      "a": "Macro Deck and Firebot are free and open source, SAMMI is described by its vendor as completely free with a free Core app, and Streamer.bot is free for everyone and portable. Aitum is the paid option here at £4.99 per month with a 14-day free trial. Prices for Bitfocus Companion, LioranBoard, NodeCG, Streamlabs Desktop and StreamElements were not shown on the pages opened."
+    },
+    {
+      "q": "Which tools respond to stream events instead of button presses?",
+      "a": "Event automation tools react to things that happen on stream rather than waiting for a key. Streamer.bot connects Twitch, YouTube, Kick, OBS Studio and Streamlabs and runs actions on events. SAMMI listens to Twitch and YouTube Live events, sends chat messages and edits channel point rewards. Firebot adds an effects system and chat moderation for Twitch."
+    },
+    {
+      "q": "Is there an option for esports graphics and overlays?",
+      "a": "NodeCG is a framework for creating broadcast graphics with Node.js and a browser, compatible with OBS Studio, vMix, XSplit and CasparCG. Operators control graphics from a browser, and the home page showed version 2.6.0 with links to installation and bundle-creation docs. StreamElements covers a different need, with cloud overlays, alerts and a chatbot for Twitch, YouTube and Facebook Gaming."
+    }
+  ]
+}

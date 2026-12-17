@@ -1,0 +1,493 @@
+[
+  {
+    "slug": "visual-studio",
+    "name": "Visual Studio",
+    "status": "verified",
+    "drop_reason": "",
+    "site": "https://visualstudio.microsoft.com/",
+    "company": "Microsoft",
+    "hq": "",
+    "country": "",
+    "country_code": "",
+    "what_it_is": "Visual Studio 2026 is Microsoft's IDE for .NET and C++ development, with a game development workload that supports Unity, Unreal Engine and DirectX.",
+    "platforms": "Windows (Visual Studio IDE); Visual Studio Code is also listed by Microsoft for macOS and Linux",
+    "pricing": "Visual Studio Community and Visual Studio Code are free downloads; the pricing page lists Visual Studio Professional at $45 per user per month and Enterprise at $250 per user per month on monthly terms.",
+    "pricing_model": "Free Community edition; paid Professional and Enterprise subscriptions",
+    "free_plan": "Free plan",
+    "key_features": [
+      "IntelliSense code completion",
+      "Integrated debugger with C++ Dynamic Debugging",
+      "Unity and Unreal Engine support",
+      "DirectX graphics debugging",
+      "Built-in Git and CI/CD",
+      ".NET 11 and C# 15 support"
+    ],
+    "notable": [
+      "Visual Studio 2026 is the release named on Microsoft's site",
+      "C++ Dynamic Debugging works with Unreal Engine, IncrediBuild, FastBuild and Xbox GDK",
+      "Professional and Enterprise monthly plans cost $45 and $250 per user per month"
+    ],
+    "logo_hint": "",
+    "facts": [
+      {
+        "fact": "Microsoft's game development page says Visual Studio is used to write and debug games with support for Unity, Unreal Engine and DirectX.",
+        "url": "https://visualstudio.microsoft.com/vs/features/game-development/"
+      },
+      {
+        "fact": "The same page says C++ Dynamic Debugging lets developers step through optimized builds and is supported by Unreal Engine, IncrediBuild, FastBuild and Xbox GDK.",
+        "url": "https://visualstudio.microsoft.com/vs/features/game-development/"
+      },
+      {
+        "fact": "Microsoft's Visual Studio pricing page lists the Community edition as a free download and shows Visual Studio Professional at $45 per user per month and Enterprise at $250 per user per month on monthly terms.",
+        "url": "https://visualstudio.microsoft.com/vs/pricing/"
+      },
+      {
+        "fact": "Visual Studio's homepage names Visual Studio 2026 and describes features including IntelliSense, integrated testing, Git and CI/CD, .NET 11 and C# 15.",
+        "url": "https://visualstudio.microsoft.com/"
+      }
+    ]
+  },
+  {
+    "slug": "visual-studio-code",
+    "name": "Visual Studio Code",
+    "status": "verified",
+    "drop_reason": "",
+    "site": "https://code.visualstudio.com/",
+    "company": "Microsoft",
+    "hq": "",
+    "country": "",
+    "country_code": "",
+    "what_it_is": "Visual Studio Code is a free standalone source code editor from Microsoft that runs on Windows, macOS and Linux and gains language support through extensions.",
+    "platforms": "Windows, macOS and Linux",
+    "pricing": "Microsoft's Visual Studio pricing page lists Visual Studio Code as a free download.",
+    "pricing_model": "Free editor",
+    "free_plan": "Free",
+    "key_features": [
+      "JavaScript, TypeScript, HTML and CSS support out of the box",
+      "Language extensions for Python, Java, C++ and more",
+      "Integrated debuggers and precise navigation",
+      "Visual Studio Marketplace extensions",
+      "Agents window with a choice of models",
+      "VS Code Insiders preview builds"
+    ],
+    "notable": [
+      "Runs on Windows, macOS and Linux",
+      "Supports models from Anthropic, OpenAI, Google, Microsoft and open-weight providers, or bring your own key",
+      "Thousands of extensions in the Visual Studio Marketplace"
+    ],
+    "logo_hint": "",
+    "facts": [
+      {
+        "fact": "Microsoft's Visual Studio pricing page describes Visual Studio Code as a standalone source code editor that runs on Windows, macOS and Linux and lists it as a free download.",
+        "url": "https://visualstudio.microsoft.com/vs/pricing/"
+      },
+      {
+        "fact": "VS Code's homepage says it supports JavaScript, TypeScript, HTML and CSS out of the box, and that language extensions add IntelliSense, linting and debugging for Python, Java, C++ and many more.",
+        "url": "https://code.visualstudio.com/"
+      },
+      {
+        "fact": "VS Code's homepage says users can browse thousands of extensions in the Visual Studio Marketplace to add themes, tools and integrations.",
+        "url": "https://code.visualstudio.com/"
+      },
+      {
+        "fact": "VS Code's homepage says users can choose models from Anthropic, OpenAI, Google, Microsoft and open-weight providers, or bring their own key.",
+        "url": "https://code.visualstudio.com/"
+      }
+    ]
+  },
+  {
+    "slug": "jetbrains-rider",
+    "name": "JetBrains Rider",
+    "status": "verified",
+    "drop_reason": "",
+    "site": "https://www.jetbrains.com/rider/",
+    "company": "JetBrains",
+    "hq": "",
+    "country": "",
+    "country_code": "",
+    "what_it_is": "JetBrains Rider is a cross-platform IDE for .NET development with dedicated tooling for Unity, Unreal Engine and Godot game projects.",
+    "platforms": "Windows, macOS and Linux",
+    "pricing": "JetBrains lists Rider as free for non-commercial use; the buy page text fetched did not show plan prices.",
+    "pricing_model": "Free for non-commercial use; commercial licensing from JetBrains",
+    "free_plan": "Free for non-commercial use",
+    "key_features": [
+      "Unity, Unreal Engine and Godot support",
+      "Engine code, shader and build pipeline debugging",
+      "ReSharper code inspections and refactoring",
+      "Cross-platform .NET development",
+      "Integrated agents with JetBrains air",
+      "C#, F#, VB.NET, JavaScript and TypeScript support"
+    ],
+    "notable": [
+      "Free for non-commercial use",
+      "Runs on Windows, macOS and Linux",
+      "Built on the IntelliJ platform with ReSharper analysis"
+    ],
+    "logo_hint": "",
+    "facts": [
+      {
+        "fact": "Rider's homepage calls it the cross-platform .NET and game development IDE from JetBrains and says it is free for non-commercial use.",
+        "url": "https://www.jetbrains.com/rider/"
+      },
+      {
+        "fact": "The Rider homepage says it provides professional support for Unity, Unreal Engine, Godot and custom engines and lets developers work across engine code, generated code, shaders, build pipelines and debugging in one IDE.",
+        "url": "https://www.jetbrains.com/rider/"
+      },
+      {
+        "fact": "Rider's features page says it supports applications that target Mono, such as Unity and Xamarin, and brings ReSharper navigation, refactoring, code inspections and quick-fixes to the IntelliJ platform.",
+        "url": "https://www.jetbrains.com/rider/features/"
+      },
+      {
+        "fact": "Rider's homepage says the same IDE runs on Windows, macOS and Linux.",
+        "url": "https://www.jetbrains.com/rider/"
+      }
+    ]
+  },
+  {
+    "slug": "sublime-text",
+    "name": "Sublime Text",
+    "status": "verified",
+    "drop_reason": "",
+    "site": "https://www.sublimetext.com/",
+    "company": "Sublime HQ Pty Ltd",
+    "hq": "",
+    "country": "Australia",
+    "country_code": "",
+    "what_it_is": "Sublime Text is a cross-platform text and source code editor for Windows, Mac and Linux, currently at Sublime Text 4 build 4215.",
+    "platforms": "Windows, Mac and Linux",
+    "pricing": "Sublime Text can be evaluated for free, and continued use requires a license: a personal license costs $99 USD as a once-off purchase with 3 years of updates, while business licenses cost $65 per seat per year for the first 10 seats.",
+    "pricing_model": "One-time personal license; annual per-seat business subscription",
+    "free_plan": "Free trial",
+    "key_features": [
+      "GPU rendering on Linux, Mac and Windows",
+      "Tab Multi-Select split panes",
+      "Goto Anything and Goto Definition",
+      "Multiple selections for renaming",
+      "Apple Silicon and Linux ARM64 builds",
+      "Context-aware auto complete"
+    ],
+    "notable": [
+      "Sublime Text 4 (Build 4215) is the version named on the site",
+      "Personal license includes 3 years of updates and covers all your computers",
+      "Issued by Sublime HQ Pty Ltd in Sydney, Australia"
+    ],
+    "logo_hint": "",
+    "facts": [
+      {
+        "fact": "Sublime Text's homepage names Sublime Text 4 (Build 4215) with downloads for Windows, Mac and Linux.",
+        "url": "https://www.sublimetext.com/"
+      },
+      {
+        "fact": "The Sublime Text buy page says the editor may be downloaded and evaluated for free, but a license must be purchased for continued use.",
+        "url": "https://www.sublimetext.com/buy"
+      },
+      {
+        "fact": "The buy page lists a personal license at $99 USD as a once-off purchase that comes with 3 years of updates and works on all your computers and operating systems.",
+        "url": "https://www.sublimetext.com/buy"
+      },
+      {
+        "fact": "The buy page lists business licenses at $65 per seat per year for the first 10 seats, $60 for seats 11 to 25, $55 for seats 26 to 50 and $50 for any further seats, issued by Sublime HQ Pty Ltd in Sydney, Australia.",
+        "url": "https://www.sublimetext.com/buy"
+      },
+      {
+        "fact": "Sublime Text's homepage says version 4 adds GPU rendering on Linux, Mac and Windows, native Apple Silicon support and Linux ARM64 builds.",
+        "url": "https://www.sublimetext.com/"
+      }
+    ]
+  },
+  {
+    "slug": "neovim",
+    "name": "Neovim",
+    "status": "verified",
+    "drop_reason": "",
+    "site": "https://neovim.io/",
+    "company": "Neovim contributors",
+    "hq": "",
+    "country": "",
+    "country_code": "",
+    "what_it_is": "Neovim is a Vim-based text editor focused on extensibility, with Lua configuration, built-in LSP and Tree-sitter parsing.",
+    "platforms": "One build type and one command across systems, mouse support and a built-in :terminal",
+    "pricing": "Neovim is licensed under the terms of the Apache 2.0 license, with parts contributed under the Vim license.",
+    "pricing_model": "Free and open source (Apache 2.0)",
+    "free_plan": "Open source",
+    "key_features": [
+      "Lua plugin configuration in init.lua",
+      "Tree-sitter parsing for syntax highlighting",
+      "Built-in LSP for semantic inspection",
+      "Multicursor command replay",
+      "RPC and remote embedding",
+      "Drop-in compatibility with Vim"
+    ],
+    "notable": [
+      "Current stable release is 0.13",
+      "Licensed under Apache 2.0 except parts under the Vim license",
+      "Includes :Tutor for new users"
+    ],
+    "logo_hint": "",
+    "facts": [
+      {
+        "fact": "Neovim's homepage describes it as a hyperextensible Vim-based text editor with Lua plugins and a configuration that lives in init.lua.",
+        "url": "https://neovim.io/"
+      },
+      {
+        "fact": "Neovim's homepage lists Tree-sitter parsing for syntax highlighting and text objects, an LSP for semantic code inspection and refactoring, and multicursor command replay.",
+        "url": "https://neovim.io/"
+      },
+      {
+        "fact": "Neovim's homepage FAQ says the current stable release version is 0.13, and that the editing model is drop-in compatible with Vim and Vimscript v1.",
+        "url": "https://neovim.io/"
+      },
+      {
+        "fact": "Neovim's license file says Neovim is licensed under the terms of the Apache 2.0 license, except for parts contributed under the Vim license.",
+        "url": "https://raw.githubusercontent.com/neovim/neovim/master/LICENSE.txt"
+      }
+    ]
+  },
+  {
+    "slug": "zed",
+    "name": "Zed",
+    "status": "verified",
+    "drop_reason": "",
+    "site": "https://zed.dev/",
+    "company": "Zed Industries",
+    "hq": "",
+    "country": "",
+    "country_code": "",
+    "what_it_is": "Zed is an open source code editor from Zed Industries that builds on a Rust core and combines editing with multiplayer collaboration and AI agents.",
+    "platforms": "macOS (Apple Silicon, version 12.0 or later), Windows Intel/AMD and Linux",
+    "pricing": "Zed's pricing page lists a Personal plan at $0 forever, Pro at $10 per month with $5 of tokens included, and Business at $30 per seat per month.",
+    "pricing_model": "Free personal plan; paid Pro and Business plans",
+    "free_plan": "Free plan",
+    "key_features": [
+      "Open source editor",
+      "Multiplayer collaboration",
+      "Personal plan with your own API keys or external agents",
+      "Pro plan with hosted AI models and unlimited edit predictions",
+      "Business controls for AI policies and role-based access",
+      "Weekly releases"
+    ],
+    "notable": [
+      "Personal plan is free forever",
+      "Pro costs $10 per month and includes $5 of tokens",
+      "Version 1.33.0 dated December 16, 2026 on the download page"
+    ],
+    "logo_hint": "",
+    "facts": [
+      {
+        "fact": "Zed's homepage says Zed is open source, was established in 2021 and describes it as the world's fastest IDE.",
+        "url": "https://zed.dev/"
+      },
+      {
+        "fact": "Zed's pricing page lists a Personal plan at $0 forever, a Pro plan at $10 per month with $5 of tokens included, and a Business plan at $30 per seat per month.",
+        "url": "https://zed.dev/pricing"
+      },
+      {
+        "fact": "The Zed pricing page says all options include multiplayer collaboration and weekly releases, and the Business plan adds org-wide AI model policies, data governance controls and role-based access controls.",
+        "url": "https://zed.dev/pricing"
+      },
+      {
+        "fact": "Zed's download page lists version 1.33.0 dated December 16, 2026, with downloads for macOS Apple Silicon, Windows Intel/AMD and Linux.",
+        "url": "https://zed.dev/download"
+      },
+      {
+        "fact": "Zed's pricing FAQ says the Personal plan is free forever for use with your own API keys or external agents such as Claude Agent and Codex CLI.",
+        "url": "https://zed.dev/pricing"
+      }
+    ]
+  },
+  {
+    "slug": "xcode",
+    "name": "Xcode",
+    "status": "verified",
+    "drop_reason": "",
+    "site": "https://developer.apple.com/xcode/",
+    "company": "Apple",
+    "hq": "",
+    "country": "",
+    "country_code": "",
+    "what_it_is": "Xcode is Apple's IDE for developing, testing and distributing apps and games for Apple platforms, with simulators, debugging tools and coding agents.",
+    "platforms": "Mac (macOS); Device Hub tests on physical devices and simulators from your Mac",
+    "pricing": "Xcode is a free download from Apple; the Apple Developer Program, used to distribute on the App Store, costs 99 USD per membership year according to Apple's enrollment page.",
+    "pricing_model": "Free IDE; paid Apple Developer Program for distribution",
+    "free_plan": "Free",
+    "key_features": [
+      "Coding agents powered by the model of your choice",
+      "Xcode Previews for SwiftUI, UIKit and AppKit views",
+      "Simulators for Apple devices",
+      "Device Hub for device and simulator testing",
+      "Performance and debugging tools",
+      "Localization tools"
+    ],
+    "notable": [
+      "What's new in Xcode 27 covers coding agents, Device Hub and localization",
+      "Supports agents through the Agent Client Protocol and MCP",
+      "Apple Developer Program is 99 USD per membership year"
+    ],
+    "logo_hint": "",
+    "facts": [
+      {
+        "fact": "Apple's Xcode page says Xcode offers the tools to develop, test and distribute apps for Apple platforms, including coding agents, profiling and debugging tools and simulators for Apple devices.",
+        "url": "https://developer.apple.com/xcode/"
+      },
+      {
+        "fact": "The Xcode page's What's new in Xcode 27 section describes coding agents in Xcode powered by the model of your choice, Device Hub and updates to performance, testing and localization tools.",
+        "url": "https://developer.apple.com/xcode/"
+      },
+      {
+        "fact": "The Xcode page says Xcode supports any agent compatible with the Agent Client Protocol and can be extended with skills and tools using the Model Context Protocol.",
+        "url": "https://developer.apple.com/xcode/"
+      },
+      {
+        "fact": "Apple's enrollment page says the Apple Developer Program is 99 USD per membership year.",
+        "url": "https://developer.apple.com/programs/enroll/"
+      },
+      {
+        "fact": "Apple's Xcode Previews section says developers can add previews to SwiftUI, UIKit and AppKit views with the preview macro and see live or interactive previews on a device or simulator.",
+        "url": "https://developer.apple.com/xcode/"
+      }
+    ]
+  },
+  {
+    "slug": "eclipse-ide",
+    "name": "Eclipse IDE",
+    "status": "verified",
+    "drop_reason": "",
+    "site": "https://eclipseide.org/",
+    "company": "Eclipse Foundation",
+    "hq": "",
+    "country": "",
+    "country_code": "",
+    "what_it_is": "Eclipse IDE is a free and open source integrated development environment from the Eclipse Foundation, released under the Eclipse Public License 2.0.",
+    "platforms": "Desktop IDE with a download labelled 2026-12",
+    "pricing": "Eclipse IDE is free and open source, released under the terms of the Eclipse Public License 2.0.",
+    "pricing_model": "Free and open source (EPL 2.0)",
+    "free_plan": "Open source",
+    "key_features": [
+      "Support for Java 27 in the latest release",
+      "Java refactoring and JUnit tooling",
+      "Marketplace of platform plugins",
+      "Theme customization and dark theme support",
+      "Plug-in development tooling",
+      "Console view with Find and Replace"
+    ],
+    "notable": [
+      "Released under the Eclipse Public License 2.0",
+      "Latest release is labelled 2026-12",
+      "Plugins available through the Eclipse Marketplace"
+    ],
+    "logo_hint": "",
+    "facts": [
+      {
+        "fact": "The Eclipse IDE site describes the project as open, industry-backed and community driven, with a current download labelled 2026-12.",
+        "url": "https://eclipseide.org/"
+      },
+      {
+        "fact": "The Eclipse IDE site says it is free and open source, released under the terms of the Eclipse Public License 2.0.",
+        "url": "https://eclipseide.org/"
+      },
+      {
+        "fact": "The Eclipse IDE site says the latest release supports Java 27 and provides Java development tooling for refactoring record signatures and syntax colouring for fenced Java Markdown.",
+        "url": "https://eclipseide.org/"
+      },
+      {
+        "fact": "The Eclipse IDE site says it features a large variety of platform plugins available through the marketplace that ease adding new functionality.",
+        "url": "https://eclipseide.org/"
+      }
+    ]
+  },
+  {
+    "slug": "notepad-plus-plus",
+    "name": "Notepad++",
+    "status": "verified",
+    "drop_reason": "",
+    "site": "https://notepad-plus-plus.org/",
+    "company": "Notepad++ project",
+    "hq": "",
+    "country": "",
+    "country_code": "",
+    "what_it_is": "Notepad++ is a free source code editor and Notepad replacement for Microsoft Windows that supports several programming languages and is based on the Scintilla editing component.",
+    "platforms": "Microsoft Windows",
+    "pricing": "Notepad++ is free software, and its use is governed by the GNU General Public License.",
+    "pricing_model": "Free and open source (GNU GPL)",
+    "free_plan": "Open source",
+    "key_features": [
+      "Source code editing for several programming languages",
+      "Notepad replacement on Windows",
+      "Built on the Scintilla editing component",
+      "Written in C++ with pure Win32 API and STL",
+      "Dark theme"
+    ],
+    "notable": [
+      "Current version listed as 8.9.9.1",
+      "Governed by the GNU General Public License",
+      "Runs in the MS Windows environment"
+    ],
+    "logo_hint": "",
+    "facts": [
+      {
+        "fact": "Notepad++'s homepage lists version 8.9.9.1 as the current version.",
+        "url": "https://notepad-plus-plus.org/"
+      },
+      {
+        "fact": "The Notepad++ homepage describes it as a free source code editor and Notepad replacement that supports several programming languages and runs in the MS Windows environment under the GNU General Public License.",
+        "url": "https://notepad-plus-plus.org/"
+      },
+      {
+        "fact": "The Notepad++ homepage says it is based on the Scintilla editing component, is written in C++ and uses pure Win32 API and STL.",
+        "url": "https://notepad-plus-plus.org/"
+      },
+      {
+        "fact": "The Notepad++ homepage shows a dark theme option.",
+        "url": "https://notepad-plus-plus.org/"
+      }
+    ]
+  },
+  {
+    "slug": "jetbrains-clion",
+    "name": "JetBrains CLion",
+    "status": "verified",
+    "drop_reason": "",
+    "site": "https://www.jetbrains.com/clion/",
+    "company": "JetBrains",
+    "hq": "",
+    "country": "",
+    "country_code": "",
+    "what_it_is": "JetBrains CLion is an IDE for professional C and C++ development on Windows, Linux and macOS, with debugging, unit testing and remote development in the core workflow.",
+    "platforms": "Windows, Linux and macOS",
+    "pricing": "JetBrains lists CLion as free for non-commercial use; the buy page text fetched did not show plan prices.",
+    "pricing_model": "Free for non-commercial use; commercial licensing from JetBrains",
+    "free_plan": "Free for non-commercial use",
+    "key_features": [
+      "C and C++ code intelligence and analysis",
+      "Debugging with GDB, LLDB and DAP",
+      "Unit testing in the core workflow",
+      "Remote development",
+      "Compilers and build systems you already use",
+      "Agents with jetbrains air"
+    ],
+    "notable": [
+      "Free for non-commercial use",
+      "Runs on Windows, Linux and macOS",
+      "Debugger supports GDB, LLDB and debuggers connected through DAP"
+    ],
+    "logo_hint": "",
+    "facts": [
+      {
+        "fact": "CLion's homepage calls it the IDE for professional C and C++ development and says it is free for non-commercial use.",
+        "url": "https://www.jetbrains.com/clion/"
+      },
+      {
+        "fact": "CLion's homepage says it is built for C and C++ development with the compilers and build system you already use on Windows, Linux and macOS, including remote development and unit testing as part of the core workflow.",
+        "url": "https://www.jetbrains.com/clion/"
+      },
+      {
+        "fact": "CLion's homepage says agents can step into the debugger, GDB, LLDB or a debugger connected through DAP, to collect stack traces and variable values.",
+        "url": "https://www.jetbrains.com/clion/"
+      },
+      {
+        "fact": "CLion's homepage says it covers embedded systems, firmware and custom build targets with cross-compilation.",
+        "url": "https://www.jetbrains.com/clion/"
+      }
+    ]
+  }
+]

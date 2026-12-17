@@ -1,0 +1,603 @@
+{
+  "slug": "best-game-asset-marketplaces",
+  "name": "Game asset marketplaces",
+  "title": "Best Game Asset Marketplaces in 2026",
+  "group": "Game development",
+  "hub": "games",
+  "published": "2026-12-17",
+  "reviewed": "2026-12-17",
+  "summary_line": "Game asset marketplaces sell and give away 3D models, 2D sprites, textures, audio and templates that indie and mid-size studios drop into projects.",
+  "definition": "Game asset marketplaces are online stores and libraries where artists and studios publish 3D models, 2D art, UI kits, sound effects, music, templates and tools, and developers license or download them for commercial or hobby projects. Some run on free public-domain or CC0 terms, others sell per asset or by subscription, and several tie closely to one engine such as Unity, Unreal Engine or Godot.",
+  "intro": "An indie or mid-size studio rarely has artists for every asset a build needs, so the practical question is where to license a character pack, a UI kit, a set of textures or a sound bed without breaking the budget or the legal file. This ranking was compiled by reading vendor homepages, pricing pages, subscription pages, licence pages and FAQs opened in December 2026, then comparing published catalog sizes, licence terms, delivery methods and prices. Vendor figures are attributed as such, and no hands-on benchmark scores are included. The order favors a Unity-first studio with the deepest in-editor catalog, then a tool-agnostic marketplace for mixed engine teams, then a subscription model for 3D-heavy work, leaving room later for free CC0 libraries, Blender specialists and community storefronts.",
+  "criteria": [
+    {
+      "heading": "Engine and pipeline fit",
+      "text": "Where an asset lands matters as much as what it costs. Unity Asset Store installs prefabs from the Editor, Fab ships channels for Unreal Engine, UEFN and Unity and integrations inside Unreal Engine 5.3 and later, and Synty Store prepares packs for Unity, Unreal Engine and Godot. Blender houses such as Blendkit and Superhive plug into Blender itself, while CGTrader, Sketchfab, GameDev Market and Cubebrush deliver general model files. Pick the store that matches the software your team opens every morning."
+    },
+    {
+      "heading": "Licence terms for a commercial release",
+      "text": "Read the licence before a pack reaches a build. Poly Haven publishes everything under CC0 and needs no credit, Quaternius uses CC0 or its own QAL, which permits commercial use without attribution but forbids reselling the assets, and Fab mixes Standard licences with Creative Commons Attribution items that must stay free. CGTrader says downloaded models stay licensed after a subscription ends and forbids reselling the original files. Several stores also publish DRM caveats or restriction lists that are worth checking against your target platforms."
+    },
+    {
+      "heading": "Buying single assets, subscribing or using free tiers",
+      "text": "Payment models range widely. CGTrader charges $9.99 per month for Essentials and $34.99 for Premium, Blendkit charges $9.90 for its Full plan. Budget-conscious teams can live on Poly Haven, Quaternius or the free sections of Unity Asset Store, GameDev Market, Cubebrush and Fab. Synty Store splits one-time purchases with perpetual rights from its SyntyPass subscription, and GameDev Market prices single assets from about $6.00."
+    },
+    {
+      "heading": "Catalog size, quality signals and specialized art",
+      "text": "Compare what each vendor publishes about its own library. Fab calls itself the largest repository of Unreal Engine content, CGTrader counts 1.7M+ models, Sketchfab cites 8M+ models and 25M+ users, Superhive lists 77,440 Blender items, Cubebrush counts 189,299 products, Blendkit reports 156,700 assets and GameDev Market counts 36,000+. Specialization matters too: Synty Store offers one consistent low-poly style, Poly Haven focuses on lighting and surfaces, and Cubebrush excludes AI-generated content."
+    }
+  ],
+  "market_notes": [
+    "Of the twelve marketplaces ranked, nearly all publish concrete figures or entry prices on the pages opened. CGTrader lists subscriptions at $9.99 or $34.99 per month, Sketchfab prices pro at $15 and premium at $79 per seat per month billed yearly, and Blendkit charges $9.90 for Full and $29 per seat for Business. Superhive, Cubebrush, Synty Store, GameDev Market and Unity Asset Store show individual product prices, in US dollars or euros. Poly Haven, Quaternius and itch.io were opened around free access, and Fab states that Creative Commons Attribution assets are always free.",
+    "The list splits between engine-tied stores and open marketplaces. Unity Asset Store serves only Unity projects, Fab reaches Unreal Engine, UEFN and Unity from one account, and Synty Store delivers packs for three engines. Blender users get dedicated homes in Superhive and Blendkit, while CGTrader and Cubebrush cover general 3D and digital art. Ownership spans independent firms such as GameDev Network Limited in Liverpool and Cubebrush in California, Autotroph behind Superhive, KitBash behind Sketchfab and Poly Haven in South Africa, so contracts and support channels differ."
+  ],
+  "how_to_choose": [
+    {
+      "title": "Confirm the licence allows your release plan",
+      "text": "Before downloading, decide whether the project needs no-attribution terms, a royalty-free invoice or perpetual rights. Poly Haven assets are CC0 and need nothing, Quaternius assets allow commercial releases but bar resale as assets, Fab CC-BY items require credit, and CGTrader downloads cannot be redistributed as original files. Save the licence page and the order receipt with the project, then check any DRM or platform restrictions noted by the vendor."
+    },
+    {
+      "title": "Match the store to the software and delivery you use",
+      "text": "If the build runs in Unity, the Asset Store install view saves import work. Unreal Engine or mixed engine teams should look at Fab first, and Synty Store packs ship configured for Unity, Unreal Engine and Godot. When your art team lives in Blender, Blendkit brings search into the viewport and Superhive covers add-ons, render setups and training, while CGTrader and Sketchfab serve raw model files and previews."
+    },
+    {
+      "title": "Weigh subscriptions against one-off purchases",
+      "text": "Subscriptions pay off when a team downloads every month: CGTrader Essentials gives 25 downloads or AI generations from 840K+ models, Premium raises that to 100 AI generations from 1.7M+ models, and Blendkit Full opens 85,433 models for $9.90 monthly. For a single coherent look, a Synty one-time pack keeps perpetual rights. Free libraries such as Poly Haven and Quaternius cover lighting, terrain and prototypes at zero cost."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the best game asset marketplace in 2026?",
+      "a": "Unity Asset Store ranks first for Unity studios because assets install from the Editor and cover 3D, 2D, audio, tools, VFX and templates. Fab is better for Unreal Engine, UEFN or mixed engine teams, and CGTrader suits studios that download many 3D models each month through a subscription that mixes downloads with AI generations."
+    },
+    {
+      "q": "Which game asset marketplace should Unreal Engine teams use?",
+      "a": "Fab is the natural start. Its about page says it hosts the largest repository of content designed for Unreal Engine, with channels for Unreal Engine, UEFN and MetaHuman and integrations built into Unreal Engine 5.3 and later. Synty Store also ships its packs for Unreal Engine, while Unity Asset Store stays tied to Unity projects."
+    },
+    {
+      "q": "Are free game assets safe to use in commercial games?",
+      "a": "It depends on the licence shown on each listing. Poly Haven assets are CC0 and may be used commercially without credit. Quaternius uses CC0 or its QAL, which permits commercial, educational and personal use without attribution but bans reselling the assets themselves. Fab Creative Commons Attribution items are free but require credit, and free catalogs on Unity Asset Store, GameDev Market and Cubebrush each carry their own terms."
+    },
+    {
+      "q": "How does the CGTrader subscription work?",
+      "a": "Essentials costs $9.99 monthly or $99.99 yearly and includes 25 downloads or up to 25 AI generations a month from 840K+ models. Premium costs $34.99 monthly or $349.99 yearly and covers 1.7M+ models with 25 downloads or up to 100 AI generations. Downloads remain licensed after cancellation, but new downloads need an active plan."
+    },
+    {
+      "q": "Can I resell assets I bought from these marketplaces?",
+      "a": "Usually not as assets. CGTrader's royalty-free licence lets buyers use models in projects but forbids reselling or redistributing the original files, and Quaternius's QAL also bars repackaging assets as standalone products. Fab Standard licences depend on publisher terms. To sell your own work, Cubebrush and Superhive host creator storefronts, with Cubebrush charging a 5% fee on direct sales."
+    },
+    {
+      "q": "What is the difference between Sketchfab and Fab?",
+      "a": "Sketchfab is a publishing, viewing and embedding platform with a 3D viewer, AR preview, annotations and an API, citing 8M+ models and 25M+ registered users. Its homepage now sends buyers and sellers to Fab. Fab is the marketplace side, run around Epic Games tools, with Unreal Engine and Unity channels and free Creative Commons Attribution content."
+    },
+    {
+      "q": "Which marketplace works best for a Blender-based studio?",
+      "a": "Blendkit embeds its asset library in Blender, with a free plan listing 24,241 models and a $9.90 Full plan, plus add-ons for Godot, Rhino, Maya and Unreal. Superhive, formerly Blender Market, lists 77,440 Blender models, shaders, add-ons and training from independent creators. Poly Haven also offers a Blender add-on for CC0 HDRIs and textures."
+    }
+  ],
+  "related": [
+    "best-game-art-and-animation-software",
+    "best-3d-modeling-and-texturing-software-for-games",
+    "best-ugc-and-modding-platforms",
+    "best-game-publishing-platforms",
+    "best-no-code-game-makers"
+  ],
+  "tools": [
+    {
+      "slug": "unity-asset-store",
+      "name": "Unity Asset Store",
+      "site": "https://assetstore.unity.com/",
+      "company": "Unity Technologies",
+      "country": "",
+      "tagline": "In-editor asset marketplace for Unity projects",
+      "best_for": "Unity teams buying editor-ready packs",
+      "pricing": "Free and paid assets with prices listed in US dollars; the homepage states that all prices are exclusive of tax.",
+      "pricing_model": "Free and paid assets",
+      "free_plan": "Free",
+      "platforms": "Unity Editor (Asset Library install view); web catalog",
+      "features": [
+        "3D assets",
+        "2D assets",
+        "Audio",
+        "Tools",
+        "VFX",
+        "Templates"
+      ],
+      "summary": "Unity Asset Store places first for Unity studios because assets install from inside the Editor and span 3D, 2D, audio, tools, VFX and templates.",
+      "verdict": "The Asset Store earns the top position for Unity teams because its catalog opens on 3D, 2D, Audio, Tools, VFX and Templates and the Install view in the Editor pulls prefabs from a personal Asset Library straight into a scene. Prices appear in US dollars and the site states they exclude tax, while the publisher section covers Sell Assets, Submission Guidelines and Asset Store Tools. Unity points to Hollow Knight, Despelote, Blue Prince and The Wrath of Riffson as games built with store assets, and visits to Hire an Artist connect teams with custom work.",
+      "weaknesses": "Everything here assumes a Unity project, so the catalog is closed to Unreal Engine or Godot teams. Listed prices exclude tax, discounts rotate constantly, and the homepage opened shows no single subscription covering the whole store.",
+      "wrong_for": "Studios shipping in Unreal Engine or Godot, or film teams that just want raw 3D files; Fab, CGTrader or Synty Store cover those pipelines.",
+      "sources": [
+        {
+          "fact": "The Unity Asset Store homepage lists 3D, 2D, Audio, Tools, VFX, Templates and SDKs as asset categories.",
+          "url": "https://assetstore.unity.com/"
+        },
+        {
+          "fact": "The Asset Store homepage describes an Install view in the Editor where prefabs from an Asset Library can be dragged directly into a scene.",
+          "url": "https://assetstore.unity.com/"
+        },
+        {
+          "fact": "The Unity Asset Store homepage shows prices in US dollars and states that all prices are exclusive of tax.",
+          "url": "https://assetstore.unity.com/"
+        },
+        {
+          "fact": "The Asset Store homepage links to Sell Assets, Submission Guidelines and Publisher Resources for vendors.",
+          "url": "https://assetstore.unity.com/"
+        }
+      ]
+    },
+    {
+      "slug": "fab",
+      "name": "Fab",
+      "site": "https://www.fab.com/",
+      "company": "Epic Games",
+      "country": "",
+      "tagline": "Tool-agnostic marketplace with Unreal and Unity channels",
+      "best_for": "Unreal Engine and mixed-engine studios",
+      "pricing": "Free and for-purchase content; Standard licenses let publishers set separate Personal and Professional prices, and Creative Commons Attribution assets are always free.",
+      "pricing_model": "Free and paid assets",
+      "free_plan": "Free",
+      "platforms": "Web browser, Epic Games Launcher, Unreal Engine 5.3 and later, UEFN",
+      "features": [
+        "Unreal Engine content",
+        "Unity packages",
+        "3D models and materials",
+        "Audio and VFX",
+        "Game templates and plugins",
+        "3D viewer with Inspector"
+      ],
+      "summary": "Fab ranks second for its open, tool-agnostic catalog with Standard and Creative Commons Attribution licenses and channels for Unreal Engine, Unity, UEFN and MetaHuman.",
+      "verdict": "Fab is the pick for studios that mix engines. Its about page calls it open and tool-agnostic and lists channels for Unity, Unreal Engine, UEFN and MetaHuman, with editor integrations built into Unreal Engine 5.3 and later plus UEFN. Assets arrive as FBX, glTF or USDZ or through direct support for 3ds Max, Maya, Blender and Cinema 4D. Publishers can create an interactive 3D preview with an Inspector for roughness, normals and UVs. Standard licenses carry separate Personal and Professional prices, and Creative Commons Attribution content is always free.",
+      "weaknesses": "Publisher-set Personal and Professional pricing means two buyers can see different totals for the same asset, and tracking CC-BY credit obligations adds admin work. The license mix also varies from listing to listing, so each purchase needs a read.",
+      "wrong_for": "Teams that want a one-click Blender add-on library or a flat monthly download allowance; Blendkit or CGTrader match those budgets.",
+      "sources": [
+        {
+          "fact": "Fab's about page describes it as an open, tool-agnostic marketplace for digital assets with free and for-purchase content made by creators.",
+          "url": "https://www.fab.com/about"
+        },
+        {
+          "fact": "Fab offers Standard and Creative Commons Attribution licensing, and assets under the latter are always free.",
+          "url": "https://www.fab.com/about"
+        },
+        {
+          "fact": "For Standard licenses, publishers can set different pricing for Personal and Professional buyers, according to the Fab about page.",
+          "url": "https://www.fab.com/about"
+        },
+        {
+          "fact": "Fab supports universal formats such as FBX, glTF and USDZ and has integrations built into Unreal Engine 5.3 and later and UEFN.",
+          "url": "https://www.fab.com/about"
+        }
+      ]
+    },
+    {
+      "slug": "cgtrader",
+      "name": "CGTrader",
+      "site": "https://www.cgtrader.com/",
+      "company": "",
+      "country": "",
+      "tagline": "3D model marketplace with subscriptions and AI generation",
+      "best_for": "Teams downloading 3D models monthly",
+      "pricing": "Essentials costs $9.99 per month or $99.99 per year for 840K+ models and 25 downloads or AI generations a month; Premium costs $34.99 per month or $349.99 per year for 1.7M+ models and 25 downloads or up to 100 AI generations.",
+      "pricing_model": "Subscription plus per-asset purchases",
+      "free_plan": "Free",
+      "platforms": "Web marketplace",
+      "features": [
+        "1.7M+ models",
+        "Subscription downloads",
+        "CGTrader AI text to 3D and image to 3D",
+        "Royalty-free license",
+        "3D printing models",
+        "Scripts and plugins"
+      ],
+      "summary": "CGTrader takes third as a broad 3D model marketplace whose Essentials and Premium subscriptions mix downloads with AI generations from over 1.7 million models.",
+      "verdict": "CGTrader suits studios that pull a steady stream of 3D models. The subscription page prices Essentials at $9.99 monthly or $99.99 yearly for 840K+ models and 25 downloads or AI generations a month, and Premium at $34.99 monthly or $349.99 yearly for 1.7M+ models with 25 downloads or up to 100 AI generations. CGTrader AI builds models from text or images and can remesh, texture, segment and animate them. Downloaded models stay licensed after a subscription ends, and the catalog adds 3D printing files, scripts and plugins.",
+      "weaknesses": "The monthly allowance is 25 downloads on both tiers, and new downloads or re-downloads need an active plan after cancellation. The general 3D library has no Unity in-editor install or native Blender add-on.",
+      "wrong_for": "Unity teams that want assets injected straight into the Editor, or Blender artists who prefer an add-on; Unity Asset Store and Blendkit serve those routines.",
+      "sources": [
+        {
+          "fact": "CGTrader's homepage describes it as a 3D models and 3D printing marketplace with 1.7M+ models.",
+          "url": "https://www.cgtrader.com/"
+        },
+        {
+          "fact": "CGTrader's subscription page lists Essentials at $9.99 per month or $99.99 per year and Premium at $34.99 per month or $349.99 per year.",
+          "url": "https://www.cgtrader.com/subscription"
+        },
+        {
+          "fact": "Essentials includes 25 downloads or up to 25 AI generations a month from 840K+ models, while Premium covers 1.7M+ models with 25 downloads or up to 100 AI generations.",
+          "url": "https://www.cgtrader.com/subscription"
+        },
+        {
+          "fact": "CGTrader AI generates 3D models from text or images and can remesh, texture, segment and animate models.",
+          "url": "https://www.cgtrader.com/subscription"
+        }
+      ]
+    },
+    {
+      "slug": "sketchfab",
+      "name": "Sketchfab",
+      "site": "https://sketchfab.com/",
+      "company": "KitBash",
+      "country": "",
+      "tagline": "3D publishing, viewing and embedding platform",
+      "best_for": "Showcasing and embedding portfolio models",
+      "pricing": "Basic is free; Pro costs $15 per month billed yearly ($180 per year), Premium costs $79 per seat per month billed yearly ($948 per seat per year) and Enterprise is on quote.",
+      "pricing_model": "Free plan plus monthly or yearly subscription",
+      "free_plan": "Free plan",
+      "platforms": "Web browsers on desktop and mobile, VR and AR on compatible hardware, embeddable viewer",
+      "features": [
+        "3D model viewer",
+        "Embeddable viewer",
+        "AR preview",
+        "Downloadable collections",
+        "Viewer API",
+        "3D configurators"
+      ],
+      "summary": "Sketchfab places fourth as a publishing and viewing hub where teams showcase, embed and inspect 3D models, while transactions move to Fab.",
+      "verdict": "Sketchfab works best as a shop window. Its about page reports 8M+ 3D models, 25M+ registered users and 6M+ unique visitors a month, and the viewer runs in any browser with VR and AR on compatible hardware. Teams embed models, annotate them and add clickable notes through the Viewer API and 3D configurators. Plans are basic free, pro at $15 per month billed yearly, premium at $79 per seat per month billed yearly and enterprise on quote. Sketchfab is now part of KitBash alongside ArtStation, KitBash3D and Greyscalegorilla.",
+      "weaknesses": "Buying and selling 3D models now goes through Fab, per the homepage, so Sketchfab is not a direct checkout for asset packs. Paid plans fund upload limits, private sharing and viewer branding rather than downloads.",
+      "wrong_for": "Shoppers hunting for downloadable game packs per asset or a direct checkout; Fab, CGTrader or GameDev Market sell the files themselves.",
+      "sources": [
+        {
+          "fact": "Sketchfab describes itself as the leading platform for 3D and AR on the web, where creators can publish, share and embed 3D models.",
+          "url": "https://sketchfab.com/"
+        },
+        {
+          "fact": "Sketchfab's about page cites 8M+ 3D models, 25M+ registered users and 6M+ unique visitors every month.",
+          "url": "https://sketchfab.com/about"
+        },
+        {
+          "fact": "Sketchfab's plans page lists basic free, pro at $15 per month billed yearly, premium at $79 per seat per month billed yearly and enterprise on quote.",
+          "url": "https://sketchfab.com/plans"
+        },
+        {
+          "fact": "Sketchfab's homepage says buyers can buy and sell 3D models on Fab.",
+          "url": "https://sketchfab.com/"
+        }
+      ]
+    },
+    {
+      "slug": "gamedev-market",
+      "name": "GameDev Market",
+      "site": "https://www.gamedevmarket.net/",
+      "company": "GameDev Network Limited",
+      "country": "United Kingdom",
+      "tagline": "Indie-oriented store for affordable 2D, 3D, audio and GUI packs",
+      "best_for": "Indie teams on tight art budgets",
+      "pricing": "Assets are sold individually in US dollars (the homepage shows assets from $6.00); a GDM Pro buyer membership and free asset sections are also listed, but membership prices are not shown on the homepage.",
+      "pricing_model": "Per-asset purchases plus optional GDM Pro membership",
+      "free_plan": "Free",
+      "platforms": "Web marketplace",
+      "features": [
+        "2D assets",
+        "3D assets",
+        "Audio",
+        "GUI and UI kits",
+        "Asset bundles",
+        "Custom assets"
+      ],
+      "summary": "GameDev Market lands fifth for affordable 2D, 3D, audio and GUI assets from independent developers, backed by 200,000+ members and 36,000+ listed assets.",
+      "verdict": "GameDev Market targets small teams that need lots of art for little cash. The homepage counts 200,000+ active members and 36,000+ listed assets across 2D, 3D, audio, GUI and UI kits, asset bundles and custom assets. Individual assets start around $6.00 on the page, and a GDM Pro buyer membership adds store credit and perks. Featured creator bundles run at steep discounts, all assets pass a manual review, and custom asset requests sit beside the catalog. The company, GameDev Network Limited, is registered in Liverpool.",
+      "weaknesses": "Membership prices for GDM Pro do not appear on the homepage, and the catalog is far smaller than those of Unity or CGTrader. Per-asset checkout adds up quickly, and there is no in-editor import tool.",
+      "wrong_for": "Studios that prefer one monthly allowance across a million models or an in-engine library; CGTrader and Unity Asset Store fit that spending pattern.",
+      "sources": [
+        {
+          "fact": "GameDev Market describes itself as a marketplace for high quality, affordable game assets handcrafted by creators from around the world.",
+          "url": "https://www.gamedevmarket.net/"
+        },
+        {
+          "fact": "The GameDev Market homepage cites 200,000+ active members and 36,000+ listed assets.",
+          "url": "https://www.gamedevmarket.net/"
+        },
+        {
+          "fact": "The GameDev Market homepage lists 2D assets, 3D assets, audio, GUI and UI kits, asset bundles and custom assets among its categories.",
+          "url": "https://www.gamedevmarket.net/"
+        },
+        {
+          "fact": "The footer of GameDev Market names GameDev Network Limited, registered in England and Wales (08951892), with a registered office in Liverpool, UK.",
+          "url": "https://www.gamedevmarket.net/"
+        }
+      ]
+    },
+    {
+      "slug": "cubebrush",
+      "name": "Cubebrush",
+      "site": "https://cubebrush.co/",
+      "company": "Cubebrush, LLC",
+      "country": "United States",
+      "tagline": "Human-made art marketplace with game-ready and 2D assets",
+      "best_for": "Buying human-made game assets and brushes",
+      "pricing": "Assets are sold individually at seller-set prices with checkout charged in USD, and a Free section and weekly freebies are listed; sellers pay a 5% Cubebrush fee on direct sales plus payment processing.",
+      "pricing_model": "Per-asset purchases",
+      "free_plan": "Free",
+      "platforms": "Web marketplace",
+      "features": [
+        "3D models and game-ready assets",
+        "2D game assets",
+        "Brushes and materials",
+        "Audio and music",
+        "Tutorials",
+        "Scripts and plugins"
+      ],
+      "summary": "Cubebrush sits sixth for its 189,299-product marketplace restricted to human-made work, with 3D and 2D game assets, brushes, audio and tutorials.",
+      "verdict": "Cubebrush appeals to teams that want a guarantee of human-made art. Its about page cites 189,299 products, 1,699,571 members and 12,512 seller stores, and every public page is reserved for human-made work with no AI-generated content. The category tree covers game-ready 3D models, 2D game assets, materials, audio, brushes, scripts and plugins, tutorials and stock photos, with weekly freebies. Checkout is charged in USD. The company, Cubebrush, LLC, started in 2015 and works from Laguna Beach, California, and sellers pay a 5% Cubebrush fee on direct sales plus payment processing.",
+      "weaknesses": "The catalog spreads across general digital art such as reference photo packs and brushes, so game buyers must filter carefully. Prices are set by individual sellers, there is no subscription allowance, and no engine-specific import tool is listed.",
+      "wrong_for": "Studios that need engine-ready packs under a formal studio licence or Unity installs; Synty Store or Unity Asset Store are more direct.",
+      "sources": [
+        {
+          "fact": "Cubebrush's about page describes it as a marketplace for digital artists with 3D models, game-ready assets, brushes, textures and tutorials made by independent creators since 2015.",
+          "url": "https://cubebrush.co/about"
+        },
+        {
+          "fact": "Cubebrush's about page cites 189,299 products on the marketplace, 1,699,571 members and 12,512 seller stores.",
+          "url": "https://cubebrush.co/about"
+        },
+        {
+          "fact": "Cubebrush's homepage says the marketplace is 100% human-made with no AI-generated content.",
+          "url": "https://cubebrush.co/"
+        },
+        {
+          "fact": "Cubebrush's homepage says direct sales have a 5% Cubebrush fee plus payment processing, and checkout is charged in USD.",
+          "url": "https://cubebrush.co/"
+        }
+      ]
+    },
+    {
+      "slug": "synty-store",
+      "name": "Synty Store",
+      "site": "https://www.syntystore.com/",
+      "company": "Synty Studios",
+      "country": "",
+      "tagline": "Official store for Synty low-poly 3D art packs",
+      "best_for": "Low-poly stylized game art packs",
+      "pricing": "Packs are sold individually at listed euro prices, such as POLYGON - Sci-Fi Frontier at €230.64; a One Time Purchase licence gives perpetual rights to bought packs, while a Standard Subscription (SyntyPass) gives library access for a monthly or annual fee.",
+      "pricing_model": "Per-pack purchases plus SyntyPass subscription",
+      "free_plan": "Free",
+      "platforms": "Unity, Unreal Engine and Godot asset packages; web store",
+      "features": [
+        "POLYGON series",
+        "Sidekick Modular Characters",
+        "INTERFACE UI packs",
+        "SIMPLE series",
+        "Animation packs",
+        "Bundles and map expansions"
+      ],
+      "summary": "Synty Store ranks seventh as the official home of the POLYGON, SIMPLE, Sidekick and INTERFACE low-poly packs, prepared for Unity, Unreal Engine and Godot.",
+      "verdict": "Synty Store sells one studio's own art at a consistent style. Packs arrive for Unity, Unreal Engine and Godot and run across the POLYGON, SIMPLE, Sidekick Modular Characters and INTERFACE UI series, with animation packs, bundles and map expansions. Prices are listed in euros: POLYGON Sci-Fi Frontier shows €230.64 and the INTERFACE Fantasy Screens add-on €46.12. A One Time Purchase licence grants perpetual rights to the packs bought, while a Standard Subscription (SyntyPass) opens the whole library for a monthly or annual fee. A free Sidekick starter pack lets teams test the pipeline.",
+      "weaknesses": "The catalog holds a single studio's stylized low-poly look, so realistic, scanned or historic art is out of reach. Individual packs cost hundreds of euros, and subscription details beyond the licence overview were not on the pages opened.",
+      "wrong_for": "Studios after realistic scans, historical reference or third-party catalogs with varied art styles; CGTrader and Fab offer a much wider variety of models.",
+      "sources": [
+        {
+          "fact": "Synty Store's homepage describes it as a store for 3D game assets for Unity, Unreal Engine and Godot, organized around the POLYGON, SIMPLE, Sidekick and INTERFACE series.",
+          "url": "https://www.syntystore.com/"
+        },
+        {
+          "fact": "Synty Store lists POLYGON - Sci-Fi Frontier at €230.64 and INTERFACE - Fantasy Screens Add-On at €46.12, and offers a free Sidekick Modular Characters Starter Pack.",
+          "url": "https://www.syntystore.com/"
+        },
+        {
+          "fact": "Synty Store's licence page describes two licence types: a One Time Purchase Licence with perpetual rights to purchased packs, and a Standard Subscription Licence with access to the entire library for a monthly or annual fee.",
+          "url": "https://www.syntystore.com/pages/licences-overview"
+        },
+        {
+          "fact": "Synty Store's homepage lists animation, interface (UI), character and map expansion packs alongside bundles and a SyntyPass.",
+          "url": "https://www.syntystore.com/"
+        }
+      ]
+    },
+    {
+      "slug": "poly-haven",
+      "name": "Poly Haven",
+      "site": "https://polyhaven.com/",
+      "company": "Poly Haven",
+      "country": "South Africa",
+      "tagline": "Free CC0 HDRIs, PBR textures and 3D models",
+      "best_for": "Zero-cost lighting, materials and props",
+      "pricing": "All assets are free under CC0 with no paywalls or signup, funded through donations and Patreon.",
+      "pricing_model": "Free CC0 assets funded by donations",
+      "free_plan": "Free",
+      "platforms": "Website, Blender add-on and other tools and plugins",
+      "features": [
+        "HDRIs at 16k+ resolution",
+        "Photoscanned PBR textures at 8k+",
+        "3D models",
+        "Collections",
+        "Vaults",
+        "Blender add-on"
+      ],
+      "summary": "Poly Haven earns eighth place as a free CC0 library of 16k HDRIs, 8k photoscanned textures and 3D models, with no paywall, signup or attribution needed.",
+      "verdict": "Poly Haven is the budget-free foundation of many indie scenes. Every HDRI, PBR texture and 3D model is published under CC0, so commercial use needs no credit, no signup and no paywall. The homepage says HDRIs reach 16k resolution and photoscanned textures start at 8k, with models and collections browsable online or through a Blender add-on. Assets are hand crafted without generative AI, and the project runs on donations and Patreon. The site describes Poly Haven as a small company based in South Africa working with artists worldwide.",
+      "weaknesses": "One small team curates the library instead of thousands of sellers, and the focus stays on lighting, surfaces and props. The pages opened show no 2D sprites, UI kits, audio or game logic templates, and funding relies on donations.",
+      "wrong_for": "Projects that need characters, UI kits, music or gameplay templates; Fab, GameDev Market or Unity Asset Store cover those categories.",
+      "sources": [
+        {
+          "fact": "Poly Haven's homepage describes it as the public 3D asset library of HDRIs, textures and models.",
+          "url": "https://polyhaven.com/"
+        },
+        {
+          "fact": "Poly Haven's homepage says all assets are CC0 and free to use for any purpose with no paywalls or signup required.",
+          "url": "https://polyhaven.com/"
+        },
+        {
+          "fact": "Poly Haven's license page says all its assets are licensed as CC0, allowing commercial use without credit.",
+          "url": "https://polyhaven.com/license"
+        },
+        {
+          "fact": "Poly Haven's homepage describes the company as a small company based in South Africa working with artists around the world.",
+          "url": "https://polyhaven.com/"
+        }
+      ]
+    },
+    {
+      "slug": "quaternius",
+      "name": "Quaternius",
+      "site": "https://quaternius.com/",
+      "company": "Quaternius",
+      "country": "",
+      "tagline": "Free handmade low-poly 3D packs with animation libraries",
+      "best_for": "Prototyping with free low-poly 3D packs",
+      "pricing": "Free under the Quaternius Asset License (QAL) or CC0, with optional Patreon support.",
+      "pricing_model": "Free with optional Patreon support",
+      "free_plan": "Free",
+      "platforms": "Web asset library; .blend and FBX files for Blender and other engines",
+      "features": [
+        "Character packs",
+        "Animated characters",
+        "Modular environment kits",
+        "Weapons and props",
+        "Universal Animation Library",
+        "All In One file"
+      ],
+      "summary": "Quaternius takes ninth for free handmade low-poly packs of characters, environments, weapons and animation libraries released under CC0 or the Quaternius Asset License.",
+      "verdict": "Quaternius is a quick route to a playable prototype. One artist publishes free packs such as fantasy races, dungeon bestiaries, city megakits, animated animal packs, spaceships, guns and the Universal Animation Library 2. Each kit uses CC0 or the Quaternius Asset License, both of which allow commercial, educational and personal use without credit; QAL only forbids reselling or redistributing the assets themselves. Files arrive as .blend or FBX, the FAQ says every asset is handmade in Blender with no AI, and Patreon supporters vote on pack ideas.",
+      "weaknesses": "The Quaternius Asset License bars repackaging and reselling the assets as standalone packs. A single artist runs the library, the look stays low-poly, and there is no paid support tier or third-party marketplace.",
+      "wrong_for": "Teams needing realistic scanned models, middleware or paid support contracts; Fab, CGTrader or Synty Store cover those production needs with far less friction.",
+      "sources": [
+        {
+          "fact": "Quaternius's homepage offers free game assets including 3D packs for characters, nature, environments, weapons and vehicles.",
+          "url": "https://quaternius.com/"
+        },
+        {
+          "fact": "Quaternius's license page says assets can be used free of charge in personal, educational and commercial projects with no credit required, but they may not be resold or redistributed as assets.",
+          "url": "https://quaternius.com/license"
+        },
+        {
+          "fact": "Quaternius's FAQ says each kit uses either CC0 or the QAL License, and that QAL does not allow direct reselling.",
+          "url": "https://quaternius.com/faq"
+        },
+        {
+          "fact": "Quaternius's FAQ says none of the assets use AI and all are handmade in Blender.",
+          "url": "https://quaternius.com/faq"
+        }
+      ]
+    },
+    {
+      "slug": "superhive",
+      "name": "Superhive (formerly Blender Market)",
+      "site": "https://blendermarket.com/",
+      "company": "Autotroph",
+      "country": "",
+      "tagline": "Blender marketplace for add-ons, models, shaders and training",
+      "best_for": "Blender studios buying add-ons and models",
+      "pricing": "Products are sold individually at creator-set US dollar prices, with free products also listed; the marketplace lists 77,440 items.",
+      "pricing_model": "Per-product purchases",
+      "free_plan": "Free",
+      "platforms": "Web marketplace; Blender assets and add-ons",
+      "features": [
+        "Models",
+        "Shaders",
+        "Add-ons",
+        "Modifier setups",
+        "Render setups",
+        "Training"
+      ],
+      "summary": "Superhive, formerly Blender Market, places tenth as an independent Blender marketplace with 77,440 models, shaders, add-ons, modifier setups, render setups and training.",
+      "verdict": "Superhive serves Blender-heavy pipelines. The storefront, rebranded from Blender Market, lists 77,440 models, shaders, add-ons and more across Addons, Models, Surfacing, Modifier Setups, Render Setups and Training. Autotroph launched it in 2014 as an independent marketplace and also runs CG Cookie. Products carry creator-set dollar prices, such as Auto-Rig Pro from $25.00 to $227.00 and RetopoFlow 4 at $59.99, with free items and bundles mixed in. Superhive is a Corporate Gold member of the Blender Development Fund and creators can donate a share of earnings to it.",
+      "weaknesses": "Everything revolves around Blender, so engine-native Unity or Unreal packages are absent. A large share of listings are add-ons, scripts or training rather than ready game art, and no subscription download plan appears on the pages opened.",
+      "wrong_for": "Studios outside Blender or needing Unity and Unreal packs ready to import; Unity Asset Store, Fab or Synty Store fit that brief.",
+      "sources": [
+        {
+          "fact": "Superhive's homepage says the site, formerly Blender Market, is a place to buy and sell tools for Blender with 77,440 Blender models, shaders, add-ons and more from independent creators.",
+          "url": "https://blendermarket.com/"
+        },
+        {
+          "fact": "Superhive's about page says it was launched in 2014 by Autotroph, the people behind CG Cookie, as an independent marketplace for Blender artists and developers.",
+          "url": "https://blendermarket.com/page/about"
+        },
+        {
+          "fact": "Superhive lists Addons, Models, Surfacing, Modifier Setups, Render Setups and Training as its browse categories.",
+          "url": "https://blendermarket.com/"
+        },
+        {
+          "fact": "Superhive's about page says it is a Corporate Gold member of the Blender Development Fund and is independently owned with no affiliation to The Blender Foundation.",
+          "url": "https://blendermarket.com/page/about"
+        }
+      ]
+    },
+    {
+      "slug": "blenderkit",
+      "name": "Blendkit (formerly BlenderKit)",
+      "site": "https://blenderkit.com/",
+      "company": "Blendkit",
+      "country": "",
+      "tagline": "Blender asset library with free tier and add-on",
+      "best_for": "Blender users browsing models inside the viewport",
+      "pricing": "The Infinitely Free plan costs $0 per month with 24,241 models and 42,140 materials; the Full plan costs $9.90 per month with 85,433 models, and Business costs $29 per month per seat.",
+      "pricing_model": "Free tier plus monthly subscription",
+      "free_plan": "Free plan",
+      "platforms": "Blender add-on; add-ons for Godot, Rhino, Maya and Unreal",
+      "features": [
+        "Blender add-on",
+        "Models and materials",
+        "HDRIs",
+        "Brushes",
+        "Scenes",
+        "Add-ons marketplace"
+      ],
+      "summary": "Blendkit, formerly BlenderKit, ranks eleventh as a Blender-integrated asset library with a $0 free plan and a $9.90 Full plan for the complete catalog.",
+      "verdict": "Blendkit brings the store into Blender itself. The homepage counts 74,543 free assets and 156,700 in total, all reachable through a Blender add-on with separate add-ons for Godot, Rhino, Maya and Unreal. The Infinitely Free plan costs $0 and lists 24,241 models, 42,140 materials, 1,226 scenes, 5,302 HDRIs and 1,295 brushes. Full costs $9.90 per month with 85,433 models and 15,933 HDRIs, while Business costs $29 per seat per month for larger companies. Subscriptions give 70% to creators and fund open-source work.",
+      "weaknesses": "The homepage count of 74,543 free assets differs from the 24,241 models listed on the free plan, so check what each asset needs. Business eligibility hinges on more than 5 employees or $100k revenue, and the catalog is centered on 3D for Blender.",
+      "wrong_for": "Studios that avoid Blender or want Unity and Unreal packages delivered natively; Unity Asset Store or Fab suit those pipelines.",
+      "sources": [
+        {
+          "fact": "Blendkit's homepage describes it as an evergrowing 3D asset library integrated into Blender with 74,543 free assets and 156,700 assets in the full library.",
+          "url": "https://blenderkit.com/"
+        },
+        {
+          "fact": "Blendkit's plans page lists an Infinitely Free plan at $0 per month with 24,241 models, 42,140 materials, 1,226 scenes, 5,302 HDRIs and 1,295 brushes.",
+          "url": "https://blenderkit.com/plans"
+        },
+        {
+          "fact": "The Full plan costs $9.90 per month and includes 85,433 models, 42,140 materials, 5,018 scenes, 15,933 HDRIs and 7,428 brushes.",
+          "url": "https://blenderkit.com/plans"
+        },
+        {
+          "fact": "The Business plan costs $29 per month per seat for companies with more than 5 employees or yearly revenue over $100k.",
+          "url": "https://blenderkit.com/plans"
+        }
+      ]
+    },
+    {
+      "slug": "itch-io",
+      "name": "itch.io",
+      "site": "https://itch.io/",
+      "company": "",
+      "country": "",
+      "tagline": "Indie marketplace where creators publish games and assets",
+      "best_for": "Indie community storefronts, jams and bundles",
+      "pricing": "Homepage describes finding and sharing indie games online for free; no paid plan for players is listed on the opened page",
+      "pricing_model": "Free",
+      "free_plan": "Free",
+      "platforms": "Browser, macOS and Linux games are browsable by tag on the homepage; the vendor offers a desktop app to install and manage games",
+      "features": [
+        "Indie game store",
+        "Free games",
+        "Game jams",
+        "Developer logs",
+        "Sales and bundles",
+        "Desktop app"
+      ],
+      "summary": "itch.io closes the list as an indie community marketplace where creators publish games and assets, run game jams and sell bundles, with a desktop app for managing games.",
+      "verdict": "itch.io is the community end of the list. Its record describes an online marketplace where creators publish and share indie games, game assets and tools, and players browse by tags such as Free games, On Sale and With demo. The navigation covers Game jams, Developer Logs, Community, Sales and Bundles, and an itch desktop app installs and manages games. For a small studio it doubles as an audience hub during a jam or launch, where a free demo or asset sample can build interest before a paid release.",
+      "weaknesses": "The opened homepage is framed around games and does not spell out asset licence terms, subscription allowances or pricing for paid items. There is no engine integration, and discovery depends on tags and community traffic.",
+      "wrong_for": "Studios that need documented commercial licences, invoice-ready subscriptions and engine integrations; Fab, CGTrader or Blendkit fit that kind of procurement.",
+      "sources": [
+        {
+          "fact": "itch.io describes itself as a simple way to find and share indie games online for free.",
+          "url": "https://itch.io/"
+        },
+        {
+          "fact": "The homepage offers a desktop app to install and manage games.",
+          "url": "https://itch.io/"
+        },
+        {
+          "fact": "The homepage navigation lists Game jams, Developer Logs, Community, Sales and Bundles.",
+          "url": "https://itch.io/"
+        },
+        {
+          "fact": "The homepage lists Free games, On Sale and With demo as browse categories.",
+          "url": "https://itch.io/"
+        }
+      ]
+    }
+  ]
+}
