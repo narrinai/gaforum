@@ -17,6 +17,7 @@ import { VENDOR_DOMAINS } from "./lib/vendor-domains.mjs";
 import { signatureHtml } from "./lib/email-signature.mjs";
 import { CROSS_SITE_INDEX, CROSS_SITE_ALT_INDEX } from "./lib/cross-site-index.mjs";
 import { crossSiteBlock, alternativesBlock } from "./lib/cross-site-match.mjs";
+import { offerContext, shortOfferBlocks, offerSubject } from "./lib/short-offer.mjs";
 
 const DELAY_SECONDS = Number(process.env.GAF_EMAIL_DELAY_SECONDS ?? 10 * 60);
 
@@ -284,7 +285,10 @@ ${body}
 const pitchFlow = {
   subject: `Your product on ${NAME}`,
   pitch: true,
-  blocks: (n, european, data) => pitchBlocks(n, undefined, european, data),
+  // K72 (Seb, 17 Dec 2026): the short offer (best page, last place, free or paid; nothing live before they choose)
+  // replaces the long pitch (pitchBlocks stays exported for the scripts that still use it).
+  blocks: (n, european, data, offer) => shortOfferBlocks(n, offer, FULL_SIGNATURE),
+  needsOffer: true,
 };
 const acknowledgementFlow = { subject: "Thanks for your message", pitch: false, blocks: (n) => acknowledgementBlocks(n) };
 
@@ -300,13 +304,13 @@ const subjectOf = (formName, data) =>
 
 // One SendGrid request body, shared by the live handler and the test script.
 // `european` defaults to what isEuropean() says about the recipient.
-export function mailBody({ flow, toEmail, toName, data, sendAt, subjectSuffix = "", european = isEuropean(toEmail) }) {
-  const blocks = [...flow.blocks(toName, european, data), ...(data ? quotedBlocks(data) : [])];
+export function mailBody({ flow, toEmail, toName, data, sendAt, subjectSuffix = "", european = isEuropean(toEmail), offer = null }) {
+  const blocks = [...flow.blocks(toName, european, data, offer), ...(data ? quotedBlocks(data) : [])];
   const body = {
     personalizations: [{ to: [{ email: toEmail, name: toName }], ...(sendAt ? { send_at: sendAt } : {}) }],
     from: { email: FROM_EMAIL, name: FROM_NAME },
     ...(REPLY_TO === FROM_EMAIL ? {} : { reply_to: { email: REPLY_TO, name: FROM_NAME } }),
-    subject: flow.subject + subjectSuffix,
+    subject: (flow.needsOffer ? offerSubject(offer, flow.subject) : flow.subject) + subjectSuffix,
     content: [
       { type: "text/plain", value: renderText(blocks) },
       { type: "text/html", value: renderHtml(blocks) },
@@ -331,7 +335,7 @@ export async function send(body, apiKey) {
 // (the same value on this site and on europeanpurpose.com); without it, or when the
 // call fails, only a log line is written and the auto-reply is unaffected.
 const LEAD_INGEST_URL = "https://europeanpurpose.com/.netlify/functions/lead-ingest";
-async function recordLead({ data, flow, toName, european, submittedAt, formName }) {
+async function recordLead({ data, flow, toName, european, submittedAt, offer, formName }) {
   const key = process.env.EP_INGEST_KEY;
   if (!key) { console.warn("recordLead: EP_INGEST_KEY not set, lead not sent to the tracker"); return; }
   try {
@@ -346,7 +350,7 @@ async function recordLead({ data, flow, toName, european, submittedAt, formName 
         subject: subjectOf(formName, data),
         message: [String(data.message || "").trim(), data.company ? `Company: ${String(data.company).trim()}` : "", data.website ? `Website: ${String(data.website).trim()}` : "", data.category ? `Category: ${String(data.category).trim()}` : ""].filter(Boolean).join("\n"),
         at: submittedAt || new Date().toISOString(),
-        ...(flow ? { reply: { subject: flow.subject, text: renderText(flow.blocks(toName, european, data)), at: replyAt } } : {}),
+        ...(flow ? { reply: { subject: flow.needsOffer ? offerSubject(offer, flow.subject) : flow.subject, text: renderText(flow.blocks(toName, european, data, offer)), at: replyAt } } : {}),
       }),
     });
     if (!res.ok) console.error(`recordLead: tracker answered ${res.status}: ${await res.text()}`);
@@ -367,7 +371,12 @@ export const handler = async (event) => {
     const flow = FLOWS[formName];
     // The tracker gets the lead first: it must see every submission, also the ones
     // that get no reply or whose SendGrid call fails below.
-    await recordLead({ data, flow, toName, european: isEuropean(toEmail), submittedAt: payload && payload.created_at, formName });
+    // K72 (Seb, 17 Dec 2026): the offer (page, live last place, open positions) is computed once, so the mail and the tracker copy match.
+    let offer = null;
+    if (flow && flow.needsOffer && /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(toEmail)) {
+      try { offer = await offerContext({ data, european: isEuropean(toEmail) }); } catch (e) { console.error("submission-created: offerContext failed, short mail without page:", e); offer = null; }
+    }
+    await recordLead({ data, flow, toName, european: isEuropean(toEmail), submittedAt: payload && payload.created_at, offer, formName });
     if (!flow) {
       console.error(`submission-created: NO FLOW for form "${formName}" (from ${toEmail}); nobody was emailed. Add it to FLOWS or fix the form.`);
       return { statusCode: 200, body: "Ignored: no flow for this subject" };
@@ -385,7 +394,7 @@ export const handler = async (event) => {
     // SendGrid send_at: Unix seconds, within 72 hours.
     const sendAt = DELAY_SECONDS > 0 ? Math.floor(Date.now() / 1000) + DELAY_SECONDS : undefined;
     const european = isEuropean(toEmail);
-    const res = await send(mailBody({ flow, toEmail, toName, data, sendAt, european }), apiKey);
+    const res = await send(mailBody({ flow, toEmail, toName, data, sendAt, european, offer }), apiKey);
     if (res.status >= 400) {
       console.error(`submission-created: SEND FAILED for ${toEmail} ("${formName}"): SendGrid ${res.status}: ${await res.text()}`);
       return { statusCode: 200, body: `SendGrid error ${res.status}` };
