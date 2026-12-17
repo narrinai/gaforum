@@ -1008,7 +1008,7 @@ def build_core():
         ('European Purpose', 'https://europeanpurpose.com/', 'European alternatives to US software, checked by where each vendor is established.'),
         ('FreeVector', 'https://freevector.co/', 'Independent rankings of vector, design and AI image tools.'),
         ('AI Tool Compare', 'https://aitoolcompare.ai/', 'Independent AI tool rankings, alternatives and research.'),
-        ('Sweet Sensors', 'https://sweetsensors.com/', 'Independent tech statistics on AI, software and security, each figure linked to its source.'),
+        ('Sweet Sensors', 'https://sweetsensors.com/', 'Independent technology statistics on AI, software and cybersecurity, each figure linked to its source.'),
         ('2 Steps Ahead', 'https://2stepsahead.ai/', 'AI search visibility for B2B software vendors.'),
     ]
     partner_li = ''.join(f'<li><a href="{u}" rel="noopener" target="_blank"><strong>{e(n)}</strong></a><br><span class="muted">{e(d)}</span></li>' for n, u, d in PARTNER_SITES)
