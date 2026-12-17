@@ -10,6 +10,7 @@ import { findComparable, SITE_LABEL, contentTokens } from "./cross-site-match.mj
 import { readEntries } from "./page-entries.mjs";
 import { OFFER_DATA } from "./offer-data.mjs";
 import { METRICS, METRICS_DATE, SITE_NAME } from "./ai-proof.mjs";
+import * as AP from "./ai-proof.mjs";
 
 export const NOTHING_LIVE = "Nothing goes live before you choose.";
 const CFG = OFFER_DATA.site; // { code, name, base, lang, europeanOnly }
@@ -42,18 +43,27 @@ const fmtInt = (n) => Number(n).toLocaleString(NL ? "nl-NL" : "en-US");
 
 // Product name: the form's company field, an explicit "Product:" line or "suggest <Name>" in the message, else the label of
 // the website the sender gave (never free text beyond that, so a sender cannot put arbitrary words into the mail).
-const NOT_A_PRODUCT = /^(hi|hello|hey|dear|thanks|thank|please|the|our|your|we|i|it|this|that|a|an|and|for|to|in|on|n\/a|na|none|-)$/i;
+const NOT_A_PRODUCT = /^(hi|hello|hey|dear|thanks|thank|please|the|our|your|we|i|it|this|that|a|an|and|for|to|in|on|n\/a|na|none|-|hoi|hallo|graag|ons|onze|wij|we|jullie|de|het|een)$/i;
+const FREE_HOST = /(^|\.)(gmail|googlemail|outlook|hotmail|live|yahoo|icloud|proton|protonmail|gmx|aol|linkedin|google|facebook|twitter|x|youtube|github)\.[a-z.]+$/i;
+const OWN_HOST = /(^|\.)(europeanpurpose\.com|theknowledgeengineers\.com|theinterregnum\.net|aitoolcompare\.ai|sameteampartners\.com|freevector\.co|hrsystems\.nl|hrevolution\.eu|hrmatters\.eu|sweetsensors\.com|ga-forum\.com|micandidate\.eu|2stepsahead\.ai)$/i;
 export function productOf(data) {
   const d = data || {};
   let p = String(d.company || "").trim();
   const msg = String(d.message || "");
   if (!p) { const m = msg.match(/^\s*(?:service|product|tool|company|name of (?:the )?(?:service|product|tool))\s*[:\-]\s*([^\n,;(]{2,60})/im); if (m) p = m[1].trim(); }
   if (!p) { const m = msg.match(/\b(?:suggest|add|include|list|propose|submit|recommend)\s+(?:our\s+|the\s+|my\s+)?((?:[\p{Lu}\p{N}][\p{L}\p{N}.&+\-]*)(?:\s+[\p{Lu}\p{N}][\p{L}\p{N}.&+\-]*){0,2})/u); if (m) p = m[1].trim(); }
-  if (!p && d.website) {
-    const host = String(d.website).replace(/^https?:\/\//i, "").replace(/^www\./i, "").split(/[/?#]/)[0].toLowerCase();
-    const label = host.split(".").filter((x) => !/^(com|net|org|io|ai|app|dev|co|eu|nl|de|fr|uk|ch|be|se|no|dk|fi|es|it|pl|cz|at|ie)$/.test(x))[0];
-    if (label && label.length >= 3) p = label[0].toUpperCase() + label.slice(1);
-  }
+  // Dutch phrasings (HR Systems, 17 Dec 2026): "graag X toevoegen", "X toevoegen/aanmelden", "wij willen X ...", "ons product X"
+  if (!p) { const m = msg.match(/\b(?:[Gg]raag|[Ww]illen|[Ww]il|[Oo]ns product|[Oo]nze tool|[Oo]nze software|[Oo]ns platform)\s+(?:ons\s+|onze\s+|het\s+|de\s+)?((?:[\p{Lu}\p{N}][\p{L}\p{N}.&+\-]*)(?:\s+[\p{Lu}\p{N}][\p{L}\p{N}.&+\-]*){0,2})/u); if (m) p = m[1].trim(); }
+  if (!p) { const m = msg.match(/((?:[\p{Lu}\p{N}][\p{L}\p{N}.&+\-]*)(?:\s+[\p{Lu}\p{N}][\p{L}\p{N}.&+\-]*){0,2})\s+(?:\([^)]*\)\s+)?(?:toevoegen|aanmelden|vermelden|opnemen)\b/u); if (m) p = m[1].trim(); }
+  // the website field, else the first non-free-mail URL in the message (also when the sender's own domain differs)
+  const label = (u) => {
+    const host = String(u).replace(/^https?:\/\//i, "").replace(/^www\./i, "").split(/[/?#]/)[0].toLowerCase();
+    if (!host || FREE_HOST.test(host) || OWN_HOST.test(host)) return "";
+    const l = host.split(".").filter((x) => !/^(com|net|org|io|ai|app|dev|co|eu|nl|de|fr|uk|ch|be|se|no|dk|fi|es|it|pl|cz|at|ie)$/.test(x))[0];
+    return l && l.length >= 3 ? l[0].toUpperCase() + l.slice(1) : "";
+  };
+  if (!p && d.website) p = label(d.website);
+  if (!p) for (const m of msg.matchAll(/https?:\/\/[^\s)>"']+/gi)) { const l = label(m[0]); if (l) { p = l; break; } }
   p = p.replace(/[.:;,!?]+$/, "").trim();
   return !p || p.length < 2 || p.length > 60 || NOT_A_PRODUCT.test(p) ? "" : p;
 }
@@ -89,6 +99,7 @@ const joinList = (xs) => (xs.length < 2 ? xs.join("") : `${xs.slice(0, -1).join(
 
 // This site's listing pages as matcher entries: every page gets its own pseudo-site key, so findComparable (one hit per
 // site) returns several candidates of this site.
+const WEAK_TOKENS = new Set(["ai", "management", "data", "business", "digital", "cloud", "marketing", "analytics", "automation", "enterprise", "smart", "generator", "builder", "maker", "assistant", "api", "web", "mobile", "game", "page"]);
 const OWN = OFFER_DATA.pages.map((p) => ({ site: `${CFG.code}:${p.slug}`, slug: p.slug, url: p.url, title: p.slug.replace(/-/g, " "), keywords: p.slug.replace(/-/g, " "), tool_count: 10 }));
 const ownLinked = (message) => {
   const host = CFG.base.replace(/^https?:\/\//, "").replace(/^www\./, "").replace(/[.]/g, "\\.");
@@ -116,6 +127,15 @@ export async function offerContext(ctx, { fetchFn = fetch, now = Date.now(), tim
   // candidates on this site: pages linked in the message first, then the matcher (best first)
   const cands = ownLinked(data.message);
   if (message) for (const h of findComparable({ index: OWN, site: "_", message, european: true, limit: 4 })) if (!cands.includes(h.url)) cands.push(h.url);
+  // fallback (17 Dec 2026, GA Forum "AI voice generators for games" next to a URL): every content token of the page slug
+  // occurs in the message, at least one of them not a weak word; most tokens first
+  if (!cands.length && message) {
+    const have = new Set(contentTokens(raw));
+    const hits = OWN.map((e) => ({ e, t: contentTokens(e.slug) }))
+      .filter(({ t }) => t.length >= 2 && t.every((w) => have.has(w)) && t.some((w) => !WEAK_TOKENS.has(w)))
+      .sort((a, b) => b.t.length - a.t.length);
+    for (const { e } of hits.slice(0, 3)) cands.push(e.url);
+  }
   let page = null, open = [];
   for (const url of cands.slice(0, 3)) {
     const html = await fetchHtml(url, fetchFn, timeoutMs);
@@ -176,11 +196,15 @@ export function shortOfferBlocks(name, offer, signature) {
   } else {
     out.push(NL ? `Welke pagina heb je in gedachten? Antwoord met de categorie of de tool die je vervangt, dan laat ik je weten welke plek daar vrij is.` : `Which page do you have in mind? Reply with the category or the tool you replace, and I will tell you the open place there.`);
   }
-  const m = (s) => `${SITE_NAME[s] || siteLabel(s)} ${NL ? "in" : "in"} ${METRICS[s].approx ? (NL ? "ongeveer " : "about ") : ""}${fmtInt(METRICS[s].answers)}`;
-  const ps = proofSites().map(m);
+  // Seb, 17 Dec 2026: the Ahrefs figures as a table again, like the old pitch (same rows: the site's PORTFOLIO, else every
+  // site with a figure), plain cells without links so the mail keeps one link
+  const rowsOf = (Array.isArray(AP.PORTFOLIO) && AP.PORTFOLIO.length ? AP.PORTFOLIO : Object.keys(METRICS)).filter((s) => METRICS[s] && METRICS[s].answers)
+    .sort((a, b) => METRICS[b].answers - METRICS[a].answers);
+  const note = (x) => [x.focus ? x.focus.replace(/^mainly for /, "mainly ") : "", x.date && x.date !== METRICS_DATE ? `${NL ? "gemeten" : "measured"} ${x.date}` : ""].filter(Boolean).join(", ");
   out.push(NL
-    ? `Waarom de positie telt: LLM's citeren vooral de top 7 van een lijst, en onze sites worden elke maand in meer AI-antwoorden geciteerd (Ahrefs, ${METRICS_DATE}): ${ps.slice(0, -1).join(", ")} en ${ps[ps.length - 1]}.`
-    : `Why position matters: LLMs mainly cite the top 7 tools of a list, and our sites are cited in more AI answers every month (Ahrefs, ${METRICS_DATE}): ${ps.join(", ")}.`);
+    ? `Waarom de positie telt: LLM's citeren vooral de top 7 van een lijst, en onze sites worden elke maand in meer AI-antwoorden geciteerd (Ahrefs, ${METRICS_DATE}):`
+    : `Why position matters: LLMs mainly cite the top 7 tools of a list, and our sites are cited in more AI answers every month (Ahrefs, ${METRICS_DATE}):`);
+  out.push({ table: { head: ["Site", NL ? "AI-antwoorden" : "AI answers"], rows: rowsOf.map((s) => { const x = METRICS[s]; const n = note(x); return [`${SITE_NAME[s] || siteLabel(s)}${n ? ` (${n})` : ""}`, `${x.approx ? (NL ? "ongeveer " : "about ") : ""}${fmtInt(x.answers)}`]; }) } });
   if (o.page && o.open.length) {
     const nums = joinList(o.open.map((n) => `#${n}`));
     if (NL) out.push(`Op ${o.page.title} ${o.open.length === 1 ? "is" : "zijn"} ${nums} nog vrij${o.promo ? `, en tot ${fmtUntil(o.promo.until)} is elke positie ${o.promo.pct}% goedkoper` : ""}.`);
