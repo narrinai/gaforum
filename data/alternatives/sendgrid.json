@@ -1,0 +1,281 @@
+{
+  "slug": "sendgrid",
+  "subject": "SendGrid",
+  "subject_site": "https://sendgrid.com/en-us",
+  "title": "SendGrid Alternatives in 2026",
+  "published": "2026-12-18",
+  "description": "Ten transactional email services compared with SendGrid in 2026, including Brevo, Postmark, Amazon SES, Resend, Mailgun, MailerSend, SparkPost and SMTP2GO.",
+  "category": "best-transactional-email-services",
+  "intro": "SendGrid is Twilio's email API for sending transactional and marketing email at scale, with a RESTful API, SMTP relay, dynamic templates, real-time validation, deliverability insights and advanced analytics. SendGrid pages now point to Twilio.com, and Twilio's page says SendGrid delivers 205+ billion emails monthly. Pricing details live on Twilio's Email API page too: a free trial sends 100 emails a day for 60 days, Essentials starts at $19.95 per month, exact pricing depends on send volume and features, and Pro and Premier plans include dedicated IPs. Teams review other services for lasting free tiers, different billing units or narrower sending tools.",
+  "why_switch": [
+    "Twilio's Email API pricing page says exact pricing depends on send volume and features, so a predictable monthly bill takes a volume estimate first.",
+    "SendGrid pages now point to Twilio.com, so teams that started on SendGrid follow a different account, billing and documentation path after the move.",
+    "The free trial sends 100 emails per day for 60 days rather than serving as an open-ended free tier for a small project.",
+    "Dedicated IPs appear on Pro and Premier plans only, so teams that want one must move above Essentials.",
+    "Some services price by subscribed contacts rather than by emails sent, which can suit lists with large audiences and steady volume.",
+    "Developers who want a separate testing sandbox next to live sending can pick a vendor that sells the two as distinct products."
+  ],
+  "picks": [
+    {
+      "slug": "brevo",
+      "name": "Brevo",
+      "site": "https://www.brevo.com/",
+      "best_for": "EU-hosted email and SMS with a free tier",
+      "pricing": "Free plan allowing up to 300 emails per day once an account is approved, Starter at $9 per month ($97 per year) from 5,000 emails per month, Standard at $18 per month ($194 per year), Professional at $499 per month ($5,389 per year) and Enterprise on custom terms.",
+      "free_plan": "Free plan",
+      "note": "Brevo puts transactional email and SMS beside campaigns, automation, a CRM and AI agents, and its site says it is hosted in the EU and compliant with GDPR and CCPA. The free plan allows up to 300 emails per day once an account is approved, and Starter begins at $9 per month for 5,000 emails. A developer leaving SendGrid gains an EU hosting statement and a free allowance of up to 300 emails per day after approval; the trade-off is a wider platform whose marketing and CRM modules sit beside the sending API.",
+      "sources": [
+        {
+          "fact": "Brevo's homepage describes one platform for email marketing, SMS, WhatsApp, CRM, automation, transactional messaging and AI agents, and says it has 600,000+ customers and 150+ integrations.",
+          "url": "https://www.brevo.com/"
+        },
+        {
+          "fact": "Brevo's pricing page lists a Free plan with no credit card needed, Starter at $9 per month in USD ($97 per year) from 5,000 emails per month, Standard at $18 per month ($194 per year), Professional at $499 per month ($5,389 per year) and Enterprise on custom terms.",
+          "url": "https://www.brevo.com/pricing/"
+        },
+        {
+          "fact": "Brevo's pricing page says that once an account is approved for sending, the Free plan can send up to 300 emails per day.",
+          "url": "https://www.brevo.com/pricing/"
+        }
+      ]
+    },
+    {
+      "slug": "postmark",
+      "name": "Postmark",
+      "site": "https://postmarkapp.com/",
+      "best_for": "Transactional email with streams and templates",
+      "pricing": "Free plan at $0.00/mo for 100 emails a month; Basic at $15.00/mo starting at 10,000 emails a month with extra emails at $1.80 per 1,000, Pro at $16.50/mo with extra emails at $1.30 per 1,000, and Platform at $18.00/mo with extra emails at $1.20 per 1,000.",
+      "free_plan": "Free plan",
+      "note": "Postmark lists Email API, SMTP service, message streams, transactional templates, inbound email processing, analytics and a Bulk API. Its free Developer plan sends 100 emails each month and the pricing page says it never expires. Paid plans start at $15.00 per month for 10,000 emails, with extra emails at $1.80 per 1,000 on Basic. For teams that mainly send receipts, password resets and notifications, Postmark narrows the feature set to delivery and gives up SendGrid's marketing volume claims.",
+      "sources": [
+        {
+          "fact": "Postmark's homepage lists its product features as Email API, SMTP Service, Message Streams, Transactional Email, Email Delivery, Email Templates, Inbound Email, Analytics & Retention, Integrations and Bulk API.",
+          "url": "https://postmarkapp.com/"
+        },
+        {
+          "fact": "Postmark's pricing page lists a Free plan at $0.00/mo for 100 emails a month and says the free Developer plan includes 100 emails every month and never expires or runs out.",
+          "url": "https://postmarkapp.com/pricing"
+        },
+        {
+          "fact": "Postmark's pricing page lists Basic at $15.00/mo starting at 10,000 emails a month with extra emails at $1.80 per 1,000, Pro at $16.50/mo with extra emails at $1.30 per 1,000, and Platform at $18.00/mo with extra emails at $1.20 per 1,000.",
+          "url": "https://postmarkapp.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "amazon-ses",
+      "name": "Amazon SES",
+      "site": "https://aws.amazon.com/ses/",
+      "best_for": "High-volume sending inside AWS",
+      "pricing": "Pay-as-you-go with Essentials, Pro and Enterprise plans: from $0.16 per 1,000 emails on Essentials for the first 10 million emails a month, $0.22 on Pro and $0.23 on Enterprise, with Pro at $105 and Enterprise at $500 per account per region per month.",
+      "free_plan": "Free trial",
+      "note": "Amazon SES charges by the email and plugs into applications through the SES API, SMTP interface or an AWS SDK, and AWS says the service handles more than a trillion emails a year. Essentials starts at $0.16 per 1,000 emails for the first 10 million monthly, while Pro and Enterprise add monthly per-region fees of $105 and $500. A team already on AWS gains low per-message rates and shared billing; the cost is that configuration, deliverability setup and billing monitoring sit with your infrastructure team.",
+      "sources": [
+        {
+          "fact": "Amazon SES's homepage says the service transacts more than a trillion emails each year for customers like Netflix, Duolingo, and Amazon Retail, and supports dedicated, shared, or owned IP addresses.",
+          "url": "https://aws.amazon.com/ses/"
+        },
+        {
+          "fact": "Amazon SES's pricing page lists Essentials at $0.16 per 1,000 emails, Pro at $0.22 per 1,000 emails, and Enterprise at $0.23 per 1,000 emails for 0 to 10 million emails a month, and $0.11, $0.12 and $0.13 per 1,000 emails above 100 million emails a month.",
+          "url": "https://aws.amazon.com/ses/pricing/"
+        },
+        {
+          "fact": "Amazon SES's pricing page lists a per account per region monthly fee of $105 for Pro and $500 for Enterprise.",
+          "url": "https://aws.amazon.com/ses/pricing/"
+        }
+      ]
+    },
+    {
+      "slug": "resend",
+      "name": "Resend",
+      "site": "https://resend.com/",
+      "best_for": "Developer-first API with a free plan",
+      "pricing": "Free plan at $0/mo with 3,000 emails a month and a 100-email daily limit, Pro at $20/mo with 50,000 emails a month and extra emails at $0.90 per 1,000, Scale at $90/mo with 100,000 emails a month, and Enterprise on custom terms.",
+      "free_plan": "Free plan",
+      "note": "Resend is built around a RESTful API, SMTP relay and official SDKs, with scheduled and batch sending, open and link tracking, inbound emails, broadcasts and automations. The free plan carries 3,000 emails a month under a 100-email daily cap, Pro is $20 per month for 50,000 emails and Scale $90 for 100,000. Against a 60-day SendGrid trial, a free-forever plan helps small apps stay running, but the daily 100-email limit rules out bursty signup or reset traffic on the free tier.",
+      "sources": [
+        {
+          "fact": "Resend's pricing page lists a Free plan at $0/mo with 3,000 emails a month, a 100 emails a day limit, 3 domains, 3 inboxes and 30-day data retention.",
+          "url": "https://resend.com/pricing"
+        },
+        {
+          "fact": "Resend's pricing page lists Pro at $20/mo with 50,000 emails a month and extra emails at $0.90 per 1,000, and Scale at $90/mo with 100,000 emails a month and 1,000 domains.",
+          "url": "https://resend.com/pricing"
+        },
+        {
+          "fact": "Resend's pricing page says there is no free trial, but Resend provides a free-forever plan.",
+          "url": "https://resend.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "mailgun",
+      "name": "Mailgun",
+      "site": "https://www.mailgun.com/",
+      "best_for": "Email API with validation and testing",
+      "pricing": "Free plan at $0/mo with 3,000 emails a month included and 100 emails per day, Basic starting at $15/mo with 10,000 emails a month and no daily limit, and additional emails from $1.80 per 1,000 emails on Basic.",
+      "free_plan": "Free plan",
+      "note": "Mailgun provides email API and SMTP sending beside an email validation API, inbox placement testing, a template builder and tracking webhooks. The free plan includes 3,000 emails a month with a 100-per-day cap, and Basic starts at $15 per month for 10,000 emails with no daily limit. A developer moving transactional mail from SendGrid gets validation and placement tools in the same account; the trade-off is one-day log retention on the free tier and extra emails on Basic at $1.80 per 1,000.",
+      "sources": [
+        {
+          "fact": "Mailgun's homepage describes email API and SMTP services to send, receive, and track emails, alongside tools to validate email lists and inspect email before campaigns launch.",
+          "url": "https://www.mailgun.com/"
+        },
+        {
+          "fact": "Mailgun's pricing page lists a Free plan at $0/mo with 3,000 emails/mo included, 100 emails per day, RESTful email APIs and SMTP relay, 1 custom sending domain, and 1 day log retention.",
+          "url": "https://www.mailgun.com/pricing/"
+        },
+        {
+          "fact": "Mailgun's pricing page lists Basic starting at $15/mo with 10,000 emails/mo included, no daily email limit, monthly email overage options, and 5 inbound routes.",
+          "url": "https://www.mailgun.com/pricing/"
+        }
+      ]
+    },
+    {
+      "slug": "mailersend",
+      "name": "MailerSend",
+      "site": "https://www.mailersend.com/",
+      "best_for": "Low-cost entry plan with inbound routing",
+      "pricing": "Free plan with 500 emails a month, Hobby at $7.00 per month for 5,000 emails a month with extra usage at $1.50 per 1,000 emails, higher Starter and Professional tiers, and a 14-day free trial with access to Professional features.",
+      "free_plan": "Free plan",
+      "note": "MailerSend sells transactional email over an API and SMTP relay, plus inbound routing, marketing email and SMS and WhatsApp APIs, with SDKs for NodeJS, Python, Java, Laravel, PHP, Go and Ruby. Hobby is listed at $7.00 per month for 5,000 emails, with extra usage at $1.50 per 1,000, and a 14-day trial opens Professional features. A small app with modest volume can start here cheaper than on SendGrid Essentials at $19.95, though the 500-email free allowance runs out quickly for a busy app.",
+      "sources": [
+        {
+          "fact": "MailerSend's homepage describes transactional email delivery, email API and SMTP relay, inbound email routing, marketing emails, and SMS and WhatsApp APIs.",
+          "url": "https://www.mailersend.com/"
+        },
+        {
+          "fact": "MailerSend's pricing page lists a Hobby plan at $7.00 per month for 5,000 emails a month with extra usage at $1.50 per 1,000 emails.",
+          "url": "https://www.mailersend.com/pricing"
+        },
+        {
+          "fact": "MailerSend's pricing page says a 14-day free trial gives access to all Professional plan features.",
+          "url": "https://www.mailersend.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "sparkpost",
+      "name": "SparkPost",
+      "site": "https://www.sparkpost.com/",
+      "best_for": "Developer email inside the Bird suite",
+      "pricing": "Free plan at $0 with 1,000 emails a month and 50 emails a day; Startup at $15 per month with about 37.5K emails a month at $0.40 per 1,000 emails; Growth at $100 per month with about 256K emails at $0.39 per 1,000; Scale at $1,000 per month with about 2.85M emails at $0.35 per 1,000.",
+      "free_plan": "Free plan",
+      "note": "SparkPost, now part of Bird, covers transactional email and campaigns through an API, SMTP relay and batch API, with inbound email, templates and deliverability analytics. Its free plan allows 1,000 emails a month under a 50-per-day limit, and paid plans add a monthly deposit to a Bird balance that carries unused amounts forward. A team comparing against SendGrid gets tiered per-email rates down to $0.35 per 1,000 at Scale, but the Bird balance model and the free daily limit need a careful read.",
+      "sources": [
+        {
+          "fact": "SparkPost's homepage describes an email API for developers to send transactional email and campaigns, with SMTP relay, inbound email, email templates, and deliverability and analytics tools.",
+          "url": "https://www.sparkpost.com/"
+        },
+        {
+          "fact": "SparkPost's pricing page lists Startup at $15 per month with about 37.5K emails a month at $0.40 per 1,000 emails, Growth at $100 per month with about 256K emails at $0.39 per 1,000, and Scale at $1,000 per month with about 2.85M emails at $0.35 per 1,000.",
+          "url": "https://www.sparkpost.com/pricing/"
+        },
+        {
+          "fact": "SparkPost's pricing page says paid Email plans add a monthly deposit to your Bird balance, and unused balance carries forward.",
+          "url": "https://www.sparkpost.com/pricing/"
+        }
+      ]
+    },
+    {
+      "slug": "smtp2go",
+      "name": "SMTP2GO",
+      "site": "https://www.smtp2go.com/",
+      "best_for": "Simple SMTP relay with low entry price",
+      "pricing": "Free plan for up to 1,000 emails per month, Starter at $10 per month ($100 per year) for 10,000 emails a month with extra emails at $1 per thousand, Professional at $75 per month ($750 per year) for 100,000 emails a month with extra emails at $0.85 per thousand, and Premier custom.",
+      "free_plan": "Free plan",
+      "note": "SMTP2GO is an email delivery service and API used mainly through SMTP, with reporting, subaccount management, testing tools and SMS messaging. Starter is $10 per month for 10,000 emails, with extra emails at $1 per thousand and a free tier of 1,000 emails a month; Professional at $75 adds a dedicated IP. A project that just needs an SMTP relay to move application mail away from SendGrid can replace SMTP credentials quickly, at the cost of the template and marketing features SendGrid bundles.",
+      "sources": [
+        {
+          "fact": "SMTP2GO's pricing page invites users to get started with a free plan for up to 1,000 emails per month with no credit card required.",
+          "url": "https://www.smtp2go.com/pricing/"
+        },
+        {
+          "fact": "SMTP2GO's pricing page lists Starter at $10 per month ($100 per year) for 10,000 emails a month with extra emails at $1 per thousand, and Professional at $75 per month ($750 per year) for 100,000 emails a month with extra emails at $0.85 per thousand.",
+          "url": "https://www.smtp2go.com/pricing/"
+        },
+        {
+          "fact": "SMTP2GO's pricing page lists subaccount management, SMS messaging, email testing tools and a dedicated IP address on the Professional plan.",
+          "url": "https://www.smtp2go.com/pricing/"
+        }
+      ]
+    },
+    {
+      "slug": "mailtrap",
+      "name": "Mailtrap",
+      "site": "https://mailtrap.io/",
+      "best_for": "Separate sandbox and live sending",
+      "pricing": "Free plan at $0 per month for up to 4,000 emails with 1 user, 3 days of email logs, 1 domain and 150 emails a day; Basic at $15 per month ($12 billed yearly) for 10,000 emails; larger tiers for 50,000 and 100,000 emails.",
+      "free_plan": "Free plan",
+      "note": "Mailtrap splits transactional sending into Email Live Sending, an Email Sandbox for testing and Email Marketing, each priced and billed separately with its own free plan. Its free tier allows up to 4,000 emails with 150 a day, Basic is $15 per month ($12 billed yearly) for 10,000 emails, and accounts can choose Global or EU data hosting. A development team that wants a safe inbox for staging email beside production sending gains a dedicated test workspace; budgeting for two separate products is the trade-off.",
+      "sources": [
+        {
+          "fact": "Mailtrap's pricing page says Email Live Sending, Email Sandbox and Email Marketing are priced and billed separately, and each has a free plan.",
+          "url": "https://mailtrap.io/pricing/"
+        },
+        {
+          "fact": "Mailtrap's pricing page lists a Free plan at $0 per month for up to 4,000 emails, 1 user, 3 days of email logs, 1 domain and 150 emails a day.",
+          "url": "https://mailtrap.io/pricing/"
+        },
+        {
+          "fact": "Mailtrap's pricing page lists Basic at $15 per month ($12 billed yearly) for 10,000 emails, and $30 per month for 100,000 emails.",
+          "url": "https://mailtrap.io/pricing/"
+        },
+        {
+          "fact": "Mailtrap's pricing page says it offers EU data residency, with a choice of Global or EU hosting at signup.",
+          "url": "https://mailtrap.io/pricing/"
+        }
+      ]
+    },
+    {
+      "slug": "loops",
+      "name": "Loops",
+      "site": "https://loops.so/",
+      "best_for": "Contact-based pricing for SaaS email",
+      "pricing": "Free plan at $0 with up to 1,000 contacts and up to 4,000 total marketing and transactional sends per rolling 30 days, Growth from $49 per month with 5,000 to 1.5 million subscribed contacts and unlimited sends, and Enterprise custom.",
+      "free_plan": "Free plan",
+      "note": "Loops is an email platform for SaaS that combines marketing, product and transactional email, priced by subscribed contacts rather than per send. The free plan covers up to 1,000 contacts and 4,000 sends across marketing and transactional in a rolling 30 days, while Growth starts at $49 per month with unlimited sends. A SaaS team with a large contact list and steady but modest sending can avoid volume tiers; the catch is that free emails carry Loops branding and paid entry is higher than SendGrid Essentials.",
+      "sources": [
+        {
+          "fact": "Loops' pricing page lists a Free plan at $0 with up to 1,000 subscribed contacts and up to 4,000 total marketing and transactional sends per rolling 30 days.",
+          "url": "https://loops.so/pricing"
+        },
+        {
+          "fact": "Loops' pricing page lists Growth at $49 per month with up to 5,000 to 1.5 million subscribed contacts, unlimited marketing sends and unlimited transactional sends.",
+          "url": "https://loops.so/pricing"
+        },
+        {
+          "fact": "Loops' pricing page says there are no seat fees and every feature is included on every plan, and that free emails carry Loops branding.",
+          "url": "https://loops.so/pricing"
+        }
+      ]
+    }
+  ],
+  "how_to_pick": "Start with volume and billing unit. If monthly send counts are modest and steady, Postmark, Mailgun, SMTP2GO and Resend publish entry prices per volume, while Loops prices by subscribed contacts. Teams on AWS should price Amazon SES per 1,000 emails before choosing anything else. If the free tier matters, Postmark's Developer plan does not expire, Resend marks its plan as free forever, and Brevo, SMTP2GO and Mailtrap each publish monthly free allowances. For staging tests beside production, Mailtrap sells a sandbox as a separate product. Finally, check whether you need dedicated IPs, because Twilio puts them on Pro and Premier plans.",
+  "faqs": [
+    {
+      "q": "What is SendGrid's free plan?",
+      "a": "Twilio's Email API pricing page says the free trial lets you send 100 emails per day for 60 days, and company pages about SendGrid now sit on Twilio.com. That is a time-limited trial rather than an open-ended free tier, so a small project should compare Postmark's Developer plan, which the vendor says sends 100 emails every month and never expires, or Resend's free-forever plan with 3,000 emails a month."
+    },
+    {
+      "q": "Which alternative is cheapest for high-volume transactional email?",
+      "a": "Amazon SES lists $0.16 per 1,000 emails on Essentials for the first 10 million emails a month, with Pro at $0.22 and Enterprise at $0.23, plus monthly fees of $105 and $500 per account per region. Resend Pro is $20 per month for 50,000 emails, and SparkPost's Startup plan is $15 per month for about 37.5K emails at $0.40 per 1,000. Bulk discounts depend on your own volume, so model a month of peak traffic."
+    },
+    {
+      "q": "Which services include a free tier that does not expire?",
+      "a": "Postmark's pricing page says the free Developer plan includes 100 emails every month and never expires. Resend's pricing page says there is no free trial but provides a free-forever plan with 3,000 emails a month and a 100-email daily limit. MailerSend lists a free plan with 500 emails a month, SparkPost allows 1,000 emails a month and 50 a day, and Mailtrap's free plan covers up to 4,000 emails with 150 a day."
+    },
+    {
+      "q": "Can I move my SMTP credentials to another provider?",
+      "a": "SMTP2GO, Mailgun, Postmark, Resend, MailerSend, Brevo, Mailtrap and Amazon SES all support sending over SMTP or an API, so the application change is usually configuration and domain authentication rather than new code. Check sender domain setup and API keys per provider, and keep the old service running during DNS changes. Amazon SES also lists an SMTP interface beside its API and AWS SDK options."
+    },
+    {
+      "q": "Which options offer EU data hosting?",
+      "a": "Brevo's site says it is hosted in the EU and is GDPR and CCPA compliant. Mailtrap's pricing page says it offers a choice of Global or EU hosting at signup. For teams with data residency requirements, those two statements are the clearest in the records checked; other vendors' pages do not make an equivalent claim, so ask them directly before moving subscriber or message data."
+    },
+    {
+      "q": "Do any plans include dedicated IPs?",
+      "a": "Twilio's Email API pricing page says Pro and Premier plans include dedicated IPs. SMTP2GO's pricing page lists a dedicated IP address on the Professional plan. Amazon SES lists dedicated, shared or owned IP addresses, and its pricing page mentions Dedicated IPs as a feature. For lower tiers, check each vendor's current terms because dedicated IP availability varies by plan."
+    }
+  ]
+}

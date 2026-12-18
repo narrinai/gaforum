@@ -1,0 +1,604 @@
+{
+  "slug": "best-minecraft-server-hosting",
+  "name": "Minecraft server hosting",
+  "title": "Best Minecraft Server Hosting in 2026",
+  "group": "Game development",
+  "hub": "games",
+  "published": "2026-12-18",
+  "reviewed": "2026-12-18",
+  "summary_line": "Managed Minecraft server hosts compared by modpack support, player slots, RAM tiers, billing terms, server locations and published prices.",
+  "definition": "Minecraft server hosting is a managed service that runs a Minecraft: Java Edition or Bedrock Edition world for a group of players, including the server software, a web control panel, automated backups and network protection. Instead of renting a bare virtual machine, a group picks a plan sized by RAM, player slots or online hours, and the host installs the server, modpacks and plugins.",
+  "intro": "Renting a Minecraft box looks simple until a modpack needs 4 GB of RAM, a friend forgets to close the server, or a renewal price doubles after a promotional term. Hosts also differ on whether they sell slots, gigabytes or online hours, and on how much of the software stack they install for you. For this ranking we opened the vendor pages of twelve Minecraft hosts on 18 December 2026 and read plan sizes, prices, billing terms, supported editions, included features and locations. No server was rented and no benchmark was run, so throughput and uptime claims are the hosts' own. Ranking weighs modpack tools, clarity of player-slot and RAM terms, billing honesty through renewal, and how many locations and backups come standard.",
+  "criteria": [
+    {
+      "heading": "Modpack installers and mod support",
+      "text": "Running mods separates a hobby server from a community one. BisectHosting automates Datapack and plugin installation through the Modrinth API, bundles 2,300+ modpacks in its Starbase Games Panel and includes an instance manager with two instance slots. Sparked Host offers one-click modpack and plugin installers plus a server splitter and importer on the Apollo Panel. Nodecraft's Nodepanel supports mods and modpacks, HostHavoc advertises automatic modpack installation, GTXGaming includes a one-click modpack installer with full config access, and CloudNord lists one-click modpack install and crossplay. GGServers says modpacks are supported and recommends at least 4GB of RAM, while Hostinger lists Fabric and Forge."
+    },
+    {
+      "heading": "Player slots, RAM sizes and hardware",
+      "text": "Hosts size plans in different units. PebbleHost and Sparked Host sell by the gigabyte and advertise unlimited player slots, with PebbleHost quoting a Ryzen 7 5700X on budget plans and Ryzen 9 9900X or 9950X3D chips on premium. GGServers sells slots with RAM, from Stone at 1024 MB and 12 slots to Iron at 3072 MB and 36 slots, on premium NVMe rated at 2500+ MB/s. ScalaCube tiers pair RAM with player counts up to 64 GB and 1,000 players. Hostinger ranges from Game Panel 1 with 4 GB RAM and 1 vCPU to Game Panel 8 with 32 GB RAM. exaroton offers 2 GB to 16 GB with 0.5 shared CPU cores per GB."
+    },
+    {
+      "heading": "Pricing, terms and renewal rates",
+      "text": "The sticker rate is only half the story. PebbleHost starts budget hosting at $1 per GB, Sparked Host promotes $1 per GB with named plans from Pluto at $3.00/mo for 1 GB to Neptune at $24.00/mo for 8 GB, and CloudNord lists 4 GB and 2 cores at €3.50/mo discounted from €4.67 on a 3-month minimum, saying the renewal price matches the one shown. Hostinger's Game Panel 1 is $6.99/mo on a 24-month term with $167.76 upfront, then renews at $11.99/mo. Nodecraft's $4.17 first-month rate gives way to $5.96 per month. GTXGaming quotes in pounds, from £3.90/mo for Sand 2GB to £23.40/mo for Zeus 12GB, and BisectHosting loads prices dynamically."
+    },
+    {
+      "heading": "Locations, protection and backups",
+      "text": "Where the hardware sits shapes latency for players. BisectHosting lists 21 worldwide locations, CloudNord 19, Sparked Host 10, and GGServers names Montreal, Roubaix, Sydney, Hillsboro, Vint Hill, London, Frankfurt and Singapore for premium plans. PebbleHost serves North America, Europe and Australia, and ScalaCube spans the US, Canada, Australia, UK, France, Germany, Poland, Finland, Brazil, Singapore and India. Protection and backups vary: PebbleHost cites 480Gbps DDoS protection, GTXGaming promises scheduled offsite backups and dedicated DDR5 memory, CloudNord includes daily backups on every plan, and BisectHosting bundles DDoS protection, NVMe drives, free MySQL databases and free subdomains."
+    }
+  ],
+  "market_notes": [
+    "Among the twelve hosts, seven quote prices in US dollars, GTXGaming bills in pounds and CloudNord in euros, exaroton sells prepaid credits, BisectHosting loaded its prices dynamically without showing them, and Minehut describes only its free tier on the homepage. Two hosts offer a permanent free server, Minehut with 1 GB RAM and 10 players and ScalaCube with 768 MB and 10 players. Three others give a trial: Nodecraft for 24 hours, CloudNord for 2 hours without a card, and exaroton a free trial that needs no payment method. PebbleHost and Sparked Host advertise unlimited player slots, while GGServers, ScalaCube and Minehut cap player counts by tier and several others sell RAM tiers without naming a slot limit.",
+    "Entry prices cluster near the bottom: PebbleHost and Sparked Host start at $1 per GB, ScalaCube has $2 monthly plans, and GGServers and Sparked Host both put a named plan at $3.00 per month. The big split is billing style. Most hosts charge a recurring monthly or multi-month subscription, while exaroton charges credits only while a server is online, and Hostinger requires a prepaid 24-month term for its lowest rate. Watch renewal numbers: Hostinger's Game Panel 1 moves from $6.99 to $11.99 per month after the term, Nodecraft's Lite server moves from $4.17 to $5.96 after month one, and CloudNord states its shown price equals the renewal price."
+  ],
+  "how_to_choose": [
+    {
+      "title": "Size RAM for players and modpacks",
+      "text": "Vanilla Minecraft runs in small amounts of memory, but modpacks consume more. GGServers recommends plans with at least 4GB of RAM for modpacks, and its published tiers start at 1024 MB for 12 slots and reach 3072 MB for 36 slots. Sparked Host names a 7 GB Earth plan and an 8 GB Neptune plan, Hostinger ranges from 4 GB to 32 GB across Game Panel tiers, and exaroton offers 2 GB to 16 GB. BisectHosting's instance manager gives two instance slots inside its plan, while GGServers and ScalaCube tie each price to a set player count."
+    },
+    {
+      "title": "Match the billing model to play habits",
+      "text": "An always-on community wants a flat monthly subscription, while a group that plays a few evenings a week may prefer paying only for online hours. exaroton uses prepaid credits where 1 credit covers 1 GB RAM for 1 hour online, so a 2 GB server running 4 hours uses 8 credits, and it stops automatically when the last player leaves. Minecraft hosts billing monthly include PebbleHost, Sparked Host, GGServers and GTXGaming, while Hostinger charges a 24-month term upfront and ScalaCube and Minehut combine free tiers with paid upgrades."
+    },
+    {
+      "title": "Check locations, backups and the money-back window",
+      "text": "Pick a host with a region near your players. BisectHosting lists 21 locations, CloudNord 19, Sparked Host 10 and GGServers eight named premium cities including Montreal, Roubaix, London, Frankfurt and Singapore. Confirm backup habits: CloudNord includes daily backups on every plan, GTXGaming schedules offsite backups, and exaroton lists automatic backups. Then read the refund line. Hostinger advertises a 30-day money-back guarantee, HostHavoc 72 hours, Nodecraft seven days, and CloudNord offers a 2-hour trial without a card if you want to test first."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the best Minecraft server hosting in 2026?",
+      "a": "PebbleHost ranks first because it publishes a per-gigabyte rate from $1/GB with unlimited player slots, unmetered NVMe storage and 480Gbps DDoS protection across North America, Europe and Australia. Choose BisectHosting instead when modpack tooling matters most: it lists 2,300+ modpacks, 21 locations and automatic Datapack and plugin installation. Sparked Host is the third pick for a named Java and Bedrock plan on the Apollo Panel with one-click modpack installers."
+    },
+    {
+      "q": "Which Minecraft hosts have a free plan or a free trial?",
+      "a": "Minehut runs a free Java and Bedrock server with 1 GB RAM, 10 GB disk and room for 10 players, and ScalaCube also offers a free server with 768 MB RAM and 10 players. For testing a paid host, Nodecraft provides a 24-hour trial, CloudNord a free 2-hour trial with no card, and exaroton a free trial that needs no payment method. Other hosts on this page do not list a free plan."
+    },
+    {
+      "q": "How much RAM does a modded Minecraft server need?",
+      "a": "GGServers recommends plans with at least 4GB of RAM for modpacks and says its Iron tier offers 3072 MB for 36 players. Hostinger's Game Panel tiers cover 4 GB to 32 GB, exaroton offers 2 GB to 16 GB, Sparked Host lists Earth at 7 GB for $21.00/mo and Neptune at 8 GB for $24.00/mo, and BisectHosting's Modrinth integration and 2,300+ modpacks run on plans whose prices load dynamically."
+    },
+    {
+      "q": "Which Minecraft hosting providers offer unlimited player slots?",
+      "a": "PebbleHost lists unlimited player slots on its Minecraft plans, and Sparked Host includes unlimited player slots alongside NVMe storage and free databases. Hosts that size by player count instead include GGServers, with Stone at 1024 MB and 12 slots up to Iron at 3072 MB and 36 slots, ScalaCube, with tiers from 10 to 1,000 players, and Minehut, which caps its free plan at 10 players."
+    },
+    {
+      "q": "Which host sells Minecraft servers by the gigabyte?",
+      "a": "PebbleHost and Sparked Host both advertise budget Minecraft hosting from $1 per GB. CloudNord promotes its Java plans at under €1 per GB starting from €3.50/mo for 4 GB and 2 cores. Others sell fixed tiers: GGServers lists Stone at 1024 MB for $3.00/mo, HostHavoc names RAM tiers from GRASS 1 GB to BRICK 8 GB, and GTXGaming names tiers from Sand 2GB to Zeus 12GB."
+    },
+    {
+      "q": "Can I host Java and Bedrock players on the same server?",
+      "a": "Several hosts on this list support both editions. Minehut offers Java and Bedrock with crossplay built in, CloudNord lists Java and Bedrock together via crossplay and one-click modpack install, and ScalaCube supports Minecraft all versions plus Bedrock. BisectHosting lists cross-play across PC, Xbox, PlayStation and Game Pass on its Bisect One plan. Sparked Host supports Java and Bedrock as well, while GGServers, PebbleHost, Hostinger, Nodecraft and HostHavoc focus on Java Edition."
+    },
+    {
+      "q": "Which Minecraft hosts have a money-back guarantee?",
+      "a": "Hostinger lists a 30-day money-back guarantee, HostHavoc advertises 72 hours, and Nodecraft a 7-day money-back guarantee. Nodecraft also verifies its 24-hour free trial through a mobile phone number. CloudNord offers a 2-hour free trial with no card and says the price shown is the renewal price, while exaroton provides a free trial that requires no payment method."
+    }
+  ],
+  "related": [
+    "best-game-server-hosting-providers",
+    "best-game-server-control-panels",
+    "best-ddos-protection-for-game-servers",
+    "best-dedicated-game-server-orchestration-platforms",
+    "best-game-backend-platforms",
+    "best-community-chat-platforms-for-gaming-communities"
+  ],
+  "tools": [
+    {
+      "slug": "pebblehost",
+      "name": "PebbleHost",
+      "site": "https://pebblehost.com/minecraft",
+      "company": "PebbleHost",
+      "country": "",
+      "tagline": "Per-gigabyte Minecraft hosting on Ryzen and Intel hardware",
+      "best_for": "Budget servers with unlimited player slots",
+      "pricing": "Budget Minecraft hosting starts at $1/GB, and premium plans use AMD Ryzen 9 9900X or 9950X3D CPUs; additional databases cost $1 per database per month.",
+      "pricing_model": "Subscription, per-GB RAM",
+      "free_plan": "None",
+      "platforms": "Minecraft: Java Edition; web browser game panel",
+      "features": [
+        "Budget hosting from $1/GB",
+        "AMD Ryzen 7 5700X and Ryzen 9 9900X hardware",
+        "Unmetered NVMe SSD storage",
+        "480Gbps DDoS protection",
+        "Unlimited player slots",
+        "North America, Europe and Australia locations"
+      ],
+      "summary": "Per-gigabyte Minecraft hosting from $1 per GB, with unlimited player slots, unmetered NVMe storage, 480Gbps DDoS protection and servers across North America, Europe and Australia.",
+      "verdict": "PebbleHost takes first place because it publishes a plain rate and removes the usual ceilings. Budget Minecraft servers begin at $1 per GB of RAM with unmetered NVMe SSD storage, unlimited player slots and 480Gbps DDoS protection. Budget plans run on an AMD Ryzen 7 5700X in Europe, with an Intel Core i9-9900K in North America and Intel Xeon E-2236 in Australia, while the premium tier moves to AMD Ryzen 9 9900X or 9950X3D processors. PebbleHost has operated since 2017 and offers 24/7 Discord support.",
+      "weaknesses": "Additional databases are billed at $1 per database per month. The page does not say how many CPU cores each gigabyte buys or quote a specific player capacity, so modpack owners must estimate RAM need themselves, and there is no free plan or trial listed.",
+      "wrong_for": "Administrators who prefer fixed tiers with named player slots and a published dollar figure should compare GGServers or Hostinger's prepaid Game Panel plans.",
+      "sources": [
+        {
+          "fact": "PebbleHost's budget Minecraft server hosting starts at $1 per GB of RAM.",
+          "url": "https://pebblehost.com/minecraft"
+        },
+        {
+          "fact": "PebbleHost offers Minecraft servers in North America, Europe and Australia with 480Gbps DDoS protection.",
+          "url": "https://pebblehost.com/minecraft"
+        },
+        {
+          "fact": "PebbleHost's budget plans use an AMD Ryzen 7 5700X (or Intel Core i9-9900K in North America, Intel Xeon E-2236 in Australia) and unmetered NVMe SSD storage.",
+          "url": "https://pebblehost.com/minecraft"
+        },
+        {
+          "fact": "PebbleHost's premium Minecraft tier uses an AMD Ryzen 9 9900X or Ryzen 9 9950X3D CPU.",
+          "url": "https://pebblehost.com/minecraft"
+        }
+      ]
+    },
+    {
+      "slug": "bisecthosting",
+      "name": "BisectHosting",
+      "site": "https://www.bisecthosting.com/minecraft",
+      "company": "BisectHosting",
+      "country": "",
+      "tagline": "Minecraft hosting on one plan covering 120+ games",
+      "best_for": "Modpack-heavy communities across multiple games",
+      "pricing": "Prices for Minecraft plans are loaded dynamically and were not shown on the page checked; annual billing is advertised with 1 month free and semi-annual with 2 months free.",
+      "pricing_model": "Subscription (monthly, quarterly, semi-annual, annual)",
+      "free_plan": "None",
+      "platforms": "Minecraft: Java Edition; web browser panel (Starbase Games Panel); cross-play PC, Xbox, PlayStation and Game Pass",
+      "features": [
+        "21 worldwide locations",
+        "Automated modpack and Datapack installations",
+        "2,300+ modpacks",
+        "DDoS protection and NVMe drives",
+        "Free MySQL database and free subdomains",
+        "24/7/365 support"
+      ],
+      "summary": "A modpack-focused host with 21 locations, automatic Datapack and plugin installation through the Modrinth API, and a Bisect One plan that also opens 120+ other games.",
+      "verdict": "BisectHosting lands second for groups that live inside modpacks. The Starbase Games Panel bundles 2,300+ modpacks, automatic Datapack and plugin installation via the Modrinth API, an instance manager with two instance slots and a 40GB shared storage pool. Minecraft: Java servers run in 21 worldwide locations with DDoS protection, free MySQL databases and free subdomains, and the Bisect One plan adds unlimited access to 120+ games. BisectHosting cites 27,000+ reviews, more than 2,000 help center articles and 24/7/365 support.",
+      "weaknesses": "Plan prices load dynamically and did not display on the page checked, so a specific RAM tier cannot be costed from the page alone. Multi-month terms are promoted through free months rather than a stated discount rate, and no free plan is listed.",
+      "wrong_for": "Buyers who want a listed monthly number before signing up should study PebbleHost's per-GB rate or Hostinger's fixed Game Panel tiers first.",
+      "sources": [
+        {
+          "fact": "BisectHosting's Minecraft plan includes automatic Datapack and plugin installations via the Modrinth API.",
+          "url": "https://www.bisecthosting.com/minecraft"
+        },
+        {
+          "fact": "BisectHosting lists 21 worldwide locations for its Minecraft: Java servers.",
+          "url": "https://www.bisecthosting.com/minecraft"
+        },
+        {
+          "fact": "BisectHosting's 'Bisect One' plan gives unlimited access to 120+ games on one plan.",
+          "url": "https://www.bisecthosting.com/minecraft"
+        },
+        {
+          "fact": "BisectHosting plan includes the Starbase Games Panel, 2,300+ modpacks, instance manager with 2 instance slots and a 40GB shared storage pool.",
+          "url": "https://www.bisecthosting.com/minecraft"
+        }
+      ]
+    },
+    {
+      "slug": "sparked-host",
+      "name": "Sparked Host",
+      "site": "https://sparkedhost.com/minecraft-server-hosting",
+      "company": "Sparked Host",
+      "country": "",
+      "tagline": "Java and Bedrock hosting on the Apollo Panel with one-click modpacks",
+      "best_for": "Small Java and Bedrock servers wanting modpack installers",
+      "pricing": "Budget Minecraft hosting starts at $1.00 per GB, with named plans from Pluto at $3.00/mo (1 GB RAM) to Earth at $21.00/mo (7 GB RAM) and Neptune at $24.00/mo (8 GB RAM).",
+      "pricing_model": "Subscription, per-GB and named plans",
+      "free_plan": "None",
+      "platforms": "Minecraft Java and Bedrock; modded (Forge, Fabric, Spigot, Sponge); Apollo Panel and FTP/SFTP",
+      "features": [
+        "Plans from 1 GB RAM at $3.00/mo",
+        "Apollo Panel with server console and file manager",
+        "One-click modpack and plugin installers",
+        "NVMe storage and unlimited player slots",
+        "Free databases and FTP/SFTP access",
+        "10 locations"
+      ],
+      "summary": "Named plans from Pluto at $3.00/mo for 1 GB to Neptune at $24.00/mo for 8 GB, run on Sparked Host's own Apollo Panel with one-click modpack and plugin installers and unlimited slots.",
+      "verdict": "Sparked Host takes third for small communities that want modpack tooling without a premium price. Named plans begin with Pluto at $3.00/mo for 1 GB RAM and 2 vCPU and climb through Earth at $21.00/mo for 7 GB to Neptune at $24.00/mo for 8 GB. The Apollo Panel includes a server console, file manager, one-click modpack installer, one-click plugin installer, server splitter and server importer. Vanilla, Bedrock and modded servers including Forge, Fabric, Spigot and Sponge are supported, with unlimited player slots, free databases, NVMe storage and FTP/SFTP access across 10 locations.",
+      "weaknesses": "The named tiers stop at Neptune with 8 GB RAM, so heavy modded worlds may need a larger custom plan. The company's claim of 99.99%+ uptime and over 100,000 servers deployed since 2017 is unverified on the page, and no free plan is listed.",
+      "wrong_for": "Owners of large 12 GB to 20 GB modded servers should read GTXGaming's tier list, while long-term bargain hunters can compare Hostinger's 16 GB and 32 GB plans.",
+      "sources": [
+        {
+          "fact": "Sparked Host's named Minecraft plans run from Pluto at $3.00/mo for 1 GB RAM and 2 vCPU to Neptune at $24.00/mo for 8 GB RAM, with Earth at $21.00/mo for 7 GB RAM.",
+          "url": "https://sparkedhost.com/minecraft-server-hosting"
+        },
+        {
+          "fact": "Sparked Host's Minecraft hosting supports vanilla, Bedrock, and modded servers including Forge, Fabric, Spigot and Sponge.",
+          "url": "https://sparkedhost.com/minecraft-server-hosting"
+        },
+        {
+          "fact": "Sparked Host uses its own Apollo Panel with a one-click modpack installer, one-click plugin installer, server splitter and server importer.",
+          "url": "https://sparkedhost.com/minecraft-server-hosting"
+        },
+        {
+          "fact": "Sparked Host Minecraft plans include unlimited player slots, free databases, NVMe storage and FTP/SFTP access.",
+          "url": "https://sparkedhost.com/minecraft-server-hosting"
+        }
+      ]
+    },
+    {
+      "slug": "ggservers",
+      "name": "GGServers",
+      "site": "https://ggservers.com/minecraft",
+      "company": "GGServers",
+      "country": "",
+      "tagline": "Minecraft hosting with player-slot plans in Standard and Premium tiers",
+      "best_for": "Servers sized by player slots",
+      "pricing": "Minecraft plans start at $3.00/mo for Stone (1024 MB, 12 player slots) and $6.00/mo for Coal (2048 MB, 24 slots), with Iron at $9.00/mo for 3072 MB and 36 slots.",
+      "pricing_model": "Subscription, tiered monthly plans",
+      "free_plan": "None",
+      "platforms": "Minecraft: Java Edition (modpacks supported); web game panel",
+      "features": [
+        "Standard and Premium hosting tiers",
+        "1024 MB to 3072 MB tiers with player slots",
+        "Unmetered SSD and Anti-DDoS",
+        "Premium NVMe SSD hardware (2500+ MB/s)",
+        "Eight named premium cities across four continents",
+        "Modpack support"
+      ],
+      "summary": "Slot-based plans starting at $3.00/mo for 12 players and 1024 MB, with Premium NVMe hardware rated at 2500+ MB/s and modpack support that GGServers says needs at least 4GB.",
+      "verdict": "GGServers sells Minecraft hosting in a form beginners can read at a glance. Stone gives 1024 MB, 12 player slots, unmetered SSD and Anti-DDoS for $3.00/mo, Coal doubles that to 2048 MB and 24 slots for $6.00/mo, and Iron reaches 3072 MB and 36 slots for $9.00/mo. Premium plans move to NVMe SSD storage rated at 2500+ MB/s and CPUs running at 4.4 to 5 GHz with high priority, with modpacks supported and locations from Montreal and Hillsboro to Roubaix, London, Frankfurt, Sydney and Singapore.",
+      "weaknesses": "Published tiers end at Iron with 3072 MB, yet GGServers recommends at least 4GB of RAM for modpacks, pushing modded groups to unlisted plans. Player counts are fixed per tier, so growth beyond 36 players forces an upgrade, and no free plan or trial is advertised.",
+      "wrong_for": "Modded servers that need 4 GB or more at a visible price should look at Sparked Host's Neptune plan or HostHavoc's COAL 4 GB tier.",
+      "sources": [
+        {
+          "fact": "GGServers' Stone plan includes 1024 MB RAM, 12 player slots, unmetered SSD and Anti-DDoS starting at $3.00 per month.",
+          "url": "https://ggservers.com/minecraft"
+        },
+        {
+          "fact": "GGServers' Coal plan offers 2048 MB RAM and 24 player slots starting at $6.00 per month, and Iron offers 3072 MB and 36 slots from $9.00 per month.",
+          "url": "https://ggservers.com/minecraft"
+        },
+        {
+          "fact": "GGServers says premium plans use NVMe SSD storage rated at 2500+ MB/s and CPUs running at 4.4-5 GHz with high priority.",
+          "url": "https://ggservers.com/minecraft"
+        },
+        {
+          "fact": "GGServers recommends plans with at least 4GB of RAM for modpacks.",
+          "url": "https://ggservers.com/minecraft"
+        }
+      ]
+    },
+    {
+      "slug": "hostinger-minecraft-hosting",
+      "name": "Hostinger Minecraft Hosting",
+      "site": "https://www.hostinger.com/minecraft-server-hosting",
+      "company": "Hostinger",
+      "country": "",
+      "tagline": "Prepaid 24-month Minecraft Game Panel plans on AMD EPYC",
+      "best_for": "Long-term servers paid upfront for a lower rate",
+      "pricing": "Game Panel 1 is $6.99/mo on a 24-month term ($167.76 upfront, renews at $11.99/mo) with 1 vCPU, 4 GB RAM and 50 GB NVMe; Game Panel 2 with 8 GB RAM is $9.49/mo and Game Panel 4 with 16 GB RAM is $13.99/mo.",
+      "pricing_model": "Subscription, prepaid 24-month term",
+      "free_plan": "None",
+      "platforms": "Minecraft Java and modded servers (Fabric, Forge); web game panel",
+      "features": [
+        "Game Panel with 1 to 8 vCPU plans",
+        "4 GB to 32 GB RAM",
+        "50 GB to 400 GB NVMe disk space",
+        "4 TB to 32 TB bandwidth",
+        "Mod support including Fabric and Forge",
+        "DDoS protection and free .cloud domain for 1 year"
+      ],
+      "summary": "Game Panel plans from 4 GB to 32 GB RAM on AMD EPYC processors, billed upfront on a 24-month term and including a free .cloud domain for the first year.",
+      "verdict": "Hostinger packages Minecraft hosting as a fixed hardware bundle. Game Panel 1 gives 1 vCPU core, 4 GB RAM, 50 GB NVMe disk space and 4 TB bandwidth for $6.99/mo on a 24-month term with $167.76 due upfront, while Game Panel 2 moves to 8 GB for $9.49/mo and Game Panel 4 to 16 GB for $13.99/mo. The line tops out at Game Panel 8 with 8 vCPU cores, 32 GB RAM, 400 GB NVMe and 32 TB bandwidth for $27.99/mo. AMD EPYC processors, mod support including Fabric and Forge, DDoS protection, full root access and a free .cloud domain for a year come with the plans.",
+      "weaknesses": "All plans are paid upfront for 24 months and renewal rates jump: Game Panel 1 rises from $6.99/mo to $11.99/mo, Game Panel 2 from $9.49/mo to $14.99/mo and Game Panel 4 from $13.99/mo to $28.99/mo. No monthly billing option appears on the page checked.",
+      "wrong_for": "Players unwilling to prepay two years should compare CloudNord's monthly plans or PebbleHost's per-gigabyte billing instead.",
+      "sources": [
+        {
+          "fact": "Hostinger's Minecraft Game Panel 1 plan includes 1 vCPU core, 4 GB RAM, 50 GB NVMe disk space and 4 TB bandwidth for $6.99/mo on a 24-month term.",
+          "url": "https://www.hostinger.com/minecraft-server-hosting"
+        },
+        {
+          "fact": "Hostinger's Minecraft plans renew at $11.99/mo for Game Panel 1, $14.99/mo for Game Panel 2 and $28.99/mo for Game Panel 4 after the initial 24-month term.",
+          "url": "https://www.hostinger.com/minecraft-server-hosting"
+        },
+        {
+          "fact": "Hostinger lists a 30-day money-back guarantee and says all plans are paid upfront.",
+          "url": "https://www.hostinger.com/minecraft-server-hosting"
+        },
+        {
+          "fact": "Hostinger's Minecraft plans include mod support, DDoS protection, full root access, AMD EPYC processors, NVMe SSD storage and a free .cloud domain for 1 year.",
+          "url": "https://www.hostinger.com/minecraft-server-hosting"
+        }
+      ]
+    },
+    {
+      "slug": "cloudnord",
+      "name": "CloudNord",
+      "site": "https://cloudnord.net/minecraft-server-hosting",
+      "company": "CloudNord",
+      "country": "",
+      "tagline": "Per-RAM Minecraft hosting with daily backups and 19 locations",
+      "best_for": "European players wanting backups on every plan",
+      "pricing": "Minecraft: Java plans start from €4.67, discounted to €3.50/mo for 4 GB RAM and 2 cores with a 3-month minimum; plans are promoted at under €1/GB.",
+      "pricing_model": "Subscription, per-RAM plans (monthly, 3-month, 12-month)",
+      "free_plan": "Free trial",
+      "platforms": "Minecraft: Java Edition and Bedrock Edition, crossplay and modded Minecraft; web panel",
+      "features": [
+        "Minecraft: Java and Bedrock hosting",
+        "Plans from 4 GB RAM and 2 cores",
+        "Daily backups on every plan",
+        "19 locations",
+        "Crossplay and one-click modpack install",
+        "Free 2-hour trial without a card"
+      ],
+      "summary": "Minecraft Java and Bedrock hosting from €3.50/mo for 4 GB and two cores, with daily backups on every plan, 19 locations and a free two-hour trial that needs no card.",
+      "verdict": "CloudNord suits European groups that want predictable euros and backups included. Its Minecraft Java hosting starts at €3.50 per month for 4 GB RAM and 2 cores, discounted from €4.67 with a 3-month minimum, and the host promotes plans at under €1 per GB. It states the price shown is the price renewed, and includes daily backups on every Minecraft plan. Java and Bedrock run together through crossplay, one-click modpack install is offered, servers are said to come online in about a minute across 19 locations, and a free 2-hour trial requires no card.",
+      "weaknesses": "The smallest advertised plan is 4 GB with a 3-month minimum, leaving no entry tier for a couple of players. CloudNord has offered game server hosting since 2021, a shorter track record than several hosts here, and no permanent free server is listed.",
+      "wrong_for": "A small group wanting a 1 GB Minecraft server should choose Sparked Host's Pluto plan, or use Minehut for a free server instead.",
+      "sources": [
+        {
+          "fact": "CloudNord's Minecraft: Java Edition hosting starts at €3.50 per month for 4 GB RAM and 2 cores, discounted from €4.67, with a 3-month minimum.",
+          "url": "https://cloudnord.net/minecraft-server-hosting"
+        },
+        {
+          "fact": "CloudNord promotes Minecraft plans at under €1 per GB and says the price you see is the price you renew at.",
+          "url": "https://cloudnord.net/minecraft-server-hosting"
+        },
+        {
+          "fact": "CloudNord includes daily backups on every Minecraft plan and offers Java and Bedrock together via crossplay.",
+          "url": "https://cloudnord.net/minecraft-server-hosting"
+        },
+        {
+          "fact": "CloudNord offers a free 2-hour trial with no card needed and says servers are online in about a minute across 19 locations.",
+          "url": "https://cloudnord.net/minecraft-server-hosting"
+        }
+      ]
+    },
+    {
+      "slug": "nodecraft",
+      "name": "Nodecraft",
+      "site": "https://nodecraft.com/minecraft-hosting",
+      "company": "Nodecraft",
+      "country": "",
+      "tagline": "Minecraft Java hosting with Lite servers that hibernate when idle",
+      "best_for": "Friends' servers that hibernate between sessions",
+      "pricing": "Minecraft servers start at $4.17 for the first month (then $5.96 per month), with a plan for up to 4 players on a Lite server discounted from $9.98; a 24-hour free trial is offered.",
+      "pricing_model": "Subscription, monthly or yearly",
+      "free_plan": "Free trial",
+      "platforms": "Minecraft: Java Edition (current version 26.4 Deep Freeze); Nodepanel; Palworld, FiveM, Hytale and more",
+      "features": [
+        "24-hour free trial",
+        "Lite servers hibernate when unused and wake via a share link",
+        "High Performance AMD Ryzen 9 servers",
+        "DDoS protection",
+        "Nodepanel with mod and modpack support",
+        "7-day money-back guarantee"
+      ],
+      "summary": "Lite and round-the-clock Java servers from $4.17 for the first month, with a 24-hour trial, a 7-day money-back guarantee and hibernation that wakes through a share link.",
+      "verdict": "Nodecraft fits friend groups that play in bursts. Its Minecraft Lite servers start at $4.17 for the first month and then $5.96 per month, with a plan for up to 4 players on a Lite server discounted from $9.98. Lite servers hibernate when unused and wake through a link the owner can share, while High Performance AMD Ryzen 9 servers are offered for constant use. The Nodepanel includes mod and modpack support and a 3D world map. Nodecraft offers a 24-hour trial, a 7-day money-back guarantee, free migration from Aternos or another free host, and names Hypixel, Cfx.re and Jagex as official partners.",
+      "weaknesses": "The $4.17 rate covers only the first month and the regular price then becomes $5.96 per month. The 24-hour trial requires a mobile phone number to verify eligibility, and the listed Minecraft version is Java only.",
+      "wrong_for": "Groups that want a no-cost server without phone verification should look at Minehut or ScalaCube's free tier, while flat monthly budgets can compare PebbleHost.",
+      "sources": [
+        {
+          "fact": "Nodecraft offers a free 24-hour trial for its Minecraft servers, requiring a mobile phone number to verify eligibility.",
+          "url": "https://nodecraft.com/minecraft-hosting"
+        },
+        {
+          "fact": "Nodecraft's Minecraft Lite servers start at $4.17 for the first month, then $5.96 per month, with a 7-day money-back guarantee.",
+          "url": "https://nodecraft.com/minecraft-hosting"
+        },
+        {
+          "fact": "Nodecraft Lite servers hibernate when unused and wake up with a link owners can share with friends.",
+          "url": "https://nodecraft.com/minecraft-hosting"
+        },
+        {
+          "fact": "Nodecraft says it offers free migration for servers coming from Aternos or another free host, with mods allowed.",
+          "url": "https://nodecraft.com/minecraft-hosting"
+        }
+      ]
+    },
+    {
+      "slug": "hosthavoc",
+      "name": "HostHavoc",
+      "site": "https://hosthavoc.com/minecraft",
+      "company": "HostHavoc",
+      "country": "",
+      "tagline": "RAM-tier Minecraft hosting on owned NVMe hardware",
+      "best_for": "Servers wanting automatic modpacks and a dedicated IP option",
+      "pricing": "Minecraft plans start at $5.00/month; sale tiers range from GRASS 1 GB at $3.75/mo (was $5.00) to COAL 4 GB at $15.00/mo and BRICK 8 GB at $30.00/mo.",
+      "pricing_model": "Subscription, RAM-based monthly plans",
+      "free_plan": "None",
+      "platforms": "Minecraft: Java Edition (vanilla and modded); web game panel",
+      "features": [
+        "RAM-based plans from 1 GB to 12 GB and above",
+        "Owned NVMe hardware",
+        "Automatic modpack installation",
+        "Free dedicated IP on larger plans",
+        "24/7 real-person support",
+        "72-hour money-back guarantee"
+      ],
+      "summary": "RAM tiers from 1 GB to 12 GB and beyond on owned NVMe hardware, with automatic modpack installation, a dedicated IP add-on at $4.15/mo and a 72-hour money-back guarantee.",
+      "verdict": "HostHavoc offers straightforward RAM tiers on hardware it owns. Minecraft hosting starts at $5.00 per month, with sale tiers from GRASS 1 GB at $3.75/mo (regular $5.00) through WOOD 2 GB at $7.50/mo and STONE 3 GB at $11.25/mo to COAL 4 GB at $15.00/mo and BRICK 8 GB at $30.00/mo. Automatic modpack installation, owned NVMe hardware, 24/7 real-person support and a 72-hour money-back guarantee are listed, and larger plans include a free dedicated IP while smaller ones can add one for $4.15 per month.",
+      "weaknesses": "The advertised tiers reflect a 25% sale against regular rates, so the long-run cost is $5.00 per month for the 1 GB GRASS plan. A dedicated IP costs $4.15 per month unless a larger plan includes it, and no free plan or trial is listed.",
+      "wrong_for": "Budget players wanting a 1 GB server for less should compare ScalaCube's $2 entry or Sparked Host's Pluto plan at $3.00/mo.",
+      "sources": [
+        {
+          "fact": "HostHavoc's Minecraft plans start at $5.00 per month on owned NVMe hardware with a 72-hour money-back guarantee.",
+          "url": "https://hosthavoc.com/minecraft"
+        },
+        {
+          "fact": "HostHavoc's Minecraft tiers include GRASS 1 GB at $3.75/mo (regular $5.00), WOOD 2 GB at $7.50/mo and STONE 3 GB at $11.25/mo during its sale.",
+          "url": "https://hosthavoc.com/minecraft"
+        },
+        {
+          "fact": "HostHavoc's COAL 4 GB Minecraft plan is listed at $15.00/mo and BRICK 8 GB at $30.00/mo, with a free dedicated IP on larger plans.",
+          "url": "https://hosthavoc.com/minecraft"
+        },
+        {
+          "fact": "HostHavoc offers a dedicated IP add-on for $4.15 per month on Minecraft servers.",
+          "url": "https://hosthavoc.com/minecraft"
+        }
+      ]
+    },
+    {
+      "slug": "exaroton",
+      "name": "exaroton",
+      "site": "https://exaroton.com/",
+      "company": "exaroton",
+      "country": "",
+      "tagline": "On-demand Minecraft servers billed by credit while online",
+      "best_for": "Sporadic play with no monthly fee",
+      "pricing": "Prepaid credits with no subscription: 1 credit covers 1 GB RAM for 1 hour online, so a 2 GB server running 4 hours uses 8 credits.",
+      "pricing_model": "Prepaid credits, pay per online hour",
+      "free_plan": "Free trial",
+      "platforms": "Minecraft: Java Edition (vanilla, PaperMC, Purpur, SpigotMC, Fabric, Forge); web panel and mobile apps",
+      "features": [
+        "Pay only while the server is online",
+        "Prepaid credits with no subscription or contract",
+        "Servers from 2 GB to 16 GB RAM",
+        "Automatic stop when the last player leaves",
+        "500+ modpacks with one-click install",
+        "Automatic backups, custom domains and DDoS protection"
+      ],
+      "summary": "A credit-based Minecraft host from the makers of Aternos that charges only while a server runs, with 2 GB to 16 GB RAM, 500+ modpacks and automatic stop when the last player leaves.",
+      "verdict": "exaroton trades subscriptions for prepaid credits, which suits groups that play a few hours at a time. One credit covers 1 GB of RAM for one hour online, so a 2 GB server running 4 hours uses 8 credits, with no subscription or contract. Servers range from 2 GB to 16 GB RAM with 0.5 shared CPU cores per GB, and stop automatically once the last player leaves. Over 500 modpacks install with one click, and PaperMC, Purpur, SpigotMC, Fabric and Forge are supported, alongside a live console, automatic backups, custom domains, DDoS protection and a free trial without a payment method. The team also made Aternos.",
+      "weaknesses": "Credits run down for every hour a server stays online, so an idle server costs money until the automatic stop triggers when the last player leaves. The minimum server is 2 GB, there is no permanent free server, and no credit price in currency appears on the homepage checked.",
+      "wrong_for": "Communities that keep a world running around the clock should pick a flat monthly plan from PebbleHost or Sparked Host instead.",
+      "sources": [
+        {
+          "fact": "exaroton charges prepaid credits with no subscription or contract, using them only while a server is online.",
+          "url": "https://exaroton.com/"
+        },
+        {
+          "fact": "With exaroton, 1 credit covers 1 GB RAM for 1 hour online, so a 2 GB server running for 4 hours uses 8 credits.",
+          "url": "https://exaroton.com/"
+        },
+        {
+          "fact": "exaroton offers Minecraft servers from 2GB to 16GB RAM with 0.5 shared CPU cores per GB.",
+          "url": "https://exaroton.com/"
+        },
+        {
+          "fact": "exaroton lets you install one of 500+ modpacks with one click and supports PaperMC, Purpur, SpigotMC, Fabric and Forge.",
+          "url": "https://exaroton.com/"
+        }
+      ]
+    },
+    {
+      "slug": "scalacube",
+      "name": "ScalaCube",
+      "site": "https://scalacube.com/",
+      "company": "ScalaCube",
+      "country": "",
+      "tagline": "Free-forever Minecraft server with paid RAM and player-slot tiers",
+      "best_for": "Free starter servers and tiers up to 1,000 players",
+      "pricing": "A free server is offered forever; paid plans run from $2/month for 1.5 GB RAM and 20 players to $10/month for 4.5 GB RAM and 70 players, $24/month for 8 GB RAM and 150 players, up to $192/month for 64 GB RAM (excl. VAT).",
+      "pricing_model": "Freemium, tiered monthly subscription",
+      "free_plan": "Free plan",
+      "platforms": "Minecraft (all versions) and Minecraft Bedrock; web control panel",
+      "features": [
+        "Free Minecraft server, free forever",
+        "Paid plans from 1.5 GB to 64 GB RAM",
+        "Player-slot based tiers from 10 to 1000 players",
+        "DDoS protection and instant setup",
+        "SSD storage and 24/7 monitoring",
+        "Support for all Minecraft versions"
+      ],
+      "summary": "One of two hosts here with a permanent free tier, at 768 MB RAM and 10 players, scaling through $2/mo entry plans to 64 GB and 1,000 players at $192/mo.",
+      "verdict": "ScalaCube offers the widest price ladder on this page. Its free Minecraft server comes with 768 MB RAM and 10 players, free forever with no credit card. Paid plans begin at $2/month for 1.5 GB RAM and 20 players, reach $10/month for 4.5 GB and 70 players and $24/month for 8 GB and 150 players, and top out at 64 GB RAM for 1,000 players at $192/month excluding VAT. DDoS protection, instant setup, SSD storage, 24/7 monitoring and support for all Minecraft versions are included, with locations from the US, Canada, UK, France, Germany, Poland and Finland to Brazil, Singapore and India.",
+      "weaknesses": "Prices exclude VAT, and the free tier's 768 MB and 10 players limit serious play. Paid plans lock RAM to a fixed player count, so growing communities may hit a player ceiling and have to buy a larger tier.",
+      "wrong_for": "Groups needing unlimited player slots on a paid plan should compare PebbleHost or Sparked Host rather than ScalaCube's slot-capped tiers.",
+      "sources": [
+        {
+          "fact": "ScalaCube offers a free Minecraft server with 768 MB RAM and 10 players, available free forever with no credit card.",
+          "url": "https://scalacube.com/"
+        },
+        {
+          "fact": "ScalaCube's paid Minecraft plans run from $2/month for 1.5 GB RAM and 20 players to $24/month for 8 GB RAM and 150 players.",
+          "url": "https://scalacube.com/"
+        },
+        {
+          "fact": "ScalaCube's largest listed plan is 64 GB RAM for 1000 players at $192/month excluding VAT.",
+          "url": "https://scalacube.com/"
+        },
+        {
+          "fact": "ScalaCube lists server locations in the US (California, Washington D.C., Texas, Florida), Canada, Australia, UK, France, Germany, Poland, Finland, Brazil, Singapore and India.",
+          "url": "https://scalacube.com/"
+        }
+      ]
+    },
+    {
+      "slug": "minehut",
+      "name": "Minehut",
+      "site": "https://minehut.com/",
+      "company": "Minehut",
+      "country": "",
+      "tagline": "Free Java and Bedrock Minecraft servers in a public lobby",
+      "best_for": "Free servers with built-in Java and Bedrock crossplay",
+      "pricing": "The free plan includes 1 GB RAM, up to 1 vCPU, 10 GB disk and 1 backup for up to 10 players; paid plans are listed on the site's server plans page.",
+      "pricing_model": "Freemium, free plan with paid upgrades",
+      "free_plan": "Free plan",
+      "platforms": "Minecraft Java (mc.minehut.com) and Bedrock (bedrock.minehut.com); crossplay built in",
+      "features": [
+        "Free 1 GB RAM server with no time limit",
+        "Java and Bedrock with built-in crossplay",
+        "Up to 10 players on the free plan",
+        "Plugin marketplace or upload your own files",
+        "On-demand servers that sleep after 5 minutes empty",
+        "DDoS protection included"
+      ],
+      "summary": "A no-cost Java and Bedrock server with crossplay, 1 GB RAM, 10 GB disk and room for 10 players, listed in a public lobby and sleeping after five empty minutes.",
+      "verdict": "Minehut is the simplest zero-cost entry on this page. The free server plan includes 1 GB RAM, up to 1 vCPU, 10 GB disk, one backup slot and up to 10 players with no time limit, plus a free minehut.gg subdomain. Java and Bedrock are both hosted with crossplay built in, and owners get a plugin marketplace or can upload their own files. Free servers run on demand, sleeping after 5 minutes empty and waking when a player joins, with DDoS protection included. Every server is listed in the Minehut Lobby, giving new worlds a built-in audience, and the free plan needs no credit card.",
+      "weaknesses": "Free servers sleep after 5 minutes without players and wake only when someone joins, and the free tier stops at 1 GB RAM and 10 players. Every server appears in the Minehut Lobby, which private communities may not want, and paid tier details are not shown on the homepage.",
+      "wrong_for": "Groups needing more than 1 GB RAM, modpacks or a private listing should choose PebbleHost or BisectHosting instead.",
+      "sources": [
+        {
+          "fact": "Minehut's free server plan includes 1 GB RAM, up to 1 vCPU, 10 GB disk, 1 backup slot and up to 10 players with no time limit.",
+          "url": "https://minehut.com/"
+        },
+        {
+          "fact": "Minehut free servers are on demand: they sleep after 5 minutes empty and wake when someone joins.",
+          "url": "https://minehut.com/"
+        },
+        {
+          "fact": "Minehut hosts Minecraft: Java and Bedrock with crossplay built in and gives servers a free minehut.gg subdomain.",
+          "url": "https://minehut.com/"
+        },
+        {
+          "fact": "Minehut lists every server in the Minehut Lobby, giving new servers a built-in audience of players.",
+          "url": "https://minehut.com/"
+        }
+      ]
+    },
+    {
+      "slug": "gtxgaming",
+      "name": "GTXGaming",
+      "site": "https://www.gtxgaming.co.uk/minecraft-server-hosting/",
+      "company": "GTXGaming",
+      "country": "",
+      "tagline": "Named Minecraft RAM tiers with dedicated DDR5 memory",
+      "best_for": "Pound-priced servers wanting dedicated DDR5 memory",
+      "pricing": "Minecraft hosting starts from £1.90; named tiers include Sand 2GB from £3.90/mo, Iron 4GB from £7.80/mo, Redstone 6GB from £11.70/mo, Emerald 8GB from £15.60/mo and Zeus 12GB from £23.40/mo.",
+      "pricing_model": "Subscription, monthly RAM tiers",
+      "free_plan": "None",
+      "platforms": "Minecraft: Java Edition (vanilla, plugins and modpacks); web control panel",
+      "features": [
+        "Minecraft plans from 2GB to 20GB RAM",
+        "DDR5 memory dedicated to your server",
+        "Instant setup and no setup fees",
+        "DDoS protection and scheduled offsite backups",
+        "One-click modpack installer and full config access",
+        "24/7 support"
+      ],
+      "summary": "Pound-priced Minecraft tiers from Sand 2GB at £3.90/mo to Zeus 12GB at £23.40/mo and up to 20 GB, with DDR5 memory that GTXGaming says is dedicated and never shared.",
+      "verdict": "GTXGaming names its Minecraft plans after game materials and sells them by RAM. Hosting starts from £1.90, with Sand 2GB from £3.90/mo, Iron 4GB from £7.80/mo, Redstone 6GB from £11.70/mo, Emerald 8GB from £15.60/mo and Zeus 12GB from £23.40/mo, continuing to 20GB for public servers. GTXGaming says DDR5 memory on these servers is fully dedicated and never shared, and includes instant setup, no setup fees, DDoS protection, scheduled offsite backups, a one-click modpack installer, full config access and 24/7 support. Emerald 8GB is described as the most popular plan.",
+      "weaknesses": "Prices appear in pounds, which adds conversion for buyers outside the UK. The entry tier is 2 GB rather than 1 GB, the named tiers run up to 20GB without a published price above Zeus 12GB, and no free plan or trial is listed.",
+      "wrong_for": "Budget buyers wanting 1 GB or a free test should check PebbleHost's $1 per GB rate or CloudNord's free 2-hour trial.",
+      "sources": [
+        {
+          "fact": "GTXGaming's Minecraft server hosting starts from £1.90, with Sand 2GB from £3.90 per month and Iron 4GB from £7.80 per month.",
+          "url": "https://www.gtxgaming.co.uk/minecraft-server-hosting/"
+        },
+        {
+          "fact": "GTXGaming's Minecraft tiers continue with Redstone 6GB from £11.70/mo, Emerald 8GB from £15.60/mo and Zeus 12GB from £23.40/mo, up to 20GB for public servers.",
+          "url": "https://www.gtxgaming.co.uk/minecraft-server-hosting/"
+        },
+        {
+          "fact": "GTXGaming's Minecraft plans include instant setup, DDoS protection, scheduled offsite backups, a one-click modpack installer and full config access.",
+          "url": "https://www.gtxgaming.co.uk/minecraft-server-hosting/"
+        },
+        {
+          "fact": "GTXGaming says DDR5 memory on its Minecraft servers is fully dedicated to the server, never shared.",
+          "url": "https://www.gtxgaming.co.uk/minecraft-server-hosting/"
+        }
+      ]
+    }
+  ]
+}

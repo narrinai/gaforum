@@ -1,0 +1,277 @@
+{
+  "slug": "asana",
+  "subject": "Asana",
+  "subject_site": "https://asana.com",
+  "title": "Asana Alternatives in 2026",
+  "published": "2026-12-18",
+  "description": "Ten project management tools compared with Asana for game studios in 2026, covering Jira, monday.com, ClickUp, Linear, Trello and Wrike, with pricing notes.",
+  "category": "best-project-management-software-for-game-studios",
+  "intro": "Asana is an AI work management platform built on the Asana Work Graph, with projects, portfolios, goals, AI Teammates and AI Studio. Its pricing page puts Personal at $0 free forever for up to 2 users, Starter at $10.99 per user per month billed annually ($13.49 monthly) and Advanced at $24.99 per user per month billed annually ($30.49 monthly), with Enterprise on a sales quote. Game studios often look at other tools when per-seat costs climb across art, design, engineering and QA, when sprint and bug tracking should sit next to source code, or when a flat monthly bill and a simpler board fit the team better. This page compares ten options.",
+  "why_switch": [
+    "Asana's Starter plan costs $10.99 per user per month billed annually, so a studio with many artists and testers pays for seats that may only read tasks.",
+    "The Personal plan caps out at 2 users, which leaves no small free tier for a student team or a prototype group.",
+    "Game teams that track bugs next to code may want built-in Git and SVN repositories, which Asana's pricing page does not list among its features.",
+    "Advanced is $24.99 per user per month billed annually ($30.49 monthly), a real jump for a team that only needs boards and timelines.",
+    "Studios that prefer one flat monthly bill instead of per-seat billing can find tools priced per package.",
+    "Teams building a custom production tracker may prefer a database or no-code layer over a task platform."
+  ],
+  "picks": [
+    {
+      "slug": "jira",
+      "name": "Jira",
+      "site": "https://www.atlassian.com/software/jira",
+      "best_for": "Sprint and bug tracking beside code",
+      "pricing": "Free plan with no credit card required; the pricing page names Free, Standard, Premium and Enterprise plans, but plan prices were not in the extracted page text.",
+      "free_plan": "Free plan",
+      "note": "Jira brings planning, tracking and governance of work across teams closer to the way game studios already ship builds. Its features page names Jira Planner, preconfigured templates, Goals, capacity management and formula fields, and work can be assigned to Rovo or third-party agents such as Claude and GitHub Copilot. Compared with Asana's Work Graph, the gain is an issue and sprint model many engineers already know; the cost is that plan prices were not in the page text, so a quote or checkout step is needed to compare seats.",
+      "sources": [
+        {
+          "fact": "The Jira homepage says every Jira plan comes with AI tools and connects work through the Teamwork Graph, MCP and a CLI.",
+          "url": "https://www.atlassian.com/software/jira"
+        },
+        {
+          "fact": "Jira's features page lists Jira Planner, preconfigured templates, Goals, workflow automations, capacity management and formula fields among its features.",
+          "url": "https://www.atlassian.com/software/jira/features"
+        },
+        {
+          "fact": "Jira's pricing page is titled for Free, Standard, Premium and Enterprise plans, and the homepage says users can get started for free with no credit card required.",
+          "url": "https://www.atlassian.com/software/jira/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "monday",
+      "name": "monday.com",
+      "site": "https://monday.com",
+      "best_for": "Customizable boards with agents and automations",
+      "pricing": "Free plan for up to 2 seats; Basic €9 per seat per month, Standard €12, Pro €19 billed annually, and Enterprise at custom pricing.",
+      "free_plan": "Free plan",
+      "note": "monday.com builds its workspace around boards with multiple column types, AI agents and Sidekick, automations, dashboards and docs. The pricing page starts at a free plan for two seats, then Basic at €9 per seat per month, Standard at €12 and Pro at €19 billed annually, with Enterprise quoted. A studio that likes Asana's timeline and forms gets a more visual board builder in exchange for learning column types and automations; the free tier is only two seats, so larger teams pay from the start.",
+      "sources": [
+        {
+          "fact": "monday.com's homepage describes an AI workspace for people and agents, offers a free plan with no credit card needed and says unlimited time on the Free plan.",
+          "url": "https://monday.com"
+        },
+        {
+          "fact": "monday.com's pricing page lists a free plan for up to 2 seats, Basic at €9 per seat per month, Standard at €12, Pro at €19 and Enterprise at a custom price, billed annually.",
+          "url": "https://monday.com/pricing"
+        },
+        {
+          "fact": "The Free plan on monday.com includes up to 3 boards, up to 3 Docs, 200+ templates, 8 column types, and iOS and Android apps.",
+          "url": "https://monday.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "trello",
+      "name": "Trello",
+      "site": "https://trello.com",
+      "best_for": "Simple visual boards for small teams",
+      "pricing": "Free plan; paid Standard, Premium and Enterprise plans (prices are not in the extracted text).",
+      "free_plan": "Free plan",
+      "note": "Trello organizes to-dos and projects on boards, with Inbox, Planner, automation and Power-Ups, and it spun off from Fog Creek as Trello, Inc. in July 2014. For an indie studio that only needs a shared card wall for art tasks or a milestone checklist, this is a lighter path than Asana's portfolios and goals. The trade-off is depth: the pricing page names free, Standard, Premium and Enterprise tiers without showing amounts, and reports and resource planning are not in the feature list on the pages opened.",
+      "sources": [
+        {
+          "fact": "Trello is a board tool for organizing to-dos and projects, with Inbox, Planner and automation.",
+          "url": "https://trello.com"
+        },
+        {
+          "fact": "Trello offers a free plan and paid Standard, Premium and Enterprise plans.",
+          "url": "https://trello.com/pricing"
+        },
+        {
+          "fact": "Trello became a separate company, Trello, Inc., when it spun off from Fog Creek in July 2014.",
+          "url": "https://trello.com/about"
+        }
+      ]
+    },
+    {
+      "slug": "clickup",
+      "name": "ClickUp",
+      "site": "https://clickup.com",
+      "best_for": "Tasks, docs and chat in one workspace",
+      "pricing": "Free Forever at $0; Core $9 per user per month billed yearly (regular $12); Business $17 per user per month billed yearly (regular $25); Max $100 per user per month billed yearly; Enterprise custom.",
+      "free_plan": "Free plan",
+      "note": "ClickUp packages tasks, docs, chat, dashboards, sprints, time tracking and AI agents into one workspace, and its Free Forever plan includes unlimited tasks and subtasks, kanban boards and sprint management. Paid tiers are Core at $9 per user per month billed yearly and Business at $17. A studio leaving Asana can consolidate documentation and sprint boards on one bill, though the breadth means more configuration and a free plan with 60 MB of storage.",
+      "sources": [
+        {
+          "fact": "ClickUp's homepage describes one workspace that connects tasks, docs, chat, calendars and AI agents, and states it is free forever with no credit card.",
+          "url": "https://clickup.com"
+        },
+        {
+          "fact": "ClickUp's pricing page lists Free Forever at $0, Core at $9 per user per month billed yearly, Business at $17 per user per month billed yearly and Max at $100 per user per month billed yearly.",
+          "url": "https://clickup.com/pricing"
+        },
+        {
+          "fact": "ClickUp's pricing page says the Free Forever plan includes unlimited tasks and subtasks, collaborative docs, kanban boards, calendar view, sprint management and 60 MB of storage.",
+          "url": "https://clickup.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "notion",
+      "name": "Notion",
+      "site": "https://www.notion.com",
+      "best_for": "Docs and databases for production wikis",
+      "pricing": "Free plan at €0 per member per month; paid tiers at €9.50 and €19.50 per member per month; Enterprise by contact sales.",
+      "free_plan": "Free plan",
+      "note": "Notion is an AI workspace for docs, databases, search and agents, and many studios use its pages as a design and production wiki rather than a board tool. Its free plan costs €0 per member per month, with tiers at €9.50 and €19.50. Against Asana, the gain is writer-friendly pages and linked databases; what the pages opened do not show is Gantt-based portfolio tracking or a resource management layout, so some teams pair Notion with a task tool.",
+      "sources": [
+        {
+          "fact": "Notion is an AI workspace where teams capture knowledge, find answers with citations and automate work with agents.",
+          "url": "https://www.notion.com"
+        },
+        {
+          "fact": "Notion Labs, Inc. is the company named in the Notion site footer.",
+          "url": "https://www.notion.com/about"
+        },
+        {
+          "fact": "Notion's pricing page lists a free plan at €0 per member per month, with paid tiers at €9.50 and €19.50 per member per month.",
+          "url": "https://www.notion.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "basecamp",
+      "name": "Basecamp",
+      "site": "https://basecamp.com",
+      "best_for": "Flat-priced project hub with message boards",
+      "pricing": "Personal is free forever with one project and up to 3 users; Business plans after a 30-day free trial are Freelancer $29/mo, Pro $79/mo, Pro Plus $99/mo and Pro Unlimited $199/mo billed annually.",
+      "free_plan": "Free plan",
+      "note": "Basecamp from 37signals sells a flat monthly package with to-do lists, message boards, chat, schedules, files and card tables, and the company says Basecamp 5 arrived in 2026. Business plans run from $29 to $199 per month billed annually after a 30-day trial. For a studio tired of counting per-seat costs, the flat bill and calmer interface are the gain; the giveaway is sprint management, Gantt views and goal hierarchies that Asana's pricing page lists.",
+      "sources": [
+        {
+          "fact": "Basecamp's homepage calls it the famously straightforward project management platform and says the all-new Basecamp 5 was released in 2026.",
+          "url": "https://basecamp.com"
+        },
+        {
+          "fact": "Basecamp's pricing page offers a free Personal plan for one project and up to 3 users, plus a 30-day free trial on Business packages.",
+          "url": "https://basecamp.com/pricing"
+        },
+        {
+          "fact": "Basecamp Business packages are priced at $29 per month for Freelancer, $79 for Pro, $99 for Pro Plus and $199 per month billed annually for Pro Unlimited.",
+          "url": "https://basecamp.com/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "wrike",
+      "name": "Wrike",
+      "site": "https://www.wrike.com",
+      "best_for": "Gantt charts and resource planning",
+      "pricing": "Free at $0 per user per month; Team $10 per user per month for 2 to 15 users; Business $25 per user per month for 5 to 200 users; Pinnacle and Apex by contact, billed annually per user.",
+      "free_plan": "Free plan",
+      "note": "Wrike lists Gantt charts, resource management, dashboards, automation, online proofing and approvals, plus Wrike Copilot and AI agents. Its Team plan is $10 per user per month for 2 to 15 users and Business is $25 for 5 to 200 users, billed annually; larger tiers are quoted. A studio that needs to see artist and engineer capacity across projects gains explicit resource and approval tools close to Asana's Advanced set, though the user caps on lower tiers push bigger teams to sales.",
+      "sources": [
+        {
+          "fact": "Wrike's homepage describes a work delivery platform for people and AI and says it is trusted by 20,000+ organizations worldwide.",
+          "url": "https://www.wrike.com"
+        },
+        {
+          "fact": "Wrike's pricing page lists a Free plan at $0 per user per month, Team at $10 per user per month for 2 to 15 users and Business at $25 per user per month for 5 to 200 users, billed annually per user.",
+          "url": "https://www.wrike.com/price/"
+        },
+        {
+          "fact": "Wrike's pricing page lists interactive Gantt charts, resource management, dashboards, automation and Wrike Copilot among its features.",
+          "url": "https://www.wrike.com/price/"
+        }
+      ]
+    },
+    {
+      "slug": "linear",
+      "name": "Linear",
+      "site": "https://linear.app",
+      "best_for": "Fast issue tracking for engineering teams",
+      "pricing": "Free at $0 with unlimited members, 2 teams and 250 issues; Basic $10 per user per month billed yearly; Business $16 per user per month billed yearly; Enterprise custom with annual billing.",
+      "free_plan": "Free plan",
+      "note": "Linear is a product development workspace where teams plan, build and review software through issues, projects, cycles, documents and an agent platform. The free plan allows unlimited members on two teams and 250 issues, and Business at $16 per user per month billed yearly adds Triage Intelligence, Code Intelligence and Zendesk and Intercom integrations. For a game engineering group focused on sprints and bug flow, this is more direct than Asana's portfolio view, but it leaves art and marketing planning elsewhere.",
+      "sources": [
+        {
+          "fact": "Linear's homepage says it is where teams plan, build and review software and that it powers more than 50,000 companies.",
+          "url": "https://linear.app"
+        },
+        {
+          "fact": "Linear's pricing page lists a Free plan at $0 with unlimited members, 2 teams and 250 issues, Basic at $10 per user per month and Business at $16 per user per month, both billed yearly.",
+          "url": "https://linear.app/pricing"
+        },
+        {
+          "fact": "The Linear pricing page says Business adds unlimited teams, private teams and guests, Triage Intelligence, Code Intelligence, Linear Insights, Linear Asks and Zendesk and Intercom integrations.",
+          "url": "https://linear.app/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "airtable",
+      "name": "Airtable",
+      "site": "https://www.airtable.com",
+      "best_for": "Custom production trackers on a database",
+      "pricing": "Free plan; Team and Business plans are charged per seat for users with edit permission on a base; Enterprise plans by contact sales.",
+      "free_plan": "Free plan",
+      "note": "Airtable is a no-code platform for building business apps, workflows and AI agents on shared databases, with a public API at airtable.com/developers. A game studio can model a bug tracker, a content calendar or a localisation sheet as linked tables beyond what a task tool offers out of the box. Free plans make all users free and paid plans charge per seat with edit permission. The trade-off is assembly work: the views and workflows have to be built by the team, not switched on.",
+      "sources": [
+        {
+          "fact": "Airtable is a no-code platform for building business apps, workflows and AI agents.",
+          "url": "https://www.airtable.com"
+        },
+        {
+          "fact": "Airtable plans are charged per seat, and on Free plans all users are free.",
+          "url": "https://airtable.com/pricing"
+        },
+        {
+          "fact": "Airtable offers a public API, documented at airtable.com/developers.",
+          "url": "https://www.airtable.com"
+        }
+      ]
+    },
+    {
+      "slug": "backlog",
+      "name": "Backlog",
+      "site": "https://backlog.com/",
+      "best_for": "Flat-priced issue tracking with built-in Git",
+      "pricing": "Free plan at $0 with 10 users, 1 project and 100 MB storage; Starter $35 per month for 30 users, Standard $100 per month and Premium $175 per month with unlimited users, Enterprise custom; flat pricing with no per-user fees and a 30-day free trial of paid plans.",
+      "free_plan": "Free plan",
+      "note": "Backlog from Nulab combines issue and bug tracking, Kanban boards, Gantt and burndown charts, built-in Git and SVN repositories and templates for bug reports and QA checklists. Every plan is flat priced regardless of user count, with Starter at $35 per month for 30 users and Premium at $175 for unlimited users. A game team that wants per-seat stress removed and source repositories next to tickets gains both; the interface and workflow are less configurable than Asana's automations and forms.",
+      "sources": [
+        {
+          "fact": "Backlog's homepage describes project management, issue tracking and team collaboration without per-user pricing, with built-in Git and SVN repositories and more than 4 million users worldwide.",
+          "url": "https://backlog.com/"
+        },
+        {
+          "fact": "Backlog's features page lists task hierarchy, custom fields, templates for bug reports and QA checklists, Kanban boards, Gantt charts and burndown charts.",
+          "url": "https://backlog.com/features/"
+        },
+        {
+          "fact": "Backlog's pricing page lists a Free plan at $0 with 10 users, 1 project and 100 MB storage, Starter at $35 per month for 30 users, Standard at $100 per month and Premium at $175 per month with unlimited users, plus custom Enterprise pricing.",
+          "url": "https://backlog.com/pricing/"
+        },
+        {
+          "fact": "The Backlog pricing FAQ says each plan has a flat price regardless of the number of users, annual billing saves 17%, and paid plans have a 30-day free trial with no credit card required.",
+          "url": "https://backlog.com/pricing/"
+        }
+      ]
+    }
+  ],
+  "how_to_pick": "Decide on the production model first. If bugs and commits need one home, Jira, Linear and Backlog keep engineering flow central, while Asana's portfolio layer maps better to Wrike's Gantt and resource view. Small teams with a flat budget should look at Basecamp and Backlog before per-seat tools. Studios that need a wiki beside the board can choose Notion or ClickUp. Then check the free tier against the real headcount: Asana and monday.com allow two users, Linear allows unlimited members on two teams, and ClickUp's free plan carries 60 MB of storage.",
+  "faqs": [
+    {
+      "q": "Is there a free alternative to Asana for a small game studio?",
+      "a": "Yes. Basecamp's Personal plan is free for one project and up to 3 users, Trello has a free plan, and ClickUp's Free Forever tier includes unlimited tasks and subtasks with 60 MB of storage. Linear's free plan allows unlimited members on two teams with 250 issues. monday.com's free tier covers only 2 seats. Check storage, guest seats and automation limits before moving a production schedule."
+    },
+    {
+      "q": "Which Asana alternatives handle bug tracking next to source code?",
+      "a": "Backlog includes built-in Git and SVN repositories, Kanban boards, Gantt and burndown charts and templates for bug reports and QA checklists. Jira's features page names Jira Planner, templates, Goals, capacity management and automations for tracking work across teams. Linear covers issues, projects, cycles and triage, and its Business tier adds Code Intelligence. All three are aimed at software teams, so compare how they handle art and marketing tasks."
+    },
+    {
+      "q": "How do the prices compare with Asana Starter?",
+      "a": "Asana Starter is $10.99 per user per month billed annually, $13.49 monthly. Wrike Team is $10 per user per month for 2 to 15 users and Business $25 for 5 to 200 users. ClickUp Core is $9 billed yearly and Business $17. Linear Basic is $10 and Business $16. monday.com Basic is €9 per seat, Standard €12 and Pro €19. Basecamp and Backlog charge a flat monthly fee rather than per seat."
+    },
+    {
+      "q": "Can a studio move from Asana to a flat-priced tool?",
+      "a": "Basecamp charges $29 per month for Freelancer, $79 for Pro, $99 for Pro Plus and $199 for Pro Unlimited billed annually, after a 30-day trial. Backlog charges $35 per month for 30 users, $100 for Standard and $175 for Premium with unlimited users. Both remove per-seat multiplication, but neither lists the portfolio, goals and resource management set Asana's pricing page promotes, so a studio with many concurrent projects should map those views first."
+    },
+    {
+      "q": "Which option fits a team that also needs documentation?",
+      "a": "ClickUp includes docs and wikis beside tasks, sprints and time tracking. Notion centers on docs, databases and AI agents, with a free plan at €0 per member and paid tiers at €9.50 and €19.50. Airtable stores structured records with a public API, which suits a custom tracker. Many studios use Notion for design documents and a separate tracker for sprint work."
+    }
+  ]
+}

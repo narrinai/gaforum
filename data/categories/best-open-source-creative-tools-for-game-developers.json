@@ -1,0 +1,697 @@
+{
+  "slug": "best-open-source-creative-tools-for-game-developers",
+  "name": "Open-source creative tools for game developers",
+  "title": "Best Open-Source Creative Tools for Game Developers in 2026",
+  "group": "Game development",
+  "hub": "games",
+  "published": "2026-12-18",
+  "reviewed": "2026-12-18",
+  "summary_line": "Open-source creative tools for game teams, covering 3D modeling, 2D painting, vector UI art, texture authoring, animation, video editing and audio.",
+  "definition": "Open-source creative tools for game developers are free software applications released under licenses that let studios inspect, modify and redistribute the source, used for the art, audio and video work around a game pipeline. The group spans 3D modeling suites, raster and vector painting programs, animation packages, PBR texture authoring tools, video editors and audio editors, each sitting beside commercial software rather than inside a game engine.",
+  "intro": "Most game teams discover the cost of commercial art software only after hiring their third artist, when every seat on every tool renews at once. Open-source packages offer another route, but picking them means reading licenses, checking export formats and working out which stages of the pipeline each one covers. We read the vendor pages of fourteen packages on 18 December 2026, including license text, download pages, feature lists and price lists where any exist. No project was installed or benchmarked, so version numbers and capabilities are what the vendors publish. Ranking favors tools that slot cleanly into a 3D, 2D, texture, UI, animation, video or audio stage of game production.",
+  "criteria": [
+    {
+      "heading": "License terms for commercial game art",
+      "text": "The licenses differ by project. GIMP ships under the GNU General Public License, Synfig under GNU GPL v3 with an optional $2 download purchase, OpenToonz under the New BSD License and Blockbench under the GPL. Pencil2D states it is free to use even commercially. Penpot offers an open-source platform with a hosted Professional tier at $0 per user per month. ArmorPaint says its AI models are published under open source licences but posts no price on the homepage opened. Check whether your studio can live with each license before building a pipeline on it."
+    },
+    {
+      "heading": "Coverage across the art production pipeline",
+      "text": "A game pipeline touches many kinds of asset. Blender covers 3D creation through its 5.3 manual, Krita handles digital painting, GIMP covers retouching and composition, Inkscape works in SVG vector art, and Penpot takes UI design and prototyping. Blockbench specializes in low-poly models, Material Maker and ArmorPaint handle PBR texturing, OpenToonz, Synfig and Pencil2D serve 2D animation, Kdenlive and Shotcut cut video, and Audacity records and edits audio. The fourteen entries map onto one another like stations along a production line."
+    },
+    {
+      "heading": "Texture and material authoring for engines",
+      "text": "Surfaces are where open tools have become specialized. Material Maker builds PBR materials from graphs of more than 200 nodes and exports them for game engines and movie assets. ArmorPaint paints physically based textures straight onto 3D models with node-based materials, fill layers and brush nodes, keeps its AI node processing on the local device and asks for at least 6 GB of video memory. Blockbench paints textures in 3D and 2D space, generates UV maps and templates automatically. GIMP and Krita cover 2D texture repairs before or after those stages."
+    },
+    {
+      "heading": "Animation, video and audio finishing",
+      "text": "The back end of the pipeline is well served. OpenToonz, based on Toonz from Italy and customized by Studio Ghibli, brings ink and paint, the GTS scanning tool and node tree effects. Synfig Studio uses vector tweening, more than 50 layers and filters, bones and a Skeleton Distortion layer. Pencil2D stays light with raster and vector hand-drawn animation. For video, Kdenlive adds multicam editing and automatic transcription while Shotcut leans on FFmpeg format coverage up to 8K and HDR10. Audacity records and edits audio for Windows, macOS and Linux."
+    }
+  ],
+  "market_notes": [
+    "Twelve of the fourteen records describe open-source software, and Blockbench calls itself free with GPL source code, so nearly the whole list can be audited or rebuilt by a studio with developers to spare. Penpot is the only entry with a posted commercial price list: Professional at $0 per user per month, Unlimited at $7 per editor capped at $175 monthly, Enterprise at $25 per member and Private Server at $50k a year. ArmorPaint shows no price on its homepage, only a statement that its AI models sit under open source licences. Kdenlive is the single entry tied to a named country through the German non-profit KDE e.V.",
+    "Versions published on the pages opened date the group to late 2026: Blender's manual covers version 5.3, GIMP 3.2.8 arrived on 2 November 2026, Krita 5.3.4.1 on 7 October 2026, Inkscape 1.4.4 on 6 May 2026 with a 1.5 alpha in testing, Kdenlive 26.12.0, Shotcut 26.11.15, Audacity 4.0.2 and Pencil2D 0.7.2. Platform support varies: OpenToonz lists only Windows and macOS, Pencil2D covers Windows, macOS, Linux and FreeBSD, and Inkscape even ships Windows on Arm installers. Studios on mixed hardware should check each operating system before standardizing."
+  ],
+  "how_to_choose": [
+    {
+      "title": "Check the license before adding a tool to production",
+      "text": "Read the license text on the vendor page first. GIMP is released under the GNU GPL, Synfig Studio under GNU GPL v3, Blockbench under the GPL and OpenToonz under the New BSD License. Pencil2D says it is free even for commercial projects, and OpenToonz says it is free for commercial and non-commercial work. Penpot mixes open source with paid cloud tiers, and ArmorPaint publishes no price. If your legal team has rules about copyleft or redistribution, settle those questions before artists build project files around a package."
+    },
+    {
+      "title": "Follow the file formats from art to engine",
+      "text": "Trace what each stage exports. Inkscape works in SVG, Penpot uses an open file format and outputs CSS, HTML, SVG and JSON, and Material Maker exports PBR materials for game engines and movie assets. Blockbench generates UV maps and templates, Kdenlive exports editing projects while adding automatic transcription for subtitles, and Shotcut handles hundreds of formats through FFmpeg with subtitle editing and 10-bit video. Where two tools in the chain share a format, you avoid a paid converter in the middle."
+    },
+    {
+      "title": "Staff the stages where your team is weakest",
+      "text": "A two-person art team might adopt Blender for 3D, Krita for painted textures and Audacity for voice capture, while a larger studio can add Material Maker for tiling surfaces, ArmorPaint for PBR detail, OpenToonz or Synfig for animation and Kdenlive or Shotcut for trailers and devlogs. Blockbench fits stylized low-poly projects, and Penpot serves UI designers, with Inkscape covering icons. Compare each against the hours it saves rather than loading every free package onto every desk."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the best open-source creative tool for game developers in 2026?",
+      "a": "Blender ranks first because its 3D creation suite anchors most game art pipelines, documented by the official Blender 5.3 Manual for Linux, macOS, Windows and Steam and mirrored officially on GitHub. Choose Krita instead when the work is mostly 2D painting, concept art and hand-painted textures, or GIMP when you need layer-based raster editing, UI mockups and scripted batch changes under the GNU GPL."
+    },
+    {
+      "q": "Which of these tools are free for commercial game projects?",
+      "a": "Pencil2D states it is free to use even commercially, and OpenToonz says it is free for both commercial and non-commercial projects with source code under the New BSD License. Blockbench says it is free for any type of project forever under the GPL, Synfig Studio is GPL v3 with an optional $2 purchase, and GIMP is free under the GNU GPL. Penpot has a free Professional cloud tier, while ArmorPaint shows no price."
+    },
+    {
+      "q": "Can open-source tools replace paid software for game textures?",
+      "a": "For several jobs, yes. Krita is a free, open source painting program with interface translations in more than 25 languages, GIMP covers photo retouching and composition at version 3.2.8, Material Maker turns graphs of over 200 nodes into PBR materials for engines, ArmorPaint paints physically based textures directly on 3D models, and Blockbench handles texture painting and UV generation for low-poly assets."
+    },
+    {
+      "q": "Which open-source tools cover 2D animation for games?",
+      "a": "OpenToonz handles ink and paint, the GTS scanning tool developed at Studio Ghibli, node tree effects and Xsheet or timeline work on 64-bit Windows and macOS. Synfig Studio brings vector tweening, more than 50 layers and filters, bones and a Skeleton Distortion layer. Pencil2D is a minimal hand-drawn package with raster and vector workflows on Windows, macOS, Linux and FreeBSD. All three run on free licenses."
+    },
+    {
+      "q": "Is there an open-source option for game UI and vector art?",
+      "a": "Inkscape edits SVG vector graphics on GNU/Linux, Windows (including Windows on Arm) and macOS, with release 1.4.4 from 6 May 2026 carrying 20 crash fixes and more than 25 bug fixes. Penpot adds wireframes, interactive prototypes, CSS Grid and Flex layouts, components and native design tokens, with CSS, HTML, SVG and JSON output and a free Professional cloud plan."
+    },
+    {
+      "q": "Which open-source video editors suit game trailers and devlogs?",
+      "a": "Kdenlive offers multicam and 3-point editing, nested sequences, markers, hundreds of audio and video effects, LUTs, color scopes, automatic transcription for subtitles and proxy editing in version 26.12.0. Shotcut relies on FFmpeg for hundreds of formats and supports 4K and 8K resolutions, HDR10 and HLG tone mapping, subtitle editing and 10-bit video in version 26.11.15. Both are free."
+    },
+    {
+      "q": "What can Audacity do in a game audio workflow?",
+      "a": "Audacity is a free, open source audio editor and recorder on Windows, macOS and Linux, currently shown as version 4.0.2 with AI plugins for macOS. The vendor reports more than 100 million downloads since 2000 and says the program has always been and will always remain free. Studios can use it to record voice lines, trim sound effects and clean captures before importing them into a game audio pipeline."
+    }
+  ],
+  "related": [
+    "best-3d-modeling-and-texturing-software-for-games",
+    "best-2d-animation-software-for-games",
+    "best-audio-editing-and-sound-design-software-for-games",
+    "best-game-art-and-animation-software",
+    "best-ui-design-tools-for-games",
+    "best-open-source-game-engines",
+    "best-video-editing-software-for-creators"
+  ],
+  "tools": [
+    {
+      "slug": "blender",
+      "name": "Blender",
+      "site": "https://docs.blender.org/manual/en/latest/",
+      "company": "",
+      "country": "",
+      "tagline": "Open-source 3D creation suite with an official manual",
+      "best_for": "3D modeling in game art pipelines",
+      "pricing": "The manual pages opened show no price; the manual includes a section titled About Free Software and the GPL.",
+      "pricing_model": "Open source",
+      "free_plan": "Open source",
+      "platforms": "Linux, macOS, Windows, Steam",
+      "features": [
+        "Official 5.3 manual",
+        "Linux, macOS and Windows installs",
+        "Steam installation",
+        "Official GitHub mirror"
+      ],
+      "summary": "The anchor of an open-source game art stack: a 3D creation suite documented in an official 5.3 manual and mirrored on GitHub.",
+      "verdict": "Blender opens this ranking because 3D work in a game pipeline usually starts here. The official Blender 5.3 Manual documents installation on Linux, macOS and Windows as well as through Steam, and a dedicated section explains free software under the GPL. The project keeps an official mirror at github.com/blender/blender, so a studio with programmers can inspect and build the code itself. For modeling, look development and animation on a tight budget, it is the most fully documented entry in this group.",
+      "weaknesses": "The pages opened document the manual and GPL license only, with no commercial support tier listed. Nothing there describes game-specific export presets, and the manual currently tracks version 5.3, so teams staying on older builds should check matching documentation.",
+      "wrong_for": "2D concept and texture painters who only need raster brushes should look at Krita or GIMP instead of a full 3D suite.",
+      "sources": [
+        {
+          "fact": "The official Blender Manual is titled Blender 5.3 Manual and documents installation on Linux, macOS, Windows and Steam.",
+          "url": "https://docs.blender.org/manual/en/latest/"
+        },
+        {
+          "fact": "The Blender Manual has a section titled 'About Free Software and the GPL'.",
+          "url": "https://docs.blender.org/manual/en/latest/getting_started/about/license.html"
+        },
+        {
+          "fact": "The GitHub repository blender/blender is described as the official mirror of Blender.",
+          "url": "https://github.com/blender/blender"
+        }
+      ]
+    },
+    {
+      "slug": "krita",
+      "name": "Krita",
+      "site": "https://krita.org/en/",
+      "company": "",
+      "country": "",
+      "tagline": "Free painting program for digital artists",
+      "best_for": "Concept art and hand-painted textures",
+      "pricing": "Krita is free and open source.",
+      "pricing_model": "Open source",
+      "free_plan": "Open source",
+      "platforms": "Desktop download",
+      "features": [
+        "Digital painting",
+        "Interface in more than 25 languages",
+        "Free and open source",
+        "Krita 5.3.4.1 current release"
+      ],
+      "summary": "A painting-first package for concept sheets, sprite keys and hand-painted texture touch-ups, shipping in more than 25 interface languages at no cost.",
+      "verdict": "Second place goes to Krita because painted art is where most small studios still spend their hours. The project brands itself a professional, free and open source painting program made by artists, and the download page lists Krita 5.3.4.1, released on 7 October 2026. Its interface is translated into more than 25 languages, which helps mixed-language art teams. A studio can install it beside a commercial package with no license fee and hand the same terms to contractors.",
+      "weaknesses": "The fact record lists little beyond digital painting, interface translations and its open-source license, so animation timelines, vector engines or PBR baking cannot be confirmed from the pages opened. Teams wanting node-based material work should check Material Maker or ArmorPaint separately.",
+      "wrong_for": "Texture artists who need physically based painting directly on 3D models should try ArmorPaint or Material Maker instead of a 2D canvas.",
+      "sources": [
+        {
+          "fact": "Krita's site describes it as a professional, free and open source painting program made by artists.",
+          "url": "https://krita.org/en/"
+        },
+        {
+          "fact": "Krita's download page lists more than 25 interface languages.",
+          "url": "https://krita.org/en/download/"
+        },
+        {
+          "fact": "Krita's download page lists Krita 5.3.4.1 as the current download, released on 7 October 2026.",
+          "url": "https://krita.org/en/download/"
+        }
+      ]
+    },
+    {
+      "slug": "gimp",
+      "name": "GIMP",
+      "site": "https://www.gimp.org/",
+      "company": "GIMP Team (community project)",
+      "country": "",
+      "tagline": "GNU Image Manipulation Program for retouching and composition",
+      "best_for": "Photo retouching and 2D texture edits",
+      "pricing": "GIMP is free software under the GNU General Public License; the current stable release is GIMP 3.2.8, dated 2026-11-02.",
+      "pricing_model": "Free and open source (GNU GPL)",
+      "free_plan": "Open source",
+      "platforms": "GNU/Linux, macOS, Windows and more operating systems",
+      "features": [
+        "Photo retouching",
+        "Image composition",
+        "Icons and UI mockups",
+        "Layer masks",
+        "Scripting in C, C++, Python and Scheme",
+        "Plug-ins and color management"
+      ],
+      "summary": "A cross-platform raster editor for layer-based texture repairs, UI mockups and batch steps scripted in C, C++, Python or Scheme.",
+      "verdict": "GIMP sits third because it handles the raster chores around game assets without a license bill. Named the GNU Image Manipulation Program, it covers photo retouching, image composition and graphic design elements such as icons, design elements and UI mockups. Version 3.2.8, dated 2 November 2026, is the current stable release for GNU/Linux, macOS and Windows. Scripting in C, C++, Python and Scheme opens batch resizing and format changes, and the tutorial library includes walkthroughs on layer masks and floating logos.",
+      "weaknesses": "The homepage positions GIMP for photo retouching and composition rather than PBR texture sets or sprite animation, and the pages opened list no game-specific export presets. Teams wanting node materials or an illustration brush engine will need a second tool beside it.",
+      "wrong_for": "Illustrators who want a brush engine built for painting rather than photo work should open Krita before committing to GIMP.",
+      "sources": [
+        {
+          "fact": "GIMP's homepage describes it as a cross-platform image editor available for GNU/Linux, macOS, Windows and more operating systems, and as free software whose source code can be changed and distributed.",
+          "url": "https://www.gimp.org/"
+        },
+        {
+          "fact": "GIMP's about page says the name stands for GNU Image Manipulation Program, a freely distributed program for photo retouching, image composition and image authoring, developed under the GNU General Public License.",
+          "url": "https://www.gimp.org/about/"
+        },
+        {
+          "fact": "The GIMP downloads page lists GIMP 3.2.8 (2026-11-02) as the current stable release, with downloads for GNU/Linux, macOS and Microsoft Windows.",
+          "url": "https://www.gimp.org/downloads/"
+        },
+        {
+          "fact": "GIMP's homepage lists graphic design elements such as icons, design elements and UI mockups among its uses, and notes multi-language scripting in C, C++, Python and Scheme.",
+          "url": "https://www.gimp.org/"
+        }
+      ]
+    },
+    {
+      "slug": "inkscape",
+      "name": "Inkscape",
+      "site": "https://inkscape.org/",
+      "company": "Inkscape project",
+      "country": "",
+      "tagline": "Free SVG vector editor for UI and icons",
+      "best_for": "Vector icons, logos and UI layers",
+      "pricing": "Inkscape is a free design tool; the current stable release is 1.4.4 and a 1.5 alpha is in testing.",
+      "pricing_model": "Free and open source",
+      "free_plan": "Open source",
+      "platforms": "GNU/Linux, Windows (including Windows on Arm) and macOS",
+      "features": [
+        "Vector graphics editor",
+        "SVG standards support",
+        "Extensions repository",
+        "Windows on Arm installation files",
+        "Translations in many languages",
+        "1.5 alpha in testing"
+      ],
+      "summary": "An SVG editor for menu icons, logos and scalable UI art, with 1.4.4 shipping Windows on Arm builds and a 1.5 alpha in testing.",
+      "verdict": "Inkscape lands fourth for vector work that has to stay crisp at any resolution. The project builds an SVG editor for GNU/Linux, Windows and macOS, and the 1.4.4 maintenance release of 6 May 2026 packed 20 crash fixes and more than 25 bug fixes. Installation files for Windows on Arm appear in that release. An extensions section and work on SVG standards give technical artists a path to automate exports, and translations cover many languages. Game UI mockups and faction emblems are typical jobs.",
+      "weaknesses": "The release notes opened focus on stability fixes, and the record lists no animation or bitmap painting tools. A 1.5 alpha is still in testing, so studios chasing new features must weigh pre-release code against the stable 1.4.4 build.",
+      "wrong_for": "Teams that design clickable UI prototypes with reusable components and design tokens in the browser should compare Penpot against Inkscape first.",
+      "sources": [
+        {
+          "fact": "Inkscape's homepage presents it as a free design tool for vector graphics, with stable version 1.4.4 available to download and a 1.5 alpha in testing.",
+          "url": "https://inkscape.org/"
+        },
+        {
+          "fact": "Inkscape's download page says Inkscape 1.4.4 was released on May 6, 2026 as a maintenance and bugfix release with 20 crash fixes and more than 25 bug fixes.",
+          "url": "https://inkscape.org/release/"
+        },
+        {
+          "fact": "Inkscape's download page lists downloads for GNU/Linux, Windows and macOS, including installation files for Windows on Arm.",
+          "url": "https://inkscape.org/release/"
+        },
+        {
+          "fact": "Inkscape's site links to its SVG standards work and an extensions section.",
+          "url": "https://inkscape.org/"
+        }
+      ]
+    },
+    {
+      "slug": "penpot",
+      "name": "Penpot",
+      "site": "https://penpot.app/",
+      "company": "Penpot",
+      "country": "",
+      "tagline": "Open-source UI design and prototyping platform",
+      "best_for": "Game UI mockups and design systems",
+      "pricing": "Penpot lists a Professional cloud plan at $0 per user per month, Unlimited at $7 per editor per month capped at $175 per month, Enterprise at $25 per member per month and Private Server at $50k year.",
+      "pricing_model": "Open source; free cloud plan with paid tiers and self-hosting",
+      "free_plan": "Free plan",
+      "platforms": "Cloud hosted or self-hosted; open standards",
+      "features": [
+        "Wireframes and interactive prototypes",
+        "CSS Grid and Flex layouts",
+        "Design components and native design tokens",
+        "Open file format",
+        "CSS, HTML, SVG and JSON code output",
+        "Self-host option"
+      ],
+      "summary": "A design platform for HUD layouts, menus and design systems that runs in the cloud for free or on your own server, with CSS, HTML and SVG output.",
+      "verdict": "Penpot ranks fifth as the only entry here built around interface design rather than illustration. Its open-source platform supports wireframes, interactive prototypes, CSS Grid and Flex layouts, components, native design tokens and shared libraries. Files follow an open format and the tools output CSS, HTML, SVG and JSON, easing handoff to a UI programmer. The Professional cloud tier costs $0 per user per month, and a self-host install is offered. Enterprise sits at $25 per member and Private Server at $50k a year, so the free tier is the practical entry for small teams.",
+      "weaknesses": "Penpot targets screens and design systems, and the fact record lists nothing for texture painting, animation or 3D work. The Private Server price of $50k a year puts fully private hosting out of reach for a small studio, though self-host installs are offered.",
+      "wrong_for": "Studios that mainly need painted sprites and illustration brushes should use Krita, while plain SVG icon work stays with Inkscape.",
+      "sources": [
+        {
+          "fact": "Penpot's homepage describes it as the open-source design platform for teams, offering a free cloud sign-up and a self-host install option.",
+          "url": "https://penpot.app/"
+        },
+        {
+          "fact": "Penpot's homepage says its UI design features include wireframes, interactive prototypes and CSS Grid and Flex layouts, and that design systems use components, native design tokens and shared libraries.",
+          "url": "https://penpot.app/"
+        },
+        {
+          "fact": "Penpot's pricing page lists Professional at $0 per user per month, Unlimited at $7 per editor per month capped at $175 per month, Enterprise at $25 per member per month and Private Server at $50k year.",
+          "url": "https://penpot.app/pricing"
+        },
+        {
+          "fact": "Penpot's pricing page says the Professional plan is free and fully featured.",
+          "url": "https://penpot.app/pricing"
+        }
+      ]
+    },
+    {
+      "slug": "blockbench",
+      "name": "Blockbench",
+      "site": "https://blockbench.net/",
+      "company": "Blockbench",
+      "country": "",
+      "tagline": "Low-poly 3D model editor with built-in texturing",
+      "best_for": "Low-poly props and stylized models",
+      "pricing": "Blockbench is free to use for any type of project forever, according to the homepage; the project is open source under the GPL license.",
+      "pricing_model": "Open source",
+      "free_plan": "Free",
+      "platforms": "Web app in the browser and a desktop download",
+      "features": [
+        "Cuboid and mesh modeling",
+        "Built-in texturing and UV map generation",
+        "3D and 2D texture painting",
+        "Animation editor with graph editor",
+        "Plugin store",
+        "GPL open-source code"
+      ],
+      "summary": "A browser or desktop low-poly modeler with cuboid blocks, mesh tools, 3D and 2D texture painting, UV templates and an animation editor.",
+      "verdict": "Blockbench takes sixth for stylized low-poly assets. It runs as a desktop download or an open web app, and its cuboid tools give models a Minecraft look while mesh modeling handles more complex low-poly shapes. Textures can be painted in 3D space, in a 2D editor or elsewhere, and a UV map and template can be generated automatically. The animation editor adds rigging, keyframes and a graph editor, while a plugin store extends tools and export formats. The homepage names Mojang Studios, Hytale and Noxcrew as users.",
+      "weaknesses": "The record describes a modeling and animation editor only, with no claim of sculpting, baking or rendering features, so detailed hero assets will move to another package. Its homepage examples lean toward Minecraft-style block art, which may not suit realistic projects.",
+      "wrong_for": "Teams building realistic or high-poly characters should look at Blender, while armor and prop sets that need PBR painting can use ArmorPaint.",
+      "sources": [
+        {
+          "fact": "Blockbench's homepage describes it as a low-poly 3D model editor available as a desktop download and as an open web app.",
+          "url": "https://blockbench.net/"
+        },
+        {
+          "fact": "The Blockbench homepage says cuboids give models a Minecraft aesthetic while mesh modeling tools create complex low-poly shapes.",
+          "url": "https://blockbench.net/"
+        },
+        {
+          "fact": "The homepage says textures can be painted in 3D space, in a 2D texture editor or in an external image editor, and that Blockbench can generate a UV map and template automatically.",
+          "url": "https://blockbench.net/"
+        },
+        {
+          "fact": "Blockbench's homepage describes an animation editor with rigging, position, rotation and scale keyframes and a graph editor, plus a plugin store that adds tools and export formats.",
+          "url": "https://blockbench.net/"
+        },
+        {
+          "fact": "Blockbench's homepage states it is free to use for any type of project forever and open source under the GPL license, and names Mojang Studios, Hytale and Noxcrew among its users.",
+          "url": "https://blockbench.net/"
+        }
+      ]
+    },
+    {
+      "slug": "material-maker",
+      "name": "Material Maker",
+      "site": "https://materialmaker.org",
+      "company": "",
+      "country": "",
+      "tagline": "Node-based procedural PBR material author",
+      "best_for": "Procedural terrain and surface materials",
+      "pricing": "Material Maker is open source, and the site carries a Donate link that goes to Patreon.",
+      "pricing_model": "Open source",
+      "free_plan": "Open source",
+      "platforms": "Available on itch.io and Steam",
+      "features": [
+        "Node-based material graphs",
+        "More than 200 nodes",
+        "PBR material export",
+        "Procedural textures",
+        "Exports for game engines and movie assets"
+      ],
+      "summary": "A procedural material author that turns graphs of more than 200 nodes into PBR textures for engines and movie assets, downloaded from itch.io or Steam.",
+      "verdict": "Seventh place is Material Maker, which addresses tiling rock, metal and ground surfaces that painters dislike making by hand. Materials are assembled in node graphs with over 200 nodes and exported as PBR sets for game engines and movie assets. The project is open source, downloads are offered through itch.io and Steam, and donations run through Patreon. For a small environment team, graph authoring means one texture can be retuned across a whole level instead of repainted. It pairs with a modeler such as Blender or Blockbench.",
+      "weaknesses": "The site describes itself only as a procedural materials tool, and the record mentions no manual painting, sculpting or model editing. Anyone who needs to hand-paint unique armor or weapons on a mesh will need ArmorPaint or a 2D painter for those pieces.",
+      "wrong_for": "Artists whose main job is painting details directly onto character meshes should pick ArmorPaint and keep Material Maker for tiling surfaces.",
+      "sources": [
+        {
+          "fact": "Material Maker's homepage describes it as the open source procedural materials authoring tool.",
+          "url": "https://materialmaker.org"
+        },
+        {
+          "fact": "Material Maker's homepage says it creates PBR materials using graphs of over 200 nodes.",
+          "url": "https://materialmaker.org"
+        },
+        {
+          "fact": "Material Maker's homepage says materials can be exported for use in game engines and movie assets.",
+          "url": "https://materialmaker.org"
+        },
+        {
+          "fact": "Material Maker's homepage links to downloads on itch.io and Steam and a Donate on Patreon option.",
+          "url": "https://materialmaker.org"
+        }
+      ]
+    },
+    {
+      "slug": "armorpaint",
+      "name": "ArmorPaint",
+      "site": "https://armorpaint.org",
+      "company": "",
+      "country": "",
+      "tagline": "Stand-alone PBR texture painting with node materials",
+      "best_for": "Hand-painted PBR armor and props",
+      "pricing": "No price is shown on the homepage opened; ArmorPaint says its AI models are published under open source licences and run locally.",
+      "pricing_model": "Not stated",
+      "free_plan": "Unknown",
+      "platforms": "Stand-alone desktop software",
+      "features": [
+        "Physically-based texture painting",
+        "3D and 2D painting",
+        "Node-based materials",
+        "Fill layers",
+        "Brush nodes",
+        "Scripting and animation"
+      ],
+      "summary": "A stand-alone desktop tool for physically based painting on 3D meshes, using node materials, fill layers and brush nodes with at least 6 GB of video memory recommended.",
+      "verdict": "ArmorPaint arrives eighth as the list's dedicated PBR painter. It is stand-alone desktop software for physically based texture painting on 3D models, built around node-based materials, fill layers and brush nodes, and it also covers 2D painting, scripting and animation. Its AI node processing runs locally on the artist's device, and the homepage recommends at least 6 GB of video memory. Those AI models are published under open source licences. For weapon, armor and prop sets that need painted roughness and metalness rather than tiling graphs, it fills a gap.",
+      "weaknesses": "The homepage opened displays no price, and the record leaves commercial terms unclear beyond the open-source licences for its AI models. A recommended 6 GB of video memory is also a real floor for older studio workstations.",
+      "wrong_for": "Studios that only need tiling surfaces built from node graphs should use Material Maker, and general 2D texture edits fit GIMP.",
+      "sources": [
+        {
+          "fact": "ArmorPaint's homepage describes it as stand-alone software for physically-based texture painting on 3D models.",
+          "url": "https://armorpaint.org"
+        },
+        {
+          "fact": "ArmorPaint's homepage says it uses node-based materials, fill layers and brush nodes.",
+          "url": "https://armorpaint.org"
+        },
+        {
+          "fact": "ArmorPaint's homepage says its AI models are published under open source licences and run locally, with a recommended minimum of 6 GB of video memory.",
+          "url": "https://armorpaint.org"
+        }
+      ]
+    },
+    {
+      "slug": "kdenlive",
+      "name": "Kdenlive",
+      "site": "https://kdenlive.org/",
+      "company": "KDE Community",
+      "country": "Germany",
+      "tagline": "KDE non-linear video editor for trailers and devlogs",
+      "best_for": "Trailer and devlog editing",
+      "pricing": "Kdenlive is free and open source.",
+      "pricing_model": "Open source",
+      "free_plan": "Open source",
+      "platforms": "Linux, Windows, macOS, BSD",
+      "features": [
+        "Multicam and 3-point editing",
+        "Hundreds of audio and video effects",
+        "Color grading with LUTs and scopes",
+        "Automatic transcription and subtitles",
+        "Proxy editing",
+        "Nested sequences and markers"
+      ],
+      "summary": "A non-linear editor for Linux, Windows, macOS and BSD with multicam cuts, LUT grading, subtitle transcription and proxy editing, released as 26.12.0.",
+      "verdict": "Kdenlive earns ninth as the video cutting room for trailers, patch notes and devlogs. KDE's application covers multicam and 3-point editing, nested sequences, markers and automatic backups, alongside hundreds of audio and video effects, LUTs, color scopes and proxy editing. Automatic transcription produces subtitles, which helps ship captioned footage. Version 26.12.0 is the current download for Windows 10 or newer, macOS 14.4 or newer and Linux, with BSD also supported. KDE e.V., the German non-profit behind the project, gives it an organizational home.",
+      "weaknesses": "The pages opened list no game-engine export or screen capture feature, so capture stays in a separate recorder. System floors of Windows 10 and macOS 14.4 rule out older edit bay machines, and there is no paid support tier on the record.",
+      "wrong_for": "Editors whose projects need 8K timelines and HDR10 tone mapping should compare Shotcut, which lists both on its features page.",
+      "sources": [
+        {
+          "fact": "Kdenlive stands for KDE Non-Linear Video Editor and works on Linux, Windows, macOS and BSD.",
+          "url": "https://kdenlive.org/"
+        },
+        {
+          "fact": "Kdenlive offers multicam and 3-point editing, nested sequences, markers and automatic backups.",
+          "url": "https://kdenlive.org/"
+        },
+        {
+          "fact": "Kdenlive includes hundreds of audio and video effects, LUTs, color scopes, automatic transcription for subtitles and proxy editing.",
+          "url": "https://kdenlive.org/"
+        },
+        {
+          "fact": "The Kdenlive download page lists version 26.12.0 with downloads for Windows 10 or newer, macOS 14.4 or newer and Linux.",
+          "url": "https://kdenlive.org/download/"
+        },
+        {
+          "fact": "KDE describes Kdenlive as a professional-caliber video editor, and KDE e.V. as the German non-profit organization that legally represents KDE.",
+          "url": "https://kde.org/community/whatiskde/"
+        }
+      ]
+    },
+    {
+      "slug": "shotcut",
+      "name": "Shotcut",
+      "site": "https://shotcut.org/",
+      "company": "Meltytech, LLC",
+      "country": "",
+      "tagline": "Cross-platform FFmpeg video editor up to 8K HDR",
+      "best_for": "Mixed-format footage and 8K timelines",
+      "pricing": "Shotcut is free and open source.",
+      "pricing_model": "Open source",
+      "free_plan": "Open source",
+      "platforms": "Windows, macOS, Linux",
+      "features": [
+        "Wide format support via FFmpeg",
+        "Native timeline editing",
+        "4K and 8K resolution support",
+        "HDR10 and HLG tone mapping",
+        "Audio filters and mixing",
+        "Subtitle editing"
+      ],
+      "summary": "A free editor built on the MLT framework that opens hundreds of codecs through FFmpeg, cuts on a native timeline and handles 4K, 8K, HDR10 and subtitles.",
+      "verdict": "Shotcut closes the video pair in tenth with an emphasis on format tolerance. Meltytech's editor accepts hundreds of audio and video formats and codecs through FFmpeg, and native timeline editing needs no import step. Its features page lists 4K and 8K resolutions, HDR10 and HLG tone mapping, subtitle editing and 10-bit video end to end, with audio filters and mixing for gameplay audio. Version 26.11.15 is the current download with builds for Windows, macOS and GNU/Linux. Studios that juggle footage from many capture devices benefit from the broad codec coverage.",
+      "weaknesses": "The record mentions subtitle and audio tools but says nothing about automatic transcription or color scopes, which Kdenlive lists. No paid plan or vendor support appears on the site, and the feature list gives no minimum hardware guidance for 8K work.",
+      "wrong_for": "Editing teams that want automatic subtitle transcription, nested sequences and color scopes inside the editor should look at Kdenlive first.",
+      "sources": [
+        {
+          "fact": "Shotcut is a free, open source, cross-platform video editor for Windows, Mac and Linux.",
+          "url": "https://shotcut.org/"
+        },
+        {
+          "fact": "Shotcut supports hundreds of audio and video formats and codecs thanks to FFmpeg, with no import required for native timeline editing.",
+          "url": "https://shotcut.org/"
+        },
+        {
+          "fact": "Shotcut's features page lists support for 4K and 8K resolutions, HDR10 and HLG tone mapping, subtitle editing and 10-bit video end to end.",
+          "url": "https://shotcut.org/features/"
+        },
+        {
+          "fact": "Shotcut's download page lists the current version as 26.11.15 with builds for Windows, macOS and GNU/Linux.",
+          "url": "https://shotcut.org/download/"
+        },
+        {
+          "fact": "Shotcut's site is copyright Meltytech, LLC.",
+          "url": "https://shotcut.org/"
+        }
+      ]
+    },
+    {
+      "slug": "audacity",
+      "name": "Audacity",
+      "site": "https://www.audacityteam.org/",
+      "company": "",
+      "country": "",
+      "tagline": "Free audio recorder and editor for game sound",
+      "best_for": "Recording and cleaning raw sound effects",
+      "pricing": "Audacity is free; the FAQ on the vendor page says it has always been and will always remain free.",
+      "pricing_model": "Open source",
+      "free_plan": "Open source",
+      "platforms": "Windows, macOS, Linux",
+      "features": [
+        "Audio recording",
+        "Audio editing",
+        "Cross-platform builds",
+        "AI plugins on macOS",
+        "Audacity 4.0.2 current download"
+      ],
+      "summary": "A free audio recorder and editor for capturing voice lines, field recordings and sound effects, with version 4.0.2 listed as the current download.",
+      "verdict": "Audacity takes eleventh as the audio entry point. It is a free, open source audio editor and recorder for Windows, macOS and Linux, and the vendor says more than 100 million downloads have happened since 2000. The FAQ states the program has always been and will always remain free. The current download shown is Audacity 4.0.2, the release line the page highlights alongside AI plugins for macOS. For trimming voice-over, cleaning ambient captures and normalizing effects before import, the tool carries no cost.",
+      "weaknesses": "The vendor page lists recording, editing and AI plugins on macOS but does not describe game middleware integration or multi-track mixing limits. Studios needing sequencer features beyond editing should confirm scope elsewhere before standardizing.",
+      "wrong_for": "Teams looking for multi-track video with embedded audio tracks should use Kdenlive or Shotcut instead of a standalone audio editor.",
+      "sources": [
+        {
+          "fact": "Audacity describes itself as the world's most popular free, open source audio editor and recorder.",
+          "url": "https://www.audacityteam.org/"
+        },
+        {
+          "fact": "The vendor page says Audacity has always been and will always remain free.",
+          "url": "https://www.audacityteam.org/"
+        },
+        {
+          "fact": "The vendor page says Audacity runs on Windows, macOS and Linux.",
+          "url": "https://www.audacityteam.org/"
+        },
+        {
+          "fact": "The vendor page reports more than 100 million downloads since 2000.",
+          "url": "https://www.audacityteam.org/"
+        }
+      ]
+    },
+    {
+      "slug": "opentoonz",
+      "name": "OpenToonz",
+      "site": "https://opentoonz.github.io/e/",
+      "company": "DWANGO Co., Ltd.",
+      "country": "",
+      "tagline": "Open-source 2D animation suite customized by Studio Ghibli",
+      "best_for": "Traditional 2D animation production",
+      "pricing": "OpenToonz is free for commercial and non-commercial projects, according to the homepage; the source code is released under the New BSD License.",
+      "pricing_model": "Open source",
+      "free_plan": "Open source",
+      "platforms": "Windows (64-bit) and macOS 10.14 or later",
+      "features": [
+        "Ink and paint",
+        "Anti-aliased digital painting",
+        "GTS scanning tool",
+        "Node tree effects",
+        "Xsheet and timeline interfaces",
+        "Raster and vector images"
+      ],
+      "summary": "A 2D animation production suite descended from Toonz and shaped by Studio Ghibli, with ink and paint, GTS scanning, node effects and an Xsheet.",
+      "verdict": "OpenToonz sits twelfth for studios producing hand-drawn 2D animation at volume. Based on Toonz from Digital Video S.p.A. in Italy and customized by Studio Ghibli, it handles ink and paint, anti-aliased digital painting, the GTS scanning tool developed at Ghibli, node tree effects, and Xsheet or timeline workflows on raster and vector images. An effects plug-in SDK lets staff add their own tools. The software is free for commercial and non-commercial projects under the New BSD License, and runs on 64-bit Windows 7 SP1, 8.1 or 10 and macOS 10.14 or later.",
+      "weaknesses": "The record limits the program to Windows and macOS, leaving Linux-based studio pipelines out. No Linux build appears on the homepage opened, and the project publishes no pricing because it is free, with no paid support listed.",
+      "wrong_for": "Linux-only art teams should choose Pencil2D, which publishes builds for Linux and FreeBSD, or turn to Synfig for tweened motion.",
+      "sources": [
+        {
+          "fact": "OpenToonz's homepage describes it as open-source animation production software for 2D animation, based on Toonz from Digital Video S.p.A. in Italy and customized by Studio Ghibli.",
+          "url": "https://opentoonz.github.io/e/"
+        },
+        {
+          "fact": "The OpenToonz homepage says it can be used free of charge for both commercial and non-commercial projects, with source code available under the New BSD License.",
+          "url": "https://opentoonz.github.io/e/"
+        },
+        {
+          "fact": "The homepage says the GTS scanning tool was developed in Studio Ghibli, that an effects plug-in SDK lets anyone add effects, and that it works with both raster and vector images.",
+          "url": "https://opentoonz.github.io/e/"
+        },
+        {
+          "fact": "OpenToonz's homepage lists system requirements of 64-bit Windows 7 SP1/8.1/10 and macOS 10.14 or later, and names DWANGO Co., Ltd. in the company footer.",
+          "url": "https://opentoonz.github.io/e/"
+        },
+        {
+          "fact": "The OpenToonz Terms of Use say the software and binary are released without cost by Dwango Co., Ltd.",
+          "url": "https://opentoonz.github.io/e/download/opentoonz.html"
+        }
+      ]
+    },
+    {
+      "slug": "synfig",
+      "name": "Synfig Studio",
+      "site": "https://www.synfig.org/",
+      "company": "Synfig",
+      "country": "",
+      "tagline": "Vector tweening and bone-based 2D animation",
+      "best_for": "Cutout character animation with tweening",
+      "pricing": "Synfig Studio is free under the GNU GPL v3; the download page offers an optional $2 purchase to support development.",
+      "pricing_model": "Open source",
+      "free_plan": "Open source",
+      "platforms": "Windows, Linux and macOS",
+      "features": [
+        "Vector tweening",
+        "50+ layers and filters",
+        "Bone system",
+        "Skeleton Distortion layer",
+        "Parameter linking and expressions",
+        "Vector and bitmap artwork"
+      ],
+      "summary": "A tweening and rigging tool for 2D character motion, with more than 50 layers and filters, bones, a Skeleton Distortion layer and expression-driven parameters.",
+      "verdict": "Synfig Studio lands thirteenth for animation teams that prefer parameter tweens over drawing every frame. The GPL v3 program works with vector and bitmap artwork on Windows, Linux and macOS and aims to remove frame-by-frame work. More than 50 layers and filters, a bone system and a Skeleton Distortion layer for bitmap art handle rigging and cutout characters, while layers can be linked or driven by mathematical expressions. The homepage shows animation from the Morevna Project. Payment is not obligatory, though the download page offers an optional $2 purchase.",
+      "weaknesses": "The homepage emphasizes vector and cutout techniques and lists no frame-by-frame drawing engine or scanning support like OpenToonz offers. Platform builds stop at Windows, Linux and macOS, and the record lists no paid support option.",
+      "wrong_for": "Shops that scan paper drawings and need a full ink-and-paint pipeline should use OpenToonz instead of a tweening tool.",
+      "sources": [
+        {
+          "fact": "Synfig's homepage describes Synfig Studio as free and open-source 2D animation software for Windows, Linux and macOS, licensed under GNU GPL v3 with sources on GitHub.",
+          "url": "https://www.synfig.org/"
+        },
+        {
+          "fact": "The Synfig homepage says it eliminates the need to create animation frame by frame and works with vector and bitmap artwork.",
+          "url": "https://www.synfig.org/"
+        },
+        {
+          "fact": "Synfig's homepage lists vector tweening, 50+ layers and filters, a bone system and a Skeleton Distortion layer for bitmap artwork.",
+          "url": "https://www.synfig.org/"
+        },
+        {
+          "fact": "The homepage says parameters of layers can be linked directly or through mathematical expressions to build character puppets and dynamic structures.",
+          "url": "https://www.synfig.org/"
+        },
+        {
+          "fact": "Synfig's download page says it is free software under GPLv3, that payment is not obligatory, and offers an optional purchase for $2.",
+          "url": "https://www.synfig.org/download-stable/"
+        }
+      ]
+    },
+    {
+      "slug": "pencil2d",
+      "name": "Pencil2D",
+      "site": "https://www.pencil2d.org/",
+      "company": "Pencil2D",
+      "country": "",
+      "tagline": "Lightweight hand-drawn 2D animation program",
+      "best_for": "Simple hand-drawn sprite animation",
+      "pricing": "Pencil2D is completely open source and free to use, including commercially, according to the homepage.",
+      "pricing_model": "Open source",
+      "free_plan": "Open source",
+      "platforms": "Windows, macOS, Linux and FreeBSD",
+      "features": [
+        "2D hand-drawn animation",
+        "Raster and vector workflows",
+        "Minimal interface",
+        "Windows, macOS, Linux and FreeBSD builds",
+        "Flatpak, Homebrew, Arch, Debian and Fedora packages",
+        "Nightly builds"
+      ],
+      "summary": "A minimal hand-drawn animation tool that switches between raster and vector workflows and installs on Windows, macOS, Linux and FreeBSD through packages or nightly builds.",
+      "verdict": "Pencil2D finishes the list as the lightest option for frame-by-frame 2D work. Its homepage promises an easy, intuitive tool with a minimal, lightweight design, and animators can switch between raster and vector workflows. Builds cover Windows, macOS, Linux and FreeBSD. Version 0.7.2 is the current stable release, with downloads for Windows 7+, macOS 10.14+ and 64-bit or 32-bit Linux, plus Flatpak, Homebrew, Arch, Debian and Fedora packages and nightly builds. The project is entirely open source and free even for commercial projects.",
+      "weaknesses": "The homepage and download page describe a simple hand-drawn animation program with no effects node tree, scanning tool or 3D features, so complex productions will outgrow it. Installers also target older floors such as Windows 7 and macOS 10.14, with no support contract mentioned.",
+      "wrong_for": "Productions that need scanning, ink-and-paint tools or node effects at series scale should move up to OpenToonz or Synfig.",
+      "sources": [
+        {
+          "fact": "Pencil2D's homepage describes it as an easy, intuitive tool to make 2D hand-drawn animations with a minimal, lightweight design.",
+          "url": "https://www.pencil2d.org/"
+        },
+        {
+          "fact": "The Pencil2D homepage says users can switch between raster and vector workflows and that it runs on Windows, macOS, Linux and FreeBSD.",
+          "url": "https://www.pencil2d.org/"
+        },
+        {
+          "fact": "Pencil2D's homepage states it is completely open source and free to use, even commercially.",
+          "url": "https://www.pencil2d.org/"
+        },
+        {
+          "fact": "The Pencil2D download page lists the current stable version as v0.7.2 with builds for Windows 7+, macOS 10.14+ and 64-bit and 32-bit Linux, plus FreeBSD.",
+          "url": "https://www.pencil2d.org/download/"
+        },
+        {
+          "fact": "The download page lists installation through Flatpak, Homebrew, Arch, Debian and Fedora packages and nightly builds.",
+          "url": "https://www.pencil2d.org/download/"
+        }
+      ]
+    }
+  ]
+}

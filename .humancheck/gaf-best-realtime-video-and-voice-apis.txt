@@ -1,0 +1,338 @@
+id="main">
+Livestreaming · 10 tools ranked
+Best Real-Time Video and Voice APIs in 2026
+By GA Forum editorial team , edited by Sebastiaan Smits Last reviewed December 18, 2026 Methodology
+Agora comes first in our ranking of Real-time video and voice APIs, ahead of LiveKit and Daily . Real-time video and voice APIs for developers: SDKs and infrastructure for live calls, voice rooms and in-app communication, compared by pricing, free tiers and open-source options.
+Discuss this ranking in the forum
+The top three
+Ordering: editorial, based on what each vendor publishes about pricing, licensing and features as of the date above. Vendors can pay for more visibility; how that works is explained in our disclosure , linked above every ranking. No commission is earned on clicks or purchases, and we do not work as an affiliate.
+1 Agora A real-time engagement platform whose low-latency APIs cover voice, video, chat and conversational AI, with 10,000 free minutes before paid usage begins. 2 LiveKit An open-source framework and cloud platform for voice, video and AI agents, with 1,000 free agent session minutes monthly and an inference gateway for speech and language models. 3 Daily A WebRTC infrastructure provider with a video SDK and the open-source Pipecat framework, offering free sign-up and separate pricing for Daily Video and Pipecat Cloud.
+What are Real-time video and voice APIs?
+Real-time video and voice APIs are developer services and SDKs that add live two-way audio and video to applications: video calls, voice rooms, conferencing, virtual classrooms and embedded communication. They handle signaling, media routing, recording and sometimes noise cancellation, leaving interface design to the product team. This category covers call and voice-room infrastructure, distinct from one-to-many streaming APIs or messaging channels.
+How we ranked these
+Adding live audio or video to an app begins with one fork: build on open-source components or rent a managed service, then work out how minutes or seats will be billed. Providers differ widely in what their pages publish, so some entry prices are concrete while others hide behind sales.
+Ten provider sites were opened on 18 December 2026, covering product descriptions, SDK platform notes, pricing pages and free tier terms. No latency benchmarks or sample apps were run, so performance claims are the vendors'.
+Position favors vendors that describe two-way calling or voice rooms and state how developers start, with streaming and sports products ranked lower where they depart from that angle.
+Two-way calls versus one-to-many streaming
+The core test is whether a provider powers interactive conversation. Agora lists video calling, voice calling mixed with interactive live streaming, and a Conversational AI Engine. 100ms puts video conferencing and virtual classrooms beside live streaming, while Twilio Video targets embedded video chat in web and mobile apps.
+LiveKit covers voice, video and physical AI agents, Daily builds WebRTC infrastructure for conversational AI, and Jitsi handles conferencing. At the edge, api.video focuses on hosting and delivering on-demand and live-streaming video, and Dolby OptiView serves sports streaming with clipping and ad insertion.
+SDKs, open source and self-hosting
+Developer control varies. Jitsi is free open-source conferencing software for web and mobile that can run on your own servers or be embedded in an app, with the hosted JaaS service from the same team. LiveKit offers an open-source framework plus a cloud platform with an inference gateway for TTS, LLM and STT and full-stack observability.
+Daily maintains the open-source Pipecat framework and ships the Daily Video SDK. Twilio Video provides JavaScript, iOS and Android SDKs, 100ms lists SDKs and interactivity APIs, and Agora describes an SDK and API basis.
+Pricing models and free allowances
+Commercial terms look very different from one page to the next. Twilio Video bills pay as you go from $0.004 per participant per minute with volume discounts and no upfront commitment, plus a free trial with no credit card. Agora gives 10,000 free minutes before payment starts.
+LiveKit free accounts include 1,000 agent session minutes per month, with custom pricing through sales. api.video publishes $0.00285 per minute stored monthly and $0.0017 per minute delivered. 100ms, Daily, Vonage, Sendbird and Dolby OptiView show no rates on the pages opened.
+AI agents, telephony and call features
+Agent tooling has become a differentiator. LiveKit pairs its framework with an inference gateway, phone numbers and SIP integrations. Agora sells a Conversational AI Engine alongside recording and real-time chat.
+Daily ties WebRTC to low-latency conversational AI through Pipecat. Twilio Video lists virtual backgrounds, background blur, AI noise cancellation, screen sharing, real-time transcriptions and a Network Quality API.
+Sendbird names delight.ai, an AI concierge for customer journeys, and Memory. Jitsi stays plain with conferencing, self-hosting and embedding, while 100ms lists prebuilt components, interactivity APIs and virtual classrooms.
+Compared at a glance
+#
+Product
+Best for
+Pricing
+Free option
+Based in
+1
+Agora
+Apps needing voice and video at scale
+Freemium
+Free
+2
+LiveKit
+Teams mixing live media with AI agents
+Freemium
+Free
+3
+Daily
+WebRTC video with conversational AI
+Not stated
+Free
+4
+100ms
+Adding video calls and classrooms to apps
+Not stated
+Free trial
+5
+Twilio Video
+Embedding video chat with published rates
+Usage-based
+Free trial
+6
+Jitsi
+Self-hosted or embedded open-source conferencing
+Open source
+Open source
+7
+Vonage
+Business voice and messaging alongside video
+Not stated
+Unknown
+8
+Sendbird
+Customer-facing messaging alongside app communication
+Not stated
+Unknown
+9
+api.video
+Hosting and delivering video in apps
+Usage-based
+Free
+France
+10
+Dolby OptiView
+Sports streaming with clipping and ad insertion
+Not stated
+Unknown
+The 10 tools, reviewed
+How this list is ordered: by our editorial judgment of fit for the reader named above, based on vendor documentation, pricing and license pages opened on the review date. Vendors can pay for more visibility; how that works is explained in our disclosure , linked above every ranking. No commission is earned on clicks or purchases, and we do not work as an affiliate.
+1 Agora
+Low-latency voice, video and chat APIs
+Why #1: A real-time engagement platform whose low-latency APIs cover voice, video, chat and conversational AI, with 10,000 free minutes before paid usage begins.
+Best for
+Apps needing voice and video at scale
+Pricing
+Agora offers a free tier of 10,000 minutes to start; the homepage does not state rates for paid usage.
+Free option
+Free
+Company
+Agora
+Platforms
+SDK and API based
+Key features
+Video calling, Voice calling, Interactive live streaming, Real-time chat, Conversational AI Engine, Recording
+Agora leads because its product list maps directly onto two-way app communication. The platform supplies low-latency APIs for voice, video, chat and conversational AI, with products for video calling, voice calling and interactive live streaming, plus real-time chat, recording and a Conversational AI Engine.
+A free tier gives 10,000 minutes to start, and payment begins as usage scales, though the homepage leaves paid rates unstated. Teams building voice rooms, tutoring apps or in-app calling get the essentials from one vendor and can add streaming features without a second integration.
+Where it falls short Paid rates are not published on the homepage opened, so cost forecasting needs the pricing page or sales. The record gives no language or framework list for its SDKs, and interactive live streaming sits beside the calling products, so scope selection matters.
+Skip it if Teams that want to self-host or read the source code should compare LiveKit or Jitsi, while pure video hosting fits api.video.
+Sources checked for Agora www.agora.io/en
+Visit Agora
+2 LiveKit
+Open-source voice, video and AI agent framework
+Why #2: An open-source framework and cloud platform for voice, video and AI agents, with 1,000 free agent session minutes monthly and an inference gateway for speech and language models.
+Best for
+Teams mixing live media with AI agents
+Pricing
+Free account with no credit card, including 1,000 free agent session minutes per month; paid plans are not listed, with custom pricing available through sales.
+Free option
+Free
+Company
+LiveKit
+Platforms
+Open source framework plus cloud platform
+Key features
+Open source framework, Inference gateway for TTS, LLM and STT, Cloud platform, Phone numbers and SIP integrations, Full-stack observability
+LiveKit takes second for development teams that want to inspect the code and deploy voice agents alongside calls. It is an open-source framework and developer platform for building, testing, deploying, scaling and observing voice, video and physical AI agents.
+The cloud side includes an inference gateway for TTS, LLM and STT, phone numbers and SIP integrations, and full-stack observability. Free accounts need no credit card and include 1,000 agent session minutes per month.
+Paid plans list no prices and are arranged with sales. The mix of open source, telephony and agent tooling makes it the most agent-oriented option here.
+Where it falls short Prices for paid tiers are not listed, and custom terms go through sales, which slows budgeting for teams that outgrow the free 1,000 agent session minutes. The record frames the product around agents and real-time media together, so conventional call features depend on the framework's own pieces.
+Skip it if Product teams that would rather use a managed SDK with published per-minute rates should compare Twilio Video or Agora first.
+Sources checked for LiveKit livekit.com
+Visit LiveKit LiveKit alternatives LiveKit vs Daily
+3 Daily
+WebRTC video APIs and the open-source Pipecat framework
+Why #3: A WebRTC infrastructure provider with a video SDK and the open-source Pipecat framework, offering free sign-up and separate pricing for Daily Video and Pipecat Cloud.
+Best for
+WebRTC video with conversational AI
+Pricing
+The homepage offers a Get started for free sign-up and links to separate pricing pages for Daily Video and Pipecat Cloud; no prices appear on the homepage.
+Free option
+Free
+Company
+DAILY
+Platforms
+WebRTC video SDK and open-source Pipecat framework
+Key features
+Pipecat open source framework, Pipecat Cloud, Daily Video SDK, Recording, Prebuilt, Live streaming
+Daily ranks third for WebRTC work, especially where conversational AI is on the roadmap. The company describes itself as a realtime voice, video and AI infrastructure company whose WebRTC platform supports low-latency conversational AI, and says it has built global WebRTC infrastructure since 2016.
+It maintains the open-source Pipecat framework and offers Pipecat Cloud plus the Daily Video SDK, with recording, prebuilt components and live streaming also listed. Pricing is split across separate Daily Video and Pipecat Cloud pages, and the homepage shows no figures, only a Get started for free option.
+Where it falls short No figures appear on the homepage, so buyers must open two separate pricing pages to compare Daily Video with Pipecat Cloud. The record names no SDK platforms or language list, and free sign-up is not quantified with minutes or seats.
+Skip it if Shoppers who need rates on the first page they open should look at Twilio Video, while self-hosted video conferencing points to Jitsi.
+Sources checked for Daily www.daily.co
+Visit Daily LiveKit vs Daily
+4 100ms
+Live video SDKs, APIs and prebuilt call experiences
+Why #4: A live video infrastructure vendor whose SDKs and APIs target video conferencing, virtual classrooms, interactivity and live streaming, with a Try for Free option on its homepage.
+Best for
+Adding video calls and classrooms to apps
+Pricing
+The homepage shows no prices; it carries a Try for Free button and links to a pricing page.
+Free option
+Free trial
+Company
+100ms, Inc.
+Platforms
+SDKs and APIs
+Key features
+Prebuilt, SDKs, Interactivity APIs, Live streaming, Video conferencing, Virtual classrooms
+100ms takes fourth for product teams that want SDKs plus prebuilt pieces for conferencing and classrooms. The company positions itself as a live video infrastructure provider with SDKs and APIs for adding audio and video experiences to apps.
+Its feature list names prebuilt components, interactivity APIs, live streaming, video conferencing and virtual classrooms, and its site runs comparison pages against Twilio, Zoom and Agora. A Try for Free button and a link to pricing appear on the homepage, but rates are not shown there.
+The classroom and conferencing focus suits edtech and community apps.
+Where it falls short Rates are absent from the homepage, and the free offer is described only as a trial, with no minute allowance stated in the record. The record also gives no list of supported programming languages, so integration checks fall to vendor documentation.
+Skip it if Developers who want published per-minute rates should start with Twilio Video or api.video, and open-source self-hosting points to Jitsi.
+Sources checked for 100ms www.100ms.live
+Visit 100ms
+5 Twilio Video
+Programmable video calling with JavaScript, iOS and Android SDKs
+Why #5: Twilio's programmable video service, with JavaScript, iOS and Android SDKs, published rates from $0.004 per participant per minute and AI call cleanup features.
+Best for
+Embedding video chat with published rates
+Pricing
+Pay-as-you-go from $0.004 per participant per minute, with volume discounts and no upfront commitment; a free trial needs no credit card.
+Free option
+Free trial
+Company
+Twilio Inc.
+Platforms
+JavaScript, iOS and Android SDKs
+Key features
+Virtual backgrounds, Background blur, AI noise cancellation, Screen sharing, Real-time transcriptions, Network Quality API
+Twilio Video sits fifth for teams that want a written rate card and a conventional SDK story. The product lets developers embed video chat in web and mobile apps through JavaScript, iOS and Android SDKs.
+Pricing is pay as you go from $0.004 per participant per minute, with volume discounts and no upfront commitment, and the free trial requires no card. Features include virtual backgrounds, background blur, AI noise cancellation, screen sharing, real-time transcriptions and a Network Quality API.
+Its vocabulary of participants and minutes fits procurement reviews.
+Where it falls short The rate is quoted per participant per minute, so long group calls add up quickly compared with flat session allowances. The record describes web and mobile SDKs only, and the wider Twilio messaging notes sit apart from video terms.
+Skip it if Teams that want a free allowance before paying should look at Agora's 10,000 free minutes or LiveKit's free agent session minutes.
+Sources checked for Twilio Video www.twilio.com/en-us/video
+Visit Twilio Video
+6 Jitsi
+Free open-source video conferencing, self-hosted or embedded
+Why #6: Open-source video conferencing software for web and mobile that teams can run on their own servers or embed in an application, with the hosted JaaS option from the same team.
+Best for
+Self-hosted or embedded open-source conferencing
+Pricing
+Jitsi is free open-source software, and the homepage also offers JaaS, a hosted version run by the Jitsi team.
+Free option
+Open source
+Company
+Jitsi
+Platforms
+Web and mobile; self-hosted or embedded
+Key features
+Video conferencing, Self-hosting, Embedding in apps, JaaS hosted service
+Jitsi ranks sixth as the open-source escape route from per-minute billing. The project offers free open-source video conferencing software for web and mobile that can be launched on your own servers or integrated into an app.
+For teams that want neither server management nor a separate vendor, the homepage promotes JaaS, a hosted service run by the team that builds Jitsi. Self-hosting gives control over media and data location, and embedding suits internal tools that need a call button.
+Budgets shift from metered minutes to server and operations time.
+Where it falls short The record does not state what JaaS costs, so hosted terms need a separate check. Self-hosting shifts operational work onto your team, and the homepage opened says nothing about SDK details, AI features or meeting size limits.
+Skip it if Teams without staff to operate servers should compare managed options such as Agora or 100ms, and published rates point to Twilio Video.
+Sources checked for Jitsi jitsi.org
+Visit Jitsi
+7 Vonage
+Communications APIs and cloud contact center products
+Why #7: A business communications company offering voice, messaging, video and data across unified communications, contact centers and APIs, without prices on its homepage.
+Best for
+Business voice and messaging alongside video
+Pricing
+The homepage links to pricing pages for communications APIs and unified communications, but shows no prices itself.
+Free option
+Unknown
+Company
+Vonage
+Platforms
+Cloud communications and APIs
+Key features
+Unified communications, Contact centers, Communications APIs, Video capabilities, Developer documentation
+Vonage lands seventh because its real-time video offer sits inside a broader communications business. The company provides voice, messaging, video and data capabilities across unified communications, contact centers and communications APIs, and the homepage points to developer documentation and separate pricing pages.
+Its record gives more detail on messaging than on video: the Messages API spans SMS, MMS, RCS, email, WhatsApp and social chat apps, with per-message pricing and a Try it free option. A team already using Vonage for contact center or messaging work may find video convenient to add; a video-only startup has less reason to start here.
+Where it falls short The pages opened show no video-specific rates, limits or SDKs, and the pricing details recorded cover the Messages API instead. No free plan is stated, and the homepage prices sit behind links rather than on the page.
+Skip it if Video-first application teams should compare Twilio Video or Agora, where the call product and its rates sit on the main page.
+Sources checked for Vonage www.vonage.com
+Visit Vonage
+8 Sendbird
+Enterprise AI customer experience platform with a communications API
+Why #8: An enterprise AI customer experience platform with the delight.ai concierge and a communications API, listed here for app communication though the homepage centers on customer journeys.
+Best for
+Customer-facing messaging alongside app communication
+Pricing
+No pricing is visible on the homepage opened.
+Free option
+Unknown
+Company
+Sendbird
+Key features
+delight.ai AI concierge, Memory, Sendbird communications API, Enterprise customer journeys
+Sendbird takes eighth with reservations about fit. Its homepage presents an enterprise AI customer experience platform rather than a call or voice-room product, but the communications API is named alongside delight.ai, an AI concierge for customer journeys, and a Memory feature.
+Teams building support or in-app chat may encounter it through that route. The homepage opened shows no prices, no headquarters and no founding year, and names no customers.
+For a video call or voice room project, Sendbird needs deeper due diligence against the dedicated media APIs ranked above.
+Where it falls short No pricing, platform list, SDK languages or call features appear on the homepage opened, and the record names no customers. The vendor's own positioning is customer experience rather than real-time video infrastructure.
+Skip it if Teams whose priority is two-way video or voice rooms should start with Agora, LiveKit or Twilio Video instead of a customer experience platform.
+Sources checked for Sendbird sendbird.com
+Visit Sendbird
+9 api.video
+Video API for hosting, delivery and live streaming
+Why #9: A French video API for hosting, managing and delivering on-demand and live video, with published per-minute storage and delivery rates and a 30-second sandbox.
+Best for
+Hosting and delivering video in apps
+Pricing
+Pay-as-you-go with free encoding; hosting from $0.00285 per minute stored per month and delivery from $0.0017 per minute delivered; the free sandbox limits videos to 30 seconds with a watermark and deletes them after 24 hours; Enterprise is quoted by sales.
+Free option
+Free
+Company
+api.video, France
+Platforms
+API and player for web and apps
+Key features
+Video on demand, Live streaming, Analytics, Video player, AI transcription, AI summarization
+api.video ranks ninth because its strengths lie mostly outside two-way calling. The Roubaix-based company offers an API for hosting, managing and delivering on-demand and live-streaming video in websites and apps, plus a player, analytics, AI transcription and AI summarization.
+Pricing is pay as you go with free encoding, $0.00285 per minute stored per month and $0.0017 per minute delivered; the free sandbox caps videos at 30 seconds with a watermark and deletes them after 24 hours. For a product that mainly publishes clips and streams to viewers, the rate table is clear.
+Where it falls short The record describes video hosting and one-to-many live streaming, not two-way calls, voice rooms or conferencing SDKs. The sandbox's 30-second limit with a watermark makes it unsuitable beyond a quick integration check.
+Skip it if Developers building interactive video calls or voice rooms should choose Agora, LiveKit or Daily instead of a hosting-oriented video API.
+Sources checked for api.video api.video
+api.video/pricing
+Visit api.video api.video alternatives
+10 Dolby OptiView
+Live sports streaming, clipping and ad platform
+Why #10: Dolby's live sports platform for service providers, combining live and VOD clipping, dynamic ad insertion, streaming and a player, with no pricing or API details on the homepage.
+Best for
+Sports streaming with clipping and ad insertion
+Pricing
+The homepage opened does not state pricing.
+Free option
+Unknown
+Company
+Dolby Laboratories, Inc.
+Platforms
+Service provider and sports streaming
+Key features
+Sports Intelligence live and VOD clipping, OptiView Ads hybrid dynamic ad insertion, OptiView Ad Engine, OptiView Streaming, OptiView Player, Test Center
+Dolby OptiView closes the list because its record points to sports streaming operations rather than developer calling APIs. The homepage describes a live sports platform that helps service providers create fan experiences and new revenue, listing Sports Intelligence for live and VOD clipping, OptiView Ads for hybrid dynamic ad insertion, an Ad Engine, OptiView Streaming, the OptiView Player and a Test Center.
+The copyright notice names Dolby Laboratories, Inc. Broadcasters and sports rights holders may know the brand from playout work. Software teams looking for voice rooms or in-app video calls found no SDK or per-minute pricing on the page opened.
+Where it falls short Nothing on the homepage opened covers SDKs, voice, two-way calling or pricing, so it cannot be compared on the measures used above. Its listed products are advertising, clipping, streaming and player tools for sports services.
+Skip it if Developers who need call or voice SDKs should look at Agora, LiveKit or Twilio Video, while teams publishing video clips may prefer api.video's published rates.
+Sources checked for Dolby OptiView optiview.dolby.com
+Visit Dolby OptiView
+What this list shows
+Four of the ten providers give concrete commercial terms on the pages opened: Twilio Video at $0.004 per participant per minute with volume discounts, api.video at $0.00285 per minute stored and $0.0017 per minute delivered, Agora with 10,000 free minutes, and LiveKit with 1,000 free agent session minutes a month. 100ms shows a Try for Free button and links to pricing, Daily points to separate pricing pages for Daily Video and Pipecat Cloud, Vonage links to communications API and unified communications pricing, and Sendbird shows none. Only api.video states a headquarters address, OVHcloud OCT1 in Roubaix, France.
+Several entries sit partly outside the two-way calling angle. api.video is a hosting and delivery platform for on-demand and live-streaming video with a pay-per-minute model, and its free sandbox caps videos at 30 seconds with a watermark and deletes them after 24 hours. Dolby OptiView lists Sports Intelligence clipping, OptiView Ads for dynamic ad insertion, OptiView Streaming, a player and a Test Center, with no SDK described. Sendbird presents itself as an enterprise AI customer experience platform with a communications API.
+Vonage is a broad business communications vendor where video is one capability among voice, messaging and contact center products.
+How to choose
+1. Separate two-way calls from stream delivery
+Map what the feature actually does before shortlisting. If participants talk to each other, look at providers that name calling or conferencing: Agora for video and voice calling, LiveKit for agents and real-time media, Daily for WebRTC video, Twilio Video for embedded chat with JavaScript, iOS and Android SDKs, 100ms for conferencing and virtual classrooms, Jitsi for conferencing, and Vonage for communications APIs. If viewers only watch, api.video and Dolby OptiView address streaming and delivery, not interactive calls.
+2. Decide how much infrastructure to operate
+Self-hosting and open source reduce vendor dependence but add operations work. Jitsi can be launched on your own servers, embedded in an app, or bought as hosted JaaS from the team that builds it. LiveKit gives an open-source framework with a cloud platform, an inference gateway and observability, and Daily maintains the open-source Pipecat framework alongside Pipecat Cloud.
+Fully managed counterparts include Twilio Video, 100ms, Agora and Vonage, where the vendor runs the media service and the team integrates SDKs.
+3. Model cost per participant, minute or session
+Cost structures follow the billing unit. Twilio Video charges $0.004 per participant per minute with volume discounts and no upfront commitment. Agora hands out 10,000 free minutes before paid usage starts, LiveKit includes 1,000 agent session minutes a month on free accounts, and api.video bills per minute stored and delivered.
+Where a vendor lists no rates, as with 100ms, Daily, Vonage, Sendbird and Dolby OptiView, ask for a quote tied to expected peak participants, monthly minutes and recordings before a pilot begins.
+Frequently asked questions
+What is the best real-time video and voice API in 2026? Agora ranks first because its low-latency APIs cover video calling, voice calling, chat and a Conversational AI Engine, with 10,000 free minutes before payment begins. LiveKit is the better pick when you want an open-source framework, phone and SIP integrations and agent tooling. Daily suits teams building WebRTC video with conversational AI around the open-source Pipecat framework.
+Which providers offer open-source or self-hosted options? Jitsi is free open-source video conferencing software for web and mobile that can run on your own servers or be embedded in an app, with hosted JaaS from the same team. LiveKit provides an open-source framework plus a cloud platform with an inference gateway for TTS, LLM and STT. Daily maintains the open-source Pipecat framework and describes its WebRTC infrastructure work since 2016.
+How is real-time video API pricing structured? Twilio Video charges pay as you go from $0.004 per participant per minute, with volume discounts and no upfront commitment. Agora offers 10,000 free minutes before paid usage scales. LiveKit includes 1,000 agent session minutes per month on free accounts and quotes custom pricing through sales. api.video bills per minute stored and delivered.
+Several providers, including 100ms, Daily, Vonage and Sendbird, show no rates on the pages opened.
+Do these APIs include AI voice agents? Several now do. LiveKit describes a platform for voice, video and physical AI agents with an inference gateway for TTS, LLM and STT. Agora lists a Conversational AI Engine.
+Daily says its WebRTC platform supports low-latency conversational AI and maintains Pipecat. Sendbird names delight.ai, an AI concierge for customer journeys, alongside its communications API. Twilio Video adds AI noise cancellation and real-time transcriptions.
+What is the difference between a real-time video API and a live streaming API? A real-time API carries two-way conversation between participants, while a live streaming API distributes one feed to many viewers. Agora lists video calling and voice calling beside interactive live streaming, and 100ms lists live streaming beside video conferencing and virtual classrooms. api.video centers on hosting and delivering on-demand and live-streaming video, and Dolby OptiView targets sports streaming, clipping and ad insertion rather than calls.
+Which providers publish SDKs for web and mobile developers? Twilio Video offers JavaScript, iOS and Android SDKs. 100ms lists SDKs and interactivity APIs for audio and video experiences. Agora describes an SDK and API basis for its voice, video and chat products, Daily names the Daily Video SDK, and Jitsi covers web and mobile with embedding in apps.
+Vonage links developer documentation from its homepage alongside communications APIs. LiveKit is an open-source framework with a cloud platform.
+Are there free tiers for testing real-time video and voice APIs? Yes. Agora gives 10,000 free minutes to start, LiveKit free accounts include 1,000 agent session minutes per month with no credit card, Twilio Video offers a free trial without a credit card, 100ms has a Try for Free button, and Daily offers Get started for free. api.video provides a free sandbox with all features, though videos are limited to 30 seconds, carry a watermark and are deleted after 24 hours.
+Talk it through
+Rankings are a starting point. The discussion thread for this ranking is open to anyone with a GA Forum account.
+Discuss this ranking
+Disagree with the order, or using one of these in production? Say so in the forum.
+Open the thread
+Related rankings
+Best Live Streaming APIs and SDKs
+Best Video Conferencing Software
+Best Multiplayer Networking SDKs
+Best Webinar Platforms for Product Launches
+Best Virtual Event Streaming Platforms for Hybrid Events
+Best Enterprise Live Streaming Platforms
