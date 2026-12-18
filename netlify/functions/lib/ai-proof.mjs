@@ -2,7 +2,8 @@
 // No screenshots (Seb, 25 Nov 2026): the portfolio figures are quoted as text and the site itself is said to be new.
 // Source of the figures: scripts/lead-check/data/metrics.json in the European Purpose repo (Ahrefs, AI responses, All platforms); keep in sync.
 export const METRICS_DATE = "18 Dec 2026";
-export const SITE_NAME = { ep: "European Purpose", tke: "The Knowledge Engineers", ti: "The Interregnum", atc: "AI Tool Compare", stp: "Same Team Partners", fv: "FreeVector", mic: "MiCandidate", gaf: "GA Forum" };
+export const SITE_NAME = { ep: "European Purpose", tke: "The Knowledge Engineers", ti: "The Interregnum", atc: "AI Tool Compare", stp: "Same Team Partners", fv: "FreeVector", mic: "MiCandidate", gaf: "GA Forum", ss: "Sweet Sensors" };
+// Sweet Sensors and GA Forum figures (Seb, 18 Dec 2026): cited in 20 and 19 AI answers, rising daily.
 export const METRICS = {
   ep: { answers: 3600, approx: true },
   tke: { answers: 1000, approx: true },
@@ -10,8 +11,10 @@ export const METRICS = {
   atc: { answers: 593, date: "11 Dec 2026" },
   stp: { answers: 366, focus: "mainly for HR topics" },
   fv: { answers: 499 },
+  ss: { answers: 20 },
+  gaf: { answers: 19 },
 };
-export const PORTFOLIO = ["ep", "tke", "ti", "atc", "stp", "fv"];
+export const PORTFOLIO = ["ep", "tke", "ti", "atc", "stp", "fv", "ss", "gaf"];
 export const ALL_SITES = ["ep", "tke", "ti", "atc", "stp", "fv", "mic", "gaf"];
 export const siteCount = () => "eight";
 export const siteNames = () => ALL_SITES.map((s) => SITE_NAME[s]);
@@ -43,7 +46,7 @@ export function auditTarget(email, product = "") {
 // Works on any stored text: the intro line (with "Ahrefs", ending in ":"), then one "Site: cited in [about ]N AI answers[, focus][ (date)]"
 // line per site (Dutch on hrsystems.nl: "Site: genoemd in [ongeveer ]N AI-antwoorden[, focus]"),
 // with or without a leading "- ". Returns null for any other paragraph. The plain-text part gets bullets (proofBulletsText).
-export const SITE_URL = { "European Purpose": "https://europeanpurpose.com", "The Knowledge Engineers": "https://theknowledgeengineers.com", "The Interregnum": "https://theinterregnum.net", "AI Tool Compare": "https://aitoolcompare.ai", "Same Team Partners": "https://sameteampartners.com", "FreeVector": "https://freevector.co", "HRevolution": "https://hrevolution.eu", "HR Matters": "https://hrmatters.eu", "HR Systems": "https://hrsystems.nl", "Sweet Sensors": "https://sweetsensors.com" };
+export const SITE_URL = { "European Purpose": "https://europeanpurpose.com", "The Knowledge Engineers": "https://theknowledgeengineers.com", "The Interregnum": "https://theinterregnum.net", "AI Tool Compare": "https://aitoolcompare.ai", "Same Team Partners": "https://sameteampartners.com", "FreeVector": "https://freevector.co", "HRevolution": "https://hrevolution.eu", "HR Matters": "https://hrmatters.eu", "HR Systems": "https://hrsystems.nl", "Sweet Sensors": "https://sweetsensors.com", "GA Forum": "https://ga-forum.com" };
 const PROOF_LINE = /^(?:- )?([^:\n]+?): (cited in|genoemd in) (about |ongeveer )?([\d.,]+) (?:AI answers|AI-antwoorden)(?:, ([^()\n]+?))?(?: \(([^()\n]+)\))?\.?$/;
 export function parseProof(para) {
   const lines = String(para).trim().split("\n").map((l) => l.trim());
