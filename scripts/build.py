@@ -1239,10 +1239,10 @@ def site_stats():
     st['rereviewed'] = sum(1 for c in CATS if c.get('reviewed') and c['reviewed'] != c.get('published'))
     sm = [p for p in PAGES if p['url'] != '/search' and not p['url'].startswith('/forum/t/')]
     st['sitemap_en'] = len(sm) + (0 if any(p['url'] == '/about' for p in sm) else 1)
-    drip = load('i18n-drip.json', {}) or {}
     st['twins_plan'] = len(I18N_PLAN)
-    st['sitemap_nl'] = len([u for u in drip.get('nl', {}).get('revealed', []) if u in I18N_PLAN]) if drip else len(I18N_PLAN)
-    st['sitemap_de'] = len([u for u in drip.get('de', {}).get('revealed', []) if u in I18N_PLAN]) if drip else len(I18N_PLAN)
+    # No i18n sitemap drip on GA any more (Seb, 18 Dec 2026): every planned twin is in its sitemap.
+    st['sitemap_nl'] = len(I18N_PLAN)
+    st['sitemap_de'] = len(I18N_PLAN)
     st['sitemap_all'] = st['sitemap_en'] + st['sitemap_nl'] + st['sitemap_de']
     st['languages'] = 3 if I18N_PLAN else 1
     return st

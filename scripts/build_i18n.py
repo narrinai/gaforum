@@ -438,7 +438,8 @@ def revealed(lang):
 def sitemaps():
     for lang in LANGS:
         rows = []
-        for en in revealed(lang):
+        # All planned translated pages go into the language sitemap at once (Seb, 18 Dec 2026: no i18n sitemap drip on GA).
+        for en in PLAN:
             loc = local_url(en, lang)
             versions = {'en': en, 'nl': local_url(en, 'nl'), 'de': local_url(en, 'de')}
             alts = ''.join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{DOMAIN}{u}"/>' for l, u in versions.items())

@@ -60,5 +60,4 @@ GA Forum will expand beyond gaming. Site-level meta (homepage title/description,
 - English is the source. `data/i18n-plan.json` lists the 50 pages that get an NL and DE twin.
 - Build order: `python3 scripts/build.py`, then `python3 scripts/build_i18n.py` (translations in `data/nl/strings.json` and `data/de/strings.json`, pages in `nl/` and `de/`).
 - The localized pages carry `lang`, canonical, hreflang en/nl/de/x-default and a language switch; the EN pages in the plan get the same switch.
-- `sitemap-nl.xml` and `sitemap-de.xml` are generated from the revealed URLs in `data/i18n-drip.json`; robots.txt lists them.
-- Drip: `python3 scripts/i18n_drip.py [--per-day 3]` moves existing translated pages from `pending` to `revealed` and rewrites the sitemaps. The 07:00 daily cron runs it and pushes the sitemap state.
+- `sitemap-nl.xml` and `sitemap-de.xml` list every planned twin at once (Seb, 18 Dec 2026: no GA sitemap drip any more; `build_i18n.py` reads `data/i18n-plan.json`, not `i18n-drip.json`); robots.txt lists them. `scripts/i18n_drip.py` is retired and no longer run by the 07:00 cron.
