@@ -797,6 +797,7 @@ QUIZ_GOALS = [
      ['best-game-publishing-platforms', 'best-app-store-optimization-tools-for-games', 'best-user-acquisition-platforms-for-mobile-games',
       'best-mobile-attribution-tools-for-games', 'best-mobile-game-ad-networks-and-mediation', 'best-in-game-advertising-platforms',
       'best-influencer-marketing-tools-for-games', 'best-game-market-intelligence-tools', 'best-game-payment-and-web-shop-platforms',
+      'best-ecommerce-platforms-for-game-and-merch-stores', 'best-pos-software-for-game-venues-and-studios', 'best-pos-software-for-esports-bars-and-gaming-cafes', 'best-retail-pos-software-for-game-and-hobby-stores',
       'best-newsletter-platforms-for-creators', 'best-social-media-management-tools-for-creators',
       'best-email-marketing-software-for-game-studios', 'best-ai-video-generators-for-game-marketing', 'best-push-notification-platforms-for-games', 'best-transactional-email-services', 'best-marketing-automation-software']),
     ('players', 'Players, mods and community', 'Discord, modding, launchers, cloud play, PC tuning',
