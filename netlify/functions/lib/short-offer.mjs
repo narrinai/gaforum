@@ -24,6 +24,21 @@ export const pageTitle = (t) => { const x = unesc(t).replace(/\s*\((?:19|20)\d\d
 const h1Of = (html) => unesc((String(html).match(/<h1[^>]*>([\s\S]*?)<\/h1>/) || [])[1] || "");
 const siteLabel = (s) => (s === CFG.code ? CFG.name : SITE_LABEL[s] || SITE_NAME[s] || s);
 
+// Self-serve reservations (Seb, 18 Dec 2026): positions held or sold through theknowledgeengineers.com/editorial and not
+// yet in paid-positions.json are never named as open. Any failure counts as "no reservations" (the page itself still
+// decides); the lead check moves paid ones into the ledger the same working day.
+export const RESERVATIONS_URL = "https://europeanpurpose.com/.netlify/functions/editorial-reservations";
+export async function reservedFor(url, fetchFn = fetch, ms = 2500) {
+  const ctl = new AbortController();
+  const t = setTimeout(() => ctl.abort(), ms);
+  try {
+    const r = await fetchFn(RESERVATIONS_URL, { signal: ctl.signal });
+    if (!r || r.status !== 200 || typeof r.json !== "function") return [];
+    const list = await r.json();
+    return Array.isArray(list) ? list.filter((x) => cleanUrl(x.page) === cleanUrl(url)).map((x) => ({ position: Number(x.n), vendor: "" })) : [];
+  } catch { return []; } finally { clearTimeout(t); }
+}
+
 async function fetchHtml(url, fetchFn, ms) {
   const ctl = new AbortController();
   const t = setTimeout(() => ctl.abort(), ms);
@@ -171,7 +186,7 @@ export async function offerContext(ctx, { fetchFn = fetch, now = Date.now(), tim
     const ent = html ? readEntries(html) : { entries: [], total: 0 };
     if (html && ent.total < 10) continue; // never offer a page with fewer than 10 tools
     page = { url, title: pageTitle((html && h1Of(html)) || url.split("/").pop().replace(/-/g, " ")), count: ent.total || null, listed: html ? vendorOn(ent.entries, ent.total, product, data.email) : null };
-    open = html ? openPositions(ent.entries, OFFER_DATA.paidPages[cleanUrl(url)] || [], rng) : []; // not verified live: name no positions
+    open = html ? openPositions(ent.entries, [...(OFFER_DATA.paidPages[cleanUrl(url)] || []), ...(await reservedFor(url, fetchFn))], rng) : []; // not verified live: name no positions
     if (page.listed) open = open.filter((n) => n !== page.listed.n); // their own place is not an open position
     break;
   }
