@@ -5,6 +5,7 @@
 // up to 3 related pages on our other sites (each with its link, Seb 17 Dec 2026), the open top-10 positions of that page (K65) and the choice "free"
 // or "paid". Nothing is added to a page before the vendor answers ("Nothing goes live before you choose." is the marker
 // crm_plan keys on; HR Systems writes Dutch).
+import { blockedPositions } from "./blocked-positions.mjs";
 import { CROSS_SITE_INDEX } from "./cross-site-index.mjs";
 import { findComparable, SITE_LABEL, contentTokens } from "./cross-site-match.mjs";
 import { readEntries } from "./page-entries.mjs";
@@ -99,11 +100,12 @@ export function vendorOn(entries, total, product, email) {
 }
 
 // K65: #1, #3 and #4 when open, plus two other open positions at random (#2, #5-#10), ascending; max 5.
-export function openPositions(entries, paid = [], rng = Math.random) {
+export function openPositions(entries, paid = [], rng = Math.random, url = "") {
   const paidPos = new Set(paid.map((p) => p.position).filter((n) => n != null));
+  const blocked = new Set(url ? blockedPositions(url, { taken: [...paidPos] }) : []); // the /editorial "not available" set (K73c)
   const paidNames = new Set(paid.map((p) => norm(p.vendor)).filter(Boolean));
   const isOpen = (k) => {
-    if (paidPos.has(k)) return false;
+    if (paidPos.has(k) || blocked.has(k)) return false;
     const e = entries.find((x) => x.n === k);
     return !(e && paidNames.has(norm(e.name)));
   };
@@ -186,7 +188,7 @@ export async function offerContext(ctx, { fetchFn = fetch, now = Date.now(), tim
     const ent = html ? readEntries(html) : { entries: [], total: 0 };
     if (html && ent.total < 10) continue; // never offer a page with fewer than 10 tools
     page = { url, title: pageTitle((html && h1Of(html)) || url.split("/").pop().replace(/-/g, " ")), count: ent.total || null, listed: html ? vendorOn(ent.entries, ent.total, product, data.email) : null };
-    open = html ? openPositions(ent.entries, [...(OFFER_DATA.paidPages[cleanUrl(url)] || []), ...(await reservedFor(url, fetchFn))], rng) : []; // not verified live: name no positions
+    open = html ? openPositions(ent.entries, [...(OFFER_DATA.paidPages[cleanUrl(url)] || []), ...(await reservedFor(url, fetchFn))], rng, url) : []; // not verified live: name no positions
     if (page.listed) open = open.filter((n) => n !== page.listed.n); // their own place is not an open position
     break;
   }
