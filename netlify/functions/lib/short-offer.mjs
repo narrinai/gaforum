@@ -83,6 +83,14 @@ export function productOf(data) {
     const l = host.split(".").filter((x) => !/^(com|net|org|io|ai|app|dev|co|eu|nl|de|fr|uk|ch|be|se|no|dk|fi|es|it|pl|cz|at|ie)$/.test(x)).pop(); // registrable label: api.routerlab.ch -> routerlab (18 Dec 2026)
     return l && l.length >= 3 ? l[0].toUpperCase() + l.slice(1) : "";
   };
+  // a URL in the company field or the "Product:" line (BonZumo, 18 Dec 2026, same as EP): the domain label, spelled as the
+  // message spells it ("BonZumo"), else capitalised
+  if (/^https?:\/\/|^www\.|\//i.test(p)) {
+    const l = label(p);
+    const prose = msg.replace(/(?:https?:\/\/|www\.)[^\s)>"']+/gi, " "); // the spelling outside URLs only
+    const seen = l.length >= 3 ? prose.match(new RegExp(`\\b(${l.replace(/[^a-z0-9-]/gi, "")})\\b`, "i")) : null;
+    p = seen && seen[1] !== l.toLowerCase() ? seen[1] : l;
+  }
   if (!p && d.website) p = label(d.website);
   if (!p) for (const m of msg.matchAll(/https?:\/\/[^\s)>"']+/gi)) { const l = label(m[0]); if (l) { p = l; break; } }
   p = p.replace(/[.:;,!?]+$/, "").trim();
@@ -102,9 +110,9 @@ export function vendorOn(entries, total, product, email) {
 }
 
 // K65: #1, #3 and #4 when open, plus two other open positions at random (#2, #5-#10), ascending; max 5.
-export function openPositions(entries, paid = [], rng = Math.random, url = "") {
+export function openPositions(entries, paid = [], rng = Math.random, url = "", now = Date.now()) {
   const paidPos = new Set(paid.map((p) => p.position).filter((n) => n != null));
-  const blocked = new Set(url ? blockedPositions(url, { taken: [...paidPos] }) : []); // the /editorial "not available" set (K73c)
+  const blocked = new Set(url ? blockedPositions(url, { taken: [...paidPos], now }) : []); // the /editorial "not available" set (K73c)
   const paidNames = new Set(paid.map((p) => norm(p.vendor)).filter(Boolean));
   const isOpen = (k) => {
     if (paidPos.has(k) || blocked.has(k)) return false;
@@ -148,8 +156,15 @@ export function matchText(raw) {
   for (const [re, add] of DESCRIBES) if (re.test(t)) t += ` . ${add}`;
   return t.replace(/\s+/g, " ").trim();
 }
+/** First word of the name, titles skipped ("Dr. Thomas Dobler" gave "Hey Dr,", 18 Dec 2026; same as EP). */
+export function firstNameOf(name) {
+  const parts = String(name || "").trim().split(/\s+/).filter(Boolean);
+  while (parts.length > 1 && /^(dr|prof|mr|mrs|ms|mx|ir|ing|drs|mag|dipl|herr|frau|dhr|mevr|sir|madam)\.?$/i.test(parts[0])) parts.shift();
+  return parts[0] || "there";
+}
 export function greetName(name, product = "", email = "") {
-  let f = String(name || "").trim().split(/\s+/)[0] || "";
+  let f = firstNameOf(name);
+  if (f === "there") f = "";
   f = f.replace(/[.,;:!?]+$/, "").replace(/^[^\p{L}]+/u, "");
   if (!f || f.length < 2 || /\d/.test(f) || /\p{Ll}\p{Lu}/u.test(f) || (f.length > 3 && f === f.toUpperCase())) return "";
   const lo = f.toLowerCase(), p = String(product || "").toLowerCase().replace(/[^a-z0-9]/g, "");
@@ -164,7 +179,7 @@ export function greetName(name, product = "", email = "") {
  * Everything the short auto-reply needs, computed once per submission (the sent mail and the tracker copy must match).
  * ctx = { data, european }. Returns { product, page: {url,title,count,listed}|null, related: [{title,site,count}], open, promo, outside }.
  */
-export async function offerContext(ctx, { fetchFn = fetch, now = Date.now(), timeoutMs = 4000, rng = Math.random, index = CROSS_SITE_INDEX, related_data = RELATED_DATA } = {}) {
+export async function offerContext(ctx, { fetchFn = fetch, now = Date.now(), timeoutMs = 4000, rng = Math.random, index = CROSS_SITE_INDEX, related_data = RELATED_DATA, paidPages = OFFER_DATA.paidPages } = {}) {
   const data = (ctx && ctx.data) || {};
   const european = !!(ctx && ctx.european);
   const product = productOf(data);
@@ -191,7 +206,7 @@ export async function offerContext(ctx, { fetchFn = fetch, now = Date.now(), tim
     if (html && ent.total < 10) continue; // never offer a page with fewer than 10 tools
     page = { url, title: pageTitle((html && h1Of(html)) || url.split("/").pop().replace(/-/g, " ")), count: ent.total || null, listed: html ? vendorOn(ent.entries, ent.total, product, data.email) : null };
     pageEntries = ent.entries;
-    open = html ? openPositions(ent.entries, [...(OFFER_DATA.paidPages[cleanUrl(url)] || []), ...(await reservedFor(url, fetchFn))], rng, url) : []; // not verified live: name no positions
+    open = html ? openPositions(ent.entries, [...(paidPages[cleanUrl(url)] || []), ...(await reservedFor(url, fetchFn))], rng, url, now) : []; // not verified live: name no positions
     if (page.listed) open = open.filter((n) => n !== page.listed.n); // their own place is not an open position
     break;
   }

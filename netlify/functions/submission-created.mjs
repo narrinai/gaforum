@@ -17,7 +17,7 @@ import { VENDOR_DOMAINS } from "./lib/vendor-domains.mjs";
 import { signatureHtml } from "./lib/email-signature.mjs";
 import { CROSS_SITE_INDEX, CROSS_SITE_ALT_INDEX } from "./lib/cross-site-index.mjs";
 import { crossSiteBlock, alternativesBlock } from "./lib/cross-site-match.mjs";
-import { offerContext, shortOfferBlocks, offerSubject } from "./lib/short-offer.mjs";
+import { offerContext, shortOfferBlocks, offerSubject, firstNameOf } from "./lib/short-offer.mjs";
 
 const DELAY_SECONDS = Number(process.env.GAF_EMAIL_DELAY_SECONDS ?? 10 * 60);
 
@@ -95,7 +95,7 @@ export const FULL_SIGNATURE = "Sebastiaan Smits ([LinkedIn](https://www.linkedin
 // The 2 Steps Ahead part (K14): three short paragraphs, see endingParagraphs() in lib/ai-proof.mjs.
 
 export function pitchBlocks(name, opening, european = true, data = undefined) {
-  const first = String(name || "there").split(/\s+/)[0];
+  const first = firstNameOf(name);
   const n = siteCount();
   const outside = EUROPEAN_ONLY && !european;
   const ask = data ? `${data.category || ""} ${data.message || ""}`.trim() : "";
@@ -158,7 +158,7 @@ export function pitchBlocks(name, opening, european = true, data = undefined) {
 // For a plain contact message where a price list would be tone-deaf: a correction,
 // a data question, a journalist. A short human note, no screenshot.
 export function acknowledgementBlocks(name) {
-  const first = String(name || "there").split(/\s+/)[0];
+  const first = firstNameOf(name);
   return [
     (first === "there" ? "Hey," : `Hey ${first},`),
 
