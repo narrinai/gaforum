@@ -46,7 +46,7 @@ const fmtInt = (n) => Number(n).toLocaleString(NL ? "nl-NL" : "en-US");
 
 // Product name: the form's company field, an explicit "Product:" line or "suggest <Name>" in the message, else the label of
 // the website the sender gave (never free text beyond that, so a sender cannot put arbitrary words into the mail).
-const NOT_A_PRODUCT = /^(hi|hello|hey|dear|thanks|thank|please|the|our|your|we|i|it|this|that|a|an|and|for|to|in|on|n\/a|na|none|-|hoi|hallo|graag|ons|onze|wij|we|jullie|de|het|een)$/i;
+const NOT_A_PRODUCT = /^(hi|hello|hey|dear|thanks|thank|please|the|our|your|we|i|it|this|that|a|an|and|for|to|in|on|n\/a|na|none|-|hoi|hallo|graag|ons|onze|wij|we|jullie|de|het|een|api|app|www|docs|blog)$/i;
 const FREE_HOST = /(^|\.)(gmail|googlemail|outlook|hotmail|live|yahoo|icloud|proton|protonmail|gmx|aol|linkedin|google|facebook|twitter|x|youtube|github)\.[a-z.]+$/i;
 const OWN_HOST = /(^|\.)(europeanpurpose\.com|theknowledgeengineers\.com|theinterregnum\.net|aitoolcompare\.ai|sameteampartners\.com|freevector\.co|hrsystems\.nl|hrevolution\.eu|hrmatters\.eu|sweetsensors\.com|ga-forum\.com|micandidate\.eu|2stepsahead\.ai)$/i;
 export function productOf(data) {
@@ -62,7 +62,7 @@ export function productOf(data) {
   const label = (u) => {
     const host = String(u).replace(/^https?:\/\//i, "").replace(/^www\./i, "").split(/[/?#]/)[0].toLowerCase();
     if (!host || FREE_HOST.test(host) || OWN_HOST.test(host)) return "";
-    const l = host.split(".").filter((x) => !/^(com|net|org|io|ai|app|dev|co|eu|nl|de|fr|uk|ch|be|se|no|dk|fi|es|it|pl|cz|at|ie)$/.test(x))[0];
+    const l = host.split(".").filter((x) => !/^(com|net|org|io|ai|app|dev|co|eu|nl|de|fr|uk|ch|be|se|no|dk|fi|es|it|pl|cz|at|ie)$/.test(x)).pop(); // registrable label: api.routerlab.ch -> routerlab (18 Dec 2026)
     return l && l.length >= 3 ? l[0].toUpperCase() + l.slice(1) : "";
   };
   if (!p && d.website) p = label(d.website);
@@ -115,6 +115,32 @@ const ownLinked = (message) => {
   return out;
 };
 
+// Bug fixes 18 Dec 2026 (Fork L, after the first K72 week):
+// - matchText: price talk about the product ("quite competitive pricing") matched Pricing Software for a cloud platform
+//   (dorca.dev); such phrases are dropped before matching, and a few plain descriptions get their page phrase added.
+// - greetName: "Hey Elio,," (name field with a trailing comma) and "Hey PixMind," (product typed in the name field) ->
+//   a first name only when it looks like one, else plain "Hey,".
+const PRICE_TALK = /\b(?:(?:very|quite|really|super|highly|extremely)\s+)?(?:competitive|affordable|transparent|fair|low|great|flexible|simple|cheap|attractive|good|honest|clear|predictable|reasonable|lower|better)\s+(?:pricing|prices?|costs?|rates?)\b|\bcost[- ]effective\b|\bpay(?:s|ing)? by the (?:hour|minute|month)\b/gi;
+const DESCRIBES = [
+  [/\b(?:cloud (?:hosting )?platform|deploy (?:your |from )?(?:code|apps?|git)|app hosting|application hosting|platform as a service)\b/i, "paas platforms app hosting platform"],
+];
+export function matchText(raw) {
+  let t = String(raw || "").replace(PRICE_TALK, " ");
+  for (const [re, add] of DESCRIBES) if (re.test(t)) t += ` . ${add}`;
+  return t.replace(/\s+/g, " ").trim();
+}
+export function greetName(name, product = "", email = "") {
+  let f = String(name || "").trim().split(/\s+/)[0] || "";
+  f = f.replace(/[.,;:!?]+$/, "").replace(/^[^\p{L}]+/u, "");
+  if (!f || f.length < 2 || /\d/.test(f) || /\p{Ll}\p{Lu}/u.test(f) || (f.length > 3 && f === f.toUpperCase())) return "";
+  const lo = f.toLowerCase(), p = String(product || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+  const dom = (String(email || "").split("@")[1] || "").toLowerCase().split(".")[0];
+  if (p && (p === lo || p.startsWith(lo) && lo.length >= 4 || lo.startsWith(p) && p.length >= 4)) return "";
+  if (dom && dom.length >= 4 && dom === lo && !/^(gmail|outlook|hotmail|yahoo|icloud|proton)$/.test(dom)) return "";
+  if (/^(there|team|hello|hi|hey|info|support|admin|sales|marketing|contact|seo|webmaster|n\/a)$/i.test(f)) return "";
+  return f[0].toUpperCase() + f.slice(1);
+}
+
 /**
  * Everything the short auto-reply needs, computed once per submission (the sent mail and the tracker copy must match).
  * ctx = { data, european }. Returns { product, page: {url,title,count,listed}|null, related: [{title,site,count}], open, promo, outside }.
@@ -123,7 +149,7 @@ export async function offerContext(ctx, { fetchFn = fetch, now = Date.now(), tim
   const data = (ctx && ctx.data) || {};
   const european = !!(ctx && ctx.european);
   const product = productOf(data);
-  const raw = `${data.category || ""} ${data.message || ""} ${product}`.replace(/\s+/g, " ").trim();
+  const raw = matchText(`${data.category || ""} ${data.message || ""} ${product}`);
   // the matcher wants the slug phrase contiguous: "image to vector converters" only matches image-to-vector-converters once
   // the generic words ("to", "software", ...) are gone, so the message goes in twice: as written and as content tokens
   const message = raw ? `${raw} . ${contentTokens(raw).join(" ")}` : "";
@@ -164,7 +190,7 @@ export async function offerContext(ctx, { fetchFn = fetch, now = Date.now(), tim
     const n = html ? readEntries(html).total : 0;
     return { title: pageTitle((html && h1Of(html)) || p.title), site: p.site, url: cleanUrl(p.url), count: n || null };
   }).filter((r) => r.count == null || r.count >= 10);
-  return { product, page, related: relOut, open, promo: promoActive(now) ? OFFER_DATA.promo : null, outside: !!(CFG.europeanOnly && !european) };
+  return { product, page, related: relOut, open, promo: promoActive(now) ? OFFER_DATA.promo : null, outside: !!(CFG.europeanOnly && !european), email: data.email || "" };
 }
 
 const place = (count) => (count ? `(#${count + 1} ${NL ? "van" : "of"} ${count + 1})` : NL ? "(laatste plek)" : "(last place)");
@@ -179,13 +205,14 @@ function proofSites() {
 
 /** The mail as blocks (strings) for the renderers of submission-created.mjs. */
 export function shortOfferBlocks(name, offer, signature) {
-  const first = String(name || "there").split(/\s+/)[0];
+
   const o = offer || { product: "", page: null, related: [], open: [], promo: null, outside: false };
   const pr = OFFER_DATA.prices;
   const p10 = pr[9];
   const promoP10 = o.promo ? Math.round(p10 * (100 - o.promo.pct)) / 100 : null;
   const S = CFG.name;
-  const out = [first === "there" || !first ? "Hey," : `Hey ${first},`];
+  const first = greetName(name, o.product, o.email);
+  const out = [first ? `Hey ${first},` : "Hey,"];
   if (NL) out.push(o.product ? `Bedankt dat je ${o.product} aanmeldt bij ${S}.` : `Bedankt voor je bericht aan ${S}.`);
   else out.push(o.product ? `Thanks for suggesting ${o.product} to ${S}.` : `Thanks for getting in touch with ${S}.`);
   if (o.outside) out.push(`${S} lists European products only. If ${o.product || "your product"} is built outside Europe, the same offer applies on Same Team Partners and our other global sites.`);
