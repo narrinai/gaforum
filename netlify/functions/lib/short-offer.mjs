@@ -14,6 +14,7 @@ import { METRICS, METRICS_DATE, SITE_NAME } from "./ai-proof.mjs";
 import * as AP from "./ai-proof.mjs";
 import { RELATED_DATA } from "./related-data.mjs";
 import { pickRelated, allPages, MAIL_MAX } from "./related-pick.mjs";
+import { agencyKind, agencyBlocks, agencySubject } from "./agency-reply.mjs";
 
 export const NOTHING_LIVE = "Nothing goes live before you choose.";
 const CFG = OFFER_DATA.site; // { code, name, base, lang, europeanOnly }
@@ -194,6 +195,9 @@ export async function offerContext(ctx, { fetchFn = fetch, now = Date.now(), tim
   const data = (ctx && ctx.data) || {};
   const european = !!(ctx && ctx.european);
   const product = productOf(data);
+  // K80 (Seb, 20 Dec 2026): agency outreach gets the agency reply, casino/gambling/adult a plain thanks; no page lookup
+  const kind = agencyKind(`${data.category || ""}\n${data.message || ""}`);
+  if (kind) return { agency: kind, product, page: null, related: [], open: [], promo: promoActive(now) ? OFFER_DATA.promo : null, outside: false, email: String(data.email || "") };
   const raw = matchText(`${data.category || ""} ${data.message || ""} ${product}`);
   // the matcher wants the slug phrase contiguous: "image to vector converters" only matches image-to-vector-converters once
   // the generic words ("to", "software", ...) are gone, so the message goes in twice: as written and as content tokens
@@ -257,6 +261,7 @@ export function shortOfferBlocks(name, offer, signature) {
   const promoP10 = o.promo ? Math.round(p10 * (100 - o.promo.pct)) / 100 : null;
   const S = CFG.name;
   const first = greetName(name, o.product, o.email);
+  if (o.agency) return agencyBlocks({ kind: o.agency, greeting: first ? `Hey ${first},` : "Hey,", site: { name: S, lang: CFG.lang }, prices: OFFER_DATA.prices, promo: OFFER_DATA.promo, bundle: OFFER_DATA.bundle, agencyPct: OFFER_DATA.agency || 0, now: o.now || Date.now(), signature });
   const out = [first ? `Hey ${first},` : "Hey,"];
   if (NL) out.push(o.product ? `Bedankt dat je ${o.product} aanmeldt bij ${S}.` : `Bedankt voor je bericht aan ${S}.`);
   else out.push(o.product ? `Thanks for suggesting ${o.product} to ${S}.` : `Thanks for getting in touch with ${S}.`);
@@ -303,4 +308,4 @@ export function shortOfferBlocks(name, offer, signature) {
 }
 
 /** Subject: "<Product> on <Site>" ("<Product> op HR Systems"), else the old subject. */
-export const offerSubject = (offer, fallback) => (offer && offer.product ? `${offer.product} ${NL ? "op" : "on"} ${CFG.name}` : fallback);
+export const offerSubject = (offer, fallback) => (offer && offer.agency ? agencySubject(offer.agency, CFG.name, NL) : offer && offer.product ? `${offer.product} ${NL ? "op" : "on"} ${CFG.name}` : fallback);
