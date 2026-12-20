@@ -24,7 +24,7 @@ export const TOP7 = "LLMs mainly cite the top 7 tools of a list, so a tool at th
 // The portfolio paragraph plus the honest line that this site has only just started, so the weight is on the related pages.
 export function proofParagraphs({ site }) {
   const line = (s) => { const m = METRICS[s];
-    return `${SITE_NAME[s]}: cited in ${m.approx ? "about " : ""}${Number(m.answers).toLocaleString("en-US")} AI answers${m.focus ? ", " + m.focus : ""}${m.date && m.date !== METRICS_DATE ? ` (${m.date})` : ""}`; };
+    return `${SITE_NAME[s]}: cited in ${m.approx ? "over " : ""}${Number(m.answers).toLocaleString("en-US")} AI answers${m.focus ? ", " + m.focus : ""}${m.date && m.date !== METRICS_DATE ? ` (${m.date})` : ""}`; };
   return [
     `Our sites are built to be cited by LLMs rather than to collect clicks. Across our portfolio they are cited in a lot of AI answers, ChatGPT included (Ahrefs, ${METRICS_DATE}):\n${PORTFOLIO.map(line).join("\n")}`,
     `${SITE_NAME[site]} has only just started, so its own pages are not cited much yet. That is why I also look at the related pages on our other sites, which are already cited, and put your product there as well.`,
@@ -43,11 +43,11 @@ export function auditTarget(email, product = "") {
 }
 
 // The proof paragraph rendered as a table in the HTML part (Seb, 15 Dec 2026: the loose lines read badly).
-// Works on any stored text: the intro line (with "Ahrefs", ending in ":"), then one "Site: cited in [about ]N AI answers[, focus][ (date)]"
-// line per site (Dutch on hrsystems.nl: "Site: genoemd in [ongeveer ]N AI-antwoorden[, focus]"),
+// Works on any stored text: the intro line (with "Ahrefs", ending in ":"), then one "Site: cited in [over ]N AI answers[, focus][ (date)]"
+// line per site (Dutch on hrsystems.nl: "Site: genoemd in [ruim ]N AI-antwoorden[, focus]"),
 // with or without a leading "- ". Returns null for any other paragraph. The plain-text part gets bullets (proofBulletsText).
 export const SITE_URL = { "European Purpose": "https://europeanpurpose.com", "The Knowledge Engineers": "https://theknowledgeengineers.com", "The Interregnum": "https://theinterregnum.net", "AI Tool Compare": "https://aitoolcompare.ai", "Same Team Partners": "https://sameteampartners.com", "FreeVector": "https://freevector.co", "HRevolution": "https://hrevolution.eu", "HR Matters": "https://hrmatters.eu", "HR Systems": "https://hrsystems.nl", "Sweet Sensors": "https://sweetsensors.com", "GA Forum": "https://ga-forum.com" };
-const PROOF_LINE = /^(?:- )?([^:\n]+?): (cited in|genoemd in) (about |ongeveer )?([\d.,]+) (?:AI answers|AI-antwoorden)(?:, ([^()\n]+?))?(?: \(([^()\n]+)\))?\.?$/;
+const PROOF_LINE = /^(?:- )?([^:\n]+?): (cited in|genoemd in) (over |about |ruim |ongeveer )?([\d.,]+) (?:AI answers|AI-antwoorden)(?:, ([^()\n]+?))?(?: \(([^()\n]+)\))?\.?$/;
 export function parseProof(para) {
   const lines = String(para).trim().split("\n").map((l) => l.trim());
   if (lines.length < 3 || !/Ahrefs/.test(lines[0]) || !/:$/.test(lines[0]) || !/AI answers|AI-antwoorden/.test(lines[0])) return null;
@@ -66,7 +66,7 @@ export function proofTableHtml(para) {
     const name = url ? `<a href="${url}" style="color:#1a56db;text-decoration:none;">${escH(r.site)}</a>` : escH(r.site);
     const notes = [r.focus, r.date ? `${p.nl ? "gemeten" : "measured"} ${r.date}` : ""].filter(Boolean).map((n) => n.replace(/^mainly for /, "mainly "));
     const note = notes.length ? ` <span style="color:#777777;font-size:13px;">(${escH(notes.join(", "))})</span>` : "";
-    return `<tr><td style="${cell}">${name}${note}</td><td style="${cell}text-align:right;font-weight:600;white-space:nowrap;">${r.approx ? (p.nl ? "ongeveer " : "about ") : ""}${escH(r.shown)}</td></tr>`;
+    return `<tr><td style="${cell}">${name}${note}</td><td style="${cell}text-align:right;font-weight:600;white-space:nowrap;">${r.approx ? (p.nl ? "ruim " : "over ") : ""}${escH(r.shown)}</td></tr>`;
   }).join("");
   const th = "padding:7px 12px;border-bottom:2px solid #d0d0d0;font-size:13px;font-weight:600;color:#666666;background:#f7f7f7;";
   return `<p style="margin:0 0 8px;">${escH(p.intro)}</p>\n<table cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:collapse;margin:0 0 20px;font-size:15px;border:1px solid #e5e5e5;"><tr><th style="${th}text-align:left;">Site</th><th style="${th}text-align:right;">${p.nl ? "AI-antwoorden" : "AI answers"}</th></tr>${tr}</table>`;

@@ -284,7 +284,7 @@ export function shortOfferBlocks(name, offer, signature) {
   out.push(NL
     ? `Waarom de positie telt: #1, #2 en #3 krijgen verreweg de meeste vermeldingen als LLM's antwoorden met een lijst, en onze sites worden veel geciteerd in AI-antwoorden (Ahrefs, ${fmtDate(METRICS_DATE)}):`
     : `Why position matters: #1, #2 and #3 get by far the most mentions when LLMs answer with a list, and our sites are highly cited in AI answers (Ahrefs, ${METRICS_DATE}):`);
-  out.push({ table: { head: ["Site", NL ? "AI-antwoorden" : "AI answers"], rows: rowsOf.map((s) => { const x = METRICS[s]; const n = note(x); return [`${SITE_NAME[s] || siteLabel(s)}${n ? ` (${n})` : ""}`, `${x.approx ? (NL ? "ongeveer " : "about ") : ""}${fmtInt(x.answers)}`]; }) } });
+  out.push({ table: { head: ["Site", NL ? "AI-antwoorden" : "AI answers"], rows: rowsOf.map((s) => { const x = METRICS[s]; const n = note(x); return [`${SITE_NAME[s] || siteLabel(s)}${n ? ` (${n})` : ""}`, `${x.approx ? (NL ? "ruim " : "over ") : ""}${fmtInt(x.answers)}`]; }) } });
   if (o.page && o.open.length) {
     const nums = joinList(o.open.map((n) => `#${n}`));
     if (NL) out.push(`Op ${o.page.title} ${o.open.length === 1 ? "is" : "zijn"} ${nums} nog vrij${o.promo ? `, en tot ${fmtUntil(o.promo.until)} is elke positie ${o.promo.pct}% goedkoper` : ""}.`);
