@@ -67,11 +67,21 @@ const fmtInt = (n) => Number(n).toLocaleString(NL ? "nl-NL" : "en-US");
 const NOT_A_PRODUCT = /^(hi|hello|hey|dear|thanks|thank|please|the|our|your|we|i|it|this|that|a|an|and|for|to|in|on|n\/a|na|none|-|hoi|hallo|graag|ons|onze|wij|we|jullie|de|het|een|api|app|www|docs|blog)$/i;
 const FREE_HOST = /(^|\.)(gmail|googlemail|outlook|hotmail|live|yahoo|icloud|proton|protonmail|gmx|aol|linkedin|google|facebook|twitter|x|youtube|github)\.[a-z.]+$/i;
 const OWN_HOST = /(^|\.)(europeanpurpose\.com|theknowledgeengineers\.com|theinterregnum\.net|aitoolcompare\.ai|sameteampartners\.com|freevector\.co|hrsystems\.nl|hrevolution\.eu|hrmatters\.eu|sweetsensors\.com|ga-forum\.com|micandidate\.eu|2stepsahead\.ai)$/i;
+// "Tool: CarsKeeper – https://carskeeper.de" gave "CarsKeeper – https" (20 Dec 2026): cut at the first URL, drop the separator.
+export function cleanProductLine(raw) {
+  const p = String(raw || "").trim();
+  const i = p.search(/https?:|www\./i);
+  if (i > 0) {
+    const head = p.slice(0, i).replace(/[\s\u2013\u2014\-|:,;(\[]+$/, "").trim();
+    if (head.length >= 2) return head;
+  }
+  return p;
+}
 export function productOf(data) {
   const d = data || {};
   let p = String(d.company || "").trim();
   const msg = String(d.message || "");
-  if (!p) { const m = msg.match(/^\s*(?:service|product|tool|company|name of (?:the )?(?:service|product|tool))\s*[:\-]\s*([^\n,;(]{2,60})/im); if (m) p = m[1].trim(); }
+  if (!p) { const m = msg.match(/^\s*(?:service|product|tool|company|name of (?:the )?(?:service|product|tool))\s*[:\-]\s*([^\n,;(]{2,60})/im); if (m) p = cleanProductLine(m[1]); }
   if (!p) { const m = msg.match(/\b(?:suggest|add|include|list|propose|submit|recommend)\s+(?:our\s+|the\s+|my\s+)?((?:[\p{Lu}\p{N}][\p{L}\p{N}.&+\-]*)(?:\s+[\p{Lu}\p{N}][\p{L}\p{N}.&+\-]*){0,2})/u); if (m) p = m[1].trim(); }
   // Dutch phrasings (HR Systems, 17 Dec 2026): "graag X toevoegen", "X toevoegen/aanmelden", "wij willen X ...", "ons product X"
   if (!p) { const m = msg.match(/\b(?:[Gg]raag|[Ww]illen|[Ww]il|[Oo]ns product|[Oo]nze tool|[Oo]nze software|[Oo]ns platform)\s+(?:ons\s+|onze\s+|het\s+|de\s+)?((?:[\p{Lu}\p{N}][\p{L}\p{N}.&+\-]*)(?:\s+[\p{Lu}\p{N}][\p{L}\p{N}.&+\-]*){0,2})/u); if (m) p = m[1].trim(); }
@@ -94,6 +104,7 @@ export function productOf(data) {
   if (!p && d.website) p = label(d.website);
   if (!p) for (const m of msg.matchAll(/https?:\/\/[^\s)>"']+/gi)) { const l = label(m[0]); if (l) { p = l; break; } }
   p = p.replace(/[.:;,!?]+$/, "").trim();
+  if (/\b(https?|www)\b/i.test(p)) p = p.replace(/[\s\u2013\u2014\-|:,;(\[]*\b(https?|www)\b.*$/i, "").trim(); // never 'https' in a name
   return !p || p.length < 2 || p.length > 60 || NOT_A_PRODUCT.test(p) ? "" : p;
 }
 
