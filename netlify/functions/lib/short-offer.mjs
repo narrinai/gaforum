@@ -16,6 +16,19 @@ import { RELATED_DATA } from "./related-data.mjs";
 import { pickRelated, allPages, MAIL_MAX } from "./related-pick.mjs";
 import { agencyKind, agencyBlocks, agencySubject } from "./agency-reply.mjs";
 
+// Seb, 23 Dec 2026: the old mail structure (free steps first, paid is the better option, LLM-citation proof, linked page, Christmas ladder)
+const LI_POST = "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538953625537167361/", LI_ME = "https://www.linkedin.com/in/sebastiaan-smits-59623626", LI_2SA = "https://www.linkedin.com/company/2-steps-ahead-ai-search-visibility-agency/", YT_URL = "https://www.youtube.com/@HRevolution-HR-tool-reviews";
+// hosted screenshots (K69: link, never inline), as compose_draft SHOT_URL: European Purpose's for a European sender, The Knowledge Engineers' otherwise
+const SHOT_URL = { ep: "https://europeanpurpose.com/images/email/ep-llm-visibility.png", tke: "https://europeanpurpose.com/images/email/tke-ai-visibility.png" };
+const TOP7 = "LLMs mainly cite the top 7 tools of a list, so a tool at the bottom of a page is still mentioned there but is very unlikely to make it into the top 7 lists an assistant gives back.";
+const TOP7_NL = "LLM's noemen vooral de top 7 van een lijst, dus een tool onderaan een pagina wordt daar nog wel genoemd, maar komt zeer waarschijnlijk niet in de top 7-lijsten die een assistent teruggeeft.";
+const NUM_WORD = { en: { 2: "Two", 3: "three", 4: "four" }, nl: { 2: "Twee", 3: "drie", 4: "vier" } };
+// "Two pages get 15% off the total, three pages 25%, four or more 35%." from OFFER_DATA.bundle
+function bundleSentence(tiers, nl) {
+  const w = NUM_WORD[nl ? "nl" : "en"], pg = nl ? "pagina's" : "pages";
+  return tiers.map((t, i) => { const n = w[t[0]] || t[0]; return i === 0 ? `${n} ${pg} ${nl ? "geven" : "get"} ${t[1]}% ${nl ? "korting op het totaal" : "off the total"}` : i === tiers.length - 1 ? `${n} ${nl ? "of meer" : "or more"} ${t[1]}%` : `${n} ${pg} ${t[1]}%`; }).join(", ") + ".";
+}
+
 export const NOTHING_LIVE = "Nothing goes live before you choose.";
 const CFG = OFFER_DATA.site; // { code, name, base, lang, europeanOnly }
 const NL = CFG.lang === "nl";
@@ -121,7 +134,7 @@ export function vendorOn(entries, total, product, email) {
   return null;
 }
 
-// K65: #1, #3 and #4 when open, plus two other open positions at random (#2, #5-#10), ascending; max 5.
+// K65 (Seb, 23 Dec 2026): #1, #2, #3 and #4 when open, plus one other open position at random (#5-#10), ascending; max 5.
 export function openPositions(entries, paid = [], rng = Math.random, url = "", now = Date.now()) {
   const paidPos = new Set(paid.map((p) => p.position).filter((n) => n != null));
   const blocked = new Set(url ? blockedPositions(url, { taken: [...paidPos], now }) : []); // the /editorial "not available" set (K73c)
@@ -131,10 +144,10 @@ export function openPositions(entries, paid = [], rng = Math.random, url = "", n
     const e = entries.find((x) => x.n === k);
     return !(e && paidNames.has(norm(e.name)));
   };
-  const fixed = [1, 3, 4].filter(isOpen);
-  const pool = [2, 5, 6, 7, 8, 9, 10].filter(isOpen);
+  const fixed = [1, 2, 3, 4].filter(isOpen);
+  const pool = [5, 6, 7, 8, 9, 10].filter(isOpen);
   const extra = [];
-  while (extra.length < 2 && pool.length) extra.push(pool.splice(Math.floor(rng() * pool.length), 1)[0]);
+  while (extra.length < 1 && pool.length) extra.push(pool.splice(Math.floor(rng() * pool.length), 1)[0]);
   return [...fixed, ...extra].sort((a, b) => a - b).slice(0, 5);
 }
 const joinList = (xs) => (xs.length < 2 ? xs.join("") : `${xs.slice(0, -1).join(", ")} ${NL ? "en" : "and"} ${xs[xs.length - 1]}`);
@@ -239,7 +252,7 @@ export async function offerContext(ctx, { fetchFn = fetch, now = Date.now(), tim
       skip: (c, h) => { const e = readEntries(h); return !!vendorOn(e.entries, e.total, product, data.email); } });
     relOut = picked.map((c) => ({ title: pageTitle(h1Of(c.html) || c.slug.replace(/-/g, " ")), site: c.site, url: c.url, count: c.total || null }));
   }
-  return { product, page, related: relOut, open, promo: promoActive(now) ? OFFER_DATA.promo : null, outside: !!(CFG.europeanOnly && !european), email: data.email || "" };
+  return { product, page, related: relOut, open, promo: promoActive(now) ? OFFER_DATA.promo : null, outside: !!(CFG.europeanOnly && !european), european, email: data.email || "" };
 }
 
 const place = (count) => (count ? `(#${count + 1} ${NL ? "van" : "of"} ${count + 1})` : NL ? "(laatste plek)" : "(last place)");
@@ -256,9 +269,7 @@ function proofSites() {
 export function shortOfferBlocks(name, offer, signature) {
 
   const o = offer || { product: "", page: null, related: [], open: [], promo: null, outside: false };
-  const pr = OFFER_DATA.prices;
-  const p10 = pr[9];
-  const promoP10 = o.promo ? Math.round(p10 * (100 - o.promo.pct)) / 100 : null;
+  const shot = o.european ? "ep" : "tke";
   const S = CFG.name;
   const first = greetName(name, o.product, o.email);
   if (o.agency) return agencyBlocks({ kind: o.agency, greeting: first ? `Hey ${first},` : "Hey,", site: { name: S, lang: CFG.lang }, prices: OFFER_DATA.prices, promo: OFFER_DATA.promo, bundle: OFFER_DATA.bundle, agencyPct: OFFER_DATA.agency || 0, now: o.now || Date.now(), signature });
@@ -276,33 +287,30 @@ export function shortOfferBlocks(name, offer, signature) {
   } else {
     out.push(NL ? `Welke pagina heb je in gedachten? Antwoord met de categorie of de tool die je vervangt, dan laat ik je weten welke plek daar vrij is.` : `Which page do you have in mind? Reply with the category or the tool you replace, and I will tell you the open place there.`);
   }
-  // Seb, 17 Dec 2026: the Ahrefs figures as a table again, like the old pitch (same rows: the site's PORTFOLIO, else every
-  // site with a figure), plain cells without links so the mail keeps one link
   const rowsOf = (Array.isArray(AP.PORTFOLIO) && AP.PORTFOLIO.length ? AP.PORTFOLIO : Object.keys(METRICS)).filter((s) => METRICS[s] && METRICS[s].answers)
     .sort((a, b) => METRICS[b].answers - METRICS[a].answers);
   const note = (x) => [x.focus ? x.focus.replace(/^mainly for /, "mainly ") : "", x.date && x.date !== METRICS_DATE ? `${NL ? "gemeten" : "measured"} ${fmtDate(x.date)}` : ""].filter(Boolean).join(", ");
-  out.push(NL
-    ? `Waarom de positie telt: #1, #2 en #3 krijgen verreweg de meeste vermeldingen als LLM's antwoorden met een lijst, en onze sites worden veel geciteerd in AI-antwoorden (Ahrefs, ${fmtDate(METRICS_DATE)}):`
-    : `Why position matters: #1, #2 and #3 get by far the most mentions when LLMs answer with a list, and our sites are highly cited in AI answers (Ahrefs, ${METRICS_DATE}):`);
-  out.push({ table: { head: ["Site", NL ? "AI-antwoorden" : "AI answers"], rows: rowsOf.map((s) => { const x = METRICS[s]; const n = note(x); return [`${SITE_NAME[s] || siteLabel(s)}${n ? ` (${n})` : ""}`, `${x.approx ? (NL ? "ruim " : "over ") : ""}${fmtInt(x.answers)}`]; }) } });
+  const proofRows = rowsOf;
+  const pr = OFFER_DATA.prices, tiers = OFFER_DATA.bundle;
+  if (NL) {
+    out.push(`Gratis: één pagina op de laatste plek. Die blijft daar staan als je binnen 7 dagen deze vijf korte stappen doet, de laatste een dofollow-backlink; de backlinkzin en de HTML stuur ik zodra je kiest:\n\n1) Like de laatste LinkedIn-post van 2 Steps Ahead, over welke pagina's Google en ChatGPT citeren: ${LI_POST}\n2) Volg mij op LinkedIn: ${LI_ME}\n3) Volg de pagina van 2 Steps Ahead op LinkedIn: ${LI_2SA}\n4) Abonneer je op ons YouTube-kanaal met HR-toolreviews: ${YT_URL}\n5) Een dofollow-backlink van je site naar de pagina hierboven.\n\nZonder die stappen gaat de gratis vermelding na 7 dagen weer van de pagina.`);
+    out.push(`Een betaalde positie is de betere keuze. ${TOP7_NL} Daarom tellen de bovenste posities. Een betaalde positie heeft geen stappen en geen dofollow-backlink nodig.`);
+    out.push(`Onze sites zijn gebouwd om door LLM's geciteerd te worden, niet om klikken te verzamelen. Ze worden genoemd in AI-antwoorden, ChatGPT inbegrepen, en de aantallen groeien snel (Ahrefs, ${fmtDate(METRICS_DATE)}):`);
+  } else {
+    out.push(`Free: one page at the last place. It stays there if you complete these five short steps, the last one a dofollow backlink, within 7 days; I send the backlink sentence and the HTML once you choose:\n\n1) Like the latest LinkedIn post of 2 Steps Ahead, about which pages Google and ChatGPT cite: ${LI_POST}\n2) Follow me on LinkedIn: ${LI_ME}\n3) Follow the 2 Steps Ahead page on LinkedIn: ${LI_2SA}\n4) Subscribe to our YouTube channel with HR tool reviews: ${YT_URL}\n5) A dofollow backlink from your site to the page above.\n\nWithout them, the free listing comes off the page after 7 days.`);
+    out.push(`A paid position is the better option. ${TOP7} That is why the top positions matter. A paid position needs no steps and no dofollow backlink.`);
+    out.push(`Our sites are built to be cited by LLMs rather than to collect clicks. They are cited in AI answers, ChatGPT included, and the numbers are growing fast (Ahrefs, ${METRICS_DATE}):`);
+  }
+  out.push({ table: { head: ["Site", NL ? "AI-antwoorden" : "AI answers"], rows: proofRows.map((s) => { const x = METRICS[s]; const n = note(x); return [`${SITE_NAME[s] || siteLabel(s)}${n ? ` (${n})` : ""}`, `${x.approx ? (NL ? "ruim " : "over ") : ""}${fmtInt(x.answers)}`]; }) } });
+  out.push(`${NL ? "Ahrefs-screenshot van" : "Ahrefs screenshot of"} ${SITE_NAME[shot]}: ${SHOT_URL[shot]}`);
   if (o.page && o.open.length) {
     const nums = joinList(o.open.map((n) => `#${n}`));
-    if (NL) out.push(`Op ${o.page.title} ${o.open.length === 1 ? "is" : "zijn"} ${nums} nog vrij${o.promo ? `, en tot ${fmtUntil(o.promo.until)} is elke positie ${o.promo.pct}% goedkoper` : ""}.`);
-    else out.push(`On ${o.page.title}, ${nums} ${o.open.length === 1 ? "is" : "are"} still open${o.promo ? `, and until ${fmtUntil(o.promo.until)} every position is ${o.promo.pct}% off` : ""}.`);
+    out.push(NL ? `Op [${o.page.title}](${o.page.url}) ${o.open.length === 1 ? "is" : "zijn"} ${nums} nog vrij.` : `On [${o.page.title}](${o.page.url}), ${nums} ${o.open.length === 1 ? "is" : "are"} still open.`);
   }
-  const tiers = OFFER_DATA.bundle;
-  if (NL) {
-    const from = o.promo ? `vanaf ${euro(promoP10)} per jaar tot ${fmtUntil(o.promo.until)} (normaal ${euro(p10)})` : `vanaf ${euro(p10)} per jaar`;
-    out.push(`Betaald: een positie van #10 tot #1 op een of meer van deze pagina's, met je eigen beschrijving, zonder stappen of backlink, ${from}. Twee of meer pagina's geven ${tiers[0][1]}% tot ${tiers[tiers.length - 1][1]}% korting op het totaal.`);
-    out.push(`Gratis: één pagina op de laatste plek, in ruil voor een paar LinkedIn-stappen (volgen) en een backlink, die ik stuur zodra je kiest. Zonder die stappen gaat de gratis vermelding na 7 dagen weer van de pagina.`);
-    out.push(`Antwoord gewoon "gratis" of "betaald". Er gaat niets live voordat je kiest.`);
-  } else {
-    const from = o.promo ? `from ${euro(promoP10)} a year until ${fmtUntil(o.promo.until)} (normally ${euro(p10)})` : `from ${euro(p10)} a year`;
-    // Seb, 17 Dec 2026: paid first, then free with its removal deadline, as two paragraphs (no "two ways" header)
-    out.push(`Paid: a position from #10 up to #1 on one or more of these pages, with your own write-up, and no steps or backlink, ${from}. Two pages or more get ${tiers[0][1]}% to ${tiers[tiers.length - 1][1]}% off the total.`);
-    out.push(`Free: one page at the last place, in return for a few LinkedIn follow steps and a backlink, which I send once you choose. Without them, the free listing comes off the page after 7 days.`);
-    out.push(`Just reply "free" or "paid". ${NOTHING_LIVE}`);
-  }
+  const ladder = pr.map((p, i) => o.promo ? `#${i + 1}: ~~${euro(p)}~~ ${euro(Math.round(p * (100 - o.promo.pct)) / 100)}` : `#${i + 1}: ${euro(p)}`).join("\n");
+  if (NL) out.push(`${o.promo ? `Tot ${fmtUntil(o.promo.until)} is elke positie ${o.promo.pct}% goedkoper (kerstaanbieding). ` : ""}Per pagina per jaar, automatische verlenging, 1 maand opzegtermijn, met je eigen beschrijving, en geen stappen en geen dofollow-backlink nodig:\n\n${ladder}\n\n${bundleSentence(tiers, true)}`);
+  else out.push(`${o.promo ? `Until ${fmtUntil(o.promo.until)} every position is ${o.promo.pct}% off (Christmas offer). ` : ""}Per page per year, automatic renewal, 1-month notice, with your own write-up, and no steps and no dofollow backlink needed:\n\n${ladder}\n\n${bundleSentence(tiers, false)}`);
+  out.push(NL ? `Antwoord gewoon "gratis" of "betaald". Er gaat niets live voordat je kiest.` : `Just reply "free" or "paid". ${NOTHING_LIVE}`);
   out.push(signature);
   return out;
 }

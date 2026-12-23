@@ -269,7 +269,7 @@ export function renderHtml(blocks) {
           .join("");
         return `<table cellpadding="0" cellspacing="0" style="border-collapse:collapse;margin:0 0 20px;font-size:15px;"><tr>${head}</tr>${rows}</table>`;
       }
-      return `<p style="margin:0 0 16px;">${noAutolink(escapeHtml(b)).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\[([^\]]+)\]\((https?:[^)]+)\)/g, '<a href="$2" style="color:#1a56db;">$1</a>').replace(/\n/g, "<br>")}</p>`;
+      return `<p style="margin:0 0 16px;">${noAutolink(escapeHtml(b)).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/~~(.+?)~~/g, "<s>$1</s>").replace(/\[([^\]]+)\]\((https?:[^)]+)\)/g, '<a href="$2" style="color:#1a56db;">$1</a>').replace(/\n/g, "<br>")}</p>`;
     })
     .join("\n");
 
