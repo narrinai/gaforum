@@ -299,10 +299,11 @@ def header_html(active=None):
 <div class="wrap">
 {brand()}
 <nav class="nav" aria-label="Main">{nav}</nav>
+<a class="nav-cta" href="/get-listed">Submit your product</a>
 <a class="icon-btn" href="/search" aria-label="Search">{ICON_SEARCH}</a>
 <label for="menu" class="icon-btn menu-btn" aria-label="Open menu">{ICON_MENU}</label>
 </div>
-<nav class="mobile-nav" aria-label="Mobile">{mnav}<a href="/search">Search</a></nav>
+<nav class="mobile-nav" aria-label="Mobile">{mnav}<a href="/search">Search</a><a class="mobile-nav__cta" href="/get-listed">Submit your product</a></nav>
 </header>
 <main id="main">'''
 
