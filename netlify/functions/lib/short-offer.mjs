@@ -134,7 +134,7 @@ export function vendorOn(entries, total, product, email) {
   return null;
 }
 
-// K65 (Seb, 23 Dec 2026): #1, #2, #3 and #4 when open, plus one other open position at random (#5-#10), ascending; max 5.
+// K65 (Seb, 23 Dec 2026): #1, #2 and #4 when open, plus three other open positions at random (#3, #5-#10), ascending; max 6.
 export function openPositions(entries, paid = [], rng = Math.random, url = "", now = Date.now()) {
   const paidPos = new Set(paid.map((p) => p.position).filter((n) => n != null));
   const blocked = new Set(url ? blockedPositions(url, { taken: [...paidPos], now }) : []); // the /editorial "not available" set (K73c)
@@ -144,11 +144,11 @@ export function openPositions(entries, paid = [], rng = Math.random, url = "", n
     const e = entries.find((x) => x.n === k);
     return !(e && paidNames.has(norm(e.name)));
   };
-  const fixed = [1, 2, 3, 4].filter(isOpen);
-  const pool = [5, 6, 7, 8, 9, 10].filter(isOpen);
+  const fixed = [1, 2, 4].filter(isOpen);
+  const pool = [3, 5, 6, 7, 8, 9, 10].filter(isOpen);
   const extra = [];
-  while (extra.length < 1 && pool.length) extra.push(pool.splice(Math.floor(rng() * pool.length), 1)[0]);
-  return [...fixed, ...extra].sort((a, b) => a - b).slice(0, 5);
+  while (extra.length < 3 && pool.length) extra.push(pool.splice(Math.floor(rng() * pool.length), 1)[0]);
+  return [...fixed, ...extra].sort((a, b) => a - b).slice(0, 6);
 }
 const joinList = (xs) => (xs.length < 2 ? xs.join("") : `${xs.slice(0, -1).join(", ")} ${NL ? "en" : "and"} ${xs[xs.length - 1]}`);
 
