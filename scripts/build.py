@@ -282,6 +282,19 @@ def head_html(url, title, desc, noindex=False, ld='', og=None):
 </head>'''
 
 
+
+LANG_NAMES = {'en': 'English', 'nl': 'Nederlands', 'de': 'Deutsch'}
+
+
+def lang_dropdown(versions, lang):
+    """One language control instead of loose EN/NL/DE links (Seb, 23 Dec 2026)."""
+    label = {'en': 'Language', 'nl': 'Taal', 'de': 'Sprache'}[lang]
+    items = ''.join(f'<a href="{u}" hreflang="{l}" lang="{l}" translate="no" title="{LANG_NAMES[l]}">{l.upper()}<span>{LANG_NAMES[l]}</span></a>'
+                    for l, u in versions.items() if l != lang)
+    return (f'<details class="nav-lang-select" translate="no"><summary aria-label="{label}" title="{LANG_NAMES[lang]}">{lang.upper()}</summary>'
+            f'<div class="nav-lang-menu">{items}</div></details>')
+
+
 def header_html(active=None):
     nav = ''.join(f'<a href="{n["href"]}"{" aria-current=\"page\"" if active == n["href"] else ""}>{e(n["label"])}</a>' for n in SITE['nav'])
     mnav = ''.join(f'<a href="{n["href"]}">{e(n["label"])}</a>' for n in SITE['nav'])
@@ -289,7 +302,7 @@ def header_html(active=None):
     if src in I18N_PLAN:
         nl = '/nl/' if src == '/' else '/nl' + src
         de = '/de/' if src == '/' else '/de' + src
-        sw = f'<span class="lang-switch"><a href="{src}" aria-current="true">EN</a><a href="{nl}">NL</a><a href="{de}">DE</a></span>'
+        sw = lang_dropdown({'en': src, 'nl': nl, 'de': de}, 'en')
         nav += sw
         mnav += sw
     return f'''<body>

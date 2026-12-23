@@ -250,10 +250,6 @@ thead th{background:var(--tint);font-weight:700;white-space:nowrap}
 .partner-badges{display:flex;flex-wrap:wrap;gap:14px;align-items:center}.partner-badges a{display:inline-flex}.partner-badges img{max-width:100%;height:auto}
 
 /* Language switch for the NL/DE layers */
-.lang-switch{display:inline-flex;align-items:center;gap:6px;margin-left:12px;font:700 .78rem/1 var(--font-display,sans-serif)}
-.lang-switch a{display:inline-block;padding:6px 7px;border-radius:6px;color:inherit;text-decoration:none;opacity:.65}
-.lang-switch a:hover{opacity:1;background:rgba(0,0,0,.06)}
-.lang-switch a[aria-current="true"]{opacity:1;background:rgba(0,0,0,.08)}
 /* Tool finder on the home page (Seb, 15 Dec 2026): yellow accent band under the featured-in strip */
 .quiz-band{background:var(--accent);color:var(--ink);padding:56px 0}
 .quiz{display:grid;gap:32px;align-items:start}
@@ -292,3 +288,15 @@ thead th{background:var(--tint);font-weight:700;white-space:nowrap}
 .quiz__more ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
 .quiz__more p{margin:0 0 6px;font-weight:700}
 .quiz__more a{color:var(--ink);font-weight:700}
+/* Language selector: one dropdown instead of loose links (Seb, 23 Dec 2026) */
+.nav-lang-select{position:relative;align-self:center}
+.nav-lang-select summary{list-style:none;cursor:pointer;font-weight:700;font-size:.85rem;letter-spacing:.04em;border:1px solid var(--line);border-radius:6px;padding:4px 8px;display:inline-flex;align-items:center;gap:5px}
+.nav-lang-select summary::-webkit-details-marker{display:none}
+.nav-lang-select summary::after{content:"\25BE";font-size:.7em;line-height:1}
+.nav-lang-menu{position:absolute;right:0;top:calc(100% + 6px);background:var(--bg);border:1px solid var(--line);border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.10);min-width:150px;padding:4px;z-index:60}
+.nav-lang-menu a{display:flex;justify-content:space-between;gap:10px;padding:6px 10px;border-radius:6px;font-weight:600;font-size:.9rem;text-decoration:none;color:var(--ink)}
+.nav-lang-menu a:hover{background:var(--line-2)}
+.nav-lang-menu a span{font-weight:400;color:var(--muted)}
+.mobile-nav .nav-lang-select{margin-top:6px}
+.mobile-nav .nav-lang-menu{position:static;box-shadow:none;border:0;padding:0;min-width:0}
+.mobile-nav .nav-lang-menu a{padding:10px 12px;border-bottom:0}

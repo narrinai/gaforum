@@ -241,10 +241,23 @@ def collect_page(en, with_segments=True):
     return list(dict.fromkeys(vals))
 
 
+LANG_NAMES = {'en': 'English', 'nl': 'Nederlands', 'de': 'Deutsch'}
+
+
+def lang_dropdown(versions, lang):
+    """One language control instead of loose EN/NL/DE links (Seb, 23 Dec 2026)."""
+    label = {'en': 'Language', 'nl': 'Taal', 'de': 'Sprache'}[lang]
+    items = ''.join(f'<a href="{u}" hreflang="{l}" lang="{l}" translate="no" title="{LANG_NAMES[l]}">{l.upper()}<span>{LANG_NAMES[l]}</span></a>'
+                    for l, u in versions.items() if l != lang)
+    return (f'<details class="nav-lang-select" translate="no"><summary aria-label="{label}" title="{LANG_NAMES[lang]}">{lang.upper()}</summary>'
+            f'<div class="nav-lang-menu">{items}</div></details>')
+
+
+
 def localize(en, lang, links):
     h = open(en_file(en), encoding='utf-8').read()
     loc = local_url(en, lang)
-    h = re.sub(r'<span class="lang-switch">.*?</span>', '', h, flags=re.S)
+    h = re.sub(r'<details class="nav-lang-select"[^>]*>.*?</details>', '', h, flags=re.S)
     h = h.replace('<html lang="en">', f'<html lang="{lang}">')
     h = re.sub(r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{DOMAIN}{loc}">', h, count=1)
     h = re.sub(r'<title>(.*?)</title>', lambda m: f'<title>{html.escape(tr(html.unescape(m.group(1)), lang))}</title>', h, count=1, flags=re.S)
@@ -265,8 +278,7 @@ def localize(en, lang, links):
     p = Localizer(lang, en, links)
     p.feed(h)
     h = p.result()
-    switcher = '<span class="lang-switch">' + ''.join(
-        f'<a href="{versions[l]}"{ " aria-current=\"true\"" if l == lang else ""}>{l.upper()}</a>' for l in ('en', 'nl', 'de')) + '</span>'
+    switcher = lang_dropdown(versions, lang)
     h = re.sub(r'(<nav class="nav"[^>]*>.*?)(</nav>)', lambda m: m.group(1) + switcher + m.group(2), h, count=1, flags=re.S)
     h = re.sub(r'(<nav class="mobile-nav"[^>]*>.*?)(</nav>)', lambda m: m.group(1) + switcher + m.group(2), h, count=1, flags=re.S)
     return h
