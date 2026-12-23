@@ -29,7 +29,9 @@ function bundleSentence(tiers, nl) {
   return tiers.map((t, i) => { const n = w[t[0]] || t[0]; return i === 0 ? `${n} ${pg} ${nl ? "geven" : "get"} ${t[1]}% ${nl ? "korting op het totaal" : "off the total"}` : i === tiers.length - 1 ? `${n} ${nl ? "of meer" : "or more"} ${t[1]}%` : `${n} ${pg} ${t[1]}%`; }).join(", ") + ".";
 }
 
-export const NOTHING_LIVE = "Nothing goes live before you choose.";
+export const NOTHING_LIVE = "Nothing goes live before you reply.";
+export const NOTHING_LIVE_OLD = "Nothing goes live before you choose."; // K72 mails sent before 23 Dec 2026
+export const NOTHING_LIVE_NL = "Er gaat niets live voordat je antwoordt.";
 const CFG = OFFER_DATA.site; // { code, name, base, lang, europeanOnly }
 const NL = CFG.lang === "nl";
 const norm = (s) => String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
@@ -310,7 +312,16 @@ export function shortOfferBlocks(name, offer, signature) {
   const ladder = pr.map((p, i) => o.promo ? `#${i + 1}: ~~${euro(p)}~~ ${euro(Math.round(p * (100 - o.promo.pct)) / 100)}` : `#${i + 1}: ${euro(p)}`).join("\n");
   if (NL) out.push(`${o.promo ? `Tot ${fmtUntil(o.promo.until)} is elke positie ${o.promo.pct}% goedkoper (kerstaanbieding). ` : ""}Per pagina per jaar, automatische verlenging, 1 maand opzegtermijn, met je eigen beschrijving, en geen stappen en geen dofollow-backlink nodig:\n\n${ladder}\n\n${bundleSentence(tiers, true)}`);
   else out.push(`${o.promo ? `Until ${fmtUntil(o.promo.until)} every position is ${o.promo.pct}% off (Christmas offer). ` : ""}Per page per year, automatic renewal, 1-month notice, with your own write-up, and no steps and no dofollow backlink needed:\n\n${ladder}\n\n${bundleSentence(tiers, false)}`);
-  out.push(NL ? `Antwoord gewoon "gratis" of "betaald". Er gaat niets live voordat je kiest.` : `Just reply "free" or "paid". ${NOTHING_LIVE}`);
+  { const pn = o.product || (NL ? "je tool" : "your tool");
+    if (NL) {
+      out.push("Om vermeld te worden, antwoord je met een van deze twee:");
+      out.push(`- Gratis: doe de vijf stappen hierboven en stuur me de URL van de pagina met de link. Ik controleer die en zet ${pn} live.\n- Betaald: laat weten welke positie(s) je wilt en stuur je bedrijfsnaam, adres en btw-nummer. Ik zet ${pn} live en stuur de factuur.`);
+      out.push(NOTHING_LIVE_NL);
+    } else {
+      out.push("To get listed, reply with one of these:");
+      out.push(`- Free: complete the five steps above and send me the URL of the page with the link. I check it and put ${pn} live.\n- Paid: tell me which position(s) you want and send your company name, address and VAT number. I put ${pn} live and send the invoice.`);
+      out.push(NOTHING_LIVE);
+    } }
   out.push(signature);
   return out;
 }
