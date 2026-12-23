@@ -136,7 +136,7 @@ export function pitchBlocks(name, opening, european = true, data = undefined) {
     ]),
 
     section("In return, five steps in this order:", [
-      "Like the latest LinkedIn post of 2 Steps Ahead, about which pages Google and ChatGPT cite: [this post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538953625537167361/)",
+      "Like my latest LinkedIn post: [this post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7541565983786729472/)",
       "Follow me on LinkedIn: [Sebastiaan Smits on LinkedIn](https://www.linkedin.com/in/sebastiaan-smits-59623626)",
       "Follow the 2 Steps Ahead page on LinkedIn: [2 Steps Ahead on LinkedIn](https://www.linkedin.com/company/2-steps-ahead-ai-search-visibility-agency/)",
       "Subscribe to our YouTube channel with HR tool reviews: [HRevolution on YouTube](https://www.youtube.com/@HRevolution-HR-tool-reviews)",
