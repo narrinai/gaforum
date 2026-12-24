@@ -1053,6 +1053,8 @@ def build_core():
 <label>Anything we should know<textarea name="message" rows="5"></textarea></label>
 <button class="btn" type="submit">Send</button>
 </form>''', '/about')
+    # Contact subject: the submitted value is always the English text (submission-created.mjs routes on it).
+    CONTACT_OPTS = ''.join(f'<option value="{e(s)}">{e(s)}</option>' for s in ['Suggest a tool', 'Correction: a figure or fact is wrong', 'Add or update a tool listing', 'Partnership inquiry', 'Something else'])
     simple('/contact', 'Contact GA Forum', 'Send GA Forum a correction, a tip or a question.', f'''
 <p class="lede">Corrections, tips and questions are welcome. For a correction, include the page and a link to the source that shows the right information.</p>
 <form name="contact" method="POST" action="/thanks" data-netlify="true" netlify-honeypot="bot-field" class="form">
@@ -1060,6 +1062,7 @@ def build_core():
 <p class="hp"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
 <label>Your name<input name="name" required autocomplete="name"></label>
 <label>Email<input name="email" type="email" required autocomplete="email"></label>
+<label>Subject<select name="subject">{CONTACT_OPTS}</select></label>
 <label>Company (optional)<input name="company" autocomplete="organization"></label>
 <label>Message<textarea name="message" rows="6" required></textarea></label>
 <button class="btn" type="submit">Send</button>

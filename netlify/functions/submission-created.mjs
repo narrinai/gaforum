@@ -180,7 +180,7 @@ export function quotedBlocks(data) {
 
 ${line("Name", data.name)}
 ${line("Email", data.email)}
-${line("Company", data.company)}${data.website !== undefined ? `\n${line("Website", data.website)}` : ""}${data.category !== undefined ? `\n${line("Category", data.category)}` : ""}`,
+${data.subject !== undefined ? `${line("Subject", data.subject)}\n` : ""}${line("Company", data.company)}${data.website !== undefined ? `\n${line("Website", data.website)}` : ""}${data.category !== undefined ? `\n${line("Category", data.category)}` : ""}`,
     String(data.message || "").trim() || "(no message provided)",
   ];
 }
@@ -293,15 +293,31 @@ const pitchFlow = {
 };
 const acknowledgementFlow = { subject: "Thanks for your message", pitch: false, blocks: (n) => acknowledgementBlocks(n) };
 
-// Keyed by Netlify form name (the STP forms have no subject field). Every form must appear here.
+// Keyed by Netlify form name (only "contact" has a subject field). Every form must appear here.
 export const FLOWS = {
   "get-listed": pitchFlow,
   contact: acknowledgementFlow,
 };
 
 // What the tracker (and the log) call a submission: the form plus the category asked for.
+// The contact form has a subject dropdown (Seb, 24 Dec 2026). Its submitted values are always the English
+// option text, also on the translated pages. A tool suggestion or listing request gets the same pitch as
+// the get-listed form; a correction or "Something else" (and a post without a subject, e.g. from a page
+// cached before the dropdown existed) keeps the short acknowledgement.
+export const CONTACT_SUBJECT_FLOWS = {
+  "Suggest a tool": pitchFlow,
+  "Add or update a tool listing": pitchFlow,
+  "Partnership inquiry": pitchFlow,
+  "Correction: a figure or fact is wrong": acknowledgementFlow,
+  "Something else": acknowledgementFlow,
+};
+const flowFor = (formName, data) =>
+  formName === "contact" ? CONTACT_SUBJECT_FLOWS[String(data.subject || "").trim()] || FLOWS.contact : FLOWS[formName];
+
 const subjectOf = (formName, data) =>
-  formName === "get-listed" ? `Get listed: ${String(data.category || "").trim() || "no category"}` : "Contact";
+  formName === "get-listed"
+    ? `Get listed: ${String(data.category || "").trim() || "no category"}`
+    : String(data.subject || "").trim() ? `Contact: ${String(data.subject).trim()}` : "Contact";
 
 // One SendGrid request body, shared by the live handler and the test script.
 // `european` defaults to what isEuropean() says about the recipient.
@@ -369,7 +385,7 @@ export const handler = async (event) => {
     const toEmail = String(data.email || "").trim();
     const toName = String(data.name || "").trim() || "there";
 
-    const flow = FLOWS[formName];
+    const flow = flowFor(formName, data);
     // The tracker gets the lead first: it must see every submission, also the ones
     // that get no reply or whose SendGrid call fails below.
     // K72 (Seb, 17 Dec 2026): the offer (page, live last place, open positions) is computed once, so the mail and the tracker copy match.

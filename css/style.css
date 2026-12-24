@@ -221,8 +221,8 @@ thead th{background:var(--tint);font-weight:700;white-space:nowrap}
 /* forms, search, authors */
 .form{display:grid;gap:14px;max-width:560px;margin:20px 0}
 .form label{display:grid;gap:6px;font-weight:600;font-size:.95rem}
-.form input,.form textarea,.search-form input{font:inherit;padding:12px 14px;border:1.5px solid var(--line);border-radius:var(--r-sm);background:var(--surface);color:var(--ink);min-height:46px}
-.form input:focus,.form textarea:focus,.search-form input:focus{border-color:var(--primary);outline:none}
+.form input,.form textarea,.form select,.search-form input{font:inherit;padding:12px 14px;border:1.5px solid var(--line);border-radius:var(--r-sm);background:var(--surface);color:var(--ink);min-height:46px}
+.form input:focus,.form textarea:focus,.form select:focus,.search-form input:focus{border-color:var(--primary);outline:none}
 .hp{position:absolute;left:-9999px}
 .search-form{display:flex;gap:10px;margin:8px 0 20px}.search-form input{flex:1;min-width:0}
 .results{list-style:none;padding:0}.results li{padding:12px 0;border-bottom:1px solid var(--line)}
