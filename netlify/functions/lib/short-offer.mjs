@@ -291,7 +291,7 @@ export function shortOfferBlocks(name, offer, signature) {
   }
   const rowsOf = (Array.isArray(AP.PORTFOLIO) && AP.PORTFOLIO.length ? AP.PORTFOLIO : Object.keys(METRICS)).filter((s) => METRICS[s] && METRICS[s].answers)
     .sort((a, b) => METRICS[b].answers - METRICS[a].answers);
-  const note = (x) => [x.focus ? x.focus.replace(/^mainly for /, "mainly ") : "", x.date && x.date !== METRICS_DATE ? `${NL ? "gemeten" : "measured"} ${fmtDate(x.date)}` : ""].filter(Boolean).join(", ");
+  const note = (x) => [x.focus ? x.focus.replace(/^mainly for /, "mainly ") : "", ""].filter(Boolean).join(", ");
   const proofRows = rowsOf;
   const pr = OFFER_DATA.prices, tiers = OFFER_DATA.bundle;
   if (NL) {
