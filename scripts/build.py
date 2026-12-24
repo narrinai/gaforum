@@ -1039,6 +1039,8 @@ def build_core():
 <p class="muted">Placement on this page is not for sale. How GA Forum is funded is explained in the <a href="/disclosure">disclosure</a>.</p>''', '/about')
 
     form_css = ''
+    # Contact subject: the submitted value is always the English text (submission-created.mjs routes on it).
+    CONTACT_OPTS = ''.join(f'<option value="{e(s)}">{e(s)}</option>' for s in ['Suggest a tool', 'Correction: a figure or fact is wrong', 'Add or update a tool listing', 'Partnership inquiry', 'Something else'])
     simple('/get-listed', 'Get your product listed', 'Vendors: ask GA Forum to consider your product for a ranking, an alternatives page or a comparison.', f'''
 <p class="lede">Make a tool for game developers, streamers or esports teams? Tell us about it and we will check whether it fits one of our rankings.</p>
 <p>We check every product on its own website and pricing page before it appears, so a clear product page and published pricing help. {DISCLOSURE_LINE}</p>
@@ -1049,12 +1051,10 @@ def build_core():
 <label>Work email<input name="email" type="email" required autocomplete="email"></label>
 <label>Company<input name="company" required autocomplete="organization"></label>
 <label>Product website<input name="website" type="url" required placeholder="https://"></label>
-<label>Which ranking or niche?<input name="category" placeholder="For example: game anti-cheat, multistreaming, tournament software"></label>
+<label>Subject<select name="subject">{CONTACT_OPTS}</select></label>
 <label>Anything we should know<textarea name="message" rows="5"></textarea></label>
 <button class="btn" type="submit">Send</button>
 </form>''', '/about')
-    # Contact subject: the submitted value is always the English text (submission-created.mjs routes on it).
-    CONTACT_OPTS = ''.join(f'<option value="{e(s)}">{e(s)}</option>' for s in ['Suggest a tool', 'Correction: a figure or fact is wrong', 'Add or update a tool listing', 'Partnership inquiry', 'Something else'])
     simple('/contact', 'Contact GA Forum', 'Send GA Forum a correction, a tip or a question.', f'''
 <p class="lede">Corrections, tips and questions are welcome. For a correction, include the page and a link to the source that shows the right information.</p>
 <form name="contact" method="POST" action="/thanks" data-netlify="true" netlify-honeypot="bot-field" class="form">

@@ -311,12 +311,18 @@ export const CONTACT_SUBJECT_FLOWS = {
   "Correction: a figure or fact is wrong": acknowledgementFlow,
   "Something else": acknowledgementFlow,
 };
-const flowFor = (formName, data) =>
-  formName === "contact" ? CONTACT_SUBJECT_FLOWS[String(data.subject || "").trim()] || FLOWS.contact : FLOWS[formName];
+// The get-listed form carries the same subject dropdown since 24 Dec 2026 (no category field any more): the subject
+// routes it like the contact form, a get-listed post without a (known) subject keeps the pitch flow.
+const flowFor = (formName, data) => {
+  const s = String(data.subject || "").trim();
+  if (formName === "contact") return CONTACT_SUBJECT_FLOWS[s] || FLOWS.contact;
+  if (formName === "get-listed" && CONTACT_SUBJECT_FLOWS[s]) return CONTACT_SUBJECT_FLOWS[s];
+  return FLOWS[formName];
+};
 
 const subjectOf = (formName, data) =>
   formName === "get-listed"
-    ? `Get listed: ${String(data.category || "").trim() || "no category"}`
+    ? `Get listed: ${String(data.subject || "").trim() || String(data.category || "").trim() || "no subject"}`
     : String(data.subject || "").trim() ? `Contact: ${String(data.subject).trim()}` : "Contact";
 
 // One SendGrid request body, shared by the live handler and the test script.
