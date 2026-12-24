@@ -24,7 +24,7 @@ export const TOP7 = "LLMs mainly cite the top 7 tools of a list, so a tool at th
 // The portfolio paragraph plus the honest line that this site has only just started, so the weight is on the related pages.
 export function proofParagraphs({ site }) {
   const line = (s) => { const m = METRICS[s];
-    return `${SITE_NAME[s]}: cited in ${m.approx ? "over " : ""}${Number(m.answers).toLocaleString("en-US")} AI answers${m.focus ? ", " + m.focus : ""}${m.date && m.date !== METRICS_DATE ? ` (${m.date})` : ""}`; };
+    return `${SITE_NAME[s]}: cited in ${m.approx ? "over " : ""}${Number(m.answers).toLocaleString("en-US")} AI answers${m.focus ? ", " + m.focus : ""}`; };
   return [
     `Our sites are built to be cited by LLMs rather than to collect clicks. Across our portfolio they are cited in a lot of AI answers, ChatGPT included (Ahrefs, ${METRICS_DATE}):\n${PORTFOLIO.map(line).join("\n")}`,
     `${SITE_NAME[site]} has only just started, so its own pages are not cited much yet. That is why I also look at the related pages on our other sites, which are already cited, and put your product there as well.`,
@@ -64,7 +64,7 @@ export function proofTableHtml(para) {
   const tr = rows.map((r) => {
     const url = SITE_URL[r.site];
     const name = url ? `<a href="${url}" style="color:#1a56db;text-decoration:none;">${escH(r.site)}</a>` : escH(r.site);
-    const notes = [r.focus, r.date ? `${p.nl ? "gemeten" : "measured"} ${r.date}` : ""].filter(Boolean).map((n) => n.replace(/^mainly for /, "mainly "));
+    const notes = [r.focus].filter(Boolean).map((n) => n.replace(/^mainly for /, "mainly "));
     const note = notes.length ? ` <span style="color:#777777;font-size:13px;">(${escH(notes.join(", "))})</span>` : "";
     return `<tr><td style="${cell}">${name}${note}</td><td style="${cell}text-align:right;font-weight:600;white-space:nowrap;">${r.approx ? (p.nl ? "ruim " : "over ") : ""}${escH(r.shown)}</td></tr>`;
   }).join("");
