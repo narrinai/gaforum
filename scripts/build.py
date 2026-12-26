@@ -1029,9 +1029,12 @@ def build_core():
         ('FreeVector', 'https://freevector.co/', 'Independent rankings of vector, design and AI image tools.'),
         ('AI Tool Compare', 'https://aitoolcompare.ai/', 'Independent AI tool rankings, alternatives and research.'),
         ('Sweet Sensors', 'https://sweetsensors.com/', 'Independent technology statistics on AI, software and cybersecurity, each figure linked to its source.'),
+        ('PowerIntranet', 'https://powerintranet.nl/', 'Independent Dutch guide to intranet software, with rankings and research.'),
+        ('Medewerkerssystemen', 'https://medewerkerssystemen.nl/', 'Independent Dutch guide to HR software and employee systems, with rankings and research.'),
         ('2 Steps Ahead', 'https://2stepsahead.ai/', 'AI search visibility for B2B software vendors.'),
     ]
-    partner_li = ''.join(f'<li><a href="{u}" rel="noopener" target="_blank"><strong>{e(n)}</strong></a><br><span class="muted">{e(d)}</span></li>' for n, u, d in PARTNER_SITES)
+    PLAIN_LINKS = {'https://powerintranet.nl/', 'https://medewerkerssystemen.nl/'}  # plain dofollow links, no rel (Seb, 26 Dec 2026)
+    partner_li = ''.join(f'<li><a href="{u}"' + ('' if u in PLAIN_LINKS else ' rel="noopener" target="_blank"') + f'><strong>{e(n)}</strong></a><br><span class="muted">{e(d)}</span></li>' for n, u, d in PARTNER_SITES)
     simple('/partners', 'Partners', 'Sites published by G-Cas B.V. alongside GA Forum.', f'''
 <p class="lede">The publishers and projects we work with. Links here are editorial. They are not part of any ranking and do not move a product up or down a list.</p>
 <h2>Same publisher</h2><p>Sites published by {e(SITE['company'])}.</p><ul>{partner_li}</ul>
