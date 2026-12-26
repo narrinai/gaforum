@@ -18,6 +18,7 @@ import { signatureHtml } from "./lib/email-signature.mjs";
 import { CROSS_SITE_INDEX, CROSS_SITE_ALT_INDEX } from "./lib/cross-site-index.mjs";
 import { crossSiteBlock, alternativesBlock } from "./lib/cross-site-match.mjs";
 import { offerContext, shortOfferBlocks, offerSubject, firstNameOf } from "./lib/short-offer.mjs";
+import { withVariant, isOld, variantSubject, oldLadder } from "./lib/ab-variant.mjs"; // K83 A/B test
 import { onSendGridSuppressionList } from "./lib/sendgrid-suppression.mjs";
 
 const DELAY_SECONDS = Number(process.env.GAF_EMAIL_DELAY_SECONDS ?? 10 * 60);
@@ -115,7 +116,7 @@ export function pitchBlocks(name, opening, european = true, data = undefined) {
 
     `That is what the sites are built for: **AI search, not clicks from Google**. When someone asks an LLM which product to buy, it names the products on a handful of pages, and we want yours to be one of them.`,
 
-    `Every page has sourced figures, structured data and an llms.txt, so LLMs can quote our rankings. Most positions are still open, and a price holds for its full year.`,
+    `Every page has sourced figures, structured data and an llms.txt, so LLMs can quote our rankings. A price holds for its full year.`,
 
     section("How positions work:", [
       `Every category page ranks its products in a numbered order, for example ${SITE}/software/best-2d-game-engines ("Best 2D Game Engines")`,
@@ -126,7 +127,8 @@ export function pitchBlocks(name, opening, european = true, data = undefined) {
 
     section("Prices per category page per year:"),
 
-    table(["Position", "Per year"], LADDER),
+    table(["Position", "Per year"], oldLadder(LADDER, { nl: false }).rows),
+    ...(oldLadder(LADDER, { nl: false }).note ? [oldLadder(LADDER, { nl: false }).note] : []),
 
     `More pages, on this site or across our ${n} sites (${joinNames(siteNames())}), get a discount on the total:`,
 
@@ -289,7 +291,7 @@ const pitchFlow = {
   pitch: true,
   // K72 (Seb, 17 Dec 2026): the short offer (best page, last place, free or paid; nothing live before they choose)
   // replaces the long pitch (pitchBlocks stays exported for the scripts that still use it).
-  blocks: (n, european, data, offer) => shortOfferBlocks(n, offer, FULL_SIGNATURE),
+  blocks: (n, european, data, offer) => (isOld(offer) ? pitchBlocks(n, undefined, european, data) : shortOfferBlocks(n, offer, FULL_SIGNATURE)), // K83: variant old = the long pitch of before 17 Dec
   needsOffer: true,
 };
 const acknowledgementFlow = { subject: "Thanks for your message", pitch: false, blocks: (n) => acknowledgementBlocks(n) };
@@ -334,7 +336,7 @@ export function mailBody({ flow, toEmail, toName, data, sendAt, subjectSuffix = 
     personalizations: [{ to: [{ email: toEmail, name: toName }], ...(sendAt ? { send_at: sendAt } : {}) }],
     from: { email: FROM_EMAIL, name: FROM_NAME },
     ...(REPLY_TO === FROM_EMAIL ? {} : { reply_to: { email: REPLY_TO, name: FROM_NAME } }),
-    subject: (flow.needsOffer ? offerSubject(offer, flow.subject) : flow.subject) + subjectSuffix,
+    subject: (flow.needsOffer ? variantSubject(offer, flow.subject, offerSubject) : flow.subject) + subjectSuffix,
     content: [
       { type: "text/plain", value: renderText(blocks) },
       { type: "text/html", value: renderHtml(blocks) },
@@ -375,7 +377,8 @@ async function recordLead({ data, flow, toName, european, submittedAt, offer, fo
         message: [String(data.message || "").trim(), data.company ? `Company: ${String(data.company).trim()}` : "", data.website ? `Website: ${String(data.website).trim()}` : "", data.category ? `Category: ${String(data.category).trim()}` : ""].filter(Boolean).join("\n"),
         at: submittedAt || new Date().toISOString(),
         ...(note ? { note } : {}),
-        ...(flow ? { reply: { subject: flow.needsOffer ? offerSubject(offer, flow.subject) : flow.subject, text: renderText(flow.blocks(toName, european, data, offer)), at: replyAt } } : {}),
+        ...(offer && offer.variant ? { ab_variant: offer.variant } : {}), // K83
+        ...(flow ? { reply: { subject: flow.needsOffer ? variantSubject(offer, flow.subject, offerSubject) : flow.subject, text: renderText(flow.blocks(toName, european, data, offer)), at: replyAt } } : {}),
       }),
     });
     if (!res.ok) console.error(`recordLead: tracker answered ${res.status}: ${await res.text()}`);
@@ -405,6 +408,7 @@ export const handler = async (event) => {
     if (flow && flow.needsOffer && !suppressed && /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(toEmail)) {
       try { offer = await offerContext({ data, european: isEuropean(toEmail) }); } catch (e) { console.error("submission-created: offerContext failed, short mail without page:", e); offer = null; }
     }
+    if (flow && flow.needsOffer && !suppressed && /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(toEmail)) offer = withVariant(offer, toEmail); // K83: A/B variant (agency replies stay without)
     await recordLead({ data, flow: suppressed ? null : flow, note: suppressedNote, toName, european: isEuropean(toEmail), submittedAt: payload && payload.created_at, offer, formName });
     if (suppressed) {
       console.log(`submission-created: auto-reply skipped for ${toEmail}: on SendGrid bounce/invalid list`);
