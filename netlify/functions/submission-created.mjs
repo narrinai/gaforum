@@ -18,6 +18,7 @@ import { signatureHtml } from "./lib/email-signature.mjs";
 import { CROSS_SITE_INDEX, CROSS_SITE_ALT_INDEX } from "./lib/cross-site-index.mjs";
 import { crossSiteBlock, alternativesBlock } from "./lib/cross-site-match.mjs";
 import { offerContext, shortOfferBlocks, offerSubject, firstNameOf } from "./lib/short-offer.mjs";
+import { onSendGridSuppressionList } from "./lib/sendgrid-suppression.mjs";
 
 const DELAY_SECONDS = Number(process.env.GAF_EMAIL_DELAY_SECONDS ?? 10 * 60);
 
@@ -358,7 +359,7 @@ export async function send(body, apiKey) {
 // (the same value on this site and on europeanpurpose.com); without it, or when the
 // call fails, only a log line is written and the auto-reply is unaffected.
 const LEAD_INGEST_URL = "https://europeanpurpose.com/.netlify/functions/lead-ingest";
-async function recordLead({ data, flow, toName, european, submittedAt, offer, formName }) {
+async function recordLead({ data, flow, toName, european, submittedAt, offer, formName, note }) {
   const key = process.env.EP_INGEST_KEY;
   if (!key) { console.warn("recordLead: EP_INGEST_KEY not set, lead not sent to the tracker"); return; }
   try {
@@ -373,6 +374,7 @@ async function recordLead({ data, flow, toName, european, submittedAt, offer, fo
         subject: subjectOf(formName, data),
         message: [String(data.message || "").trim(), data.company ? `Company: ${String(data.company).trim()}` : "", data.website ? `Website: ${String(data.website).trim()}` : "", data.category ? `Category: ${String(data.category).trim()}` : ""].filter(Boolean).join("\n"),
         at: submittedAt || new Date().toISOString(),
+        ...(note ? { note } : {}),
         ...(flow ? { reply: { subject: flow.needsOffer ? offerSubject(offer, flow.subject) : flow.subject, text: renderText(flow.blocks(toName, european, data, offer)), at: replyAt } } : {}),
       }),
     });
@@ -395,11 +397,19 @@ export const handler = async (event) => {
     // The tracker gets the lead first: it must see every submission, also the ones
     // that get no reply or whose SendGrid call fails below.
     // K72 (Seb, 17 Dec 2026): the offer (page, live last place, open positions) is computed once, so the mail and the tracker copy match.
+    // K82 (Seb, 26 Dec 2026): addresses already on the SendGrid bounce/invalid list get no auto-reply (fail open).
+    const sgKey = process.env.GAF_SENDGRID_API_KEY || process.env.SENDGRID_API_KEY;
+    const suppressed = !!(flow && sgKey && /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(toEmail) && await onSendGridSuppressionList(toEmail, sgKey));
+    const suppressedNote = suppressed ? "auto-reply skipped: address on SendGrid bounce/invalid list" : "";
     let offer = null;
-    if (flow && flow.needsOffer && /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(toEmail)) {
+    if (flow && flow.needsOffer && !suppressed && /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(toEmail)) {
       try { offer = await offerContext({ data, european: isEuropean(toEmail) }); } catch (e) { console.error("submission-created: offerContext failed, short mail without page:", e); offer = null; }
     }
-    await recordLead({ data, flow, toName, european: isEuropean(toEmail), submittedAt: payload && payload.created_at, offer, formName });
+    await recordLead({ data, flow: suppressed ? null : flow, note: suppressedNote, toName, european: isEuropean(toEmail), submittedAt: payload && payload.created_at, offer, formName });
+    if (suppressed) {
+      console.log(`submission-created: auto-reply skipped for ${toEmail}: on SendGrid bounce/invalid list`);
+      return { statusCode: 200, body: "Skipped: address on SendGrid bounce/invalid list" };
+    }
     if (!flow) {
       console.error(`submission-created: NO FLOW for form "${formName}" (from ${toEmail}); nobody was emailed. Add it to FLOWS or fix the form.`);
       return { statusCode: 200, body: "Ignored: no flow for this subject" };
