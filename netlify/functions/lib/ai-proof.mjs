@@ -2,7 +2,7 @@
 // No screenshots (Seb, 25 Nov 2026): the portfolio figures are quoted as text and the site itself is said to be new.
 // Source of the figures: scripts/lead-check/data/metrics.json in the European Purpose repo (Ahrefs, AI responses, All platforms); keep in sync.
 export const METRICS_DATE = "26 Dec 2026";
-export const SITE_NAME = { ep: "European Purpose", tke: "The Knowledge Engineers", ti: "The Interregnum", atc: "AI Tool Compare", stp: "Same Team Partners", fv: "FreeVector", mic: "MiCandidate", gaf: "GA Forum", ss: "Sweet Sensors" };
+export const SITE_NAME = { ep: "European Purpose", tke: "The Knowledge Engineers", ti: "The Interregnum", atc: "AI Tool Compare", stp: "Same Team Partners", fv: "FreeVector", mic: "MiCandidate", gaf: "GA Forum", ss: "Sweet Sensors", hrs: "HR Systems" };
 // Sweet Sensors and GA Forum figures (Seb, 18 Dec 2026): cited in 20 and 19 AI answers, rising daily.
 export const METRICS = {
   ep: { answers: 3900, approx: true },
@@ -11,10 +11,11 @@ export const METRICS = {
   atc: { answers: 593, date: "11 Dec 2026" },
   stp: { answers: 377, focus: "mainly for HR topics", date: "22 Dec 2026" },
   fv: { answers: 650 },
-  ss: { answers: 34 },
+  ss: { answers: 35 },
+  hrs: { answers: 11 },
   gaf: { answers: 142 },
 };
-export const PORTFOLIO = ["ep", "tke", "ti", "atc", "stp", "fv", "ss", "gaf"];
+export const PORTFOLIO = ["ep", "tke", "ti", "atc", "stp", "fv", "ss", "gaf", "hrs"];
 export const ALL_SITES = ["ep", "tke", "ti", "atc", "stp", "fv", "mic", "gaf"];
 export const siteCount = () => "eight";
 export const siteNames = () => ALL_SITES.map((s) => SITE_NAME[s]);
