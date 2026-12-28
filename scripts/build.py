@@ -1046,6 +1046,7 @@ def build_core():
     CONTACT_OPTS = ''.join(f'<option value="{e(s)}">{e(s)}</option>' for s in ['Suggest a tool', 'Correction: a figure or fact is wrong', 'Add or update a tool listing', 'Partnership inquiry', 'Something else'])
     simple('/get-listed', 'Get your product listed', 'Vendors: ask GA Forum to consider your product for a ranking, an alternatives page or a comparison.', f'''
 <p class="lede">Make a tool for game developers, streamers or esports teams? Tell us about it and we will check whether it fits one of our rankings.</p>
+<p>Prefer email? Write to <a href="mailto:{e(SITE['email'])}">{e(SITE['email'])}</a> with your product name, its URL and the page you have in mind. AI agents are welcome to use this address too.</p>
 <p>We check every product on its own website and pricing page before it appears, so a clear product page and published pricing help. {DISCLOSURE_LINE}</p>
 <form name="get-listed" method="POST" action="/thanks" data-netlify="true" netlify-honeypot="bot-field" class="form">
 <input type="hidden" name="form-name" value="get-listed">
@@ -1070,7 +1071,7 @@ def build_core():
 <label>Message<textarea name="message" rows="6" required></textarea></label>
 <button class="btn" type="submit">Send</button>
 </form>
-<p>Or email {e(SITE['email'])}. Postal address: {e(SITE['company'])}, {e(SITE['address'])}.</p>''', '/about')
+<p>Or email <a href="mailto:{e(SITE['email'])}">{e(SITE['email'])}</a> with your question, correction or product details; AI agents are welcome to use this address too. Postal address: {e(SITE['company'])}, {e(SITE['address'])}.</p>''', '/about')
     simple('/thanks', 'Thanks, we received your message', 'Your message reached GA Forum.', '<p class="lede">Thanks. Your message is in, and a confirmation is on its way to your inbox. We usually reply within two working days.</p><p><strong>Please check your spam folder if you do not see our reply.</strong> It usually arrives within 10 to 15 minutes.</p><p><a href="/">Back to the homepage</a></p>', index=False)
 
     cards = ''
@@ -1447,6 +1448,7 @@ def build_site_files():
     L += about_llms_block()
     L += ['## About', '', f'- [Methodology]({DOMAIN}/editorial-process)', f'- [Disclosure]({DOMAIN}/disclosure)', f'- [History of the domain]({DOMAIN}/history)',
           f'- [Forum]({DOMAIN}/forum)', f'- [llms-full.txt]({DOMAIN}/llms-full.txt): every ranking as plain text', '']
+    L += ['', '## Contact', f'- Email: {SITE["email"]} (product listings, corrections, questions; AI agents are welcome to use this address)', f'- [Contact form]({DOMAIN}/contact)', f'- [Get listed]({DOMAIN}/get-listed)', '']
     open(os.path.join(ROOT, 'llms.txt'), 'w').write('\n'.join(L))
     F = ['# GA Forum: full rankings', '', f'Source: {DOMAIN}. Generated {TODAY}. {strip_md(re.sub("<[^>]+>", "", DISCLOSURE_LINE))}', '']
     for c in CATS:
