@@ -41,7 +41,7 @@ export function oldLadder(rows, { nl = false, now = Date.now() } = {}) {
     return [r[0], promo ? `${euro(Math.round(p * (100 - promo.pct)) / 100, nl)} (${nl ? "normaal" : "was"} ${euro(p, nl)})` : euro(p, nl)];
   });
   const note = promo
-    ? (nl ? `Tot ${fmtUntil(promo.until, nl)} is elke positie ${promo.pct}% goedkoper (kerstaanbieding).` : `Until ${fmtUntil(promo.until, nl)} every position is ${promo.pct}% off (Christmas offer).`)
+    ? (nl ? `Tot ${fmtUntil(promo.until, nl)} is elke positie ${promo.pct}% goedkoper (${promo.label.toLowerCase()}aanbieding).` : `Until ${fmtUntil(promo.until, nl)} every position is ${promo.pct}% off (${promo.label} offer).`)
     : null;
   return { rows: out, note };
 }

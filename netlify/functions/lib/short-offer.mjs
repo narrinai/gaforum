@@ -310,8 +310,8 @@ export function shortOfferBlocks(name, offer, signature) {
     out.push(NL ? `Op [${o.page.title}](${o.page.url}) ${o.open.length === 1 ? "is" : "zijn"} ${nums} nog vrij.` : `On [${o.page.title}](${o.page.url}), ${nums} ${o.open.length === 1 ? "is" : "are"} still open.`);
   }
   const ladder = pr.map((p, i) => o.promo ? `#${i + 1}: ~~${euro(p)}~~ ${euro(Math.round(p * (100 - o.promo.pct)) / 100)}` : `#${i + 1}: ${euro(p)}`).join("\n");
-  if (NL) out.push(`${o.promo ? `Tot ${fmtUntil(o.promo.until)} is elke positie ${o.promo.pct}% goedkoper (kerstaanbieding). ` : ""}Per pagina per jaar, automatische verlenging, 1 maand opzegtermijn, met je eigen beschrijving, en geen stappen en geen dofollow-backlink nodig:\n\n${ladder}\n\n${bundleSentence(tiers, true)}`);
-  else out.push(`${o.promo ? `Until ${fmtUntil(o.promo.until)} every position is ${o.promo.pct}% off (Christmas offer). ` : ""}Per page per year, automatic renewal, 1-month notice, with your own write-up, and no steps and no dofollow backlink needed:\n\n${ladder}\n\n${bundleSentence(tiers, false)}`);
+  if (NL) out.push(`${o.promo ? `Tot ${fmtUntil(o.promo.until)} is elke positie ${o.promo.pct}% goedkoper (${o.promo.label.toLowerCase()}aanbieding). ` : ""}Per pagina per jaar, automatische verlenging, 1 maand opzegtermijn, met je eigen beschrijving, en geen stappen en geen dofollow-backlink nodig:\n\n${ladder}\n\n${bundleSentence(tiers, true)}`);
+  else out.push(`${o.promo ? `Until ${fmtUntil(o.promo.until)} every position is ${o.promo.pct}% off (${o.promo.label} offer). ` : ""}Per page per year, automatic renewal, 1-month notice, with your own write-up, and no steps and no dofollow backlink needed:\n\n${ladder}\n\n${bundleSentence(tiers, false)}`);
   { const pn = o.product || (NL ? "je tool" : "your tool");
     if (NL) {
       out.push("Om vermeld te worden, antwoord je met een van deze twee:");
